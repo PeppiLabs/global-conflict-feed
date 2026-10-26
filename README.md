@@ -9,12 +9,12 @@ This repository contains the daily verified snapshot of global armed conflicts, 
 ## Latest Daily Batch Snapshot
 
 - **Batch Date**: `2026-10-26`
-- **Generated At**: `2026-10-26T20:14:36.411Z`
+- **Generated At**: `2026-10-26T20:57:48.785Z`
 - **Total Countries & Territories Monitored**: **263**
 - **Countries with Active Unrest / Conflict**: **52**
 - **Baseline Peaceful / Stable Countries**: **211**
 - **Active Geocoded Conflict & Unrest Zones**: **76**
-- **3-Agent Review Board Rulings**: **12**
+- **3-Agent Review Board Rulings**: **14**
 
 ---
 
@@ -53,7 +53,6 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Sudan** (`SDN`) | Tier 5 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/SDN.json) · [1-Page Brief](latest/countries/SDN.md) |
 | **Democratic Republic of the Congo** (`COD`) | Tier 5 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/COD.json) · [1-Page Brief](latest/countries/COD.md) |
 | **Syria** (`SYR`) | Tier 5 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/SYR.json) · [1-Page Brief](latest/countries/SYR.md) |
-| **Ukraine** (`UKR`) | Tier 5 | Armed Conflict / War | 2 | 2 / 1 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Lebanon** (`LBN`) | Tier 5 | Armed Conflict / War | 1 | 1 / 0 | [JSON](latest/countries/LBN.json) · [1-Page Brief](latest/countries/LBN.md) |
 | **Russia** (`RUS`) | Tier 5 | Armed Conflict / War | 1 | 1 / 0 | [JSON](latest/countries/RUS.json) · [1-Page Brief](latest/countries/RUS.md) |
 | **Ethiopia** (`ETH`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/ETH.json) · [1-Page Brief](latest/countries/ETH.md) |
@@ -74,6 +73,7 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Kenya** (`KEN`) | Tier 3 | Protests & Civil Unrest | 2 | 2 / 1 | [JSON](latest/countries/KEN.json) · [1-Page Brief](latest/countries/KEN.md) |
 | **Mozambique** (`MOZ`) | Tier 3 | Protests & Civil Unrest | 2 | 2 / 0 | [JSON](latest/countries/MOZ.json) · [1-Page Brief](latest/countries/MOZ.md) |
 | **South Korea** (`KOR`) | Tier 3 | Border & Maritime Standoff | 2 | 2 / 0 | [JSON](latest/countries/KOR.json) · [1-Page Brief](latest/countries/KOR.md) |
+| **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Afghanistan** (`AFG`) | Tier 3 | Insurgency / Militia / Terror | 1 | 1 / 0 | [JSON](latest/countries/AFG.json) · [1-Page Brief](latest/countries/AFG.md) |
 | **Argentina** (`ARG`) | Tier 3 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/ARG.json) · [1-Page Brief](latest/countries/ARG.md) |
 | **Bangladesh** (`BGD`) | Tier 3 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/BGD.json) · [1-Page Brief](latest/countries/BGD.md) |

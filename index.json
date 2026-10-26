@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
   "repository": "https://github.com/PeppiLabs/global-conflict-feed",
-  "updated_at": "2026-10-26T20:14:36.411Z",
+  "updated_at": "2026-10-26T20:57:48.785Z",
   "batch_date": "2026-10-26",
   "stats": {
     "total_countries": 263,
     "active_hotspot_countries": 52,
     "baseline_peaceful_countries": 211,
     "total_conflict_areas": 76,
-    "total_review_board_cases": 12
+    "total_review_board_cases": 14
   },
   "endpoints": {
     "bundle_json": "/conflict-feed/latest/bundle.json",
