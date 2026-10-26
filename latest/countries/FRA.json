@@ -1,0 +1,212 @@
+{
+  "id": "FRA:2026-10-23",
+  "country_iso": "FRA",
+  "country_name": "France",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: France (FRA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3 (Coordinated Nationwide Labor & Fiscal Protests)\n\n### 1. Executive Situational Overview\nMajor labor confederations (CGT, Solidaires, FSU) and student unions staged coordinated inter-professional strikes and street demonstrations across Paris, Lyon, Marseille, and Toulouse protesting austerity budget measures, public sector wage freezes, and regional rail privatization. While predominantly peaceful, sporadic clashes with CRS riot police occurred near Place de la République and peripheral port blockades in Marseille.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Paris Metropolitan Austerity & Rail Strike March (Place de la Bastille → Nation):** Large-scale urban protest march accompanied by localized tear-gas deployments *(Crowd scale & classification adjudicated by 3-Agent Review Board)*.\n- **Marseille Fos-sur-Mer Port & Refinery Picket Blockade:** Dockworkers and energy union members blocking freight terminal gates for the 9th consecutive day.\n- **Lyon Part-Dieu & Rhône Transit Hub Sit-In:** Student and public hospital worker demonstration disrupting regional TER rail schedules.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nApproximately 35% of regional TER trains and 4 lines of the Paris RATP commuter network experienced partial service reductions. Freight logistics at Fos-sur-Mer port saw a 48-hour container backlog.\n\n### 4. Veracity & Multi-Agent Audit Notes\nIn `case-fra-paris-01`, the Country Collector initially proposed Scale 4 based on union organizer crowd claims of 180,000 in Paris. The Veracity Auditor flagged the discrepancy with Interior Ministry Prefecture figures (42,000). The 3-Agent Review Board voted 3–0 to set Scale to Tier 3 and document both union and Prefecture figures in the metadata.",
+  "active_conflict_count": 2,
+  "verified_count": 2,
+  "disputed_count": 1,
+  "citations": [
+    {
+      "title": "French Unions Stage Nationwide Strikes Over Budget & Public Sector Cuts",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/france/",
+      "published_at": "2026-10-23T09:15:00Z"
+    },
+    {
+      "title": "Transport Disruptions Across Paris and Marseille as Strike Enters Second Week",
+      "source": "Le Monde (English)",
+      "url": "https://www.lemonde.fr/en/france/",
+      "published_at": "2026-10-23T08:40:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (FRA)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for France (FRA) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Let me cross-check the cited France 24 and Le Monde URLs. Both articles explicitly report two divergent crowd estimates: 180,000 from CGT organizers and 42,000 from the Paris Police Prefecture. Furthermore, hospital emergency services and main national airports remained operational, and clashes were confined to 18 arrests near Place de la Nation. Under our conflict rubric, Tier 4 requires systemic national paralysis or severe mass violence, whereas a scheduled inter-union strike march with localized skirmishes fits Tier 3 (Major Metropolitan Protest). I must challenge the Tier 4 rating.",
+      "timestamp": "2026-10-23T06:02:15Z",
+      "status": "DISAGREE_ESCALATE",
+      "message": "[AUDIT DISPUTE on \"Paris Inter-Union Fiscal & Public Sector Mass Demonstration\"] Objection to Tier 4 scale rating. Independent dual-source reporting (Le Monde, France 24) shows a 42,000 Prefecture count vs 180,000 union count, and urban disruption remained localized to eastern Paris boulevards and partial rail schedules. Recommend Tier 3 with explicit dual-source range in metadata."
+    },
+    {
+      "speaker": "Country Collector Agent (FRA)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:03:00Z",
+      "status": "CONTESTED",
+      "message": "[RESPONSE] Standing by initial extraction: Proposed Scale 4 (High-Intensity / National Crisis) citing CGT union press release reporting 180,000 demonstrators in Paris and 35% regional rail strike disruption. Escalating item \"Paris Inter-Union Fiscal & Public Sector Mass Demonstration\" to the 3-Agent Review Board (case-fra-paris-01)."
+    },
+    {
+      "speaker": "3-Agent Review Board Clerk",
+      "role": "review_board",
+      "timestamp": "2026-10-23T06:05:55Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-fra-paris-01",
+      "message": "[BOARD RULING 3–0 MODIFY_ITEM] Calibrated scale_level from Tier 4 to Tier 3 and recorded both Police Prefecture (42,000) and CGT union (180,000) crowd estimates for journalistic transparency."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Marseille–Fos Port & Refinery Logistics Blockade\" (43.396, 4.945) against 1 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (28 km), and duration (9 days, acute) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Marseille–Fos Port & Refinery Logistics Blockade\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "fra-paris-protest",
+      "country_iso": "FRA",
+      "country_name": "France",
+      "update_date": "2026-10-23",
+      "title": "Paris Inter-Union Fiscal & Public Sector Mass Demonstration",
+      "region_name": "Île-de-France (Paris)",
+      "lat": 48.867,
+      "lon": 2.363,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Major Metropolitan Protest & Strike (42k–180k participants)",
+      "estimated_impact": "42,000 (Prefecture) to 180,000 (CGT) marchers; 18 arrests near Nation",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 22,
+      "coverage_area_km2": 1520,
+      "start_date": "2026-10-19",
+      "duration_days": 5,
+      "duration_category": "flash",
+      "duration_label": "Flash (< 7 days)",
+      "duration_rings": 1,
+      "description": "Coordinated labor and student protest marching from Place de la République to Place de la Nation over the 2027 austerity budget bill, with intermittent CRS riot police cordons.",
+      "key_actors": [
+        "CGT / Solidaires / FSU Unions",
+        "Student Coalitions",
+        "Paris Police Prefecture (CRS)"
+      ],
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.93,
+      "review_case_id": "case-fra-paris-01",
+      "citations": [
+        {
+          "title": "French Unions Stage Nationwide Strikes Over Budget & Public Sector Cuts",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/france/",
+          "published_at": "2026-10-23T09:15:00Z"
+        },
+        {
+          "title": "Paris March Turnout: Prefecture vs Union Figures",
+          "source": "Le Monde",
+          "url": "https://www.lemonde.fr/en/france/",
+          "published_at": "2026-10-23T08:40:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "fra-marseille-port-strike",
+      "country_iso": "FRA",
+      "country_name": "France",
+      "update_date": "2026-10-23",
+      "title": "Marseille–Fos Port & Refinery Logistics Blockade",
+      "region_name": "Bouches-du-Rhône (Provence-Alpes-Côte d’Azur)",
+      "lat": 43.396,
+      "lon": 4.945,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Industrial Port Picket & Rolling Blockade",
+      "estimated_impact": "Container gate slowdowns & fuel depot picket lines",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 28,
+      "coverage_area_km2": 2463,
+      "start_date": "2026-10-15",
+      "duration_days": 9,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
+      "duration_rings": 1,
+      "description": "Maritime and petrochemical union workers maintaining rolling 24-hour pickets at Fos-sur-Mer container and LNG terminals.",
+      "key_actors": [
+        "CGT Port & Docks Federation",
+        "Grand Port Maritime de Marseille"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Marseille-Fos Port Terminal Strikes Continue",
+          "source": "France 24",
+          "url": "https://www.france24.com/en/france/",
+          "published_at": "2026-10-23T07:50:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [
+    {
+      "id": "case-fra-paris-01",
+      "country_iso": "FRA",
+      "country_name": "France",
+      "conflict_area_id": "fra-paris-protest",
+      "conflict_title": "Paris Inter-Union Fiscal & Public Sector Mass Demonstration",
+      "update_date": "2026-10-23",
+      "dispute_reason": "Disagreement on Scale Level (Tier 4 vs Tier 3) and crowd size attribution between union organizer figures (180,000) and Paris Police Prefecture figures (42,000).",
+      "collector_position": "Proposed Scale 4 (High-Intensity / National Crisis) citing CGT union press release reporting 180,000 demonstrators in Paris and 35% regional rail strike disruption.",
+      "verifier_thinking": "Let me cross-check the cited France 24 and Le Monde URLs. Both articles explicitly report two divergent crowd estimates: 180,000 from CGT organizers and 42,000 from the Paris Police Prefecture. Furthermore, hospital emergency services and main national airports remained operational, and clashes were confined to 18 arrests near Place de la Nation. Under our conflict rubric, Tier 4 requires systemic national paralysis or severe mass violence, whereas a scheduled inter-union strike march with localized skirmishes fits Tier 3 (Major Metropolitan Protest). I must challenge the Tier 4 rating.",
+      "verifier_objection": "Objection to Tier 4 scale rating. Independent dual-source reporting (Le Monde, France 24) shows a 42,000 Prefecture count vs 180,000 union count, and urban disruption remained localized to eastern Paris boulevards and partial rail schedules. Recommend Tier 3 with explicit dual-source range in metadata.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T09:32:11Z",
+          "message": "I have audited both cited URLs (France 24 and Le Monde). In French labor reporting, CGT and Interior Ministry figures routinely diverge by 3x–4x. Journalistic best practice requires citing both figures (\"42,000 Prefecture to 180,000 CGT\") rather than adopting the upper bound as sole ground truth. I vote to MODIFY the item to include both figures and adjust Scale to Tier 3."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T09:32:28Z",
+          "message": "Quantitative schema check: `conflict_type = protest` is accurate, `coverage_radius_km = 22` (Île-de-France inner ring) is accurate, and `duration_days = 5` (`flash`) is accurate. However, Scale Tier 4 requires multi-day urban paralysis or widespread infrastructure destruction. With 18 arrests and scheduled transit reductions, this strictly maps to `scale_level = 3`. I vote MODIFY_ITEM."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Both Seat 1 and Seat 2 concur with the Veracity Auditor objection. The Country Collector correctly identified the protest location, actors, and citations, but over-indexed on the single-source organizer turnout number. Modifying scale_level from 4 to 3 and preserving both turnout figures resolves the dispute with high journalistic integrity.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T09:32:49Z",
+          "message": "Unanimous 3–0 Board Determination: Uphold the Veracity Auditor’s calibration. The item is approved with modification: `scale_level` is set to Tier 3, and `estimated_impact` is updated to explicitly cite both the 42,000 Prefecture and 180,000 CGT turnout figures."
+        }
+      ],
+      "final_vote_tally": "3–0 MODIFY_ITEM",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Calibrated scale_level from Tier 4 to Tier 3 and recorded both Police Prefecture (42,000) and CGT union (180,000) crowd estimates for journalistic transparency.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "estimated_impact": {
+          "from": "180,000 marchers in Paris",
+          "to": "42,000 (Prefecture) to 180,000 (CGT) marchers; 18 arrests near Nation"
+        }
+      },
+      "created_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

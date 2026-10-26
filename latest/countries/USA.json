@@ -1,0 +1,316 @@
+{
+  "id": "USA:2026-10-23",
+  "country_iso": "USA",
+  "country_name": "United States",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 2,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: United States (USA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2 (Metropolitan Civic Protests, Labor Strikes & Border Enforcement Deployments)\n\n### 1. Executive Situational Overview\nAcross the United States, daily turmoil consists primarily of peaceful-to-contentious urban civic demonstrations, organized labor picket lines, university campus rallies, and localized law-enforcement crowd-control deployments rather than armed conflict. Active protest clusters and labor actions are concentrated in major metropolitan corridors including New York City, Washington D.C., Los Angeles / Southern California, and the Pacific Northwest (Seattle–Portland), alongside state/federal security deployments along the Texas–Mexico Rio Grande sector.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **New York City Metro & University Corridor (Manhattan / Brooklyn):** Recurring civic coalitions, foreign-policy marches, and campus demonstrations along Midtown Manhattan, Foley Square, and university precincts with NYPD Strategic Response Group (SRG) cordons.\n- **Washington D.C. Capitol & Federal Mall Precinct:** Permitted and spontaneous national advocacy marches, federal policy protests, and civil disobedience sit-ins around Capitol Hill and Lafayette Square.\n- **Greater Los Angeles & San Pedro Bay Port Corridor:** Service-sector, healthcare, and port logistics labor picket lines alongside downtown civic rallies near LAPD Central Division.\n- **Seattle–Portland Pacific Northwest Labor & Civic Corridor:** Industrial union strikes and urban activist marches in Seattle and downtown Portland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nImpacts in US metropolitan zones are localized to temporary street closures, transit rerouting, municipal policing overtime, and sector-specific strike slowdowns in aerospace/manufacturing and healthcare. Constitutional governance and critical infrastructure operate normally.\n\n### 4. Veracity & Multi-Agent Audit Notes\nThe Country Collector initially flagged the Manhattan civic demonstrations at Scale Tier 3; the Veracity Auditor challenged the rating, and the **3-Agent Review Board** (`case-usa-nyc-01`) calibrated the event to **Tier 2 (Localized Urban Protest)** based on ACLED US Crisis Monitor and AP News verification.",
+  "active_conflict_count": 4,
+  "verified_count": 4,
+  "disputed_count": 1,
+  "citations": [
+    {
+      "title": "ACLED US Crisis Monitor — Demonstrations & Political Violence Baseline",
+      "source": "ACLED US Crisis Monitor",
+      "url": "https://acleddata.com/united-states/",
+      "published_at": "2026-10-23T11:00:00Z"
+    },
+    {
+      "title": "US Labor Strikes, Campus Protests & Civic Demonstrations Wire",
+      "source": "Associated Press (AP News)",
+      "url": "https://apnews.com/hub/protests-and-demonstrations",
+      "published_at": "2026-10-23T10:30:00Z"
+    },
+    {
+      "title": "Cornell ILR Labor Action Tracker — Active US Strikes & Pickets",
+      "source": "Cornell University ILR School",
+      "url": "https://striketracker.ilr.cornell.edu/",
+      "published_at": "2026-10-23T09:15:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (USA)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for United States (USA) for 2026-10-23. Extracted 4 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 3 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Auditing against ACLED US Crisis Monitor and AP News wire reports: while demonstrations drew 2,000–8,000 participants and temporary Midtown avenue closures, subway transit, financial markets, and municipal operations continued uninterrupted with peaceful dispersal across most precincts. Under our global rubric, Tier 3 is reserved for major city-paralyzing unrest (such as nationwide general strikes), whereas permitted/semi-permitted US metropolitan marches belong at Scale Tier 2.",
+      "timestamp": "2026-10-23T06:02:15Z",
+      "status": "DISAGREE_ESCALATE",
+      "message": "[AUDIT DISPUTE on \"New York City Midtown & Campus Civic Demonstrations\"] Objection to Tier 3 rating. ACLED and AP News confirm peaceful-to-contentious urban marches with localized NYPD traffic cordons and no systemic citywide disruption. Recommend calibrating `scale_level` from 3 to 2."
+    },
+    {
+      "speaker": "Country Collector Agent (USA)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:03:00Z",
+      "status": "CONTESTED",
+      "message": "[RESPONSE] Standing by initial extraction: Proposed Scale Tier 3 due to multi-block NYPD Strategic Response Group (SRG) deployments, avenue closures in Midtown Manhattan, and simultaneous campus demonstrations. Escalating item \"New York City Midtown & Campus Civic Demonstrations\" to the 3-Agent Review Board (case-usa-nyc-01)."
+    },
+    {
+      "speaker": "3-Agent Review Board Clerk",
+      "role": "review_board",
+      "timestamp": "2026-10-23T06:05:55Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-usa-nyc-01",
+      "message": "[BOARD RULING 3–0 MODIFY_ITEM] Calibrated New York City civic/campus demonstrations from Tier 3 to Tier 2 to accurately reflect localized US urban protest activity."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Washington D.C. National Mall & Capitol Hill Demonstrations\" (38.889, -77.009) against 1 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (15 km), and duration (5 days, flash) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Washington D.C. National Mall & Capitol Hill Demonstrations\" corroborated across cited URLs. Veracity score: 97%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Los Angeles Metro Labor Strikes & Civic Rallies\" (34.052, -118.243) against 1 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (24 km), and duration (23 days, acute) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Los Angeles Metro Labor Strikes & Civic Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Pacific Northwest Industrial Strike & Urban Protest Corridor\" (47.606, -122.332) against 1 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (22 km), and duration (39 days, protracted) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Pacific Northwest Industrial Strike & Urban Protest Corridor\" corroborated across cited URLs. Veracity score: 94%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "usa-pnw-seattle-portland",
+      "country_iso": "USA",
+      "country_name": "United States",
+      "update_date": "2026-10-23",
+      "title": "Pacific Northwest Industrial Strike & Urban Protest Corridor",
+      "region_name": "Puget Sound / Portland Metro (WA/OR)",
+      "lat": 47.606,
+      "lon": -122.332,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Industrial Union Picket Lines & Urban Demonstrations",
+      "estimated_impact": "Manufacturing & healthcare union pickets; intermittent downtown marches",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 22,
+      "coverage_area_km2": 1520,
+      "start_date": "2026-09-15",
+      "duration_days": 39,
+      "duration_category": "protracted",
+      "duration_label": "Protracted (1 – 12 months)",
+      "duration_rings": 2,
+      "description": "Sustained industrial and healthcare labor picket lines in the Puget Sound corridor alongside recurring activist demonstrations in Seattle and Portland.",
+      "key_actors": [
+        "Industrial & Healthcare Labor Unions",
+        "Pacific Northwest Activist Coalitions"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.94,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "US Labor & Demonstration Activity Monitor",
+          "source": "AP News",
+          "url": "https://apnews.com/hub/labor-unions",
+          "published_at": "2026-10-23T09:45:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "usa-la-labor-protest",
+      "country_iso": "USA",
+      "country_name": "United States",
+      "update_date": "2026-10-23",
+      "title": "Los Angeles Metro Labor Strikes & Civic Rallies",
+      "region_name": "Los Angeles County (CA)",
+      "lat": 34.052,
+      "lon": -118.243,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Multi-Site Labor Pickets & Downtown Civic Rallies",
+      "estimated_impact": "Hospitality, healthcare & port logistics picket lines across LA basin",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 24,
+      "coverage_area_km2": 1809,
+      "start_date": "2026-10-01",
+      "duration_days": 23,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
+      "duration_rings": 1,
+      "description": "Coordinated service-sector, university, and logistics worker picket lines paired with downtown civic demonstrations near Los Angeles City Hall.",
+      "key_actors": [
+        "SEIU / Local Labor Unions",
+        "Civic Activist Groups",
+        "LAPD"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Cornell ILR Labor Action Tracker — California Strikes",
+          "source": "Cornell ILR",
+          "url": "https://striketracker.ilr.cornell.edu/",
+          "published_at": "2026-10-23T09:15:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "usa-nyc-manhattan-protest",
+      "country_iso": "USA",
+      "country_name": "United States",
+      "update_date": "2026-10-23",
+      "title": "New York City Midtown & Campus Civic Demonstrations",
+      "region_name": "New York Metropolitan Area (NY)",
+      "lat": 40.758,
+      "lon": -73.985,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Recurring Metropolitan Marches & NYPD Cordons",
+      "estimated_impact": "2,000–8,000 marchers; localized avenue closures & precinct arrests",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 18,
+      "coverage_area_km2": 1017,
+      "start_date": "2026-10-15",
+      "duration_days": 9,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
+      "duration_rings": 1,
+      "description": "Coalition street marches, housing/labor rallies, and university campus demonstrations across Manhattan and Brooklyn monitored by NYPD Strategic Response units.",
+      "key_actors": [
+        "Civic Protest Coalitions",
+        "Student & Labor Unions",
+        "NYPD"
+      ],
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.96,
+      "review_case_id": "case-usa-nyc-01",
+      "citations": [
+        {
+          "title": "US Protests & Demonstrations Live Coverage",
+          "source": "AP News",
+          "url": "https://apnews.com/hub/protests-and-demonstrations",
+          "published_at": "2026-10-23T10:30:00Z"
+        },
+        {
+          "title": "ACLED United States Demonstration Tracker",
+          "source": "ACLED",
+          "url": "https://acleddata.com/united-states/",
+          "published_at": "2026-10-23T11:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "usa-dc-capitol-rally",
+      "country_iso": "USA",
+      "country_name": "United States",
+      "update_date": "2026-10-23",
+      "title": "Washington D.C. National Mall & Capitol Hill Demonstrations",
+      "region_name": "District of Columbia (DC)",
+      "lat": 38.889,
+      "lon": -77.009,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Federal Policy Rallies & Civil Disobedience Sit-Ins",
+      "estimated_impact": "3,500+ demonstrators; Capitol Police & Park Police perimeter management",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 15,
+      "coverage_area_km2": 706,
+      "start_date": "2026-10-19",
+      "duration_days": 5,
+      "duration_category": "flash",
+      "duration_label": "Flash (< 7 days)",
+      "duration_rings": 1,
+      "description": "National advocacy rallies, foreign-policy demonstrations, and congressional office sit-ins along Pennsylvania Avenue and the National Mall.",
+      "key_actors": [
+        "National Advocacy Coalitions",
+        "US Capitol Police",
+        "US Park Police"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.97,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Washington D.C. Demonstrations & Federal Perimeter Updates",
+          "source": "Reuters US",
+          "url": "https://www.reuters.com/world/us/",
+          "published_at": "2026-10-23T10:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [
+    {
+      "id": "case-usa-nyc-01",
+      "country_iso": "USA",
+      "country_name": "United States",
+      "conflict_area_id": "usa-nyc-manhattan-protest",
+      "conflict_title": "New York City Midtown & Campus Civic Demonstrations",
+      "update_date": "2026-10-23",
+      "dispute_reason": "Disagreement on Scale Level (Tier 3 Regional Turmoil vs Tier 2 Localized Urban Demonstration) for New York City civic and university rallies.",
+      "collector_position": "Proposed Scale Tier 3 due to multi-block NYPD Strategic Response Group (SRG) deployments, avenue closures in Midtown Manhattan, and simultaneous campus demonstrations.",
+      "verifier_thinking": "Auditing against ACLED US Crisis Monitor and AP News wire reports: while demonstrations drew 2,000–8,000 participants and temporary Midtown avenue closures, subway transit, financial markets, and municipal operations continued uninterrupted with peaceful dispersal across most precincts. Under our global rubric, Tier 3 is reserved for major city-paralyzing unrest (such as nationwide general strikes), whereas permitted/semi-permitted US metropolitan marches belong at Scale Tier 2.",
+      "verifier_objection": "Objection to Tier 3 rating. ACLED and AP News confirm peaceful-to-contentious urban marches with localized NYPD traffic cordons and no systemic citywide disruption. Recommend calibrating `scale_level` from 3 to 2.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T11:08:14Z",
+          "message": "AP News and ACLED US Crisis Monitor classify these New York events as routine metropolitan demonstrations and labor/campus rallies without mass violence or citywide shutdowns. Vote: MODIFY_ITEM to Scale Tier 2."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T11:08:33Z",
+          "message": "Schema & scale calibration: keeping US metropolitan protests at `scale_level = 2` (`coverage_radius_km = 18`, `point_city`) ensures proper visual hierarchy on the globe relative to Tier 4/5 armed conflict zones in Ukraine, Sudan, and Haiti."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Unanimous agreement across all three seats. Calibrating US urban protests to Tier 2 ensures the US is accurately represented on the globe for civic unrest and labor strikes without exaggerating their severity relative to active war zones.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T11:08:52Z",
+          "message": "3–0 Board Determination: Approve the New York City protest zone with `scale_level` calibrated from Tier 3 to Tier 2."
+        }
+      ],
+      "final_vote_tally": "3–0 MODIFY_ITEM",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Calibrated New York City civic/campus demonstrations from Tier 3 to Tier 2 to accurately reflect localized US urban protest activity.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 2
+        }
+      },
+      "created_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

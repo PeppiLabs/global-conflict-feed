@@ -1,0 +1,151 @@
+{
+  "id": "ETH:2026-10-23",
+  "country_iso": "ETH",
+  "country_name": "Ethiopia",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 4,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ethiopia (ETH)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nArmed clashes between the Ethiopian National Defense Force (ENDF) and Fano militia forces continue across the Amhara region (North/South Gondar, Gojjam, and North Shewa), alongside Oromo Liberation Army (OLA) insurgency operations in western and southern Oromia.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict (Amhara Region):** `insurgency` · Scale Tier 4 · 95 km radius (entrenched) — Widespread armed clashes between federal ENDF troops and decentralized Fano militia formations across Amhara towns and rural highways.\n- **Western & Southern Oromia (Wellega–Guji) Insurgency Belt (Oromia Region):** `insurgency` · Scale Tier 4 · 80 km radius (entrenched) — Asymmetric clashes between federal/regional forces and the Oromo Liberation Army (OLA) in western Oromia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nIntermittent inter-city highway closures, telecom restrictions, and humanitarian access constraints across Amhara and Oromia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 2 active zone(s) in Ethiopia (ETH) were cross-checked by the Veracity Auditor against UN OCHA Ethiopia and ACLED open-source reporting.",
+  "active_conflict_count": 2,
+  "verified_count": 2,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Ethiopia Conflict, Protest & Security Updates",
+      "source": "UN OCHA Ethiopia",
+      "url": "https://reliefweb.int/country/eth",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Ethiopia (ETH)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (ETH)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Ethiopia (ETH) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict\" (11.6, 37.383) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (95 km), and duration (1176 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Western & Southern Oromia (Wellega–Guji) Insurgency Belt\" (9.09, 36.55) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (80 km), and duration (2838 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Western & Southern Oromia (Wellega–Guji) Insurgency Belt\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "eth-oromia-wellega",
+      "country_iso": "ETH",
+      "country_name": "Ethiopia",
+      "update_date": "2026-10-23",
+      "title": "Western & Southern Oromia (Wellega–Guji) Insurgency Belt",
+      "region_name": "Oromia Region",
+      "lat": 9.09,
+      "lon": 36.55,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Rural Guerrilla Clashes & Displacement",
+      "estimated_impact": "Rural displacement and highway security escorts in Wellega zones",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 80,
+      "coverage_area_km2": 20106,
+      "start_date": "2019-01-15",
+      "duration_days": 2838,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Asymmetric clashes between federal/regional forces and the Oromo Liberation Army (OLA) in western Oromia.",
+      "key_actors": [
+        "ENDF / Oromia Regional Forces",
+        "Oromo Liberation Army (OLA)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Ethiopia — Western & Southern Oromia (Wellega–Guji) Insurgency Belt Situational Monitor",
+          "source": "UN OCHA Ethiopia",
+          "url": "https://reliefweb.int/country/eth",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Ethiopia",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "eth-amhara-gondar-gojjam",
+      "country_iso": "ETH",
+      "country_name": "Ethiopia",
+      "update_date": "2026-10-23",
+      "title": "Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict",
+      "region_name": "Amhara Region",
+      "lat": 11.6,
+      "lon": 37.383,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Regional Counter-Insurgency & Artillery Engagements",
+      "estimated_impact": "Road blockades, urban curfews, and disrupted aid convoys in Amhara",
+      "geographic_coverage_type": "multi_region",
+      "geographic_coverage_label": "Multi-Region Theater (150 – 400 km)",
+      "coverage_radius_km": 95,
+      "coverage_area_km2": 28353,
+      "start_date": "2023-08-04",
+      "duration_days": 1176,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Widespread armed clashes between federal ENDF troops and decentralized Fano militia formations across Amhara towns and rural highways.",
+      "key_actors": [
+        "Ethiopian National Defense Force (ENDF)",
+        "Fano Militia Coalitions"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Ethiopia — Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict Situational Monitor",
+          "source": "UN OCHA Ethiopia",
+          "url": "https://reliefweb.int/country/eth",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Ethiopia",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

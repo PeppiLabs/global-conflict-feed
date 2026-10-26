@@ -1,0 +1,252 @@
+{
+  "id": "MMR:2026-10-23",
+  "country_iso": "MMR",
+  "country_name": "Myanmar",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 5,
+  "dominant_type": "armed_conflict",
+  "dominant_type_label": "Armed Conflict / War",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Myanmar (MMR)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5 (Multi-Front Civil War & Insurgency)\n\n### 1. Executive Situational Overview\nAnti-junta resistance coalitions—including People's Defense Forces (PDF) under the National Unity Government (NUG) and ethnic armed organizations (Three Brotherhood Alliance, KIA, AA)—maintain offensive pressure across Mandalay Region, Northern Shan State, Rakhine State, and Sagaing. The State Administration Council (SAC) military relies heavily on retaliatory airstrikes and artillery bombardments on contested towns.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Mandalay–Pyin Oo Lwin Highland Approach:** Clashes between MDY-PDF/TNLA forces and SAC garrison perimeters guarding central Myanmar's command academies.\n- **Rakhine State Coastal & Ann Pass Corridor:** Arakan Army (AA) siege operations around Western Command headquarters at Ann and southern Rakhine townships.\n- **Sagaing–Magway Dry Zone Resistance Belt:** Daily counter-insurgency raids, village burnings, and PDF ambushes along Irrawaddy and Chindwin supply roads *(Reviewed by 3-Agent Review Board)*.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOver 3.4 million people are displaced nationwide. Severe telecommunications and internet blackouts affect more than 80 townships in Sagaing, Kachin, and Rakhine states.\n\n### 4. Veracity & Multi-Agent Audit Notes\nIn `case-mmr-sagaing-01`, an uncorroborated Telegram report claiming a jet shootdown in Sagaing was flagged by the Veracity Auditor. The 3-Agent Review Board modified the Sagaing entry to retain verified ground clashes and airstrikes while removing the unverified aircraft downing claim.",
+  "active_conflict_count": 3,
+  "verified_count": 3,
+  "disputed_count": 1,
+  "citations": [
+    {
+      "title": "Myanmar Humanitarian Update & Armed Clash Monitoring",
+      "source": "UN OCHA Myanmar",
+      "url": "https://reliefweb.int/country/mmr",
+      "published_at": "2026-10-23T06:00:00Z"
+    },
+    {
+      "title": "The Irrawaddy — Conflict & Resistance Coverage Across Myanmar",
+      "source": "The Irrawaddy",
+      "url": "https://www.irrawaddy.com/news/burma/",
+      "published_at": "2026-10-23T05:30:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (MMR)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Myanmar (MMR) for 2026-10-23. Extracted 3 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Northern Shan–Mandalay Corridor (Pyin Oo Lwin Axis)\" (22.035, 96.469) against 1 cited source URL(s). Conflict type (armed_conflict), Scale Tier 5, coverage radius (110 km), and duration (1092 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Northern Shan–Mandalay Corridor (Pyin Oo Lwin Axis)\" corroborated across cited URLs. Veracity score: 96%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Rakhine State Western Command (Ann Pass & Coastal Zone)\" (19.782, 94.028) against 1 cited source URL(s). Conflict type (armed_conflict), Scale Tier 4, coverage radius (120 km), and duration (1075 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Rakhine State Western Command (Ann Pass & Coastal Zone)\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Checking UN OCHA Myanmar and The Irrawaddy citations: both confirm intense ground clashes, riverine ambushes, and SAC airstrikes in Sagaing, but neither corroborates a fighter jet shootdown today. Single-source unverified social media claims must be stripped before publication.",
+      "timestamp": "2026-10-23T06:02:15Z",
+      "status": "DISAGREE_ESCALATE",
+      "message": "[AUDIT DISPUTE on \"Sagaing–Chindwin Basin Guerrilla & Airstrike Belt\"] Objection to uncorroborated aircraft shootdown claim in description. Ground clashes and SAC airstrikes in Sagaing are verified, but the shootdown claim lacks multi-source corroboration."
+    },
+    {
+      "speaker": "Country Collector Agent (MMR)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:03:00Z",
+      "status": "CONTESTED",
+      "message": "[RESPONSE] Standing by initial extraction: Included a claim from a local Telegram channel that a fighter jet was shot down over Pale Township alongside verified ground clashes and airstrikes. Escalating item \"Sagaing–Chindwin Basin Guerrilla & Airstrike Belt\" to the 3-Agent Review Board (case-mmr-sagaing-01)."
+    },
+    {
+      "speaker": "3-Agent Review Board Clerk",
+      "role": "review_board",
+      "timestamp": "2026-10-23T06:05:55Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-mmr-sagaing-01",
+      "message": "[BOARD RULING 3–0 MODIFY_ITEM] Sanitized uncorroborated single-source claim while approving the verified Sagaing Tier 4 insurgency zone."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "mmr-mandalay-shan",
+      "country_iso": "MMR",
+      "country_name": "Myanmar",
+      "update_date": "2026-10-23",
+      "title": "Northern Shan–Mandalay Corridor (Pyin Oo Lwin Axis)",
+      "region_name": "Mandalay / Northern Shan State",
+      "lat": 22.035,
+      "lon": 96.469,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 5,
+      "scale_label": "Tier 5 · Multi-Brigade Resistance Offensive & Airstrikes",
+      "estimated_impact": "Strategic highway closures & heavy artillery exchanges",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 110,
+      "coverage_area_km2": 38013,
+      "start_date": "2023-10-27",
+      "duration_days": 1092,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Post-Operation 1027 Phase II clashes along the Mandalay–Lashio trade corridor with SAC airstrikes targeting TNLA and MDY-PDF positions.",
+      "key_actors": [
+        "TNLA",
+        "Mandalay PDF",
+        "Myanmar Military (SAC)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Clashes Intensify Along Mandalay-Shan Border Axis",
+          "source": "The Irrawaddy",
+          "url": "https://www.irrawaddy.com/news/burma/",
+          "published_at": "2026-10-23T05:30:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "mmr-sagaing-dryzone",
+      "country_iso": "MMR",
+      "country_name": "Myanmar",
+      "update_date": "2026-10-23",
+      "title": "Sagaing–Chindwin Basin Guerrilla & Airstrike Belt",
+      "region_name": "Sagaing Region",
+      "lat": 22.108,
+      "lon": 95.132,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Widespread Guerrilla Warfare & Aerial Bombardment",
+      "estimated_impact": "1.2M+ IDPs in Sagaing alone; frequent village raids",
+      "geographic_coverage_type": "multi_region",
+      "geographic_coverage_label": "Multi-Region Theater (150 – 400 km)",
+      "coverage_radius_km": 135,
+      "coverage_area_km2": 57255,
+      "start_date": "2021-05-05",
+      "duration_days": 1997,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Persistent asymmetric warfare between local People’s Defense Forces (PDF) and SAC armored riverine convoys and air units.",
+      "key_actors": [
+        "Sagaing Local PDFs (NUG)",
+        "Myanmar Military (SAC) & Pyu Saw Htee"
+      ],
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.91,
+      "review_case_id": "case-mmr-sagaing-01",
+      "citations": [
+        {
+          "title": "Sagaing Airstrikes and Displacement Monitoring",
+          "source": "UN OCHA Myanmar",
+          "url": "https://reliefweb.int/country/mmr",
+          "published_at": "2026-10-23T06:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "mmr-rakhine-ann",
+      "country_iso": "MMR",
+      "country_name": "Myanmar",
+      "update_date": "2026-10-23",
+      "title": "Rakhine State Western Command (Ann Pass & Coastal Zone)",
+      "region_name": "Rakhine State",
+      "lat": 19.782,
+      "lon": 94.028,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Regional Command Siege & Naval Bombardment",
+      "estimated_impact": "15 of 17 Rakhine townships contested or controlled by AA",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 120,
+      "coverage_area_km2": 45238,
+      "start_date": "2023-11-13",
+      "duration_days": 1075,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Arakan Army offensive operations surrounding the strategic Ann mountain pass connecting Rakhine State to Magway Region.",
+      "key_actors": [
+        "Arakan Army (AA)",
+        "Myanmar Military Western Command"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Rakhine State Conflict & Humanitarian Access Report",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/country/mmr",
+          "published_at": "2026-10-23T06:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [
+    {
+      "id": "case-mmr-sagaing-01",
+      "country_iso": "MMR",
+      "country_name": "Myanmar",
+      "conflict_area_id": "mmr-sagaing-dryzone",
+      "conflict_title": "Sagaing–Chindwin Basin Guerrilla & Airstrike Belt",
+      "update_date": "2026-10-23",
+      "dispute_reason": "Single-source uncorroborated social media claim of a fighter jet shootdown included in the Collector draft description.",
+      "collector_position": "Included a claim from a local Telegram channel that a fighter jet was shot down over Pale Township alongside verified ground clashes and airstrikes.",
+      "verifier_thinking": "Checking UN OCHA Myanmar and The Irrawaddy citations: both confirm intense ground clashes, riverine ambushes, and SAC airstrikes in Sagaing, but neither corroborates a fighter jet shootdown today. Single-source unverified social media claims must be stripped before publication.",
+      "verifier_objection": "Objection to uncorroborated aircraft shootdown claim in description. Ground clashes and SAC airstrikes in Sagaing are verified, but the shootdown claim lacks multi-source corroboration.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T07:12:04Z",
+          "message": "Neither The Irrawaddy nor UN OCHA corroborates an aircraft shootdown on 2026-10-23. We must remove the unverified claim while keeping the verified Sagaing insurgency and airstrike entry."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T07:12:19Z",
+          "message": "Even without the uncorroborated shootdown claim, Sagaing Region remains a Tier 4 `insurgency` / `multi_region` zone (135 km radius) with 1.2M+ IDPs. Vote: MODIFY_ITEM to sanitize description."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Removing unverified single-source claims while preserving verified conflict zones is the core mission of this review board.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T07:12:38Z",
+          "message": "3–0 Board Determination: Retain the Sagaing–Chindwin Basin conflict area at Tier 4 with uncorroborated aircraft claim removed from the summary."
+        }
+      ],
+      "final_vote_tally": "3–0 MODIFY_ITEM",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Sanitized uncorroborated single-source claim while approving the verified Sagaing Tier 4 insurgency zone.",
+      "applied_changes": {
+        "description": {
+          "from": "Persistent asymmetric warfare and reported fighter jet shootdown in Pale Township.",
+          "to": "Persistent asymmetric warfare between local People’s Defense Forces (PDF) and SAC armored riverine convoys and air units."
+        }
+      },
+      "created_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

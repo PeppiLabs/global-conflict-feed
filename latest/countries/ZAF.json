@@ -1,0 +1,95 @@
+{
+  "id": "ZAF:2026-10-23",
+  "country_iso": "ZAF",
+  "country_name": "South Africa",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 2,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: South Africa (ZAF)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nMunicipal service-delivery demonstrations, transit/taxi operator disputes, and trade union marches occur in Johannesburg, Pretoria (Tshwane), and Cape Town.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Johannesburg–Tshwane Municipal Service & Labor Demonstrations (Gauteng Province):** `protest` · Scale Tier 2 · 24 km radius (acute) — Civic water/utility service protests and COSATU/municipal union marches in Johannesburg and Pretoria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nLocalized commuter road blockades and peaceful union marches to municipal offices.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in South Africa (ZAF) were cross-checked by the Veracity Auditor against Reuters Africa and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "South Africa Conflict, Protest & Security Updates",
+      "source": "Reuters Africa",
+      "url": "https://www.reuters.com/world/africa/",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — South Africa (ZAF)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (ZAF)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for South Africa (ZAF) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" (-26.204, 28.047) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (24 km), and duration (14 days, acute) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "zaf-gauteng-jhb-protest",
+      "country_iso": "ZAF",
+      "country_name": "South Africa",
+      "update_date": "2026-10-23",
+      "title": "Johannesburg–Tshwane Municipal Service & Labor Demonstrations",
+      "region_name": "Gauteng Province",
+      "lat": -26.204,
+      "lon": 28.047,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Urban Service-Delivery & Union Protests",
+      "estimated_impact": "Localized township & CBD traffic disruptions in Gauteng",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 24,
+      "coverage_area_km2": 1810,
+      "start_date": "2026-10-10",
+      "duration_days": 14,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
+      "duration_rings": 1,
+      "description": "Civic water/utility service protests and COSATU/municipal union marches in Johannesburg and Pretoria.",
+      "key_actors": [
+        "Municipal & Civic Unions",
+        "South African Police Service (SAPS)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "South Africa — Johannesburg–Tshwane Municipal Service & Labor Demonstrations Situational Monitor",
+          "source": "Reuters Africa",
+          "url": "https://www.reuters.com/world/africa/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — South Africa",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

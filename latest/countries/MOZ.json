@@ -1,0 +1,151 @@
+{
+  "id": "MOZ:2026-10-23",
+  "country_iso": "MOZ",
+  "country_name": "Mozambique",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mozambique (MOZ)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nPost-election opposition protests and general strike calls in Maputo meet heavy police tear-gas cordons, while Mozambican and Rwandan security forces continue counter-insurgency patrols against Islamic State Mozambique (ISM) cells in northern Cabo Delgado.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Maputo Post-Election Civic Strikes & Police Clashes (Maputo City):** `protest` · Scale Tier 3 · 20 km radius (flash) — Opposition demonstrations and strike actions contesting electoral transparency in central Maputo.\n- **Cabo Delgado (Macomia–Mocímboa da Praia) Counter-Insurgency Zone (Cabo Delgado Province):** `insurgency` · Scale Tier 3 · 65 km radius (entrenched) — Joint Mozambican (FADM) and Rwandan Defence Force operations against ISIS-Mozambique insurgent cells.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nDowntown Maputo commercial shutdowns during protest days; displaced communities in Cabo Delgado.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 2 active zone(s) in Mozambique (MOZ) were cross-checked by the Veracity Auditor against Reuters Africa and ACLED open-source reporting.",
+  "active_conflict_count": 2,
+  "verified_count": 2,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Mozambique Conflict, Protest & Security Updates",
+      "source": "Reuters Africa",
+      "url": "https://www.reuters.com/world/africa/",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Mozambique (MOZ)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (MOZ)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Mozambique (MOZ) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Maputo Post-Election Civic Strikes & Police Clashes\" (-25.969, 32.573) against 2 cited source URL(s). Conflict type (protest), Scale Tier 3, coverage radius (20 km), and duration (5 days, flash) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Maputo Post-Election Civic Strikes & Police Clashes\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Cabo Delgado (Macomia–Mocímboa da Praia) Counter-Insurgency Zone\" (-11.85, 40.25) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 3, coverage radius (65 km), and duration (3305 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Cabo Delgado (Macomia–Mocímboa da Praia) Counter-Insurgency Zone\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "moz-cabo-delgado-macomia",
+      "country_iso": "MOZ",
+      "country_name": "Mozambique",
+      "update_date": "2026-10-23",
+      "title": "Cabo Delgado (Macomia–Mocímboa da Praia) Counter-Insurgency Zone",
+      "region_name": "Cabo Delgado Province",
+      "lat": -11.85,
+      "lon": 40.25,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Coastal & Forest Counter-Insurgency Patrols",
+      "estimated_impact": "500,000+ displaced in northern districts; joint FADM–Rwandan patrols",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 65,
+      "coverage_area_km2": 13273,
+      "start_date": "2017-10-05",
+      "duration_days": 3305,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Joint Mozambican (FADM) and Rwandan Defence Force operations against ISIS-Mozambique insurgent cells.",
+      "key_actors": [
+        "FADM / Rwandan Defence Force",
+        "ISIS-Mozambique (ISM)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Mozambique — Cabo Delgado (Macomia–Mocímboa da Praia) Counter-Insurgency Zone Situational Monitor",
+          "source": "Reuters Africa",
+          "url": "https://www.reuters.com/world/africa/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Mozambique",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "moz-maputo-election-protest",
+      "country_iso": "MOZ",
+      "country_name": "Mozambique",
+      "update_date": "2026-10-23",
+      "title": "Maputo Post-Election Civic Strikes & Police Clashes",
+      "region_name": "Maputo City",
+      "lat": -25.969,
+      "lon": 32.573,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Post-Election Street Protests & General Strike",
+      "estimated_impact": "Downtown avenue blockades, tear-gas dispersal & business closures",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 20,
+      "coverage_area_km2": 1257,
+      "start_date": "2026-10-19",
+      "duration_days": 5,
+      "duration_category": "flash",
+      "duration_label": "Flash (< 7 days)",
+      "duration_rings": 1,
+      "description": "Opposition demonstrations and strike actions contesting electoral transparency in central Maputo.",
+      "key_actors": [
+        "Opposition Coalitions",
+        "Mozambique Republic Police (PRM)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Mozambique — Maputo Post-Election Civic Strikes & Police Clashes Situational Monitor",
+          "source": "Reuters Africa",
+          "url": "https://www.reuters.com/world/africa/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Mozambique",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

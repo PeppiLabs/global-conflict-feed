@@ -1,0 +1,96 @@
+{
+  "id": "SOM:2026-10-23",
+  "country_iso": "SOM",
+  "country_name": "Somalia",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 4,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Somalia (SOM)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nSomali National Army (SNA), AUSSOM peacekeepers, and international partners conduct counter-insurgency and air operations against Al-Shabaab militants across Lower Shabelle, Middle Shabelle, Hiraan, and Galguduud.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor (Hirshabelle & South West States):** `insurgency` · Scale Tier 4 · 85 km radius (entrenched) — Sustained ground offensives and precision airstrikes targeting Al-Shabaab strongholds along the Shabelle river valley.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nMilitary supply route security sweeps outside Mogadishu and rural displacement in central Somalia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Somalia (SOM) were cross-checked by the Veracity Auditor against UN OCHA Somalia and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Somalia Conflict, Protest & Security Updates",
+      "source": "UN OCHA Somalia",
+      "url": "https://reliefweb.int/country/som",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Somalia (SOM)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (SOM)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Somalia (SOM) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" (2.85, 45.25) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (85 km), and duration (1525 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "som-shabelle-hiraan",
+      "country_iso": "SOM",
+      "country_name": "Somalia",
+      "update_date": "2026-10-23",
+      "title": "Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor",
+      "region_name": "Hirshabelle & South West States",
+      "lat": 2.85,
+      "lon": 45.25,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Counter-Insurgency Offensives, IEDs & Air Strikes",
+      "estimated_impact": "Active SNA/AUSSOM forward operating base operations & IED clearances",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 85,
+      "coverage_area_km2": 22698,
+      "start_date": "2022-08-20",
+      "duration_days": 1525,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Sustained ground offensives and precision airstrikes targeting Al-Shabaab strongholds along the Shabelle river valley.",
+      "key_actors": [
+        "Somali National Army (SNA) / Danab",
+        "AUSSOM",
+        "Al-Shabaab"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Somalia — Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor Situational Monitor",
+          "source": "UN OCHA Somalia",
+          "url": "https://reliefweb.int/country/som",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Somalia",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

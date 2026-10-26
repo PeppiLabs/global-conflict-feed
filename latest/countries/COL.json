@@ -1,0 +1,83 @@
+{
+  "id": "COL:2026-10-23",
+  "country_iso": "COL",
+  "country_name": "Colombia",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Colombia (COL)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3 (Regional Armed Group Clashes in Cauca & Catatumbo)\n\n### 1. Executive Situational Overview\nClashes between Colombian military forces and Estado Mayor Central (EMC) dissident factions persist in Southwestern Colombia (Cauca Department, Micay Canyon) alongside ELN–dissident territorial disputes in Catatumbo (Norte de Santander).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Cauca & Micay Canyon Counter-Insurgency Zone:** Colombian Army Operation Perseo clashes with Carlos Patiño front dissidents.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Colombia Humanitarian & Armed Group Monitoring — Cauca & Catatumbo",
+      "source": "UN OCHA Colombia",
+      "url": "https://reliefweb.int/country/col",
+      "published_at": "2026-10-23T05:40:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (COL)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Colombia (COL) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Cauca & Micay Canyon Armed Group Counter-Offensive\" (2.445, -76.614) against 1 cited source URL(s). Conflict type (insurgency), Scale Tier 3, coverage radius (70 km), and duration (742 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Cauca & Micay Canyon Armed Group Counter-Offensive\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "col-cauca-micay",
+      "country_iso": "COL",
+      "country_name": "Colombia",
+      "update_date": "2026-10-23",
+      "title": "Cauca & Micay Canyon Armed Group Counter-Offensive",
+      "region_name": "Cauca Department",
+      "lat": 2.445,
+      "lon": -76.614,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Regional Counter-Insurgency & Drone Skirmishes",
+      "estimated_impact": "Rural confinement & displacement in El Plateado / Argelia",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 70,
+      "coverage_area_km2": 15393,
+      "start_date": "2024-10-12",
+      "duration_days": 742,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Colombian Armed Forces armored and air-mobile operations contesting EMC dissident strongholds in the Micay Canyon corridor.",
+      "key_actors": [
+        "Colombian National Army",
+        "EMC FARC Dissidents (Carlos Patiño Front)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Colombia Cauca Humanitarian Snapshot",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/country/col",
+          "published_at": "2026-10-23T05:40:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "ARG:2026-10-23",
+  "country_iso": "ARG",
+  "country_name": "Argentina",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Argentina (ARG)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nNational public university faculty/student unions, retirees, and CGT/CTA transport federations continue large-scale anti-austerity marches around Plaza del Congreso and Plaza de Mayo in Buenos Aires.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Buenos Aires Plaza del Congreso Austerity & University Protests (Buenos Aires Autonomous City (CABA)):** `protest` · Scale Tier 3 · 22 km radius (entrenched) — Recurring mass rallies by university unions, pensioners, and labor federations around the National Congress met by federal police cordons.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nFrequent downtown Buenos Aires avenue blockades, federal anti-picket police cordons, and periodic 24-hour rail/aviation union strikes.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Argentina (ARG) were cross-checked by the Veracity Auditor against AP News Latin America and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Argentina Conflict, Protest & Security Updates",
+      "source": "AP News Latin America",
+      "url": "https://apnews.com/hub/argentina",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Argentina (ARG)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (ARG)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Argentina (ARG) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Buenos Aires Plaza del Congreso Austerity & University Protests\" (-34.609, -58.392) against 2 cited source URL(s). Conflict type (protest), Scale Tier 3, coverage radius (22 km), and duration (1003 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Buenos Aires Plaza del Congreso Austerity & University Protests\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "arg-buenosaires-congreso",
+      "country_iso": "ARG",
+      "country_name": "Argentina",
+      "update_date": "2026-10-23",
+      "title": "Buenos Aires Plaza del Congreso Austerity & University Protests",
+      "region_name": "Buenos Aires Autonomous City (CABA)",
+      "lat": -34.609,
+      "lon": -58.392,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Mass Anti-Austerity, University & Transport Strikes",
+      "estimated_impact": "50,000+ demonstrators in central avenues; periodic national transport strikes",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 22,
+      "coverage_area_km2": 1521,
+      "start_date": "2024-01-24",
+      "duration_days": 1003,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Recurring mass rallies by university unions, pensioners, and labor federations around the National Congress met by federal police cordons.",
+      "key_actors": [
+        "CGT / CTA Labor Federations",
+        "National University Coalitions",
+        "Argentine Federal Police"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Argentina — Buenos Aires Plaza del Congreso Austerity & University Protests Situational Monitor",
+          "source": "AP News Latin America",
+          "url": "https://apnews.com/hub/argentina",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Argentina",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

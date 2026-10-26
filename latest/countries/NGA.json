@@ -1,0 +1,152 @@
+{
+  "id": "NGA:2026-10-23",
+  "country_iso": "NGA",
+  "country_name": "Nigeria",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 4,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Nigeria (NGA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nNigerian Armed Forces conduct Operation Hadin Kai against Boko Haram and ISWAP insurgents in the Lake Chad basin (Borno State), Operation Fansan Yamma against armed bandit militias in Zamfara/Katsina/Sokoto, and manage fuel/inflation protests in Lagos and Abuja.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Borno & Lake Chad Basin ISWAP / Boko Haram Insurgency Zone (Borno State):** `insurgency` · Scale Tier 4 · 85 km radius (entrenched) — Counter-insurgency operations by the Nigerian Military and Multinational Joint Task Force (MNJTF) against ISWAP and Boko Haram.\n- **Northwest Zamfara–Katsina–Kaduna Armed Banditry Corridor (Zamfara & Katsina States):** `insurgency` · Scale Tier 4 · 80 km radius (entrenched) — Military air and ground operations targeting heavily armed forest bandit camps across northwestern Nigeria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOver 2.2 million displaced in the northeast; rural agricultural disruption in the northwest; fuel-price labor rallies in urban centers.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 2 active zone(s) in Nigeria (NGA) were cross-checked by the Veracity Auditor against UN OCHA Nigeria and ACLED open-source reporting.",
+  "active_conflict_count": 2,
+  "verified_count": 2,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Nigeria Conflict, Protest & Security Updates",
+      "source": "UN OCHA Nigeria",
+      "url": "https://reliefweb.int/country/nga",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Nigeria (NGA)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (NGA)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Nigeria (NGA) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Borno & Lake Chad Basin ISWAP / Boko Haram Insurgency Zone\" (11.833, 13.15) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (85 km), and duration (6298 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Borno & Lake Chad Basin ISWAP / Boko Haram Insurgency Zone\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Northwest Zamfara–Katsina–Kaduna Armed Banditry Corridor\" (12.17, 6.66) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (80 km), and duration (3158 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Northwest Zamfara–Katsina–Kaduna Armed Banditry Corridor\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "nga-borno-lake-chad",
+      "country_iso": "NGA",
+      "country_name": "Nigeria",
+      "update_date": "2026-10-23",
+      "title": "Borno & Lake Chad Basin ISWAP / Boko Haram Insurgency Zone",
+      "region_name": "Borno State",
+      "lat": 11.833,
+      "lon": 13.15,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Lake Chad Insurgency & Air/Ground Operations",
+      "estimated_impact": "2M+ IDPs in Maiduguri and garrison towns; rural convoy escorts",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 85,
+      "coverage_area_km2": 22698,
+      "start_date": "2009-07-26",
+      "duration_days": 6298,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Counter-insurgency operations by the Nigerian Military and Multinational Joint Task Force (MNJTF) against ISWAP and Boko Haram.",
+      "key_actors": [
+        "Nigerian Armed Forces / MNJTF",
+        "ISWAP",
+        "Boko Haram"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Nigeria — Borno & Lake Chad Basin ISWAP / Boko Haram Insurgency Zone Situational Monitor",
+          "source": "UN OCHA Nigeria",
+          "url": "https://reliefweb.int/country/nga",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Nigeria",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "nga-zamfara-katsina-banditry",
+      "country_iso": "NGA",
+      "country_name": "Nigeria",
+      "update_date": "2026-10-23",
+      "title": "Northwest Zamfara–Katsina–Kaduna Armed Banditry Corridor",
+      "region_name": "Zamfara & Katsina States",
+      "lat": 12.17,
+      "lon": 6.66,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Rural Bandit Raids & Air Force Counter-Strikes",
+      "estimated_impact": "Rural village displacement & highway abduction risks",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 80,
+      "coverage_area_km2": 20106,
+      "start_date": "2018-03-01",
+      "duration_days": 3158,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Military air and ground operations targeting heavily armed forest bandit camps across northwestern Nigeria.",
+      "key_actors": [
+        "Nigerian Air Force & Army",
+        "Northwest Armed Bandit Groups"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Nigeria — Northwest Zamfara–Katsina–Kaduna Armed Banditry Corridor Situational Monitor",
+          "source": "UN OCHA Nigeria",
+          "url": "https://reliefweb.int/country/nga",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Nigeria",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

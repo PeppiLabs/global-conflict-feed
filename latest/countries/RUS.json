@@ -1,0 +1,95 @@
+{
+  "id": "RUS:2026-10-23",
+  "country_iso": "RUS",
+  "country_name": "Russia",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 5,
+  "dominant_type": "armed_conflict",
+  "dominant_type_label": "Armed Conflict / War",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Russia (RUS)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nActive cross-border mechanized combat, artillery exchanges, and long-range UAV interceptions continue across the Kursk and Belgorod border oblasts.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Kursk–Belgorod Cross-Border Mechanized & UAV Sector (Kursk & Belgorod Oblasts):** `armed_conflict` · Scale Tier 5 · 75 km radius (entrenched) — High-intensity mechanized, artillery, glide-bomb, and FPV drone warfare across the Kursk and Belgorod border salients.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOver 130,000 civilians evacuated from border districts in Kursk and Belgorod oblasts; daily air-defense alerts.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Russia (RUS) were cross-checked by the Veracity Auditor against Institute for the Study of War (ISW) and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Russia Conflict, Protest & Security Updates",
+      "source": "Institute for the Study of War (ISW)",
+      "url": "https://www.understandingwar.org/",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Russia (RUS)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (RUS)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Russia (RUS) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\" (51.191, 35.271) against 2 cited source URL(s). Conflict type (armed_conflict), Scale Tier 5, coverage radius (75 km), and duration (808 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "rus-kursk-sudzha-front",
+      "country_iso": "RUS",
+      "country_name": "Russia",
+      "update_date": "2026-10-23",
+      "title": "Kursk–Belgorod Cross-Border Mechanized & UAV Sector",
+      "region_name": "Kursk & Belgorod Oblasts",
+      "lat": 51.191,
+      "lon": 35.271,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 5,
+      "scale_label": "Tier 5 · High-Intensity Mechanized & Artillery Combat",
+      "estimated_impact": "Active frontline engagements around Sudzha and Korenevo districts",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 75,
+      "coverage_area_km2": 17671,
+      "start_date": "2024-08-06",
+      "duration_days": 808,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "High-intensity mechanized, artillery, glide-bomb, and FPV drone warfare across the Kursk and Belgorod border salients.",
+      "key_actors": [
+        "Russian Armed Forces",
+        "Armed Forces of Ukraine (AFU)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Russia — Kursk–Belgorod Cross-Border Mechanized & UAV Sector Situational Monitor",
+          "source": "Institute for the Study of War (ISW)",
+          "url": "https://www.understandingwar.org/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Russia",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

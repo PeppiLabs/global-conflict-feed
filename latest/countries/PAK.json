@@ -1,0 +1,134 @@
+{
+  "id": "PAK:2026-10-23",
+  "country_iso": "PAK",
+  "country_name": "Pakistan",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 4,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Pakistan (PAK)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4 (Border Province Counter-Insurgency & Political Protests)\n\n### 1. Executive Situational Overview\nIntelligence-based counter-insurgency operations (IBOs) by Pakistani security forces continue across Khyber Pakhtunkhwa (North & South Waziristan) and Balochistan following attacks by Tehreek-e-Taliban Pakistan (TTP) and Baloch separatist groups. Simultaneously, political rallies and Section 144 assembly restrictions were reported around Islamabad and Rawalpindi.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Khyber Pakhtunkhwa (Waziristan–Bannu Belt):** Counter-insurgency sweeps and militant ambushes near the Afghan border.\n- **Islamabad–Rawalpindi Red Zone Political Protest:** Opposition demonstrations over constitutional amendments and judicial reforms.",
+  "active_conflict_count": 2,
+  "verified_count": 2,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Pakistan Security & Political Updates — Dawn News",
+      "source": "Dawn",
+      "url": "https://www.dawn.com/pakistan",
+      "published_at": "2026-10-23T06:15:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (PAK)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Pakistan (PAK) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Khyber Pakhtunkhwa (Waziristan–Bannu) Counter-Insurgency Corridor\" (32.986, 70.604) against 1 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (95 km), and duration (1425 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Khyber Pakhtunkhwa (Waziristan–Bannu) Counter-Insurgency Corridor\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Islamabad–Rawalpindi Constitutional & Political Demonstrations\" (33.684, 73.047) against 1 cited source URL(s). Conflict type (protest), Scale Tier 3, coverage radius (25 km), and duration (6 days, flash) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Islamabad–Rawalpindi Constitutional & Political Demonstrations\" corroborated across cited URLs. Veracity score: 93%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "pak-kpk-waziristan",
+      "country_iso": "PAK",
+      "country_name": "Pakistan",
+      "update_date": "2026-10-23",
+      "title": "Khyber Pakhtunkhwa (Waziristan–Bannu) Counter-Insurgency Corridor",
+      "region_name": "Khyber Pakhtunkhwa",
+      "lat": 32.986,
+      "lon": 70.604,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Active Counter-Insurgency & Militant Clashes",
+      "estimated_impact": "Daily intelligence-based operations & checkpoint clashes",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 95,
+      "coverage_area_km2": 28352,
+      "start_date": "2022-11-28",
+      "duration_days": 1425,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Security force counter-terrorism sweeps against TTP militant cells across North/South Waziristan, Bannu, and Dera Ismail Khan.",
+      "key_actors": [
+        "Pakistan Armed Forces / Frontier Corps",
+        "Tehreek-e-Taliban Pakistan (TTP)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Security Forces Conduct Operations in KP Districts",
+          "source": "Dawn",
+          "url": "https://www.dawn.com/pakistan",
+          "published_at": "2026-10-23T06:15:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "pak-islamabad-protest",
+      "country_iso": "PAK",
+      "country_name": "Pakistan",
+      "update_date": "2026-10-23",
+      "title": "Islamabad–Rawalpindi Constitutional & Political Demonstrations",
+      "region_name": "Islamabad Capital Territory",
+      "lat": 33.684,
+      "lon": 73.047,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Metropolitan Political Rally & Container Cordons",
+      "estimated_impact": "Shipping container roadblocks on GT Road & metro bus suspension",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 25,
+      "coverage_area_km2": 1963,
+      "start_date": "2026-10-18",
+      "duration_days": 6,
+      "duration_category": "flash",
+      "duration_label": "Flash (< 7 days)",
+      "duration_rings": 1,
+      "description": "Opposition political marches and lawyer association rallies in Islamabad and Rawalpindi met by Section 144 cordons.",
+      "key_actors": [
+        "Opposition Political Coalition",
+        "Bar Associations",
+        "Islamabad Capital Police"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.93,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Islamabad Traffic Plan & Security Cordons Amid Political Rally Calls",
+          "source": "Dawn",
+          "url": "https://www.dawn.com/pakistan",
+          "published_at": "2026-10-23T06:15:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

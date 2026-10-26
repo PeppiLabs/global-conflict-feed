@@ -1,0 +1,95 @@
+{
+  "id": "TUR:2026-10-23",
+  "country_iso": "TUR",
+  "country_name": "Turkey",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Turkey (TUR)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nTurkish Armed Forces (TSK) and National Intelligence Organization (MIT) conduct cross-border air and drone strikes against PKK positions in southeastern border zones (Hakkari/Şırnak–Claw-Lock sector) following security incidents.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector (Southeastern Anatolia):** `insurgency` · Scale Tier 3 · 55 km radius (entrenched) — Sustained Turkish military mountain outposts and UAV/air operations targeting PKK militants along the southeastern frontier.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nHeightened military airspace activity along the southeastern border and security checkpoints in Ankara and Istanbul.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Turkey (TUR) were cross-checked by the Veracity Auditor against Reuters Middle East and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Turkey Conflict, Protest & Security Updates",
+      "source": "Reuters Middle East",
+      "url": "https://www.reuters.com/world/middle-east/",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Turkey (TUR)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (TUR)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Turkey (TUR) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector\" (37.574, 43.74) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 3, coverage radius (55 km), and duration (1650 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "tur-southeast-clawlock",
+      "country_iso": "TUR",
+      "country_name": "Turkey",
+      "update_date": "2026-10-23",
+      "title": "Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector",
+      "region_name": "Southeastern Anatolia",
+      "lat": 37.574,
+      "lon": 43.74,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Cross-Border UAV, Air & Mountain Security Operations",
+      "estimated_impact": "Restricted military security zones along the Iraq–Turkey frontier",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 55,
+      "coverage_area_km2": 9503,
+      "start_date": "2022-04-17",
+      "duration_days": 1650,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Sustained Turkish military mountain outposts and UAV/air operations targeting PKK militants along the southeastern frontier.",
+      "key_actors": [
+        "Turkish Armed Forces (TSK)",
+        "PKK Militants"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Turkey — Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector Situational Monitor",
+          "source": "Reuters Middle East",
+          "url": "https://www.reuters.com/world/middle-east/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Turkey",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "TWN:2026-10-23",
+  "country_iso": "TWN",
+  "country_name": "Taiwan",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "border_tension",
+  "dominant_type_label": "Border & Maritime Standoff",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Taiwan (TWN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily PLA aircraft sorties and PLAN naval patrols across the Taiwan Strait median line and southwestern Air Defense Identification Zone (ADIZ) are shadowed by Taiwanese air, naval, and coastal missile defense forces.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff (Taiwan Strait & Southwest ADIZ):** `border_tension` · Scale Tier 3 · 95 km radius (entrenched) — Grey-zone air and naval exercises across the Taiwan Strait median line closely monitored by ROC Armed Forces.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nContinuous naval and air surveillance across the Taiwan Strait and Bashi Channel; commercial shipping and aviation operate normally.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Taiwan (TWN) were cross-checked by the Veracity Auditor against Taiwan Ministry of National Defense / Reuters and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Taiwan Conflict, Protest & Security Updates",
+      "source": "Taiwan Ministry of National Defense / Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Taiwan (TWN)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (TWN)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Taiwan (TWN) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" (23.95, 119.65) against 2 cited source URL(s). Conflict type (border_tension), Scale Tier 3, coverage radius (95 km), and duration (1541 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "twn-strait-median-adiz",
+      "country_iso": "TWN",
+      "country_name": "Taiwan",
+      "update_date": "2026-10-23",
+      "title": "Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff",
+      "region_name": "Taiwan Strait & Southwest ADIZ",
+      "lat": 23.95,
+      "lon": 119.65,
+      "conflict_type": "border_tension",
+      "conflict_type_label": "Border & Maritime Standoff",
+      "color": "#ffe600",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Joint Naval & Air ADIZ Patrols & Shadowing",
+      "estimated_impact": "Daily combat air patrol (CAP) scrambles & naval picket shadowing",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 95,
+      "coverage_area_km2": 28353,
+      "start_date": "2022-08-04",
+      "duration_days": 1541,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Grey-zone air and naval exercises across the Taiwan Strait median line closely monitored by ROC Armed Forces.",
+      "key_actors": [
+        "ROC (Taiwan) Armed Forces",
+        "PLA Eastern Theater Command"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Taiwan — Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff Situational Monitor",
+          "source": "Taiwan Ministry of National Defense / Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Taiwan",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

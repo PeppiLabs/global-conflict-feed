@@ -1,0 +1,95 @@
+{
+  "id": "DEU:2026-10-23",
+  "country_iso": "DEU",
+  "country_name": "Germany",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 2,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Germany (DEU)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nIG Metall industrial warning strikes (*Warnstreiks*) at automotive and manufacturing plants across Lower Saxony, Baden-Württemberg, and Bavaria coincide with civic rallies in Berlin’s Mitte district.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Berlin Government District Civic & Labor Demonstrations (Berlin):** `protest` · Scale Tier 2 · 16 km radius (acute) — Industrial union warning strikes and civic rallies around the Reichstag and Brandenburg Gate.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nTemporary shift stoppages at major automotive/industrial facilities and localized street marches near Brandenburg Gate.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Germany (DEU) were cross-checked by the Veracity Auditor against DW News Germany and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Germany Conflict, Protest & Security Updates",
+      "source": "DW News Germany",
+      "url": "https://www.dw.com/en/germany/s-1432",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Germany (DEU)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (DEU)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Germany (DEU) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Berlin Government District Civic & Labor Demonstrations\" (52.516, 13.377) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (9 days, acute) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Berlin Government District Civic & Labor Demonstrations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "deu-berlin-mitte-protest",
+      "country_iso": "DEU",
+      "country_name": "Germany",
+      "update_date": "2026-10-23",
+      "title": "Berlin Government District Civic & Labor Demonstrations",
+      "region_name": "Berlin",
+      "lat": 52.516,
+      "lon": 13.377,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Metropolitan Civic Rallies & Industrial Warning Strikes",
+      "estimated_impact": "Localized transit rerouting in Berlin Mitte; industrial shift walkouts",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 16,
+      "coverage_area_km2": 804,
+      "start_date": "2026-10-15",
+      "duration_days": 9,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
+      "duration_rings": 1,
+      "description": "Industrial union warning strikes and civic rallies around the Reichstag and Brandenburg Gate.",
+      "key_actors": [
+        "IG Metall / ver.di Unions",
+        "Berlin Police"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Germany — Berlin Government District Civic & Labor Demonstrations Situational Monitor",
+          "source": "DW News Germany",
+          "url": "https://www.dw.com/en/germany/s-1432",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Germany",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

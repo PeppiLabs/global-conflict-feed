@@ -1,0 +1,257 @@
+{
+  "id": "SDN:2026-10-23",
+  "country_iso": "SDN",
+  "country_name": "Sudan",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 5,
+  "dominant_type": "armed_conflict",
+  "dominant_type_label": "Armed Conflict / War",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Sudan (SDN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5 (Nationwide Civil War & Humanitarian Emergency)\n\n### 1. Executive Situational Overview\nFighting between the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF) continues across the Khartoum tri-city capital region (Khartoum, Omdurman, Bahri), Al Jazirah agricultural belt, and North Darfur (El Fasher). Urban artillery exchanges, drone strikes, and siege conditions around El Fasher have created the world's largest internal displacement crisis.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Khartoum–Omdurman–Bahri Tri-City Theater:** Urban combat along Nile bridges, armored thrusts in Bahri, and airstrikes on RSF staging points.\n- **El Fasher & North Darfur Siege Corridor:** Heavy shelling affecting displacement camps (Zamzam) and intense clashes between SAF/Joint Darfur Forces and RSF siege units.\n- **Al Jazirah & Sennar Agricultural Corridor:** Mobile militia raids, supply route interdictions, and mass civilian displacement across rural villages *(Reviewed & calibrated by 3-Agent Review Board)*.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOver 10.8 million people are internally displaced, with famine thresholds confirmed in parts of North Darfur. Grassroots Emergency Response Rooms (ERRs) run by civilian volunteers continue operating communal kitchens and clinics despite telecommunications blackouts.\n\n### 4. Veracity & Multi-Agent Audit Notes\nThe Al Jazirah–Sennar item triggered a dispute between the Country Collector and Veracity Auditor regarding the exact geographic radius of active RSF incursions. The 3-Agent Review Board (`case-sdn-jazirah-01`) adjudicated the radius at 130 km (provincial corridor) based on UN OCHA displacement tracking.",
+  "active_conflict_count": 3,
+  "verified_count": 3,
+  "disputed_count": 1,
+  "citations": [
+    {
+      "title": "Sudan Humanitarian Update & Displacement Tracking Matrix",
+      "source": "UN OCHA / IOM",
+      "url": "https://reliefweb.int/country/sdn",
+      "published_at": "2026-10-23T07:00:00Z"
+    },
+    {
+      "title": "Sudan Situation Report: Khartoum and El Fasher Clashes",
+      "source": "ACLED Situation Update",
+      "url": "https://acleddata.com/conflict-watchlist/",
+      "published_at": "2026-10-23T04:45:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (SDN)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Sudan (SDN) for 2026-10-23. Extracted 3 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Khartoum–Omdurman–Bahri Tri-City Urban War Zone\" (15.589, 32.534) against 1 cited source URL(s). Conflict type (armed_conflict), Scale Tier 5, coverage radius (60 km), and duration (1287 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Khartoum–Omdurman–Bahri Tri-City Urban War Zone\" corroborated across cited URLs. Veracity score: 97%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"El Fasher & Zamzam Camp Siege Theater\" (13.627, 25.349) against 1 cited source URL(s). Conflict type (armed_conflict), Scale Tier 5, coverage radius (115 km), and duration (922 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"El Fasher & Zamzam Camp Siege Theater\" corroborated across cited URLs. Veracity score: 98%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Checking the IOM DTM Sudan Flash Update URL: displacement and armed raids are documented across Rufaa, Tamboul, and eastern Al Jazirah villages extending south toward Sennar—well beyond a 45 km municipal circle around Wad Madani. Under-reporting the geographic coverage would mislead humanitarian and OSINT users about the true spatial footprint of the raids.",
+      "timestamp": "2026-10-23T06:02:15Z",
+      "status": "DISAGREE_ESCALATE",
+      "message": "[AUDIT DISPUTE on \"Al Jazirah & Sennar Agricultural Corridor Clashes\"] Objection to 45 km `metro_zone` footprint. IOM DTM citations confirm active raids across more than 30 eastern Al Jazirah villages and the Sennar border corridor. Coverage should be expanded to `provincial_corridor` (130 km radius)."
+    },
+    {
+      "speaker": "Country Collector Agent (SDN)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:03:00Z",
+      "status": "CONTESTED",
+      "message": "[RESPONSE] Standing by initial extraction: Proposed a 45 km `metro_zone` centered solely on Wad Madani (`14.401, 33.519`) to avoid overlapping with the Khartoum tri-city circle. Escalating item \"Al Jazirah & Sennar Agricultural Corridor Clashes\" to the 3-Agent Review Board (case-sdn-jazirah-01)."
+    },
+    {
+      "speaker": "3-Agent Review Board Clerk",
+      "role": "review_board",
+      "timestamp": "2026-10-23T06:05:55Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-sdn-jazirah-01",
+      "message": "[BOARD RULING 3–0 MODIFY_ITEM] Expanded geographic coverage from 45 km metro_zone to 130 km provincial_corridor based on IOM DTM multi-village displacement coordinates."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "sdn-khartoum-tricity",
+      "country_iso": "SDN",
+      "country_name": "Sudan",
+      "update_date": "2026-10-23",
+      "title": "Khartoum–Omdurman–Bahri Tri-City Urban War Zone",
+      "region_name": "Khartoum State",
+      "lat": 15.589,
+      "lon": 32.534,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 5,
+      "scale_label": "Tier 5 · Urban Siege & Artillery Warfare",
+      "estimated_impact": "3.5M+ displaced from capital metro; critical bridge & hospital damage",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 60,
+      "coverage_area_km2": 11309,
+      "start_date": "2023-04-15",
+      "duration_days": 1287,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Sustained urban combat across the Nile confluence separating Khartoum, Omdurman, and Khartoum North (Bahri), involving SAF air/artillery strikes and RSF mobile urban units.",
+      "key_actors": [
+        "Sudanese Armed Forces (SAF)",
+        "Rapid Support Forces (RSF)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.97,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Sudan Humanitarian Update: Khartoum Operational Briefing",
+          "source": "UN OCHA",
+          "url": "https://reliefweb.int/country/sdn",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "sdn-elfasher-darfur",
+      "country_iso": "SDN",
+      "country_name": "Sudan",
+      "update_date": "2026-10-23",
+      "title": "El Fasher & Zamzam Camp Siege Theater",
+      "region_name": "North Darfur",
+      "lat": 13.627,
+      "lon": 25.349,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 5,
+      "scale_label": "Tier 5 · Active Siege & Humanitarian Catastrophe",
+      "estimated_impact": "800,000+ civilians trapped under siege and artillery fire",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 115,
+      "coverage_area_km2": 41547,
+      "start_date": "2024-04-14",
+      "duration_days": 922,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Multi-directional siege of North Darfur’s capital El Fasher, with heavy shelling impacting residential districts and the adjacent Zamzam IDP camp.",
+      "key_actors": [
+        "SAF",
+        "Darfur Joint Forces",
+        "Rapid Support Forces (RSF)"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.98,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Darfur Siege & Satellite Thermal Analysis",
+          "source": "Yale Humanitarian Research Lab / ReliefWeb",
+          "url": "https://reliefweb.int/country/sdn",
+          "published_at": "2026-10-23T06:20:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "sdn-jazirah-sennar",
+      "country_iso": "SDN",
+      "country_name": "Sudan",
+      "update_date": "2026-10-23",
+      "title": "Al Jazirah & Sennar Agricultural Corridor Clashes",
+      "region_name": "Al Jazirah / Sennar States",
+      "lat": 14.401,
+      "lon": 33.519,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Mobile Militia Raids & Supply Interdiction",
+      "estimated_impact": "Widespread agricultural disruption & village displacement across East Jazirah",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 130,
+      "coverage_area_km2": 53092,
+      "start_date": "2023-12-15",
+      "duration_days": 1043,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Retaliatory militia raids and counter-offensives across Wad Madani and eastern Al Jazirah farming villages following command defections.",
+      "key_actors": [
+        "RSF Mobile Columns",
+        "SAF Eastern Command",
+        "Local Community Defense"
+      ],
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.89,
+      "review_case_id": "case-sdn-jazirah-01",
+      "citations": [
+        {
+          "title": "Escalation in East Al Jazirah Displacement Flash Update",
+          "source": "IOM DTM Sudan",
+          "url": "https://dtm.iom.int/sudan",
+          "published_at": "2026-10-23T05:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [
+    {
+      "id": "case-sdn-jazirah-01",
+      "country_iso": "SDN",
+      "country_name": "Sudan",
+      "conflict_area_id": "sdn-jazirah-sennar",
+      "conflict_title": "Al Jazirah & Sennar Agricultural Corridor Clashes",
+      "update_date": "2026-10-23",
+      "dispute_reason": "Disagreement on Geographic Coverage Radius (`45 km` metro_zone vs `130 km` provincial_corridor) following multi-village displacement across East Al Jazirah and Sennar.",
+      "collector_position": "Proposed a 45 km `metro_zone` centered solely on Wad Madani (`14.401, 33.519`) to avoid overlapping with the Khartoum tri-city circle.",
+      "verifier_thinking": "Checking the IOM DTM Sudan Flash Update URL: displacement and armed raids are documented across Rufaa, Tamboul, and eastern Al Jazirah villages extending south toward Sennar—well beyond a 45 km municipal circle around Wad Madani. Under-reporting the geographic coverage would mislead humanitarian and OSINT users about the true spatial footprint of the raids.",
+      "verifier_objection": "Objection to 45 km `metro_zone` footprint. IOM DTM citations confirm active raids across more than 30 eastern Al Jazirah villages and the Sennar border corridor. Coverage should be expanded to `provincial_corridor` (130 km radius).",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T08:14:05Z",
+          "message": "IOM Displacement Tracking Matrix (DTM) and UN OCHA Sudan reports explicitly list eastern Al Jazirah towns (Rufaa, Tamboul) and northern Sennar in the same operational wave. A municipal 45 km radius omits half the cited localities. Vote: MODIFY_ITEM."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T08:14:22Z",
+          "message": "Geodesic calculation from Wad Madani (`14.401, 33.519`) to Sennar (`13.569, 33.567`) and Tamboul (`14.931, 33.385`) spans a 115–130 km axis. Setting `geographic_coverage_type = provincial_corridor` and `coverage_radius_km = 130` accurately bounds all verified incident coordinates without overlapping North Darfur."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Geospatial evidence from Seat 2 and citation audit from Seat 1 are conclusive. Expanding the radius from 45 km to 130 km (`provincial_corridor`) ensures the 3D globe overlay reflects the rural corridor affected by the clashes.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T08:14:44Z",
+          "message": "3–0 Board Determination: Upgrade geographic coverage from `metro_zone` (45 km) to `provincial_corridor` (130 km, 53,092 km²) to encompass the full East Al Jazirah–Sennar displacement corridor."
+        }
+      ],
+      "final_vote_tally": "3–0 MODIFY_ITEM",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Expanded geographic coverage from 45 km metro_zone to 130 km provincial_corridor based on IOM DTM multi-village displacement coordinates.",
+      "applied_changes": {
+        "geographic_coverage_type": {
+          "from": "metro_zone",
+          "to": "provincial_corridor"
+        },
+        "coverage_radius_km": {
+          "from": 45,
+          "to": 130
+        }
+      },
+      "created_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

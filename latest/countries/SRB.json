@@ -1,0 +1,84 @@
+{
+  "id": "SRB:2026-10-23",
+  "country_iso": "SRB",
+  "country_name": "Serbia",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 2,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Serbia (SRB)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2 (Environmental & Civic Protest Wave)\n\n### 1. Executive Situational Overview\nEnvironmental movements, farmers' associations, and civic opposition groups held renewed rallies and highway blockades in Belgrade and Loznica (Jadar Valley) opposing lithium mining concessions and demanding stronger environmental and judicial oversight.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Belgrade & Jadar Valley Environmental Protest:** Peaceful mass rallies in central Belgrade and road blockades near Loznica.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Serbia Environmental Protests Over Jadar Lithium Project Continue",
+      "source": "Balkan Insight",
+      "url": "https://balkaninsight.com/serbia/",
+      "published_at": "2026-10-23T07:45:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (SRB)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Serbia (SRB) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" (44.812, 20.461) against 1 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (35 km), and duration (12 days, acute) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "srb-belgrade-lithium-protest",
+      "country_iso": "SRB",
+      "country_name": "Serbia",
+      "update_date": "2026-10-23",
+      "title": "Belgrade & Jadar Valley Anti-Mining Environmental Rallies",
+      "region_name": "Belgrade / Mačva District",
+      "lat": 44.812,
+      "lon": 20.461,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Civic & Environmental Demonstrations",
+      "estimated_impact": "15,000+ marchers; 3-hour rail/highway symbolic blockades",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 35,
+      "coverage_area_km2": 3848,
+      "start_date": "2026-10-12",
+      "duration_days": 12,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
+      "duration_rings": 1,
+      "description": "Coordinated environmental and civic demonstrations in Belgrade and Loznica opposing Jadar Valley lithium extraction.",
+      "key_actors": [
+        "Ne Damo Jadar Coalition",
+        "Civic & Student Groups",
+        "Ministry of Interior"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Serbia Environmental Protests Over Jadar Lithium Project",
+          "source": "Balkan Insight",
+          "url": "https://balkaninsight.com/serbia/",
+          "published_at": "2026-10-23T07:45:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

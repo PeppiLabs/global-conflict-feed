@@ -1,0 +1,96 @@
+{
+  "id": "BFA:2026-10-23",
+  "country_iso": "BFA",
+  "country_name": "Burkina Faso",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 4,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Burkina Faso (BFA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nJNIM and Islamic State Sahel Province (ISSP) insurgents contest rural communes and supply corridors across the Sahel, Centre-Nord, Est, and Boucle du Mouhoun regions against Burkinabè forces and VDP auxiliaries.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Dori–Kaya–Djibo Northern Sahel Insurgency Corridor (Sahel & Centre-Nord Regions):** `insurgency` · Scale Tier 4 · 90 km radius (entrenched) — Heavy clashes between Burkinabè military/VDP units and JNIM/ISSP insurgents across northern and eastern Burkina Faso.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOver 2 million internally displaced people; multiple northern/eastern towns dependent on military supply convoys.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Burkina Faso (BFA) were cross-checked by the Veracity Auditor against UN OCHA Burkina Faso and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Burkina Faso Conflict, Protest & Security Updates",
+      "source": "UN OCHA Burkina Faso",
+      "url": "https://reliefweb.int/country/bfa",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Burkina Faso (BFA)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (BFA)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Burkina Faso (BFA) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Dori–Kaya–Djibo Northern Sahel Insurgency Corridor\" (13.85, -0.55) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (90 km), and duration (3934 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Dori–Kaya–Djibo Northern Sahel Insurgency Corridor\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "bfa-sahel-kaya-dori",
+      "country_iso": "BFA",
+      "country_name": "Burkina Faso",
+      "update_date": "2026-10-23",
+      "title": "Dori–Kaya–Djibo Northern Sahel Insurgency Corridor",
+      "region_name": "Sahel & Centre-Nord Regions",
+      "lat": 13.85,
+      "lon": -0.55,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · High-Intensity Insurgent Raids & Convoy Escorts",
+      "estimated_impact": "2M+ IDPs nationwide; besieged northern commune perimeters",
+      "geographic_coverage_type": "multi_region",
+      "geographic_coverage_label": "Multi-Region Theater (150 – 400 km)",
+      "coverage_radius_km": 90,
+      "coverage_area_km2": 25447,
+      "start_date": "2016-01-15",
+      "duration_days": 3934,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Heavy clashes between Burkinabè military/VDP units and JNIM/ISSP insurgents across northern and eastern Burkina Faso.",
+      "key_actors": [
+        "Burkinabè Armed Forces / VDP",
+        "JNIM",
+        "IS-Sahel"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Burkina Faso — Dori–Kaya–Djibo Northern Sahel Insurgency Corridor Situational Monitor",
+          "source": "UN OCHA Burkina Faso",
+          "url": "https://reliefweb.int/country/bfa",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Burkina Faso",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

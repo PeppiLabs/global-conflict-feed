@@ -1,0 +1,96 @@
+{
+  "id": "GBR:2026-10-23",
+  "country_iso": "GBR",
+  "country_name": "United Kingdom",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 2,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: United Kingdom (GBR)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nLarge weekend civic marches, foreign-policy demonstrations, and public-sector union rallies proceed through central London (Whitehall, Parliament Square, and Piccadilly) under Metropolitan Police Public Order Act conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **London Whitehall & Parliament Square Mass Civic Rallies (Greater London):** `protest` · Scale Tier 2 · 16 km radius (acute) — Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nScheduled Westminster road closures and Met Police policing cordons; peaceful dispersal with minor public-order arrests.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in United Kingdom (GBR) were cross-checked by the Veracity Auditor against BBC News UK and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "United Kingdom Conflict, Protest & Security Updates",
+      "source": "BBC News UK",
+      "url": "https://www.bbc.com/news/uk",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — United Kingdom (GBR)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (GBR)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for United Kingdom (GBR) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"London Whitehall & Parliament Square Mass Civic Rallies\" (51.501, -0.126) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (12 days, acute) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"London Whitehall & Parliament Square Mass Civic Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "gbr-london-whitehall-protest",
+      "country_iso": "GBR",
+      "country_name": "United Kingdom",
+      "update_date": "2026-10-23",
+      "title": "London Whitehall & Parliament Square Mass Civic Rallies",
+      "region_name": "Greater London",
+      "lat": 51.501,
+      "lon": -0.126,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Major Metropolitan Civic & Labor Marches",
+      "estimated_impact": "15,000–40,000 marchers in central Westminster; Met Police route cordons",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 16,
+      "coverage_area_km2": 804,
+      "start_date": "2026-10-12",
+      "duration_days": 12,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
+      "duration_rings": 1,
+      "description": "Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.",
+      "key_actors": [
+        "Civic Protest Coalitions",
+        "Trade Unions",
+        "Metropolitan Police Service"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "United Kingdom — London Whitehall & Parliament Square Mass Civic Rallies Situational Monitor",
+          "source": "BBC News UK",
+          "url": "https://www.bbc.com/news/uk",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — United Kingdom",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

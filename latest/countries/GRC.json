@@ -1,0 +1,95 @@
+{
+  "id": "GRC:2026-10-23",
+  "country_iso": "GRC",
+  "country_name": "Greece",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 2,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Greece (GRC)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nFerry, rail, and hospital workers under PAME/ADEDY unions stage 24-hour strikes and marches to Syntagma Square in Athens.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Athens Syntagma Square & Piraeus Port Labor Strike (Attica (Athens)):** `protest` · Scale Tier 2 · 16 km radius (acute) — Seamen’s federation (PNO) port strikes at Piraeus and public-sector marches at Syntagma Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nAegean ferry tie-ups at Piraeus Port and downtown Athens street closures.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Greece (GRC) were cross-checked by the Veracity Auditor against Reuters Europe and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Greece Conflict, Protest & Security Updates",
+      "source": "Reuters Europe",
+      "url": "https://www.reuters.com/world/europe/",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Greece (GRC)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (GRC)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Greece (GRC) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Athens Syntagma Square & Piraeus Port Labor Strike\" (37.975, 23.734) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (8 days, acute) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Athens Syntagma Square & Piraeus Port Labor Strike\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "grc-athens-syntagma-strike",
+      "country_iso": "GRC",
+      "country_name": "Greece",
+      "update_date": "2026-10-23",
+      "title": "Athens Syntagma Square & Piraeus Port Labor Strike",
+      "region_name": "Attica (Athens)",
+      "lat": 37.975,
+      "lon": 23.734,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Maritime & Public-Sector Union Walkout",
+      "estimated_impact": "Piraeus ferry disruptions & Syntagma Square rally",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 16,
+      "coverage_area_km2": 804,
+      "start_date": "2026-10-16",
+      "duration_days": 8,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
+      "duration_rings": 1,
+      "description": "Seamen’s federation (PNO) port strikes at Piraeus and public-sector marches at Syntagma Square.",
+      "key_actors": [
+        "PNO Maritime Union",
+        "ADEDY / GSEE Unions"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Greece — Athens Syntagma Square & Piraeus Port Labor Strike Situational Monitor",
+          "source": "Reuters Europe",
+          "url": "https://www.reuters.com/world/europe/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Greece",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

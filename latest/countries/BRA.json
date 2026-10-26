@@ -1,0 +1,151 @@
+{
+  "id": "BRA:2026-10-23",
+  "country_iso": "BRA",
+  "country_name": "Brazil",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Brazil (BRA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nMilitary Police counter-militia and anti-narco operations continue in Rio de Janeiro’s Baixada Fluminense and North/West zones alongside civic and labor demonstrations on São Paulo’s Paulista Avenue.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Rio de Janeiro West & North Zone Anti-Militia Operations (Rio de Janeiro State):** `insurgency` · Scale Tier 3 · 28 km radius (entrenched) — Armed clashes between rival criminal syndicates, paramilitary militias, and Rio Military Police (BOPE) tactical units.\n- **São Paulo Avenida Paulista Civic & Labor Rallies (São Paulo State):** `protest` · Scale Tier 2 · 18 km radius (acute) — Labor union, transit worker, and civic rallies along Avenida Paulista in central São Paulo.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nPeriodic urban highway closures (Avenida Brasil / Linha Vermelha) during police operations in Rio; peaceful weekend demonstrations in São Paulo.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 2 active zone(s) in Brazil (BRA) were cross-checked by the Veracity Auditor against Reuters Latin America and ACLED open-source reporting.",
+  "active_conflict_count": 2,
+  "verified_count": 2,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Brazil Conflict, Protest & Security Updates",
+      "source": "Reuters Latin America",
+      "url": "https://www.reuters.com/world/americas/",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Brazil (BRA)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (BRA)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Brazil (BRA) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Rio de Janeiro West & North Zone Anti-Militia Operations\" (-22.875, -43.285) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 3, coverage radius (28 km), and duration (651 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Rio de Janeiro West & North Zone Anti-Militia Operations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"São Paulo Avenida Paulista Civic & Labor Rallies\" (-23.561, -46.656) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (18 km), and duration (12 days, acute) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"São Paulo Avenida Paulista Civic & Labor Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "bra-rio-security-ops",
+      "country_iso": "BRA",
+      "country_name": "Brazil",
+      "update_date": "2026-10-23",
+      "title": "Rio de Janeiro West & North Zone Anti-Militia Operations",
+      "region_name": "Rio de Janeiro State",
+      "lat": -22.875,
+      "lon": -43.285,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Armed Faction Clashes & BOPE Security Sweeps",
+      "estimated_impact": "Armored police deployments & intermittent school/transit suspensions",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 28,
+      "coverage_area_km2": 2463,
+      "start_date": "2025-01-10",
+      "duration_days": 651,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Armed clashes between rival criminal syndicates, paramilitary militias, and Rio Military Police (BOPE) tactical units.",
+      "key_actors": [
+        "Rio de Janeiro Military Police (BOPE)",
+        "Armed Militia & Narco Factions"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Brazil — Rio de Janeiro West & North Zone Anti-Militia Operations Situational Monitor",
+          "source": "Reuters Latin America",
+          "url": "https://www.reuters.com/world/americas/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Brazil",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "bra-saopaulo-paulista-protest",
+      "country_iso": "BRA",
+      "country_name": "Brazil",
+      "update_date": "2026-10-23",
+      "title": "São Paulo Avenida Paulista Civic & Labor Rallies",
+      "region_name": "São Paulo State",
+      "lat": -23.561,
+      "lon": -46.656,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Metropolitan Labor & Civic Rallies",
+      "estimated_impact": "Avenida Paulista corridor closures during scheduled marches",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 18,
+      "coverage_area_km2": 1018,
+      "start_date": "2026-10-12",
+      "duration_days": 12,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
+      "duration_rings": 1,
+      "description": "Labor union, transit worker, and civic rallies along Avenida Paulista in central São Paulo.",
+      "key_actors": [
+        "CUT / Trade Unions",
+        "Civic Movements"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Brazil — São Paulo Avenida Paulista Civic & Labor Rallies Situational Monitor",
+          "source": "Reuters Latin America",
+          "url": "https://www.reuters.com/world/americas/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Brazil",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "VEN:2026-10-23",
+  "country_iso": "VEN",
+  "country_name": "Venezuela",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "political_crisis",
+  "dominant_type_label": "Political Turmoil / State Crisis",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Venezuela (VEN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3 (Institutional Political Crisis & Civic Unrest)\n\n### 1. Executive Situational Overview\nInstitutional polarization, opposition demonstrations, and public-sector teacher/pensioner protests continue across Caracas, Maracaibo, and Valencia amid ongoing disputes over electoral transparency, political detentions, and currency depreciation.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Caracas Chacao & Petare Civic & Political Mobilization:** Opposition rallies, university assemblies, and heavy Bolivarian National Guard (GNB) security deployments *(Adjudicated by 3-Agent Review Board)*.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nHuman rights NGOs (Foro Penal, PROVEA) continue documenting detentions and restrictions on civic assembly, while fuel and electrical grid rationing persists in western states (Zulia, Táchira).\n\n### 4. Veracity & Multi-Agent Audit Notes\nReviewed in `case-ven-caracas-01` to distinguish between institutional `political_crisis` and acute street `protest` metrics.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 1,
+  "citations": [
+    {
+      "title": "Venezuela Political Crisis & Human Rights Monitoring Report",
+      "source": "UN OHCHR / ReliefWeb",
+      "url": "https://reliefweb.int/country/ven",
+      "published_at": "2026-10-23T05:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (VEN)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Venezuela (VEN) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "The Veracity Auditor questioned whether today’s university and pensioner assemblies should split into a separate `flash` protest or remain unified under the ongoing `political_crisis` entry.",
+      "timestamp": "2026-10-23T06:02:15Z",
+      "status": "DISAGREE_ESCALATE",
+      "message": "[AUDIT DISPUTE on \"Caracas Metropolitan Political Turmoil & Civic Assemblies\"] Requested Review Board ruling on whether to reclassify as `protest` (`flash`) or uphold `political_crisis` (`entrenched`)."
+    },
+    {
+      "speaker": "Country Collector Agent (VEN)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:03:00Z",
+      "status": "CONTESTED",
+      "message": "[RESPONSE] Standing by initial extraction: Categorized Caracas as `political_crisis` (Tier 3, entrenched since July 2024 election dispute) encompassing both institutional deadlock and recurring civic assemblies. Escalating item \"Caracas Metropolitan Political Turmoil & Civic Assemblies\" to the 3-Agent Review Board (case-ven-caracas-01)."
+    },
+    {
+      "speaker": "3-Agent Review Board Clerk",
+      "role": "review_board",
+      "timestamp": "2026-10-23T06:05:55Z",
+      "status": "BOARD_APPROVED",
+      "reviewCaseId": "case-ven-caracas-01",
+      "message": "[BOARD RULING 2–1 APPROVE_COLLECTOR] Upheld Country Collector classification (`political_crisis`, Tier 3) by 2–1 majority vote to reflect continuous institutional crisis."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "ven-caracas-crisis",
+      "country_iso": "VEN",
+      "country_name": "Venezuela",
+      "update_date": "2026-10-23",
+      "title": "Caracas Metropolitan Political Turmoil & Civic Assemblies",
+      "region_name": "Capital District / Miranda",
+      "lat": 10.481,
+      "lon": -66.903,
+      "conflict_type": "political_crisis",
+      "conflict_type_label": "Political Turmoil / State Crisis",
+      "color": "#00d4ff",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Institutional Crisis & Security Crackdown",
+      "estimated_impact": "Heightened GNB checkpoints; opposition & labor demonstrations",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 35,
+      "coverage_area_km2": 3848,
+      "start_date": "2024-07-28",
+      "duration_days": 817,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Ongoing political standoff, judicial/electoral disputes, and civic rallies by university students, human rights groups, and public-sector unions in Caracas.",
+      "key_actors": [
+        "Venezuelan Opposition Coalition",
+        "Bolivarian National Guard (GNB)",
+        "Foro Penal"
+      ],
+      "verification_status": "BOARD_APPROVED",
+      "veracity_score": 0.92,
+      "review_case_id": "case-ven-caracas-01",
+      "citations": [
+        {
+          "title": "Venezuela Political & Humanitarian Situation Update",
+          "source": "ReliefWeb",
+          "url": "https://reliefweb.int/country/ven",
+          "published_at": "2026-10-23T05:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [
+    {
+      "id": "case-ven-caracas-01",
+      "country_iso": "VEN",
+      "country_name": "Venezuela",
+      "conflict_area_id": "ven-caracas-crisis",
+      "conflict_title": "Caracas Metropolitan Political Turmoil & Civic Assemblies",
+      "update_date": "2026-10-23",
+      "dispute_reason": "Dispute on whether Caracas should be categorized primarily as `political_crisis` (protracted/entrenched) or `protest` (flash).",
+      "collector_position": "Categorized Caracas as `political_crisis` (Tier 3, entrenched since July 2024 election dispute) encompassing both institutional deadlock and recurring civic assemblies.",
+      "verifier_thinking": "The Veracity Auditor questioned whether today’s university and pensioner assemblies should split into a separate `flash` protest or remain unified under the ongoing `political_crisis` entry.",
+      "verifier_objection": "Requested Review Board ruling on whether to reclassify as `protest` (`flash`) or uphold `political_crisis` (`entrenched`).",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-10-23T07:40:10Z",
+          "message": "UN OHCHR and ReliefWeb sources explicitly frame today’s Caracas assemblies as part of the continuous post-July 2024 institutional and electoral crisis. Upholding `political_crisis` preserves historical continuity. Vote: APPROVE_COLLECTOR."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T07:40:28Z",
+          "message": "I slightly favor splitting street assemblies into `protest`, though keeping `political_crisis` at Tier 3 with 817d duration is also schema-valid."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Seat 1 votes APPROVE_COLLECTOR and Seat 2 notes both are schema-valid. Because the overarching driver in Caracas is constitutional/electoral deadlock accompanied by GNB security cordons, `political_crisis` (Electric Cyan on the globe) gives analysts the clearest distinction from purely economic labor strikes.",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-10-23T07:40:51Z",
+          "message": "2–1 Board Determination: APPROVE_COLLECTOR. Uphold the Country Collector’s classification of Caracas as `political_crisis` (Tier 3, Entrenched duration)."
+        }
+      ],
+      "final_vote_tally": "2–1 APPROVE_COLLECTOR",
+      "final_determination": "BOARD_APPROVED",
+      "resolution_summary": "Upheld Country Collector classification (`political_crisis`, Tier 3) by 2–1 majority vote to reflect continuous institutional crisis.",
+      "applied_changes": {},
+      "created_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

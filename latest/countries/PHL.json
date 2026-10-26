@@ -1,0 +1,145 @@
+{
+  "id": "PHL:2026-10-23",
+  "country_iso": "PHL",
+  "country_name": "Philippines",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "border_tension",
+  "dominant_type_label": "Border & Maritime Standoff",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Philippines (PHL)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3 (West Philippine Sea Maritime Standoff & Mindanao Counter-Insurgency)\n\n### 1. Executive Situational Overview\nMaritime tensions persist in the West Philippine Sea (South China Sea) around Scarborough Shoal (Bajo de Masinloc) and Sabina/Second Thomas Shoals as Philippine Coast Guard (PCG) and Bureau of Fisheries vessels conduct resupply patrols amidst Chinese Coast Guard (CCG) shadowing and water-cannon maneuvers. In Mindanao, the Armed Forces of the Philippines (AFP) continues localized operations against remaining Dawlah Islamiyah and NPA cells.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Scarborough & Sabina Shoal Maritime Exclusive Economic Zone (EEZ):** Coast guard confrontation, dangerous blocking maneuvers, and maritime domain awareness patrols *(Taxonomy & scale adjudicated by 3-Agent Review Board)*.\n- **Central Mindanao (Maguindanao del Sur) Security Operations:** AFP counter-insurgency patrols targeting remaining Dawlah Islamiyah splinters.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nFilipino artisanal fisherfolk alliances in Zambales and Palawan staged coastal solidarity flotillas demanding unimpeded access to traditional fishing grounds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nIn `case-phl-wps-01`, the Country Collector labeled the Scarborough Shoal water-cannon incident as `armed_conflict`. The Veracity Auditor objected that no kinetic weapons were fired and recommended `border_tension`. The 3-Agent Review Board voted 3–0 to reclassify it as `border_tension` at Scale 3.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 1,
+  "citations": [
+    {
+      "title": "Philippine Coast Guard Reports Maritime Confrontation in West Philippine Sea",
+      "source": "Inquirer / Reuters Asia",
+      "url": "https://www.reuters.com/world/asia-pacific/",
+      "published_at": "2026-10-23T04:20:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (PHL)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Philippines (PHL) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Reviewing the Reuters Asia and PCG reports: while high-pressure water cannons damaged a radar mast and navigation bracket, neither side discharged kinetic ordnance, missiles, or naval gunfire. Our schema defines `border_tension` specifically for militarized border standoffs, naval/coast-guard confrontations, and grey-zone maritime coercion. Labeling this `armed_conflict` conflates grey-zone maritime coercion with active war.",
+      "timestamp": "2026-10-23T06:02:15Z",
+      "status": "DISAGREE_ESCALATE",
+      "message": "[AUDIT DISPUTE on \"West Philippine Sea (Scarborough & Sabina Shoal Maritime Zone)\"] Objection to `armed_conflict` classification. Incident involves grey-zone maritime coercion (water cannons, blocking maneuvers) without kinetic weapon fire. Must be classified as `border_tension` so globe users can distinguish maritime standoffs from shooting wars."
+    },
+    {
+      "speaker": "Country Collector Agent (PHL)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:03:00Z",
+      "status": "CONTESTED",
+      "message": "[RESPONSE] Standing by initial extraction: Classified the incident as `armed_conflict` because naval warships were observed over the horizon and vessel hull damage was reported from high-pressure water cannons. Escalating item \"West Philippine Sea (Scarborough & Sabina Shoal Maritime Zone)\" to the 3-Agent Review Board (case-phl-wps-01)."
+    },
+    {
+      "speaker": "3-Agent Review Board Clerk",
+      "role": "review_board",
+      "timestamp": "2026-10-23T06:05:55Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-phl-wps-01",
+      "message": "[BOARD RULING 3–0 MODIFY_ITEM] Reclassified West Philippine Sea incident from armed_conflict to border_tension to accurately reflect grey-zone coast guard confrontation."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "phl-wps-scarborough",
+      "country_iso": "PHL",
+      "country_name": "Philippines",
+      "update_date": "2026-10-23",
+      "title": "West Philippine Sea (Scarborough & Sabina Shoal Maritime Zone)",
+      "region_name": "West Philippine Sea EEZ",
+      "lat": 15.148,
+      "lon": 117.758,
+      "conflict_type": "border_tension",
+      "conflict_type_label": "Border & Maritime Standoff",
+      "color": "#ffe600",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Coast Guard & Naval Maritime Standoff",
+      "estimated_impact": "Vessel radar lock/water-cannon incidents; fisherfolk exclusion zone",
+      "geographic_coverage_type": "multi_region",
+      "geographic_coverage_label": "Multi-Region Theater (150 – 400 km)",
+      "coverage_radius_km": 160,
+      "coverage_area_km2": 80424,
+      "start_date": "2023-08-05",
+      "duration_days": 1175,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Maritime confrontation between Philippine Coast Guard / BFAR resupply vessels and Chinese Coast Guard / maritime militia ships around contested shoals.",
+      "key_actors": [
+        "Philippine Coast Guard (PCG)",
+        "Chinese Coast Guard (CCG)"
+      ],
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.96,
+      "review_case_id": "case-phl-wps-01",
+      "citations": [
+        {
+          "title": "Philippine Coast Guard Reports Maritime Confrontation in West Philippine Sea",
+          "source": "Reuters Asia",
+          "url": "https://www.reuters.com/world/asia-pacific/",
+          "published_at": "2026-10-23T04:20:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [
+    {
+      "id": "case-phl-wps-01",
+      "country_iso": "PHL",
+      "country_name": "Philippines",
+      "conflict_area_id": "phl-wps-scarborough",
+      "conflict_title": "West Philippine Sea (Scarborough & Sabina Shoal Maritime Zone)",
+      "update_date": "2026-10-23",
+      "dispute_reason": "Conflict Type classification dispute: `armed_conflict` vs `border_tension` for Coast Guard water-cannon and blocking maneuvers at Scarborough Shoal.",
+      "collector_position": "Classified the incident as `armed_conflict` because naval warships were observed over the horizon and vessel hull damage was reported from high-pressure water cannons.",
+      "verifier_thinking": "Reviewing the Reuters Asia and PCG reports: while high-pressure water cannons damaged a radar mast and navigation bracket, neither side discharged kinetic ordnance, missiles, or naval gunfire. Our schema defines `border_tension` specifically for militarized border standoffs, naval/coast-guard confrontations, and grey-zone maritime coercion. Labeling this `armed_conflict` conflates grey-zone maritime coercion with active war.",
+      "verifier_objection": "Objection to `armed_conflict` classification. Incident involves grey-zone maritime coercion (water cannons, blocking maneuvers) without kinetic weapon fire. Must be classified as `border_tension` so globe users can distinguish maritime standoffs from shooting wars.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T06:05:10Z",
+          "message": "Official Philippine Coast Guard (PCG) statements and Reuters coverage explicitly describe \"dangerous blocking maneuvers and water cannoning\" by Coast Guard vessels, with zero shots fired. Vote: MODIFY_ITEM to `border_tension`."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T06:05:29Z",
+          "message": "Taxonomy rule check: `border_tension` covers \"Militarized border standoffs, naval/coast-guard confrontations, airspace incursions, and hybrid blockades.\" Reclassifying to `border_tension` renders the zone in Tactical Gold (`#ffe600`) on the globe rather than Crimson Red (`#ff2e4c`), preserving visual clarity."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Clear consensus across all three board members. Visual distinction on the God’s Eye globe depends on strict adherence to the taxonomy definitions.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T06:05:50Z",
+          "message": "3–0 Board Determination: Reclassify `conflict_type` from `armed_conflict` to `border_tension` (Scale Tier 3, 160 km EEZ maritime radius)."
+        }
+      ],
+      "final_vote_tally": "3–0 MODIFY_ITEM",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Reclassified West Philippine Sea incident from armed_conflict to border_tension to accurately reflect grey-zone coast guard confrontation.",
+      "applied_changes": {
+        "conflict_type": {
+          "from": "armed_conflict",
+          "to": "border_tension"
+        }
+      },
+      "created_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

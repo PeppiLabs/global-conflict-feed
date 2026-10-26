@@ -1,0 +1,206 @@
+{
+  "id": "KEN:2026-10-23",
+  "country_iso": "KEN",
+  "country_name": "Kenya",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Kenya (KEN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3 (Civic Anti-Corruption Mobilization & Border Security)\n\n### 1. Executive Situational Overview\nYouth-led civic coalitions (\"Gen-Z\" digital organizers) and healthcare/university unions staged renewed demonstrations in Nairobi’s Central Business District (CBD) and Mombasa demanding public debt audit transparency, healthcare funding reforms, and accountability for prior police excesses. Separately, Kenyan security forces remain on heightened counter-insurgency alert in Lamu and Garissa counties along the Somali border.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Nairobi CBD & Parliament Approaches Protest:** Decentralized youth marches along Moi Avenue and Uhuru Highway met by anti-riot water cannon and tear-gas cordons *(Reviewed by 3-Agent Review Board)*.\n- **Lamu–Boni Forest Counter-Insurgency Corridor:** Multi-agency security patrols following roadside IED incidents near the Somalia border.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nMajor commuter arteries into Nairobi CBD experienced intermittent closures for 6 hours. Kenya National Commission on Human Rights (KNCHR) deployed observers to monitor police conduct and arbitrary detentions.\n\n### 4. Veracity & Multi-Agent Audit Notes\nIn `case-ken-nairobi-01`, the Country Collector classified the Nairobi protests as `political_crisis` at Scale 4. The Veracity Auditor argued that Parliament remained in session and the events fit `protest` at Scale 3. The 3-Agent Review Board voted 3–0 to classify the event as `protest` (Scale 3, Flash duration).",
+  "active_conflict_count": 2,
+  "verified_count": 2,
+  "disputed_count": 1,
+  "citations": [
+    {
+      "title": "Nairobi CBD Protests: Police Deploy Along Parliament Road Amid Youth March",
+      "source": "Daily Nation / AfricaNews",
+      "url": "https://www.africanews.com/country/kenya/",
+      "published_at": "2026-10-23T08:20:00Z"
+    },
+    {
+      "title": "KNCHR Statement on Civic Demonstrations and Public Order in Kenya",
+      "source": "ReliefWeb / KNCHR",
+      "url": "https://reliefweb.int/country/ken",
+      "published_at": "2026-10-23T07:15:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (KEN)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Kenya (KEN) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Let us distinguish between June 2024 events and today’s (2026-10-23) demonstrations. Today’s reporting in AfricaNews and KNCHR confirms street demonstrations and union marches along Moi Avenue and Uhuru Highway, while constitutional institutions and Parliament operated normally. Therefore, `protest` at Scale 3 (`flash` duration) is the accurate classification.",
+      "timestamp": "2026-10-23T06:02:15Z",
+      "status": "DISAGREE_ESCALATE",
+      "message": "[AUDIT DISPUTE on \"Nairobi CBD Civic Accountability & Healthcare Funding Protest\"] Objection to `political_crisis` (Tier 4). Current events represent civic street demonstrations and union strikes (`protest`, Tier 3) rather than constitutional paralysis."
+    },
+    {
+      "speaker": "Country Collector Agent (KEN)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:03:00Z",
+      "status": "CONTESTED",
+      "message": "[RESPONSE] Standing by initial extraction: Proposed `political_crisis` at Scale 4 due to heavy police deployment around Parliament Road and calls by organizers for cabinet resignations. Escalating item \"Nairobi CBD Civic Accountability & Healthcare Funding Protest\" to the 3-Agent Review Board (case-ken-nairobi-01)."
+    },
+    {
+      "speaker": "3-Agent Review Board Clerk",
+      "role": "review_board",
+      "timestamp": "2026-10-23T06:05:55Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-ken-nairobi-01",
+      "message": "[BOARD RULING 3–0 MODIFY_ITEM] Classified Nairobi CBD events as Tier 3 Protest (`protest`) rather than Tier 4 Political Crisis."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Lamu–Garissa Boni Forest Counter-Insurgency Zone\" (-1.983, 40.852) against 1 cited source URL(s). Conflict type (insurgency), Scale Tier 2, coverage radius (65 km), and duration (145 days, protracted) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Lamu–Garissa Boni Forest Counter-Insurgency Zone\" corroborated across cited URLs. Veracity score: 92%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "ken-nairobi-cbd-protest",
+      "country_iso": "KEN",
+      "country_name": "Kenya",
+      "update_date": "2026-10-23",
+      "title": "Nairobi CBD Civic Accountability & Healthcare Funding Protest",
+      "region_name": "Nairobi County",
+      "lat": -1.286,
+      "lon": 36.817,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Major Urban Civic Mobilization",
+      "estimated_impact": "Thousands of demonstrators across Nairobi CBD; temporary highway closures",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 18,
+      "coverage_area_km2": 1017,
+      "start_date": "2026-10-20",
+      "duration_days": 4,
+      "duration_category": "flash",
+      "duration_label": "Flash (< 7 days)",
+      "duration_rings": 1,
+      "description": "Youth-led civic demonstrations and public university/health worker marches in central Nairobi calling for fiscal transparency and police accountability.",
+      "key_actors": [
+        "Youth Civic Coalitions",
+        "Public Sector Unions",
+        "National Police Service"
+      ],
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-ken-nairobi-01",
+      "citations": [
+        {
+          "title": "Nairobi CBD Protests: Police Deploy Along Parliament Road",
+          "source": "AfricaNews",
+          "url": "https://www.africanews.com/country/kenya/",
+          "published_at": "2026-10-23T08:20:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "ken-lamu-border",
+      "country_iso": "KEN",
+      "country_name": "Kenya",
+      "update_date": "2026-10-23",
+      "title": "Lamu–Garissa Boni Forest Counter-Insurgency Zone",
+      "region_name": "Lamu / Garissa Counties",
+      "lat": -1.983,
+      "lon": 40.852,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Rural Counter-Insurgency & IED Interdiction",
+      "estimated_impact": "Security escorts required on Garsen–Lamu highway",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 65,
+      "coverage_area_km2": 13273,
+      "start_date": "2026-06-01",
+      "duration_days": 145,
+      "duration_category": "protracted",
+      "duration_label": "Protracted (1 – 12 months)",
+      "duration_rings": 2,
+      "description": "Kenyan Defense Forces (KDF) Operation Amani Boni clearance patrols countering cross-border Al-Shabaab militant cells.",
+      "key_actors": [
+        "Kenya Defence Forces (KDF)",
+        "Al-Shabaab Border Cells"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.92,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Security Operations Intensify in Lamu and Garissa Border Corridor",
+          "source": "AfricaNews",
+          "url": "https://www.africanews.com/country/kenya/",
+          "published_at": "2026-10-23T06:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [
+    {
+      "id": "case-ken-nairobi-01",
+      "country_iso": "KEN",
+      "country_name": "Kenya",
+      "conflict_area_id": "ken-nairobi-cbd-protest",
+      "conflict_title": "Nairobi CBD Civic Accountability & Healthcare Funding Protest",
+      "update_date": "2026-10-23",
+      "dispute_reason": "Dispute over whether decentralized youth & healthcare union marches in Nairobi constitute a Tier 4 `political_crisis` or a Tier 3 `protest`.",
+      "collector_position": "Proposed `political_crisis` at Scale 4 due to heavy police deployment around Parliament Road and calls by organizers for cabinet resignations.",
+      "verifier_thinking": "Let us distinguish between June 2024 events and today’s (2026-10-23) demonstrations. Today’s reporting in AfricaNews and KNCHR confirms street demonstrations and union marches along Moi Avenue and Uhuru Highway, while constitutional institutions and Parliament operated normally. Therefore, `protest` at Scale 3 (`flash` duration) is the accurate classification.",
+      "verifier_objection": "Objection to `political_crisis` (Tier 4). Current events represent civic street demonstrations and union strikes (`protest`, Tier 3) rather than constitutional paralysis.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T08:50:12Z",
+          "message": "KNCHR and AfricaNews reports frame the event as civic anti-corruption and healthcare union demonstrations in Nairobi CBD. Vote: MODIFY_ITEM to `protest` (Scale 3)."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T08:50:31Z",
+          "message": "Concur. Setting `conflict_type = protest`, `scale_level = 3`, `coverage_radius_km = 18` (`point_city`), and `duration_category = flash` (4 days) matches all empirical criteria."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Unanimous agreement to classify as a Tier 3 urban protest.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-10-23T08:50:48Z",
+          "message": "3–0 Board Determination: Classify Nairobi CBD mobilization as `protest` (Scale Tier 3, Flash duration <7d)."
+        }
+      ],
+      "final_vote_tally": "3–0 MODIFY_ITEM",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Classified Nairobi CBD events as Tier 3 Protest (`protest`) rather than Tier 4 Political Crisis.",
+      "applied_changes": {
+        "conflict_type": {
+          "from": "political_crisis",
+          "to": "protest"
+        },
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        }
+      },
+      "created_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

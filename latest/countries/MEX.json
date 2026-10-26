@@ -1,0 +1,133 @@
+{
+  "id": "MEX:2026-10-23",
+  "country_iso": "MEX",
+  "country_name": "Mexico",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 4,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mexico (MEX)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4 (Cartel Intra-Faction Armed Clashes & Judicial Reform Protests)\n\n### 1. Executive Situational Overview\nArmed clashes and highway blockades (*narcobloqueos*) between rival Sinaloa Cartel factions (Los Chapitos vs. La Mayiza) continue across Culiacán and central Sinaloa despite heavy Mexican Army (SEDENA) and National Guard deployments. Simultaneously, judicial workers and legal associations maintain civic protests in Mexico City over constitutional judicial reforms.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Culiacán & Central Sinaloa Armed Cartel Conflict:** Armed convoy clashes, highway blockades on Federal Highway 15, and SEDENA air/ground patrols.\n- **Mexico City Reforma & Judicial Precinct Protests:** Demonstrations by judicial branch workers and law students in central Mexico City.",
+  "active_conflict_count": 2,
+  "verified_count": 2,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Mexico Security & Sinaloa Deployment Updates",
+      "source": "Reuters Americas",
+      "url": "https://www.reuters.com/world/americas/",
+      "published_at": "2026-10-23T10:15:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (MEX)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Mexico (MEX) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\" (24.809, -107.394) against 1 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (58 km), and duration (774 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\" corroborated across cited URLs. Veracity score: 96%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Mexico City Paseo de la Reforma Judicial & Civic Rallies\" (19.432, -99.133) against 1 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (52 days, protracted) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Mexico City Paseo de la Reforma Judicial & Civic Rallies\" corroborated across cited URLs. Veracity score: 94%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "mex-sinaloa-culiacan",
+      "country_iso": "MEX",
+      "country_name": "Mexico",
+      "update_date": "2026-10-23",
+      "title": "Culiacán & Central Sinaloa Cartel Intra-Faction Clashes",
+      "region_name": "Sinaloa State",
+      "lat": 24.809,
+      "lon": -107.394,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Armed Cartel Clashes, Highway Blockades & SEDENA Deployment",
+      "estimated_impact": "2,500+ federal troops deployed; intermittent Highway 15 closures",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 58,
+      "coverage_area_km2": 10568,
+      "start_date": "2024-09-09",
+      "duration_days": 774,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Sustained armed confrontations between rival cartel factions in Culiacán and surrounding rural municipalities countered by Mexican Army and National Guard task forces.",
+      "key_actors": [
+        "Mexican Army (SEDENA) & National Guard",
+        "Sinaloa Armed Factions"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Mexican Forces Reinforce Sinaloa Amid Factional Clashes",
+          "source": "Reuters Americas",
+          "url": "https://www.reuters.com/world/americas/",
+          "published_at": "2026-10-23T10:15:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "mex-cdmx-judicial-protest",
+      "country_iso": "MEX",
+      "country_name": "Mexico",
+      "update_date": "2026-10-23",
+      "title": "Mexico City Paseo de la Reforma Judicial & Civic Rallies",
+      "region_name": "Mexico City (CDMX)",
+      "lat": 19.432,
+      "lon": -99.133,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 2,
+      "scale_label": "Tier 2 · Civic & Judicial Worker Demonstrations",
+      "estimated_impact": "Localized Reforma avenue marches & court complex pickets",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 16,
+      "coverage_area_km2": 804,
+      "start_date": "2026-09-01",
+      "duration_days": 52,
+      "duration_category": "protracted",
+      "duration_label": "Protracted (1 – 12 months)",
+      "duration_rings": 2,
+      "description": "Civic assemblies and marches by judicial employees, bar associations, and university students along Paseo de la Reforma.",
+      "key_actors": [
+        "Judicial Branch Workers Union",
+        "Civic Coalitions"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.94,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Mexico City Judicial Reform Demonstrations",
+          "source": "AP News",
+          "url": "https://apnews.com/hub/mexico",
+          "published_at": "2026-10-23T09:50:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

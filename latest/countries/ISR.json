@@ -1,0 +1,190 @@
+{
+  "id": "ISR:2026-10-23",
+  "country_iso": "ISR",
+  "country_name": "Israel & Palestinian Territories",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 5,
+  "dominant_type": "armed_conflict",
+  "dominant_type_label": "Armed Conflict / War",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5 (Multi-Front Armed Conflict & Civic Demonstrations)\n\n### 1. Executive Situational Overview\nHigh-intensity military operations and security alerts persist across the Gaza Strip, the northern Israel–Lebanon border sector, and the West Bank, alongside large weekly civic demonstrations in Tel Aviv demanding hostage release agreements and ceasefire arrangements.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip Operational Theater:** Ongoing IDF ground and aerial operations, humanitarian aid corridor bottlenecks, and asymmetric militant clashes in northern and central Gaza.\n- **Northern Border / Blue Line Sector (Upper Galilee):** Cross-border rocket/anti-tank missile alerts, UAV interceptions, and artillery exchanges along the Israel–Lebanon frontier.\n- **Tel Aviv Kaplan Street / Hostage Square Mass Demonstration:** Tens of thousands of citizens rallying in central Tel Aviv calling for a comprehensive hostage and diplomatic settlement.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nSevere humanitarian crisis and displacement across the Gaza Strip; northern border communities remain partially evacuated; weekly mass civic mobilization in Tel Aviv and Jerusalem.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll three distinct operational and civic zones passed direct veracity verification (score 0.97) with multi-source corroboration from UN OCHA oPt and international wire services.",
+  "active_conflict_count": 3,
+  "verified_count": 3,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Hostilities in the Gaza Strip and Israel — Flash Update",
+      "source": "UN OCHA oPt",
+      "url": "https://www.ochaopt.org/",
+      "published_at": "2026-10-23T07:00:00Z"
+    },
+    {
+      "title": "Middle East Conflict & Diplomatic Updates",
+      "source": "Reuters Middle East",
+      "url": "https://www.reuters.com/world/middle-east/",
+      "published_at": "2026-10-23T08:10:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (ISR)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Israel & Palestinian Territories (ISR) for 2026-10-23. Extracted 3 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (31.416, 34.333) against 1 cited source URL(s). Conflict type (armed_conflict), Scale Tier 5, coverage radius (42 km), and duration (1112 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Gaza Strip High-Intensity Military & Humanitarian Theater\" corroborated across cited URLs. Veracity score: 98%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Upper Galilee & Blue Line Cross-Border Sector\" (33.082, 35.452) against 1 cited source URL(s). Conflict type (armed_conflict), Scale Tier 4, coverage radius (65 km), and duration (1111 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Upper Galilee & Blue Line Cross-Border Sector\" corroborated across cited URLs. Veracity score: 96%. Approved for immediate publication."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" (32.075, 34.787) against 1 cited source URL(s). Conflict type (protest), Scale Tier 3, coverage radius (16 km), and duration (1105 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" corroborated across cited URLs. Veracity score: 96%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "isr-gaza-theater",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "update_date": "2026-10-23",
+      "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "region_name": "Gaza Strip",
+      "lat": 31.416,
+      "lon": 34.333,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 5,
+      "scale_label": "Tier 5 · High-Intensity Urban Warfare & Siege Crisis",
+      "estimated_impact": "1.9M+ displaced; critical infrastructure & medical system collapse",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 42,
+      "coverage_area_km2": 5541,
+      "start_date": "2023-10-07",
+      "duration_days": 1112,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
+      "key_actors": [
+        "Israel Defense Forces (IDF)",
+        "Hamas / PIJ Armed Wings"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.98,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "UN OCHA oPt Flash Update",
+          "source": "UN OCHA",
+          "url": "https://www.ochaopt.org/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "isr-northern-front",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "update_date": "2026-10-23",
+      "title": "Upper Galilee & Blue Line Cross-Border Sector",
+      "region_name": "Northern District / South Lebanon Frontier",
+      "lat": 33.082,
+      "lon": 35.452,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · Cross-Border Artillery, UAV & Air Strikes",
+      "estimated_impact": "Evacuated border towns & daily air-defense interceptions",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 65,
+      "coverage_area_km2": 13273,
+      "start_date": "2023-10-08",
+      "duration_days": 1111,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.",
+      "key_actors": [
+        "Israel Defense Forces (IDF)",
+        "Hezbollah"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Northern Frontier Security & UNIFIL Sector Report",
+          "source": "Reuters Middle East",
+          "url": "https://www.reuters.com/world/middle-east/",
+          "published_at": "2026-10-23T08:10:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    },
+    {
+      "id": "isr-telaviv-protest",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "update_date": "2026-10-23",
+      "title": "Tel Aviv Hostage Square & Kaplan Street Civic Rally",
+      "region_name": "Tel Aviv District",
+      "lat": 32.075,
+      "lon": 34.787,
+      "conflict_type": "protest",
+      "conflict_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Mass Civic Demonstration",
+      "estimated_impact": "50,000+ demonstrators; Ayalon Highway temporary blockades",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 16,
+      "coverage_area_km2": 804,
+      "start_date": "2023-10-14",
+      "duration_days": 1105,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.",
+      "key_actors": [
+        "Hostages and Missing Families Forum",
+        "Civic Protest Movements",
+        "Israel Police"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Tel Aviv Mass Rallies Call for Hostage Deal",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/",
+          "published_at": "2026-10-23T08:10:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

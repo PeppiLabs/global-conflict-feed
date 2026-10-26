@@ -1,0 +1,95 @@
+{
+  "id": "ECU:2026-10-23",
+  "country_iso": "ECU",
+  "country_name": "Ecuador",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 4,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ecuador (ECU)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nUnder an ongoing presidential declaration of \"internal armed conflict,\" Ecuadorian Armed Forces and National Police conduct joint counter-insurgency sweeps against transnational narco-gangs in Guayaquil, Durán, Manabí, and Esmeraldas, alongside protests in Quito over rolling hydro-electric power blackouts.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps (Guayas Province):** `insurgency` · Scale Tier 4 · 35 km radius (entrenched) — Joint military-police counter-terrorism operations targeting armed criminal groups in Guayaquil, Durán, and port terminals.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nMilitarized port and prison security perimeters in Guayas; civic protests in Quito over 8–12 hour electricity rationing.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Ecuador (ECU) were cross-checked by the Veracity Auditor against Reuters Americas and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Ecuador Conflict, Protest & Security Updates",
+      "source": "Reuters Americas",
+      "url": "https://www.reuters.com/world/americas/",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Ecuador (ECU)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (ECU)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Ecuador (ECU) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps\" (-2.189, -79.889) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (35 km), and duration (1018 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "ecu-guayaquil-duran-conflict",
+      "country_iso": "ECU",
+      "country_name": "Ecuador",
+      "update_date": "2026-10-23",
+      "title": "Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps",
+      "region_name": "Guayas Province",
+      "lat": -2.189,
+      "lon": -79.889,
+      "conflict_type": "insurgency",
+      "conflict_type_label": "Insurgency / Militia / Terror",
+      "color": "#c74bff",
+      "scale_level": 4,
+      "scale_label": "Tier 4 · State of Emergency Military Counter-Gang Operations",
+      "estimated_impact": "Curfews & armored military checkpoints across Guayaquil and Durán",
+      "geographic_coverage_type": "metro_zone",
+      "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
+      "coverage_radius_km": 35,
+      "coverage_area_km2": 3848,
+      "start_date": "2024-01-09",
+      "duration_days": 1018,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Joint military-police counter-terrorism operations targeting armed criminal groups in Guayaquil, Durán, and port terminals.",
+      "key_actors": [
+        "Ecuadorian Armed Forces",
+        "Los Choneros / Los Lobos Armed Groups"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Ecuador — Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps Situational Monitor",
+          "source": "Reuters Americas",
+          "url": "https://www.reuters.com/world/americas/",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Ecuador",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}

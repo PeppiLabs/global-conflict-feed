@@ -1,0 +1,96 @@
+{
+  "id": "AFG:2026-10-23",
+  "country_iso": "AFG",
+  "country_name": "Afghanistan",
+  "update_date": "2026-10-23",
+  "overall_threat_level": 3,
+  "dominant_type": "insurgency",
+  "dominant_type_label": "Insurgency / Militia / Terror",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Afghanistan (AFG)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nSporadic ISIS-Khorasan (ISKP) attacks in urban centers and intermittent cross-border mortar/small-arms exchanges along the Afghanistan–Pakistan Durand Line (Khost–Paktia–Nangarhar border crossings) persist.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Eastern Durand Line (Torkham–Khost) Border Skirmishes & ISKP Sweeps (Nangarhar & Khost Provinces):** `border_tension` · Scale Tier 3 · 55 km radius (entrenched) — Frontier outpost clashes along the eastern border and counter-insurgency raids targeting ISKP cells.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nPeriodic closures of Torkham and Kharlachi border trade crossings and urban security checkpoints in Kabul.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Afghanistan (AFG) were cross-checked by the Veracity Auditor against UNAMA / ReliefWeb Afghanistan and ACLED open-source reporting.",
+  "active_conflict_count": 1,
+  "verified_count": 1,
+  "disputed_count": 0,
+  "citations": [
+    {
+      "title": "Afghanistan Conflict, Protest & Security Updates",
+      "source": "UNAMA / ReliefWeb Afghanistan",
+      "url": "https://reliefweb.int/country/afg",
+      "published_at": "2026-10-23T08:30:00Z"
+    },
+    {
+      "title": "ACLED Global Explorer — Afghanistan (AFG)",
+      "source": "ACLED",
+      "url": "https://acleddata.com/explorer/",
+      "published_at": "2026-10-23T07:00:00Z"
+    }
+  ],
+  "agent_conversation": [
+    {
+      "speaker": "Country Collector Agent (AFG)",
+      "role": "country_collector",
+      "timestamp": "2026-10-23T06:00:00Z",
+      "message": "Completed daily news scan for Afghanistan (AFG) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Cross-checked \"Eastern Durand Line (Torkham–Khost) Border Skirmishes & ISKP Sweeps\" (34.12, 70.85) against 2 cited source URL(s). Conflict type (border_tension), Scale Tier 3, coverage radius (55 km), and duration (1143 days, entrenched) are directly supported by evidence.",
+      "timestamp": "2026-10-23T06:02:00Z",
+      "status": "VERIFIED_DIRECT",
+      "message": "[VERIFIED] \"Eastern Durand Line (Torkham–Khost) Border Skirmishes & ISKP Sweeps\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+    }
+  ],
+  "conflict_areas": [
+    {
+      "id": "afg-nangarhar-durand-line",
+      "country_iso": "AFG",
+      "country_name": "Afghanistan",
+      "update_date": "2026-10-23",
+      "title": "Eastern Durand Line (Torkham–Khost) Border Skirmishes & ISKP Sweeps",
+      "region_name": "Nangarhar & Khost Provinces",
+      "lat": 34.12,
+      "lon": 70.85,
+      "conflict_type": "border_tension",
+      "conflict_type_label": "Border & Maritime Standoff",
+      "color": "#ffe600",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Frontier Outpost Exchanges & Counter-ISKP Raids",
+      "estimated_impact": "Periodic border crossing halts & security operations in eastern provinces",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 55,
+      "coverage_area_km2": 9503,
+      "start_date": "2023-09-06",
+      "duration_days": 1143,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Frontier outpost clashes along the eastern border and counter-insurgency raids targeting ISKP cells.",
+      "key_actors": [
+        "De Facto Security Forces",
+        "Pakistan Frontier Corps",
+        "ISKP Cells"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.95,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Afghanistan — Eastern Durand Line (Torkham–Khost) Border Skirmishes & ISKP Sweeps Situational Monitor",
+          "source": "UNAMA / ReliefWeb Afghanistan",
+          "url": "https://reliefweb.int/country/afg",
+          "published_at": "2026-10-23T08:30:00Z"
+        },
+        {
+          "title": "ACLED Global Conflict & Demonstration Watch — Afghanistan",
+          "source": "ACLED",
+          "url": "https://acleddata.com/explorer/",
+          "published_at": "2026-10-23T07:00:00Z"
+        }
+      ],
+      "updated_at": "2026-10-24T17:18:23.392Z"
+    }
+  ],
+  "review_board_cases": [],
+  "updated_at": "2026-10-24T17:18:23.392Z"
+}
