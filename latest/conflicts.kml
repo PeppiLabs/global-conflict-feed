@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Global Unrest — Daily Batch (2026-10-26)</name>
+    <name>Global Unrest — Daily Batch (2026-10-27)</name>
     
     <Style id="style-armed_conflict-outer">
       <LineStyle><color>eb4224ff</color><width>2.2</width></LineStyle>
@@ -1939,41 +1939,6 @@
     </Placemark>
 
     <Placemark>
-      <name>Starlink Service Slowdown [UKR · S3 · 45km]</name>
-      <styleUrl>#style-armed_conflict-outer</styleUrl>
-      <MultiGeometry>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>31.165,48.379,0</coordinates>
-        </Point>
-        <Polygon>
-          <tessellate>1</tessellate>
-          <altitudeMode>clampToGround</altitudeMode>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>31.165,48.7837,0 31.2611,48.7787,0 31.3547,48.7637,0 31.4436,48.7393,0 31.5255,48.7058,0 31.5983,48.6644,0 31.6602,48.6158,0 31.7098,48.5614,0 31.7459,48.5026,0 31.7675,48.4407,0 31.7743,48.3774,0 31.766,48.3141,0 31.743,48.2525,0 31.7059,48.194,0 31.6556,48.1401,0 31.5934,48.092,0 31.5208,48.051,0 31.4397,48.0181,0 31.3519,47.994,0 31.2596,47.9792,0 31.165,47.9743,0 31.0704,47.9792,0 30.9781,47.994,0 30.8903,48.0181,0 30.8092,48.051,0 30.7366,48.092,0 30.6744,48.1401,0 30.6241,48.194,0 30.587,48.2525,0 30.564,48.3141,0 30.5557,48.3774,0 30.5625,48.4407,0 30.5841,48.5026,0 30.6202,48.5614,0 30.6698,48.6158,0 30.7317,48.6644,0 30.8045,48.7058,0 30.8864,48.7393,0 30.9753,48.7637,0 31.0689,48.7787,0 31.165,48.7837,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </MultiGeometry>
-    </Placemark>
-    <Placemark>
-      <name>Starlink Service Slowdown (Core)</name>
-      <styleUrl>#style-armed_conflict-core</styleUrl>
-      <Polygon>
-        <tessellate>1</tessellate>
-        <altitudeMode>clampToGround</altitudeMode>
-        <outerBoundaryIs>
-          <LinearRing>
-            <tessellate>1</tessellate>
-            <coordinates>31.165,48.5328,0 31.2103,48.5298,0 31.2539,48.521,0 31.294,48.5068,0 31.3291,48.4876,0 31.3578,48.4643,0 31.3792,48.4377,0 31.3922,48.4088,0 31.3965,48.3788,0 31.3919,48.3488,0 31.3787,48.32,0 31.3572,48.2934,0 31.3284,48.2701,0 31.2933,48.2511,0 31.2534,48.2369,0 31.21,48.2282,0 31.165,48.2252,0 31.12,48.2282,0 31.0766,48.2369,0 31.0367,48.2511,0 31.0016,48.2701,0 30.9728,48.2934,0 30.9513,48.32,0 30.9381,48.3488,0 30.9335,48.3788,0 30.9378,48.4088,0 30.9508,48.4377,0 30.9722,48.4643,0 31.0009,48.4876,0 31.036,48.5068,0 31.0761,48.521,0 31.1197,48.5298,0 31.165,48.5328,0</coordinates>
-          </LinearRing>
-        </outerBoundaryIs>
-      </Polygon>
-    </Placemark>
-
-    <Placemark>
       <name>Shambhu Border &amp; Northern Highway Farmers Sit-In [IND · S2 · 22km]</name>
       <styleUrl>#style-protest-outer</styleUrl>
       <MultiGeometry>
@@ -2703,6 +2668,41 @@
           <LinearRing>
             <tessellate>1</tessellate>
             <coordinates>-77.009,38.9403,0 -76.9961,38.9393,0 -76.9838,38.9364,0 -76.9724,38.9316,0 -76.9624,38.9252,0 -76.9542,38.9175,0 -76.9481,38.9086,0 -76.9444,38.899,0 -76.9431,38.889,0 -76.9444,38.879,0 -76.9482,38.8694,0 -76.9543,38.8605,0 -76.9625,38.8527,0 -76.9724,38.8464,0 -76.9838,38.8416,0 -76.9962,38.8387,0 -77.009,38.8377,0 -77.0218,38.8387,0 -77.0342,38.8416,0 -77.0456,38.8464,0 -77.0555,38.8527,0 -77.0637,38.8605,0 -77.0698,38.8694,0 -77.0736,38.879,0 -77.0749,38.889,0 -77.0736,38.899,0 -77.0699,38.9086,0 -77.0638,38.9175,0 -77.0556,38.9252,0 -77.0456,38.9316,0 -77.0342,38.9364,0 -77.0219,38.9393,0 -77.009,38.9403,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
+      <name>Starlink Service Slowdown [UKR · S1 · 150km]</name>
+      <styleUrl>#style-armed_conflict-outer</styleUrl>
+      <MultiGeometry>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>31.165,48.379,0</coordinates>
+        </Point>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>31.165,49.728,0 31.4913,49.7109,0 31.8089,49.6602,0 32.1094,49.5772,0 32.385,49.464,0 32.6285,49.3237,0 32.8339,49.16,0 32.9964,48.977,0 33.1121,48.7795,0 33.1789,48.5725,0 33.1955,48.3611,0 33.1623,48.1506,0 33.0805,47.9461,0 32.9529,47.7526,0 32.7828,47.5746,0 32.5747,47.4164,0 32.3338,47.2816,0 32.0659,47.1735,0 31.7773,47.0944,0 31.4747,47.0462,0 31.165,47.03,0 30.8553,47.0462,0 30.5527,47.0944,0 30.2641,47.1735,0 29.9962,47.2816,0 29.7553,47.4164,0 29.5472,47.5746,0 29.3771,47.7526,0 29.2495,47.9461,0 29.1677,48.1506,0 29.1345,48.3611,0 29.1511,48.5725,0 29.2179,48.7795,0 29.3336,48.977,0 29.4961,49.16,0 29.7015,49.3237,0 29.945,49.464,0 30.2206,49.5772,0 30.5211,49.6602,0 30.8387,49.7109,0 31.165,49.728,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name>Starlink Service Slowdown (Core)</name>
+      <styleUrl>#style-armed_conflict-core</styleUrl>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>31.165,48.8916,0 31.3171,48.8817,0 31.4631,48.8522,0 31.5974,48.8044,0 31.7146,48.7402,0 31.8103,48.662,0 31.8808,48.573,0 31.9234,48.4765,0 31.9367,48.3764,0 31.9204,48.2765,0 31.8753,48.1806,0 31.8031,48.0924,0 31.7069,48.0152,0 31.5902,47.952,0 31.4576,47.905,0 31.3141,47.8761,0 31.165,47.8664,0 31.0159,47.8761,0 30.8724,47.905,0 30.7398,47.952,0 30.6231,48.0152,0 30.5269,48.0924,0 30.4547,48.1806,0 30.4096,48.2765,0 30.3933,48.3764,0 30.4066,48.4765,0 30.4492,48.573,0 30.5197,48.662,0 30.6154,48.7402,0 30.7326,48.8044,0 30.8669,48.8522,0 31.0129,48.8817,0 31.165,48.8916,0</coordinates>
           </LinearRing>
         </outerBoundaryIs>
       </Polygon>

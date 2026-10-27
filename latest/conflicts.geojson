@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-10-26T20:57:48.788Z",
+    "generated_at": "2026-10-27T13:10:30.557Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -836,8 +836,8 @@
         "coverage_radius_km": 42,
         "duration_days": 1112,
         "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.98,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -869,7 +869,7 @@
         "estimated_impact": "1.9M+ displaced; critical infrastructure & medical system collapse",
         "geographic_coverage_type": "provincial_corridor",
         "coverage_radius_km": 42,
-        "coverage_area_km2": 5541,
+        "coverage_area_km2": 5542,
         "start_date": "2023-10-07",
         "duration_days": 1112,
         "duration_category": "entrenched",
@@ -878,15 +878,27 @@
           "Israel Defense Forces (IDF)",
           "Hamas / PIJ Armed Wings"
         ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.98,
-        "review_case_id": null,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-isr-mvqpc1vj",
         "citations": [
           {
-            "title": "UN OCHA oPt Flash Update",
-            "source": "UN OCHA",
-            "url": "https://www.ochaopt.org/",
-            "published_at": "2026-10-23T07:00:00Z"
+            "title": "UN panel accuses Israel of ‘extermination’ in West Bank, genocide in Gaza - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTR6dkhkUUFtWFkybVNYTlRKU2pEcENUZVZDR2xvN2RWZURVSE9HYUJ6ZUhTREV3ejhCLWtYaXAyWk1Nek5sM2RVOUNOYWJTbGtLUGVsTXo4WWNfOUtYUUhxaUwxWkdGSDJJZUkwOEJoY2wxQ1I2YmdKZ2dSTll0VlNjckR6NU5QVjh6Q2gyWVg2bU83ZzhUT2ZWeGxJaHYyeVVqM1hMLTBSQmNF0gGyAUFVX3lxTFAyeWNaVlNZdmptejJ5SFNxOHBiaUtpa0Nuak1BUGtCdHdPb0Z1R0NMNEcyVEswMHNYRy1RQkJkc2lfa0lRU0dJRkpMZUxqY21NdVpLS1ZBd05xT1lPWmtoQWJSWGNsRTdFQWwyRU42Y0NBdWNjR1J6X0xRbkZFaUFaWXdCNUNlcUV1X21yaFM1bG5YOXlxQnd6Nmpjb1g4eDZVYTFQOUg3U3lra2xyVjE3MkE?oc=5",
+            "published_at": "2026-10-27T04:07:06.000Z"
+          },
+          {
+            "title": "Whatever the outcome of Israel's election, Netanyahu's policies toward Palestinians will likely endure - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcWJjaXgtVHMxcGYwblJMUFVlcTh5Q2xqQk1aS0tObHZfelJScHFuUFpQOFZ6bTBRdTRENXJxZnlaMnZTWndZT2luMjZmZ2YxRGVzMUxlMzQ3R2FYNHBYNHJsNVJQLUNRMEFwZzkwU0RzM0lwZHgzMjd2Ni1SZmgwRzFJQzhTQWszUWw5ZmtLNEk4WGxLcmxlbXdnWDd0VnNaT3FEMlFRcjZXSklWS2NTY1pBOU5HejczT3RGQ2pJZjJnNW9wWE51S09MY0ZQMW9vNkRjdNIB1AFBVV95cUxNcWJjaXgtVHMxcGYwblJMUFVlcTh5Q2xqQk1aS0tObHZfelJScHFuUFpQOFZ6bTBRdTRENXJxZnlaMnZTWndZT2luMjZmZ2YxRGVzMUxlMzQ3R2FYNHBYNHJsNVJQLUNRMEFwZzkwU0RzM0lwZHgzMjd2Ni1SZmgwRzFJQzhTQWszUWw5ZmtLNEk4WGxLcmxlbXdnWDd0VnNaT3FEMlFRcjZXSklWS2NTY1pBOU5HejczT3RGQ2pJZjJnNW9wWE51S09MY0ZQMW9vNkRjdA?oc=5",
+            "published_at": "2026-10-26T17:34:35.000Z"
+          },
+          {
+            "title": "Israeli PM pledges massive military operation after West Bank checkpoint attack - NPR",
+            "source": "NPR",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDF4TVh2VmZQVk80SmtNZXFFRjVaNFl5QVY2MG4zZDRvdmpZRmx5cThGRkEycElIMlJEQXE4cy1sV1VqUjAwYTF3MFpGNzVIMkNlQXJJVE5wSlFiQmhHQnRGY2NVYlFNSU5LSGlFLUZ4VklCelhmRVd6b19ycmlnQ0NlZDRjemRIMmN1WVpiZDljVUhHZlNXNEcya29ZR1locjBWWGlyTHkxRWxYMUxyaVJLMEpVUlFqQWkzdG9zS0pXdw?oc=5",
+            "published_at": "2026-10-23T21:38:54.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -1361,8 +1373,8 @@
         "coverage_radius_km": 110,
         "duration_days": 1092,
         "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -1404,15 +1416,27 @@
           "Mandalay PDF",
           "Myanmar Military (SAC)"
         ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
-        "review_case_id": null,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-mmr-mvqpdzq4",
         "citations": [
           {
-            "title": "Clashes Intensify Along Mandalay-Shan Border Axis",
-            "source": "The Irrawaddy",
-            "url": "https://www.irrawaddy.com/news/burma/",
-            "published_at": "2026-10-23T05:30:00Z"
+            "title": "2021 Myanmar coup d’etat | Explained, Summary, & Photos - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTWVIdFFkYV9PeUFWQzVLTGdNU3lGeGIzUWRhNGpjN1ZIbmV0WmNXXzVNR3FOMDBiR3BiRjBwaGlUcWE3X2p4OU1TTnVCZnZ2dmJBU2lCekpENVY0Z2xJSWF3b3ZKUDF0?oc=5",
+            "published_at": "2026-10-25T05:00:00.000Z"
+          },
+          {
+            "title": "Myanmar attack survivor tests new Danish war crimes law - Courthouse News",
+            "source": "Courthouse News",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTFSdEdkaVZndFFNQXQxWTVIV2hzQjBoVVBPOHBWdFo5N09hUXhwYlQ0SXVNZWp5UlVDY1NKWGc3Y1JSSnpZSHc3N3JVcXJSSkVJb0NnTFhCaGRjT0FWbzZSczZYUDJIMU9jcHgzN1JyaWNicnl4QlMtQm5qLUkwQlVwNHYxREVJWFBhcEdoMA?oc=5",
+            "published_at": "2026-10-26T15:20:10.000Z"
+          },
+          {
+            "title": "Thailand welcomes US-Myanmar engagement, expects ASEAN talks on country's future - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUUyZHJ0Mkx3TXIwS2l1TUxobU82RHNUX1NiUzU2dGZyb3l0d09PT3VYOWZuWU5ybEwzXzVudjdWUXRLN2VoZTZvWEJxdlk5dTlFNGtUYmJ6aHdDMFc1NDlySENkZmUtNnJkTHBCdVRjYTc5UmppNlVtV2I3Tk1RdXltalAwbk5rUDFMSnhMWEtrU210UFZrcV8wMHlhQm9rN2hQbk9sa19JakpnWldlclV4Y2phZ19fTlBMRUdfaWJlZnJvVmdHeVZR?oc=5",
+            "published_at": "2026-10-23T22:57:43.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -4298,8 +4322,8 @@
         "coverage_radius_km": 135,
         "duration_days": 1997,
         "duration_category": "entrenched",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.91,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "stroke": "#d946ef",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -4340,15 +4364,27 @@
           "Sagaing Local PDFs (NUG)",
           "Myanmar Military (SAC) & Pyu Saw Htee"
         ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.91,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "review_case_id": "case-mmr-sagaing-01",
         "citations": [
           {
-            "title": "Sagaing Airstrikes and Displacement Monitoring",
-            "source": "UN OCHA Myanmar",
-            "url": "https://reliefweb.int/country/mmr",
-            "published_at": "2026-10-23T06:00:00Z"
+            "title": "2021 Myanmar coup d’etat | Explained, Summary, & Photos - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTWVIdFFkYV9PeUFWQzVLTGdNU3lGeGIzUWRhNGpjN1ZIbmV0WmNXXzVNR3FOMDBiR3BiRjBwaGlUcWE3X2p4OU1TTnVCZnZ2dmJBU2lCekpENVY0Z2xJSWF3b3ZKUDF0?oc=5",
+            "published_at": "2026-10-25T05:00:00.000Z"
+          },
+          {
+            "title": "Myanmar attack survivor tests new Danish war crimes law - Courthouse News",
+            "source": "Courthouse News",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTFSdEdkaVZndFFNQXQxWTVIV2hzQjBoVVBPOHBWdFo5N09hUXhwYlQ0SXVNZWp5UlVDY1NKWGc3Y1JSSnpZSHc3N3JVcXJSSkVJb0NnTFhCaGRjT0FWbzZSczZYUDJIMU9jcHgzN1JyaWNicnl4QlMtQm5qLUkwQlVwNHYxREVJWFBhcEdoMA?oc=5",
+            "published_at": "2026-10-26T15:20:10.000Z"
+          },
+          {
+            "title": "Thailand welcomes US-Myanmar engagement, expects ASEAN talks on country's future - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUUyZHJ0Mkx3TXIwS2l1TUxobU82RHNUX1NiUzU2dGZyb3l0d09PT3VYOWZuWU5ybEwzXzVudjdWUXRLN2VoZTZvWEJxdlk5dTlFNGtUYmJ6aHdDMFc1NDlySENkZmUtNnJkTHBCdVRjYTc5UmppNlVtV2I3Tk1RdXltalAwbk5rUDFMSnhMWEtrU210UFZrcV8wMHlhQm9rN2hQbk9sa19JakpnWldlclV4Y2phZ19fTlBMRUdfaWJlZnJvVmdHeVZR?oc=5",
+            "published_at": "2026-10-23T22:57:43.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -5406,10 +5442,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Northern Frontier Security & UNIFIL Sector Report",
-            "source": "Reuters Middle East",
-            "url": "https://www.reuters.com/world/middle-east/",
-            "published_at": "2026-10-23T08:10:00Z"
+            "title": "UN panel accuses Israel of ‘extermination’ in West Bank, genocide in Gaza - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTR6dkhkUUFtWFkybVNYTlRKU2pEcENUZVZDR2xvN2RWZURVSE9HYUJ6ZUhTREV3ejhCLWtYaXAyWk1Nek5sM2RVOUNOYWJTbGtLUGVsTXo4WWNfOUtYUUhxaUwxWkdGSDJJZUkwOEJoY2wxQ1I2YmdKZ2dSTll0VlNjckR6NU5QVjh6Q2gyWVg2bU83ZzhUT2ZWeGxJaHYyeVVqM1hMLTBSQmNF0gGyAUFVX3lxTFAyeWNaVlNZdmptejJ5SFNxOHBiaUtpa0Nuak1BUGtCdHdPb0Z1R0NMNEcyVEswMHNYRy1RQkJkc2lfa0lRU0dJRkpMZUxqY21NdVpLS1ZBd05xT1lPWmtoQWJSWGNsRTdFQWwyRU42Y0NBdWNjR1J6X0xRbkZFaUFaWXdCNUNlcUV1X21yaFM1bG5YOXlxQnd6Nmpjb1g4eDZVYTFQOUg3U3lra2xyVjE3MkE?oc=5",
+            "published_at": "2026-10-27T04:07:06.000Z"
+          },
+          {
+            "title": "Whatever the outcome of Israel's election, Netanyahu's policies toward Palestinians will likely endure - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcWJjaXgtVHMxcGYwblJMUFVlcTh5Q2xqQk1aS0tObHZfelJScHFuUFpQOFZ6bTBRdTRENXJxZnlaMnZTWndZT2luMjZmZ2YxRGVzMUxlMzQ3R2FYNHBYNHJsNVJQLUNRMEFwZzkwU0RzM0lwZHgzMjd2Ni1SZmgwRzFJQzhTQWszUWw5ZmtLNEk4WGxLcmxlbXdnWDd0VnNaT3FEMlFRcjZXSklWS2NTY1pBOU5HejczT3RGQ2pJZjJnNW9wWE51S09MY0ZQMW9vNkRjdNIB1AFBVV95cUxNcWJjaXgtVHMxcGYwblJMUFVlcTh5Q2xqQk1aS0tObHZfelJScHFuUFpQOFZ6bTBRdTRENXJxZnlaMnZTWndZT2luMjZmZ2YxRGVzMUxlMzQ3R2FYNHBYNHJsNVJQLUNRMEFwZzkwU0RzM0lwZHgzMjd2Ni1SZmgwRzFJQzhTQWszUWw5ZmtLNEk4WGxLcmxlbXdnWDd0VnNaT3FEMlFRcjZXSklWS2NTY1pBOU5HejczT3RGQ2pJZjJnNW9wWE51S09MY0ZQMW9vNkRjdA?oc=5",
+            "published_at": "2026-10-26T17:34:35.000Z"
+          },
+          {
+            "title": "Israeli PM pledges massive military operation after West Bank checkpoint attack - NPR",
+            "source": "NPR",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDF4TVh2VmZQVk80SmtNZXFFRjVaNFl5QVY2MG4zZDRvdmpZRmx5cThGRkEycElIMlJEQXE4cy1sV1VqUjAwYTF3MFpGNzVIMkNlQXJJVE5wSlFiQmhHQnRGY2NVYlFNSU5LSGlFLUZ4VklCelhmRVd6b19ycmlnQ0NlZDRjemRIMmN1WVpiZDljVUhHZlNXNEcya29ZR1locjBWWGlyTHkxRWxYMUxyaVJLMEpVUlFqQWkzdG9zS0pXdw?oc=5",
+            "published_at": "2026-10-23T21:38:54.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -5622,7 +5670,7 @@
         "duration_days": 1075,
         "duration_category": "entrenched",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -5664,14 +5712,26 @@
           "Myanmar Military Western Command"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Rakhine State Conflict & Humanitarian Access Report",
-            "source": "UN OCHA ReliefWeb",
-            "url": "https://reliefweb.int/country/mmr",
-            "published_at": "2026-10-23T06:00:00Z"
+            "title": "2021 Myanmar coup d’etat | Explained, Summary, & Photos - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTWVIdFFkYV9PeUFWQzVLTGdNU3lGeGIzUWRhNGpjN1ZIbmV0WmNXXzVNR3FOMDBiR3BiRjBwaGlUcWE3X2p4OU1TTnVCZnZ2dmJBU2lCekpENVY0Z2xJSWF3b3ZKUDF0?oc=5",
+            "published_at": "2026-10-25T05:00:00.000Z"
+          },
+          {
+            "title": "Myanmar attack survivor tests new Danish war crimes law - Courthouse News",
+            "source": "Courthouse News",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTFSdEdkaVZndFFNQXQxWTVIV2hzQjBoVVBPOHBWdFo5N09hUXhwYlQ0SXVNZWp5UlVDY1NKWGc3Y1JSSnpZSHc3N3JVcXJSSkVJb0NnTFhCaGRjT0FWbzZSczZYUDJIMU9jcHgzN1JyaWNicnl4QlMtQm5qLUkwQlVwNHYxREVJWFBhcEdoMA?oc=5",
+            "published_at": "2026-10-26T15:20:10.000Z"
+          },
+          {
+            "title": "Thailand welcomes US-Myanmar engagement, expects ASEAN talks on country's future - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUUyZHJ0Mkx3TXIwS2l1TUxobU82RHNUX1NiUzU2dGZyb3l0d09PT3VYOWZuWU5ybEwzXzVudjdWUXRLN2VoZTZvWEJxdlk5dTlFNGtUYmJ6aHdDMFc1NDlySENkZmUtNnJkTHBCdVRjYTc5UmppNlVtV2I3Tk1RdXltalAwbk5rUDFMSnhMWEtrU210UFZrcV8wMHlhQm9rN2hQbk9sa19JakpnWldlclV4Y2phZ19fTlBMRUdfaWJlZnJvVmdHeVZR?oc=5",
+            "published_at": "2026-10-23T22:57:43.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -9383,25 +9443,25 @@
         ],
         "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mvpq52ky",
+        "review_case_id": "case-ukr-mvqpa42y",
         "citations": [
-          {
-            "title": "Exclusive | Trump Called Musk and Asked Him to Lift Ukraine Starlink Restrictions - WSJ",
-            "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXJlSTBTVHFScmtRbGRyTnkyTWlkQ0FrMnBhXzY1TmNlQVFmUUpud1N4RFR2TklOeXBLRzZSajJvbzNJYW9hN2JjbWdEbElRbzkwR1BSQzlhQWVKbWV6YmNRa2M3Z0oxVmhyT1JaOW5pODNzblBVNjVBbmVJOWxQbVBXS2NyU3VTcFlKLWFZLWN3NDllTWdSRmRzU3llcTN4b3lKc3JrTQ?oc=5",
-            "published_at": "2026-10-23T15:48:00.000Z"
-          },
-          {
-            "title": "Here’s How Much Aid the United States Has Sent Ukraine - Council on Foreign Relations",
-            "source": "Council on Foreign Relations",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HelNkR0NFLWxjYno4Nlo3clRmU3NkYmZ6UFMzN3M1eHZQMUxIdGdYSTZHWW5Ba3pPQ0ZldGZWaHAzQkpxZEpFN2hEb3JvZmtfSkNIMWNHX0tla1VxdHNKVzVJWHRNLUJfSHc?oc=5",
-            "published_at": "2026-10-23T20:45:00.000Z"
-          },
           {
             "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
             "source": "CNBC",
             "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
             "published_at": "2026-10-25T18:18:30.000Z"
+          },
+          {
+            "title": "How Starlink slowdown hit Ukraine’s front line soldiers pushing Russia back - NBC News",
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjRSQTFpV0gzaGplbXFwZXBBU1FtTzNlYnliNXgxazNkRG9ORjZpNUVtQzFNOG5IRmxZZ1JhRlREdlhGNExhQkNJd0lfb2V4WjQ1cElXVE5Pend0V080ZUpIZDhoY1k5ekZVMG5qN05OZ0E0WVItZUdYdVF2SVBjSkp3QlduSEl4VkI0ekE5NC1FM3RQWW1TeXVyTm1fSmlwMkVZSGtmamExQ25uRHF6NFdnMmMwRmE0Vmtv?oc=5",
+            "published_at": "2026-10-23T17:18:46.000Z"
+          },
+          {
+            "title": "Musk ordered slowdown of Starlink service used by Ukraine's military, WSJ reports - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcm00QWdmVzlvOThxOUdvQlVKYWtMYVNNRDctTko1OXVKZWRxYVhnYkwxRWd5cE13Smw4N1ZHQUpaRzc1NGhLUXVkZjZaUDh6R1JnVnNpSWJKUldWZ0RIWExIRm5VSUcyYmloVEpUMEVqdUlIUHRfbFpwNUJRTjZfQ1pXc3hxWW51dnFvai1vUFZRWWhOSkZoNE11QXBJeG9XWVpBZUR1UDVma2UxR01NY1JpUjg3bzJtc05KcnBkQUd4Z2M?oc=5",
+            "published_at": "2026-10-20T21:09:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -10460,10 +10520,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Tel Aviv Mass Rallies Call for Hostage Deal",
-            "source": "Reuters",
-            "url": "https://www.reuters.com/world/middle-east/",
-            "published_at": "2026-10-23T08:10:00Z"
+            "title": "UN panel accuses Israel of ‘extermination’ in West Bank, genocide in Gaza - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTR6dkhkUUFtWFkybVNYTlRKU2pEcENUZVZDR2xvN2RWZURVSE9HYUJ6ZUhTREV3ejhCLWtYaXAyWk1Nek5sM2RVOUNOYWJTbGtLUGVsTXo4WWNfOUtYUUhxaUwxWkdGSDJJZUkwOEJoY2wxQ1I2YmdKZ2dSTll0VlNjckR6NU5QVjh6Q2gyWVg2bU83ZzhUT2ZWeGxJaHYyeVVqM1hMLTBSQmNF0gGyAUFVX3lxTFAyeWNaVlNZdmptejJ5SFNxOHBiaUtpa0Nuak1BUGtCdHdPb0Z1R0NMNEcyVEswMHNYRy1RQkJkc2lfa0lRU0dJRkpMZUxqY21NdVpLS1ZBd05xT1lPWmtoQWJSWGNsRTdFQWwyRU42Y0NBdWNjR1J6X0xRbkZFaUFaWXdCNUNlcUV1X21yaFM1bG5YOXlxQnd6Nmpjb1g4eDZVYTFQOUg3U3lra2xyVjE3MkE?oc=5",
+            "published_at": "2026-10-27T04:07:06.000Z"
+          },
+          {
+            "title": "Whatever the outcome of Israel's election, Netanyahu's policies toward Palestinians will likely endure - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcWJjaXgtVHMxcGYwblJMUFVlcTh5Q2xqQk1aS0tObHZfelJScHFuUFpQOFZ6bTBRdTRENXJxZnlaMnZTWndZT2luMjZmZ2YxRGVzMUxlMzQ3R2FYNHBYNHJsNVJQLUNRMEFwZzkwU0RzM0lwZHgzMjd2Ni1SZmgwRzFJQzhTQWszUWw5ZmtLNEk4WGxLcmxlbXdnWDd0VnNaT3FEMlFRcjZXSklWS2NTY1pBOU5HejczT3RGQ2pJZjJnNW9wWE51S09MY0ZQMW9vNkRjdNIB1AFBVV95cUxNcWJjaXgtVHMxcGYwblJMUFVlcTh5Q2xqQk1aS0tObHZfelJScHFuUFpQOFZ6bTBRdTRENXJxZnlaMnZTWndZT2luMjZmZ2YxRGVzMUxlMzQ3R2FYNHBYNHJsNVJQLUNRMEFwZzkwU0RzM0lwZHgzMjd2Ni1SZmgwRzFJQzhTQWszUWw5ZmtLNEk4WGxLcmxlbXdnWDd0VnNaT3FEMlFRcjZXSklWS2NTY1pBOU5HejczT3RGQ2pJZjJnNW9wWE51S09MY0ZQMW9vNkRjdA?oc=5",
+            "published_at": "2026-10-26T17:34:35.000Z"
+          },
+          {
+            "title": "Israeli PM pledges massive military operation after West Bank checkpoint attack - NPR",
+            "source": "NPR",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDF4TVh2VmZQVk80SmtNZXFFRjVaNFl5QVY2MG4zZDRvdmpZRmx5cThGRkEycElIMlJEQXE4cy1sV1VqUjAwYTF3MFpGNzVIMkNlQXJJVE5wSlFiQmhHQnRGY2NVYlFNSU5LSGlFLUZ4VklCelhmRVd6b19ycmlnQ0NlZDRjemRIMmN1WVpiZDljVUhHZlNXNEcya29ZR1locjBWWGlyTHkxRWxYMUxyaVJLMEpVUlFqQWkzdG9zS0pXdw?oc=5",
+            "published_at": "2026-10-23T21:38:54.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -14463,280 +14535,6 @@
           }
         ],
         "marker-color": "#ff9f1c",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-starlink-issue-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              31.165,
-              48.7837
-            ],
-            [
-              31.2524,
-              48.7795
-            ],
-            [
-              31.338,
-              48.7672
-            ],
-            [
-              31.42,
-              48.7468
-            ],
-            [
-              31.4966,
-              48.719
-            ],
-            [
-              31.5664,
-              48.6842
-            ],
-            [
-              31.6279,
-              48.6431
-            ],
-            [
-              31.6798,
-              48.5966
-            ],
-            [
-              31.7211,
-              48.5458
-            ],
-            [
-              31.7509,
-              48.4915
-            ],
-            [
-              31.7688,
-              48.435
-            ],
-            [
-              31.7743,
-              48.3774
-            ],
-            [
-              31.7674,
-              48.3198
-            ],
-            [
-              31.7483,
-              48.2635
-            ],
-            [
-              31.7174,
-              48.2096
-            ],
-            [
-              31.6754,
-              48.1591
-            ],
-            [
-              31.6231,
-              48.1131
-            ],
-            [
-              31.5616,
-              48.0725
-            ],
-            [
-              31.4922,
-              48.0381
-            ],
-            [
-              31.4163,
-              48.0106
-            ],
-            [
-              31.3354,
-              47.9906
-            ],
-            [
-              31.251,
-              47.9784
-            ],
-            [
-              31.165,
-              47.9743
-            ],
-            [
-              31.079,
-              47.9784
-            ],
-            [
-              30.9946,
-              47.9906
-            ],
-            [
-              30.9137,
-              48.0106
-            ],
-            [
-              30.8378,
-              48.0381
-            ],
-            [
-              30.7684,
-              48.0725
-            ],
-            [
-              30.7069,
-              48.1131
-            ],
-            [
-              30.6546,
-              48.1591
-            ],
-            [
-              30.6126,
-              48.2096
-            ],
-            [
-              30.5817,
-              48.2635
-            ],
-            [
-              30.5626,
-              48.3198
-            ],
-            [
-              30.5557,
-              48.3774
-            ],
-            [
-              30.5612,
-              48.435
-            ],
-            [
-              30.5791,
-              48.4915
-            ],
-            [
-              30.6089,
-              48.5458
-            ],
-            [
-              30.6502,
-              48.5966
-            ],
-            [
-              30.7021,
-              48.6431
-            ],
-            [
-              30.7636,
-              48.6842
-            ],
-            [
-              30.8334,
-              48.719
-            ],
-            [
-              30.91,
-              48.7468
-            ],
-            [
-              30.992,
-              48.7672
-            ],
-            [
-              31.0776,
-              48.7795
-            ],
-            [
-              31.165,
-              48.7837
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Starlink Service Slowdown [S3 · 45km]",
-        "id": "ukr-starlink-issue",
-        "feature_role": "footprint_polygon",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Nationwide",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 3 · Moderate Intensity",
-        "estimated_impact": "Moderate / acute / intermittent",
-        "coverage_radius_km": 45,
-        "duration_days": 3,
-        "duration_category": "acute",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-starlink-issue-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.165,
-          48.379
-        ]
-      },
-      "properties": {
-        "name": "Starlink Service Slowdown (UKR · S3)",
-        "id": "ukr-starlink-issue",
-        "feature_role": "epicenter_point",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Nationwide",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 3 · Moderate Intensity",
-        "estimated_impact": "Moderate / acute / intermittent",
-        "geographic_coverage_type": "nationwide",
-        "coverage_radius_km": 45,
-        "coverage_area_km2": 6362,
-        "start_date": "2026-10-24",
-        "duration_days": 3,
-        "duration_category": "acute",
-        "description": "Elon Musk has ordered a slowdown of Starlink service used by Ukraine's military, impacting communication and coordination efforts. The Ukrainian military reports that the service has stabilized, but tensions remain high.",
-        "key_actors": [
-          "Ukrainian Armed Forces",
-          "SpaceX"
-        ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
-        "review_case_id": null,
-        "citations": [
-          {
-            "title": "Exclusive | Trump Called Musk and Asked Him to Lift Ukraine Starlink Restrictions - WSJ",
-            "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXJlSTBTVHFScmtRbGRyTnkyTWlkQ0FrMnBhXzY1TmNlQVFmUUpud1N4RFR2TklOeXBLRzZSajJvbzNJYW9hN2JjbWdEbElRbzkwR1BSQzlhQWVKbWV6YmNRa2M3Z0oxVmhyT1JaOW5pODNzblBVNjVBbmVJOWxQbVBXS2NyU3VTcFlKLWFZLWN3NDllTWdSRmRzU3llcTN4b3lKc3JrTQ?oc=5",
-            "published_at": "2026-10-23T15:48:00.000Z"
-          },
-          {
-            "title": "Here’s How Much Aid the United States Has Sent Ukraine - Council on Foreign Relations",
-            "source": "Council on Foreign Relations",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HelNkR0NFLWxjYno4Nlo3clRmU3NkYmZ6UFMzN3M1eHZQMUxIdGdYSTZHWW5Ba3pPQ0ZldGZWaHAzQkpxZEpFN2hEb3JvZmtfSkNIMWNHX0tla1VxdHNKVzVJWHRNLUJfSHc?oc=5",
-            "published_at": "2026-10-23T20:45:00.000Z"
-          },
-          {
-            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
-            "source": "CNBC",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
-            "published_at": "2026-10-25T18:18:30.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
         "marker-size": "medium"
       }
     },
@@ -20332,6 +20130,280 @@
           }
         ],
         "marker-color": "#ff9f1c",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-starlink-issue-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.165,
+              49.728
+            ],
+            [
+              31.4619,
+              49.7139
+            ],
+            [
+              31.7522,
+              49.6719
+            ],
+            [
+              32.0296,
+              49.6029
+            ],
+            [
+              32.2881,
+              49.5085
+            ],
+            [
+              32.5222,
+              49.3906
+            ],
+            [
+              32.7269,
+              49.252
+            ],
+            [
+              32.8982,
+              49.0954
+            ],
+            [
+              33.0327,
+              48.9244
+            ],
+            [
+              33.128,
+              48.7424
+            ],
+            [
+              33.1825,
+              48.5534
+            ],
+            [
+              33.1955,
+              48.3611
+            ],
+            [
+              33.1673,
+              48.1696
+            ],
+            [
+              33.0989,
+              47.9827
+            ],
+            [
+              32.9921,
+              47.804
+            ],
+            [
+              32.8493,
+              47.6373
+            ],
+            [
+              32.6737,
+              47.4856
+            ],
+            [
+              32.4689,
+              47.352
+            ],
+            [
+              32.2392,
+              47.2391
+            ],
+            [
+              31.9889,
+              47.1489
+            ],
+            [
+              31.7231,
+              47.0833
+            ],
+            [
+              31.4467,
+              47.0434
+            ],
+            [
+              31.165,
+              47.03
+            ],
+            [
+              30.8833,
+              47.0434
+            ],
+            [
+              30.6069,
+              47.0833
+            ],
+            [
+              30.3411,
+              47.1489
+            ],
+            [
+              30.0908,
+              47.2391
+            ],
+            [
+              29.8611,
+              47.352
+            ],
+            [
+              29.6563,
+              47.4856
+            ],
+            [
+              29.4807,
+              47.6373
+            ],
+            [
+              29.3379,
+              47.804
+            ],
+            [
+              29.2311,
+              47.9827
+            ],
+            [
+              29.1627,
+              48.1696
+            ],
+            [
+              29.1345,
+              48.3611
+            ],
+            [
+              29.1475,
+              48.5534
+            ],
+            [
+              29.202,
+              48.7424
+            ],
+            [
+              29.2973,
+              48.9244
+            ],
+            [
+              29.4318,
+              49.0954
+            ],
+            [
+              29.6031,
+              49.252
+            ],
+            [
+              29.8078,
+              49.3906
+            ],
+            [
+              30.0419,
+              49.5085
+            ],
+            [
+              30.3004,
+              49.6029
+            ],
+            [
+              30.5778,
+              49.6719
+            ],
+            [
+              30.8681,
+              49.7139
+            ],
+            [
+              31.165,
+              49.728
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Starlink Service Slowdown [S1 · 150km]",
+        "id": "ukr-starlink-issue",
+        "feature_role": "footprint_polygon",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Nationwide",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 1,
+        "scale_label": "Tier 3 · Moderate Intensity",
+        "estimated_impact": "Moderate / acute / intermittent",
+        "coverage_radius_km": 150,
+        "duration_days": 3,
+        "duration_category": "acute",
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.32
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-starlink-issue-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.165,
+          48.379
+        ]
+      },
+      "properties": {
+        "name": "Starlink Service Slowdown (UKR · S1)",
+        "id": "ukr-starlink-issue",
+        "feature_role": "epicenter_point",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Nationwide",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 1,
+        "scale_label": "Tier 3 · Moderate Intensity",
+        "estimated_impact": "Moderate / acute / intermittent",
+        "geographic_coverage_type": "nationwide",
+        "coverage_radius_km": 150,
+        "coverage_area_km2": 70686,
+        "start_date": "2026-10-24",
+        "duration_days": 3,
+        "duration_category": "acute",
+        "description": "Elon Musk has ordered a slowdown of Starlink service used by Ukraine's military, impacting communication and coordination efforts. The Ukrainian military reports that the service has stabilized, but tensions remain high.",
+        "key_actors": [
+          "Ukrainian Armed Forces",
+          "SpaceX"
+        ],
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
+        "review_case_id": "case-ukr-mvq307lw",
+        "citations": [
+          {
+            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
+            "published_at": "2026-10-25T18:18:30.000Z"
+          },
+          {
+            "title": "How Starlink slowdown hit Ukraine’s front line soldiers pushing Russia back - NBC News",
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjRSQTFpV0gzaGplbXFwZXBBU1FtTzNlYnliNXgxazNkRG9ORjZpNUVtQzFNOG5IRmxZZ1JhRlREdlhGNExhQkNJd0lfb2V4WjQ1cElXVE5Pend0V080ZUpIZDhoY1k5ekZVMG5qN05OZ0E0WVItZUdYdVF2SVBjSkp3QlduSEl4VkI0ekE5NC1FM3RQWW1TeXVyTm1fSmlwMkVZSGtmamExQ25uRHF6NFdnMmMwRmE0Vmtv?oc=5",
+            "published_at": "2026-10-23T17:18:46.000Z"
+          },
+          {
+            "title": "Musk ordered slowdown of Starlink service used by Ukraine's military, WSJ reports - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcm00QWdmVzlvOThxOUdvQlVKYWtMYVNNRDctTko1OXVKZWRxYVhnYkwxRWd5cE13Smw4N1ZHQUpaRzc1NGhLUXVkZjZaUDh6R1JnVnNpSWJKUldWZ0RIWExIRm5VSUcyYmloVEpUMEVqdUlIUHRfbFpwNUJRTjZfQ1pXc3hxWW51dnFvai1vUFZRWWhOSkZoNE11QXBJeG9XWVpBZUR1UDVma2UxR01NY1JpUjg3bzJtc05KcnBkQUd4Z2M?oc=5",
+            "published_at": "2026-10-20T21:09:00.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
         "marker-size": "medium"
       }
     }

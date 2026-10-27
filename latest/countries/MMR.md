@@ -1,16 +1,16 @@
 # Daily Conflict & Turmoil Dossier: Myanmar (MMR)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5 (Multi-Front Civil War & Insurgency)
+**Update Date:** 2026-10-27 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5
 
 ### 1. Executive Situational Overview
-Anti-junta resistance coalitions—including People's Defense Forces (PDF) under the National Unity Government (NUG) and ethnic armed organizations (Three Brotherhood Alliance, KIA, AA)—maintain offensive pressure across Mandalay Region, Northern Shan State, Rakhine State, and Sagaing. The State Administration Council (SAC) military relies heavily on retaliatory airstrikes and artillery bombardments on contested towns.
+Daily multi-agent news scan for Myanmar (MMR) on 2026-10-27 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **Mandalay–Pyin Oo Lwin Highland Approach:** Clashes between MDY-PDF/TNLA forces and SAC garrison perimeters guarding central Myanmar's command academies.
-- **Rakhine State Coastal & Ann Pass Corridor:** Arakan Army (AA) siege operations around Western Command headquarters at Ann and southern Rakhine townships.
-- **Sagaing–Magway Dry Zone Resistance Belt:** Daily counter-insurgency raids, village burnings, and PDF ambushes along Irrawaddy and Chindwin supply roads *(Reviewed by 3-Agent Review Board)*.
+- **Northern Shan–Mandalay Corridor (Pyin Oo Lwin Axis) (Mandalay / Northern Shan State):** `armed_conflict` · Scale Tier 5 · Coverage 110 km (provincial_corridor) · Duration 1092d (entrenched) — Post-Operation 1027 Phase II clashes along the Mandalay–Lashio trade corridor with SAC airstrikes targeting TNLA and MDY-PDF positions.
+- **Sagaing–Chindwin Basin Guerrilla & Airstrike Belt (Sagaing Region):** `insurgency` · Scale Tier 4 · Coverage 135 km (multi_region) · Duration 1997d (entrenched) — Persistent asymmetric warfare between local People’s Defense Forces (PDF) and SAC armored riverine convoys and air units.
+- **Rakhine State Western Command (Ann Pass & Coastal Zone) (Rakhine State):** `armed_conflict` · Scale Tier 4 · Coverage 120 km (provincial_corridor) · Duration 1075d (entrenched) — Arakan Army offensive operations surrounding the strategic Ann mountain pass connecting Rakhine State to Magway Region.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Over 3.4 million people are displaced nationwide. Severe telecommunications and internet blackouts affect more than 80 townships in Sagaing, Kachin, and Rakhine states.
+Ongoing security monitoring across Mandalay / Northern Shan State, Sagaing Region, Rakhine State with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-In `case-mmr-sagaing-01`, an uncorroborated Telegram report claiming a jet shootdown in Sagaing was flagged by the Veracity Auditor. The 3-Agent Review Board modified the Sagaing entry to retain verified ground clashes and airstrikes while removing the unverified aircraft downing claim.
+Audited by the Veracity-Checking Auditor. 1 item ("Northern Shan–Mandalay Corridor (Pyin Oo Lwin Axis)") was escalated to the 3-Agent Review Board (`case-mmr-mvqpdzq4`) and resolved via 3–0 BOARD_MODIFIED.

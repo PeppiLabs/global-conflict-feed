@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-10-26T20:57:48.788Z",
+    "generated_at": "2026-10-26T23:55:32.796Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -9136,280 +9136,6 @@
     },
     {
       "type": "Feature",
-      "id": "ukr-donbas-conflict-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              38.646,
-              49.0837
-            ],
-            [
-              38.7437,
-              49.079
-            ],
-            [
-              38.8394,
-              49.0653
-            ],
-            [
-              38.931,
-              49.0427
-            ],
-            [
-              39.0166,
-              49.0117
-            ],
-            [
-              39.0946,
-              48.973
-            ],
-            [
-              39.1632,
-              48.9273
-            ],
-            [
-              39.2212,
-              48.8757
-            ],
-            [
-              39.2672,
-              48.8191
-            ],
-            [
-              39.3005,
-              48.7588
-            ],
-            [
-              39.3203,
-              48.696
-            ],
-            [
-              39.3264,
-              48.632
-            ],
-            [
-              39.3186,
-              48.568
-            ],
-            [
-              39.2972,
-              48.5055
-            ],
-            [
-              39.2626,
-              48.4456
-            ],
-            [
-              39.2156,
-              48.3895
-            ],
-            [
-              39.1572,
-              48.3384
-            ],
-            [
-              39.0886,
-              48.2933
-            ],
-            [
-              39.0111,
-              48.2551
-            ],
-            [
-              38.9264,
-              48.2246
-            ],
-            [
-              38.8361,
-              48.2024
-            ],
-            [
-              38.742,
-              48.1889
-            ],
-            [
-              38.646,
-              48.1843
-            ],
-            [
-              38.55,
-              48.1889
-            ],
-            [
-              38.4559,
-              48.2024
-            ],
-            [
-              38.3656,
-              48.2246
-            ],
-            [
-              38.2809,
-              48.2551
-            ],
-            [
-              38.2034,
-              48.2933
-            ],
-            [
-              38.1348,
-              48.3384
-            ],
-            [
-              38.0764,
-              48.3895
-            ],
-            [
-              38.0294,
-              48.4456
-            ],
-            [
-              37.9948,
-              48.5055
-            ],
-            [
-              37.9734,
-              48.568
-            ],
-            [
-              37.9656,
-              48.632
-            ],
-            [
-              37.9717,
-              48.696
-            ],
-            [
-              37.9915,
-              48.7588
-            ],
-            [
-              38.0248,
-              48.8191
-            ],
-            [
-              38.0708,
-              48.8757
-            ],
-            [
-              38.1288,
-              48.9273
-            ],
-            [
-              38.1974,
-              48.973
-            ],
-            [
-              38.2754,
-              49.0117
-            ],
-            [
-              38.361,
-              49.0427
-            ],
-            [
-              38.4526,
-              49.0653
-            ],
-            [
-              38.5483,
-              49.079
-            ],
-            [
-              38.646,
-              49.0837
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict [S3 · 50km]",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "footprint_polygon",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "coverage_radius_km": 50,
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-donbas-conflict-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.646,
-          48.634
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict (UKR · S3)",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "epicenter_point",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 50,
-        "coverage_area_km2": 7854,
-        "start_date": "2014-02-21",
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
-        "key_actors": [
-          "Ukrainian Armed Forces",
-          "Russian-backed separatists"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mvpq52ky",
-        "citations": [
-          {
-            "title": "Exclusive | Trump Called Musk and Asked Him to Lift Ukraine Starlink Restrictions - WSJ",
-            "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXJlSTBTVHFScmtRbGRyTnkyTWlkQ0FrMnBhXzY1TmNlQVFmUUpud1N4RFR2TklOeXBLRzZSajJvbzNJYW9hN2JjbWdEbElRbzkwR1BSQzlhQWVKbWV6YmNRa2M3Z0oxVmhyT1JaOW5pODNzblBVNjVBbmVJOWxQbVBXS2NyU3VTcFlKLWFZLWN3NDllTWdSRmRzU3llcTN4b3lKc3JrTQ?oc=5",
-            "published_at": "2026-10-23T15:48:00.000Z"
-          },
-          {
-            "title": "Here’s How Much Aid the United States Has Sent Ukraine - Council on Foreign Relations",
-            "source": "Council on Foreign Relations",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HelNkR0NFLWxjYno4Nlo3clRmU3NkYmZ6UFMzN3M1eHZQMUxIdGdYSTZHWW5Ba3pPQ0ZldGZWaHAzQkpxZEpFN2hEb3JvZmtfSkNIMWNHX0tla1VxdHNKVzVJWHRNLUJfSHc?oc=5",
-            "published_at": "2026-10-23T20:45:00.000Z"
-          },
-          {
-            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
-            "source": "CNBC",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
-            "published_at": "2026-10-25T18:18:30.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "ind-manipur-imphal-buffer-footprint",
       "geometry": {
         "type": "Polygon",
@@ -14475,189 +14201,189 @@
           [
             [
               31.165,
-              48.7837
+              50.6273
             ],
             [
-              31.2524,
-              48.7795
+              31.669,
+              50.6034
             ],
             [
-              31.338,
-              48.7672
+              32.1613,
+              50.5321
             ],
             [
-              31.42,
-              48.7468
+              32.6305,
+              50.4151
             ],
             [
-              31.4966,
-              48.719
+              33.066,
+              50.2552
             ],
             [
-              31.5664,
-              48.6842
+              33.4582,
+              50.0559
             ],
             [
-              31.6279,
-              48.6431
+              33.7989,
+              49.8219
             ],
             [
-              31.6798,
-              48.5966
+              34.0813,
+              49.5583
             ],
             [
-              31.7211,
-              48.5458
+              34.3001,
+              49.2709
             ],
             [
-              31.7509,
-              48.4915
+              34.4519,
+              48.966
             ],
             [
-              31.7688,
-              48.435
+              34.5346,
+              48.65
             ],
             [
-              31.7743,
-              48.3774
+              34.5478,
+              48.3294
             ],
             [
-              31.7674,
-              48.3198
+              34.4926,
+              48.0108
             ],
             [
-              31.7483,
-              48.2635
+              34.3712,
+              47.7006
             ],
             [
-              31.7174,
-              48.2096
+              34.1873,
+              47.4049
             ],
             [
-              31.6754,
-              48.1591
+              33.9454,
+              47.1294
             ],
             [
-              31.6231,
-              48.1131
+              33.651,
+              46.8793
             ],
             [
-              31.5616,
-              48.0725
+              33.3102,
+              46.6594
             ],
             [
-              31.4922,
-              48.0381
+              32.9298,
+              46.4737
             ],
             [
-              31.4163,
-              48.0106
+              32.5173,
+              46.3257
             ],
             [
-              31.3354,
-              47.9906
+              32.0803,
+              46.218
             ],
             [
-              31.251,
-              47.9784
-            ],
-            [
-              31.165,
-              47.9743
-            ],
-            [
-              31.079,
-              47.9784
-            ],
-            [
-              30.9946,
-              47.9906
-            ],
-            [
-              30.9137,
-              48.0106
-            ],
-            [
-              30.8378,
-              48.0381
-            ],
-            [
-              30.7684,
-              48.0725
-            ],
-            [
-              30.7069,
-              48.1131
-            ],
-            [
-              30.6546,
-              48.1591
-            ],
-            [
-              30.6126,
-              48.2096
-            ],
-            [
-              30.5817,
-              48.2635
-            ],
-            [
-              30.5626,
-              48.3198
-            ],
-            [
-              30.5557,
-              48.3774
-            ],
-            [
-              30.5612,
-              48.435
-            ],
-            [
-              30.5791,
-              48.4915
-            ],
-            [
-              30.6089,
-              48.5458
-            ],
-            [
-              30.6502,
-              48.5966
-            ],
-            [
-              30.7021,
-              48.6431
-            ],
-            [
-              30.7636,
-              48.6842
-            ],
-            [
-              30.8334,
-              48.719
-            ],
-            [
-              30.91,
-              48.7468
-            ],
-            [
-              30.992,
-              48.7672
-            ],
-            [
-              31.0776,
-              48.7795
+              31.6268,
+              46.1526
             ],
             [
               31.165,
-              48.7837
+              46.1307
+            ],
+            [
+              30.7032,
+              46.1526
+            ],
+            [
+              30.2497,
+              46.218
+            ],
+            [
+              29.8127,
+              46.3257
+            ],
+            [
+              29.4002,
+              46.4737
+            ],
+            [
+              29.0198,
+              46.6594
+            ],
+            [
+              28.679,
+              46.8793
+            ],
+            [
+              28.3846,
+              47.1294
+            ],
+            [
+              28.1427,
+              47.4049
+            ],
+            [
+              27.9588,
+              47.7006
+            ],
+            [
+              27.8374,
+              48.0108
+            ],
+            [
+              27.7822,
+              48.3294
+            ],
+            [
+              27.7954,
+              48.65
+            ],
+            [
+              27.8781,
+              48.966
+            ],
+            [
+              28.0299,
+              49.2709
+            ],
+            [
+              28.2487,
+              49.5583
+            ],
+            [
+              28.5311,
+              49.8219
+            ],
+            [
+              28.8718,
+              50.0559
+            ],
+            [
+              29.264,
+              50.2552
+            ],
+            [
+              29.6995,
+              50.4151
+            ],
+            [
+              30.1687,
+              50.5321
+            ],
+            [
+              30.661,
+              50.6034
+            ],
+            [
+              31.165,
+              50.6273
             ]
           ]
         ]
       },
       "properties": {
-        "name": "Starlink Service Slowdown [S3 · 45km]",
+        "name": "Starlink Service Slowdown [S3 · 250km]",
         "id": "ukr-starlink-issue",
         "feature_role": "footprint_polygon",
         "country_iso": "UKR",
@@ -14668,11 +14394,11 @@
         "scale_level": 3,
         "scale_label": "Tier 3 · Moderate Intensity",
         "estimated_impact": "Moderate / acute / intermittent",
-        "coverage_radius_km": 45,
+        "coverage_radius_km": 250,
         "duration_days": 3,
         "duration_category": "acute",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -14703,8 +14429,8 @@
         "scale_label": "Tier 3 · Moderate Intensity",
         "estimated_impact": "Moderate / acute / intermittent",
         "geographic_coverage_type": "nationwide",
-        "coverage_radius_km": 45,
-        "coverage_area_km2": 6362,
+        "coverage_radius_km": 250,
+        "coverage_area_km2": 196350,
         "start_date": "2026-10-24",
         "duration_days": 3,
         "duration_category": "acute",
@@ -14713,27 +14439,301 @@
           "Ukrainian Armed Forces",
           "SpaceX"
         ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
-        "review_case_id": null,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-ukr-mvpwzr3e",
         "citations": [
           {
             "title": "Exclusive | Trump Called Musk and Asked Him to Lift Ukraine Starlink Restrictions - WSJ",
             "source": "WSJ",
             "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXJlSTBTVHFScmtRbGRyTnkyTWlkQ0FrMnBhXzY1TmNlQVFmUUpud1N4RFR2TklOeXBLRzZSajJvbzNJYW9hN2JjbWdEbElRbzkwR1BSQzlhQWVKbWV6YmNRa2M3Z0oxVmhyT1JaOW5pODNzblBVNjVBbmVJOWxQbVBXS2NyU3VTcFlKLWFZLWN3NDllTWdSRmRzU3llcTN4b3lKc3JrTQ?oc=5",
-            "published_at": "2026-10-23T15:48:00.000Z"
-          },
-          {
-            "title": "Here’s How Much Aid the United States Has Sent Ukraine - Council on Foreign Relations",
-            "source": "Council on Foreign Relations",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HelNkR0NFLWxjYno4Nlo3clRmU3NkYmZ6UFMzN3M1eHZQMUxIdGdYSTZHWW5Ba3pPQ0ZldGZWaHAzQkpxZEpFN2hEb3JvZmtfSkNIMWNHX0tla1VxdHNKVzVJWHRNLUJfSHc?oc=5",
-            "published_at": "2026-10-23T20:45:00.000Z"
+            "published_at": "2026-10-23T15:46:39.000Z"
           },
           {
             "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
             "source": "CNBC",
             "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
             "published_at": "2026-10-25T18:18:30.000Z"
+          },
+          {
+            "title": "How Starlink slowdown hit Ukraine’s front line soldiers pushing Russia back - NBC News",
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjRSQTFpV0gzaGplbXFwZXBBU1FtTzNlYnliNXgxazNkRG9ORjZpNUVtQzFNOG5IRmxZZ1JhRlREdlhGNExhQkNJd0lfb2V4WjQ1cElXVE5Pend0V080ZUpIZDhoY1k5ekZVMG5qN05OZ0E0WVItZUdYdVF2SVBjSkp3QlduSEl4VkI0ekE5NC1FM3RQWW1TeXVyTm1fSmlwMkVZSGtmamExQ25uRHF6NFdnMmMwRmE0Vmtv?oc=5",
+            "published_at": "2026-10-23T17:18:46.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.646,
+              49.0837
+            ],
+            [
+              38.7437,
+              49.079
+            ],
+            [
+              38.8394,
+              49.0653
+            ],
+            [
+              38.931,
+              49.0427
+            ],
+            [
+              39.0166,
+              49.0117
+            ],
+            [
+              39.0946,
+              48.973
+            ],
+            [
+              39.1632,
+              48.9273
+            ],
+            [
+              39.2212,
+              48.8757
+            ],
+            [
+              39.2672,
+              48.8191
+            ],
+            [
+              39.3005,
+              48.7588
+            ],
+            [
+              39.3203,
+              48.696
+            ],
+            [
+              39.3264,
+              48.632
+            ],
+            [
+              39.3186,
+              48.568
+            ],
+            [
+              39.2972,
+              48.5055
+            ],
+            [
+              39.2626,
+              48.4456
+            ],
+            [
+              39.2156,
+              48.3895
+            ],
+            [
+              39.1572,
+              48.3384
+            ],
+            [
+              39.0886,
+              48.2933
+            ],
+            [
+              39.0111,
+              48.2551
+            ],
+            [
+              38.9264,
+              48.2246
+            ],
+            [
+              38.8361,
+              48.2024
+            ],
+            [
+              38.742,
+              48.1889
+            ],
+            [
+              38.646,
+              48.1843
+            ],
+            [
+              38.55,
+              48.1889
+            ],
+            [
+              38.4559,
+              48.2024
+            ],
+            [
+              38.3656,
+              48.2246
+            ],
+            [
+              38.2809,
+              48.2551
+            ],
+            [
+              38.2034,
+              48.2933
+            ],
+            [
+              38.1348,
+              48.3384
+            ],
+            [
+              38.0764,
+              48.3895
+            ],
+            [
+              38.0294,
+              48.4456
+            ],
+            [
+              37.9948,
+              48.5055
+            ],
+            [
+              37.9734,
+              48.568
+            ],
+            [
+              37.9656,
+              48.632
+            ],
+            [
+              37.9717,
+              48.696
+            ],
+            [
+              37.9915,
+              48.7588
+            ],
+            [
+              38.0248,
+              48.8191
+            ],
+            [
+              38.0708,
+              48.8757
+            ],
+            [
+              38.1288,
+              48.9273
+            ],
+            [
+              38.1974,
+              48.973
+            ],
+            [
+              38.2754,
+              49.0117
+            ],
+            [
+              38.361,
+              49.0427
+            ],
+            [
+              38.4526,
+              49.0653
+            ],
+            [
+              38.5483,
+              49.079
+            ],
+            [
+              38.646,
+              49.0837
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict [S2 · 50km]",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "footprint_polygon",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 2,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "coverage_radius_km": 50,
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.36000000000000004
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.646,
+          48.634
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict (UKR · S2)",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "epicenter_point",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 2,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 50,
+        "coverage_area_km2": 7854,
+        "start_date": "2014-02-21",
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
+        "key_actors": [
+          "Ukrainian Armed Forces",
+          "Russian-backed separatists"
+        ],
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
+        "review_case_id": "case-ukr-mvpvs5g4",
+        "citations": [
+          {
+            "title": "Exclusive | Trump Called Musk and Asked Him to Lift Ukraine Starlink Restrictions - WSJ",
+            "source": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaXJlSTBTVHFScmtRbGRyTnkyTWlkQ0FrMnBhXzY1TmNlQVFmUUpud1N4RFR2TklOeXBLRzZSajJvbzNJYW9hN2JjbWdEbElRbzkwR1BSQzlhQWVKbWV6YmNRa2M3Z0oxVmhyT1JaOW5pODNzblBVNjVBbmVJOWxQbVBXS2NyU3VTcFlKLWFZLWN3NDllTWdSRmRzU3llcTN4b3lKc3JrTQ?oc=5",
+            "published_at": "2026-10-23T15:46:39.000Z"
+          },
+          {
+            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
+            "published_at": "2026-10-25T18:18:30.000Z"
+          },
+          {
+            "title": "How Starlink slowdown hit Ukraine’s front line soldiers pushing Russia back - NBC News",
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVjRSQTFpV0gzaGplbXFwZXBBU1FtTzNlYnliNXgxazNkRG9ORjZpNUVtQzFNOG5IRmxZZ1JhRlREdlhGNExhQkNJd0lfb2V4WjQ1cElXVE5Pend0V080ZUpIZDhoY1k5ekZVMG5qN05OZ0E0WVItZUdYdVF2SVBjSkp3QlduSEl4VkI0ekE5NC1FM3RQWW1TeXVyTm1fSmlwMkVZSGtmamExQ25uRHF6NFdnMmMwRmE0Vmtv?oc=5",
+            "published_at": "2026-10-23T17:18:46.000Z"
           }
         ],
         "marker-color": "#ff2442",
