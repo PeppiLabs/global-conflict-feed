@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Global Unrest — Daily Batch (2026-10-27)</name>
+    <name>Global Unrest — Daily Batch (2026-10-28)</name>
     
     <Style id="style-armed_conflict-outer">
       <LineStyle><color>eb4224ff</color><width>2.2</width></LineStyle>
@@ -1239,41 +1239,6 @@
     </Placemark>
 
     <Placemark>
-      <name>Donbas Armed Conflict [UKR · S3 · 50km]</name>
-      <styleUrl>#style-armed_conflict-outer</styleUrl>
-      <MultiGeometry>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>38.646,48.634,0</coordinates>
-        </Point>
-        <Polygon>
-          <tessellate>1</tessellate>
-          <altitudeMode>clampToGround</altitudeMode>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>38.646,49.0837,0 38.7534,49.0781,0 38.8581,49.0615,0 38.9574,49.0342,0 39.0488,48.9971,0 39.1302,48.9509,0 39.1994,48.897,0 39.2547,48.8365,0 39.2949,48.7711,0 39.319,48.7024,0 39.3264,48.632,0 39.3171,48.5617,0 39.2913,48.4932,0 39.2498,48.4283,0 39.1936,48.3684,0 39.1241,48.315,0 39.0431,48.2695,0 38.9525,48.2329,0 38.8545,48.2062,0 38.7515,48.1898,0 38.646,48.1843,0 38.5405,48.1898,0 38.4375,48.2062,0 38.3395,48.2329,0 38.2489,48.2695,0 38.1679,48.315,0 38.0984,48.3684,0 38.0422,48.4283,0 38.0007,48.4932,0 37.9749,48.5617,0 37.9656,48.632,0 37.973,48.7024,0 37.9971,48.7711,0 38.0373,48.8365,0 38.0926,48.897,0 38.1618,48.9509,0 38.2432,48.9971,0 38.3346,49.0342,0 38.4339,49.0615,0 38.5386,49.0781,0 38.646,49.0837,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </MultiGeometry>
-    </Placemark>
-    <Placemark>
-      <name>Donbas Armed Conflict (Core)</name>
-      <styleUrl>#style-armed_conflict-core</styleUrl>
-      <Polygon>
-        <tessellate>1</tessellate>
-        <altitudeMode>clampToGround</altitudeMode>
-        <outerBoundaryIs>
-          <LinearRing>
-            <tessellate>1</tessellate>
-            <coordinates>38.646,48.8049,0 38.6966,48.8016,0 38.7453,48.7918,0 38.7901,48.776,0 38.8293,48.7547,0 38.8614,48.7287,0 38.8852,48.6991,0 38.8998,48.6671,0 38.9046,48.6337,0 38.8994,48.6004,0 38.8846,48.5684,0 38.8606,48.5389,0 38.8284,48.513,0 38.7892,48.4918,0 38.7446,48.4761,0 38.6963,48.4664,0 38.646,48.4631,0 38.5957,48.4664,0 38.5474,48.4761,0 38.5028,48.4918,0 38.4636,48.513,0 38.4314,48.5389,0 38.4074,48.5684,0 38.3926,48.6004,0 38.3874,48.6337,0 38.3922,48.6671,0 38.4068,48.6991,0 38.4306,48.7287,0 38.4627,48.7547,0 38.5019,48.776,0 38.5467,48.7918,0 38.5954,48.8016,0 38.646,48.8049,0</coordinates>
-          </LinearRing>
-        </outerBoundaryIs>
-      </Polygon>
-    </Placemark>
-
-    <Placemark>
       <name>Manipur Imphal–Churachandpur Ethnic Buffer Zone Clashes [IND · S3 · 45km]</name>
       <styleUrl>#style-insurgency-outer</styleUrl>
       <MultiGeometry>
@@ -1933,6 +1898,41 @@
           <LinearRing>
             <tessellate>1</tessellate>
             <coordinates>36.817,-1.2245,0 36.829,-1.2257,0 36.8405,-1.2292,0 36.8512,-1.2349,0 36.8605,-1.2425,0 36.8682,-1.2518,0 36.8738,-1.2625,0 36.8773,-1.274,0 36.8785,-1.286,0 36.8773,-1.298,0 36.8738,-1.3095,0 36.8682,-1.3202,0 36.8605,-1.3295,0 36.8512,-1.3371,0 36.8405,-1.3428,0 36.829,-1.3463,0 36.817,-1.3475,0 36.805,-1.3463,0 36.7935,-1.3428,0 36.7828,-1.3371,0 36.7735,-1.3295,0 36.7658,-1.3202,0 36.7602,-1.3095,0 36.7567,-1.298,0 36.7555,-1.286,0 36.7567,-1.274,0 36.7602,-1.2625,0 36.7658,-1.2518,0 36.7735,-1.2425,0 36.7828,-1.2349,0 36.7935,-1.2292,0 36.805,-1.2257,0 36.817,-1.2245,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
+      <name>Donbas Armed Conflict [UKR · S2 · 20km]</name>
+      <styleUrl>#style-armed_conflict-outer</styleUrl>
+      <MultiGeometry>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>38.646,48.634,0</coordinates>
+        </Point>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>38.646,48.8139,0 38.6887,48.8116,0 38.7304,48.805,0 38.77,48.7942,0 38.8064,48.7794,0 38.8389,48.761,0 38.8666,48.7395,0 38.8889,48.7154,0 38.9051,48.6893,0 38.915,48.6618,0 38.9182,48.6337,0 38.9147,48.6056,0 38.9046,48.5781,0 38.8881,48.5521,0 38.8657,48.5281,0 38.838,48.5067,0 38.8055,48.4884,0 38.7692,48.4737,0 38.7298,48.4629,0 38.6884,48.4563,0 38.646,48.4541,0 38.6036,48.4563,0 38.5622,48.4629,0 38.5228,48.4737,0 38.4865,48.4884,0 38.454,48.5067,0 38.4263,48.5281,0 38.4039,48.5521,0 38.3874,48.5781,0 38.3773,48.6056,0 38.3738,48.6337,0 38.377,48.6618,0 38.3869,48.6893,0 38.4031,48.7154,0 38.4254,48.7395,0 38.4531,48.761,0 38.4856,48.7794,0 38.522,48.7942,0 38.5616,48.805,0 38.6033,48.8116,0 38.646,48.8139,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name>Donbas Armed Conflict (Core)</name>
+      <styleUrl>#style-armed_conflict-core</styleUrl>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>38.646,48.7023,0 38.6662,48.701,0 38.6856,48.6971,0 38.7035,48.6908,0 38.7192,48.6823,0 38.7321,48.6719,0 38.7416,48.6601,0 38.7475,48.6473,0 38.7494,48.634,0 38.7474,48.6206,0 38.7415,48.6078,0 38.7319,48.596,0 38.7191,48.5856,0 38.7034,48.5772,0 38.6855,48.5708,0 38.6661,48.567,0 38.646,48.5657,0 38.6259,48.567,0 38.6065,48.5708,0 38.5886,48.5772,0 38.5729,48.5856,0 38.5601,48.596,0 38.5505,48.6078,0 38.5446,48.6206,0 38.5426,48.634,0 38.5445,48.6473,0 38.5504,48.6601,0 38.5599,48.6719,0 38.5728,48.6823,0 38.5885,48.6908,0 38.6064,48.6971,0 38.6258,48.701,0 38.646,48.7023,0</coordinates>
           </LinearRing>
         </outerBoundaryIs>
       </Polygon>
