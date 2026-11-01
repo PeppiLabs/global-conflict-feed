@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-10-31T13:10:21.577Z",
+    "generated_at": "2026-11-01T14:10:13.849Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -625,280 +625,6 @@
             "source": "UN OCHA",
             "url": "https://reliefweb.int/country/sdn",
             "published_at": "2026-10-23T07:00:00Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "isr-gaza-theater-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              34.333,
-              31.5959
-            ],
-            [
-              34.3631,
-              31.594
-            ],
-            [
-              34.3925,
-              31.5886
-            ],
-            [
-              34.4207,
-              31.5796
-            ],
-            [
-              34.4471,
-              31.5673
-            ],
-            [
-              34.4712,
-              31.5519
-            ],
-            [
-              34.4925,
-              31.5337
-            ],
-            [
-              34.5105,
-              31.5131
-            ],
-            [
-              34.5249,
-              31.4906
-            ],
-            [
-              34.5353,
-              31.4665
-            ],
-            [
-              34.5417,
-              31.4414
-            ],
-            [
-              34.5438,
-              31.4158
-            ],
-            [
-              34.5416,
-              31.3902
-            ],
-            [
-              34.5351,
-              31.3652
-            ],
-            [
-              34.5246,
-              31.3411
-            ],
-            [
-              34.5101,
-              31.3186
-            ],
-            [
-              34.4921,
-              31.2981
-            ],
-            [
-              34.4708,
-              31.28
-            ],
-            [
-              34.4468,
-              31.2646
-            ],
-            [
-              34.4204,
-              31.2524
-            ],
-            [
-              34.3923,
-              31.2434
-            ],
-            [
-              34.3629,
-              31.238
-            ],
-            [
-              34.333,
-              31.2361
-            ],
-            [
-              34.3031,
-              31.238
-            ],
-            [
-              34.2737,
-              31.2434
-            ],
-            [
-              34.2456,
-              31.2524
-            ],
-            [
-              34.2192,
-              31.2646
-            ],
-            [
-              34.1952,
-              31.28
-            ],
-            [
-              34.1739,
-              31.2981
-            ],
-            [
-              34.1559,
-              31.3186
-            ],
-            [
-              34.1414,
-              31.3411
-            ],
-            [
-              34.1309,
-              31.3652
-            ],
-            [
-              34.1244,
-              31.3902
-            ],
-            [
-              34.1222,
-              31.4158
-            ],
-            [
-              34.1243,
-              31.4414
-            ],
-            [
-              34.1307,
-              31.4665
-            ],
-            [
-              34.1411,
-              31.4906
-            ],
-            [
-              34.1555,
-              31.5131
-            ],
-            [
-              34.1735,
-              31.5337
-            ],
-            [
-              34.1948,
-              31.5519
-            ],
-            [
-              34.2189,
-              31.5673
-            ],
-            [
-              34.2453,
-              31.5796
-            ],
-            [
-              34.2735,
-              31.5886
-            ],
-            [
-              34.3029,
-              31.594
-            ],
-            [
-              34.333,
-              31.5959
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Gaza Strip High-Intensity Military & Humanitarian Theater [S5 · 20km]",
-        "id": "isr-gaza-theater",
-        "feature_role": "footprint_polygon",
-        "country_iso": "ISR",
-        "country_name": "Israel & Palestinian Territories",
-        "region_name": "Gaza Strip",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 5,
-        "scale_label": "Tier 5 · High-Intensity Urban Warfare & Siege Crisis",
-        "estimated_impact": "1.9M+ displaced; critical infrastructure & medical system collapse",
-        "coverage_radius_km": 20,
-        "duration_days": 1112,
-        "duration_category": "entrenched",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.48000000000000004
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "isr-gaza-theater-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.333,
-          31.416
-        ]
-      },
-      "properties": {
-        "name": "Gaza Strip High-Intensity Military & Humanitarian Theater (ISR · S5)",
-        "id": "isr-gaza-theater",
-        "feature_role": "epicenter_point",
-        "country_iso": "ISR",
-        "country_name": "Israel & Palestinian Territories",
-        "region_name": "Gaza Strip",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 5,
-        "scale_label": "Tier 5 · High-Intensity Urban Warfare & Siege Crisis",
-        "estimated_impact": "1.9M+ displaced; critical infrastructure & medical system collapse",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 20,
-        "coverage_area_km2": 1257,
-        "start_date": "2023-10-07",
-        "duration_days": 1112,
-        "duration_category": "entrenched",
-        "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
-        "key_actors": [
-          "Israel Defense Forces (IDF)",
-          "Hamas / PIJ Armed Wings"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-isr-mvwf579p",
-        "citations": [
-          {
-            "title": "Atrocity Alert No. 500: Israel and the Occupied Palestinian Territory, Sudan and Mali - Global Centre for the Responsibility to Protect",
-            "source": "Global Centre for the Responsibility to Protect",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjMXozNHlkX09oNnNYMGdMSEc1Y3pDQVVwdEE1ZzFuajYtRHFCSTE4UFRacnQweThKTjduS0kzNDRiZUtaOEw2X1JWR2xGNWtqaEFwSWhsTzVOUElxN1lZZXdiOVpwMGFCY0ItX3dB?oc=5",
-            "published_at": "2026-10-28T15:54:55.000Z"
-          },
-          {
-            "title": "Israel-Hamas War (Gaza Conflict) | Explanation, Summary, Ceasefire, Casualties, & Map - Britannica",
-            "source": "Britannica",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUZSVWt0R3QwOVg1OENhbGZKXzBFbVk4Wi1kVGdvay1zRDN4Z2ZralpEZzVCV1N5Z2JUcUpYWFU1d3hLUThZVUxuN1JoTl9rLXJGMlhmT3o0NmdqR2c?oc=5",
-            "published_at": "2026-10-26T05:00:00.000Z"
-          },
-          {
-            "title": "Crisis in Gaza: What to know and how to help - International Rescue Committee",
-            "source": "International Rescue Committee",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
-            "published_at": "2026-10-28T15:26:20.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -5192,6 +4918,280 @@
     },
     {
       "type": "Feature",
+      "id": "isr-gaza-theater-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.333,
+              31.5509
+            ],
+            [
+              34.3555,
+              31.5495
+            ],
+            [
+              34.3776,
+              31.5454
+            ],
+            [
+              34.3988,
+              31.5387
+            ],
+            [
+              34.4186,
+              31.5295
+            ],
+            [
+              34.4366,
+              31.5179
+            ],
+            [
+              34.4526,
+              31.5043
+            ],
+            [
+              34.4661,
+              31.4889
+            ],
+            [
+              34.4769,
+              31.472
+            ],
+            [
+              34.4847,
+              31.4539
+            ],
+            [
+              34.4895,
+              31.4351
+            ],
+            [
+              34.4911,
+              31.4159
+            ],
+            [
+              34.4894,
+              31.3967
+            ],
+            [
+              34.4846,
+              31.3779
+            ],
+            [
+              34.4767,
+              31.3599
+            ],
+            [
+              34.4659,
+              31.343
+            ],
+            [
+              34.4523,
+              31.3276
+            ],
+            [
+              34.4364,
+              31.314
+            ],
+            [
+              34.4184,
+              31.3025
+            ],
+            [
+              34.3986,
+              31.2933
+            ],
+            [
+              34.3775,
+              31.2866
+            ],
+            [
+              34.3555,
+              31.2825
+            ],
+            [
+              34.333,
+              31.2811
+            ],
+            [
+              34.3105,
+              31.2825
+            ],
+            [
+              34.2885,
+              31.2866
+            ],
+            [
+              34.2674,
+              31.2933
+            ],
+            [
+              34.2476,
+              31.3025
+            ],
+            [
+              34.2296,
+              31.314
+            ],
+            [
+              34.2137,
+              31.3276
+            ],
+            [
+              34.2001,
+              31.343
+            ],
+            [
+              34.1893,
+              31.3599
+            ],
+            [
+              34.1814,
+              31.3779
+            ],
+            [
+              34.1766,
+              31.3967
+            ],
+            [
+              34.1749,
+              31.4159
+            ],
+            [
+              34.1765,
+              31.4351
+            ],
+            [
+              34.1813,
+              31.4539
+            ],
+            [
+              34.1891,
+              31.472
+            ],
+            [
+              34.1999,
+              31.4889
+            ],
+            [
+              34.2134,
+              31.5043
+            ],
+            [
+              34.2294,
+              31.5179
+            ],
+            [
+              34.2474,
+              31.5295
+            ],
+            [
+              34.2672,
+              31.5387
+            ],
+            [
+              34.2884,
+              31.5454
+            ],
+            [
+              34.3105,
+              31.5495
+            ],
+            [
+              34.333,
+              31.5509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Gaza Strip High-Intensity Military & Humanitarian Theater [S4 · 15km]",
+        "id": "isr-gaza-theater",
+        "feature_role": "footprint_polygon",
+        "country_iso": "ISR",
+        "country_name": "Israel & Palestinian Territories",
+        "region_name": "Gaza Strip",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 4,
+        "scale_label": "Tier 5 · High-Intensity Urban Warfare & Siege Crisis",
+        "estimated_impact": "1.9M+ displaced; critical infrastructure & medical system collapse",
+        "coverage_radius_km": 15,
+        "duration_days": 1112,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.44000000000000006
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "isr-gaza-theater-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.333,
+          31.416
+        ]
+      },
+      "properties": {
+        "name": "Gaza Strip High-Intensity Military & Humanitarian Theater (ISR · S4)",
+        "id": "isr-gaza-theater",
+        "feature_role": "epicenter_point",
+        "country_iso": "ISR",
+        "country_name": "Israel & Palestinian Territories",
+        "region_name": "Gaza Strip",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 4,
+        "scale_label": "Tier 5 · High-Intensity Urban Warfare & Siege Crisis",
+        "estimated_impact": "1.9M+ displaced; critical infrastructure & medical system collapse",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 15,
+        "coverage_area_km2": 707,
+        "start_date": "2023-10-07",
+        "duration_days": 1112,
+        "duration_category": "entrenched",
+        "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
+        "key_actors": [
+          "Israel Defense Forces (IDF)",
+          "Hamas / PIJ Armed Wings"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-isr-mvxwq2ux",
+        "citations": [
+          {
+            "title": "Atrocity Alert No. 500: Israel and the Occupied Palestinian Territory, Sudan and Mali - Global Centre for the Responsibility to Protect",
+            "source": "Global Centre for the Responsibility to Protect",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjMXozNHlkX09oNnNYMGdMSEc1Y3pDQVVwdEE1ZzFuajYtRHFCSTE4UFRacnQweThKTjduS0kzNDRiZUtaOEw2X1JWR2xGNWtqaEFwSWhsTzVOUElxN1lZZXdiOVpwMGFCY0ItX3dB?oc=5",
+            "published_at": "2026-10-28T15:54:55.000Z"
+          },
+          {
+            "title": "Israel-Hamas War (Gaza Conflict) | Explanation, Summary, Ceasefire, Casualties, & Map - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUZSVWt0R3QwOVg1OENhbGZKXzBFbVk4Wi1kVGdvay1zRDN4Z2ZralpEZzVCV1N5Z2JUcUpYWFU1d3hLUThZVUxuN1JoTl9rLXJGMlhmT3o0NmdqR2c?oc=5",
+            "published_at": "2026-10-26T05:00:00.000Z"
+          },
+          {
+            "title": "UN panel accuses Israel of ‘extermination’ in West Bank, genocide in Gaza - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTR6dkhkUUFtWFkybVNYTlRKU2pEcENUZVZDR2xvN2RWZURVSE9HYUJ6ZUhTREV3ejhCLWtYaXAyWk1Nek5sM2RVOUNOYWJTbGtLUGVsTXo4WWNfOUtYUUhxaUwxWkdGSDJJZUkwOEJoY2wxQ1I2YmdKZ2dSTll0VlNjckR6NU5QVjh6Q2gyWVg2bU83ZzhUT2ZWeGxJaHYyeVVqM1hMLTBSQmNF0gGyAUFVX3lxTFAyeWNaVlNZdmptejJ5SFNxOHBiaUtpa0Nuak1BUGtCdHdPb0Z1R0NMNEcyVEswMHNYRy1RQkJkc2lfa0lRU0dJRkpMZUxqY21NdVpLS1ZBd05xT1lPWmtoQWJSWGNsRTdFQWwyRU42Y0NBdWNjR1J6X0xRbkZFaUFaWXdCNUNlcUV1X21yaFM1bG5YOXlxQnd6Nmpjb1g4eDZVYTFQOUg3U3lra2xyVjE3MkE?oc=5",
+            "published_at": "2026-10-27T04:07:06.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "isr-northern-front-footprint",
       "geometry": {
         "type": "Polygon",
@@ -5454,10 +5454,10 @@
             "published_at": "2026-10-26T05:00:00.000Z"
           },
           {
-            "title": "Crisis in Gaza: What to know and how to help - International Rescue Committee",
-            "source": "International Rescue Committee",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
-            "published_at": "2026-10-28T15:26:20.000Z"
+            "title": "UN panel accuses Israel of ‘extermination’ in West Bank, genocide in Gaza - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTR6dkhkUUFtWFkybVNYTlRKU2pEcENUZVZDR2xvN2RWZURVSE9HYUJ6ZUhTREV3ejhCLWtYaXAyWk1Nek5sM2RVOUNOYWJTbGtLUGVsTXo4WWNfOUtYUUhxaUwxWkdGSDJJZUkwOEJoY2wxQ1I2YmdKZ2dSTll0VlNjckR6NU5QVjh6Q2gyWVg2bU83ZzhUT2ZWeGxJaHYyeVVqM1hMLTBSQmNF0gGyAUFVX3lxTFAyeWNaVlNZdmptejJ5SFNxOHBiaUtpa0Nuak1BUGtCdHdPb0Z1R0NMNEcyVEswMHNYRy1RQkJkc2lfa0lRU0dJRkpMZUxqY21NdVpLS1ZBd05xT1lPWmtoQWJSWGNsRTdFQWwyRU42Y0NBdWNjR1J6X0xRbkZFaUFaWXdCNUNlcUV1X21yaFM1bG5YOXlxQnd6Nmpjb1g4eDZVYTFQOUg3U3lra2xyVjE3MkE?oc=5",
+            "published_at": "2026-10-27T04:07:06.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -9196,280 +9196,6 @@
     },
     {
       "type": "Feature",
-      "id": "ukr-donbas-conflict-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              38.646,
-              49.983
-            ],
-            [
-              38.9444,
-              49.9689
-            ],
-            [
-              39.2363,
-              49.9269
-            ],
-            [
-              39.5152,
-              49.8579
-            ],
-            [
-              39.775,
-              49.7634
-            ],
-            [
-              40.0103,
-              49.6456
-            ],
-            [
-              40.2161,
-              49.5069
-            ],
-            [
-              40.3882,
-              49.3503
-            ],
-            [
-              40.5233,
-              49.1793
-            ],
-            [
-              40.619,
-              48.9973
-            ],
-            [
-              40.6737,
-              48.8082
-            ],
-            [
-              40.6867,
-              48.616
-            ],
-            [
-              40.6583,
-              48.4244
-            ],
-            [
-              40.5895,
-              48.2375
-            ],
-            [
-              40.4821,
-              48.0589
-            ],
-            [
-              40.3385,
-              47.8922
-            ],
-            [
-              40.162,
-              47.7405
-            ],
-            [
-              39.9563,
-              47.607
-            ],
-            [
-              39.7254,
-              47.494
-            ],
-            [
-              39.4739,
-              47.4039
-            ],
-            [
-              39.2068,
-              47.3383
-            ],
-            [
-              38.9291,
-              47.2984
-            ],
-            [
-              38.646,
-              47.285
-            ],
-            [
-              38.3629,
-              47.2984
-            ],
-            [
-              38.0852,
-              47.3383
-            ],
-            [
-              37.8181,
-              47.4039
-            ],
-            [
-              37.5666,
-              47.494
-            ],
-            [
-              37.3357,
-              47.607
-            ],
-            [
-              37.13,
-              47.7405
-            ],
-            [
-              36.9535,
-              47.8922
-            ],
-            [
-              36.8099,
-              48.0589
-            ],
-            [
-              36.7025,
-              48.2375
-            ],
-            [
-              36.6337,
-              48.4244
-            ],
-            [
-              36.6053,
-              48.616
-            ],
-            [
-              36.6183,
-              48.8082
-            ],
-            [
-              36.673,
-              48.9973
-            ],
-            [
-              36.7687,
-              49.1793
-            ],
-            [
-              36.9038,
-              49.3503
-            ],
-            [
-              37.0759,
-              49.5069
-            ],
-            [
-              37.2817,
-              49.6456
-            ],
-            [
-              37.517,
-              49.7634
-            ],
-            [
-              37.7768,
-              49.8579
-            ],
-            [
-              38.0557,
-              49.9269
-            ],
-            [
-              38.3476,
-              49.9689
-            ],
-            [
-              38.646,
-              49.983
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict [S3 · 150km]",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "footprint_polygon",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "coverage_radius_km": 150,
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-donbas-conflict-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.646,
-          48.634
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict (UKR · S3)",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "epicenter_point",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 150,
-        "coverage_area_km2": 70686,
-        "start_date": "2014-02-21",
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
-        "key_actors": [
-          "Ukrainian Armed Forces",
-          "Russian-backed separatists"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mvwf1bt9",
-        "citations": [
-          {
-            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
-            "source": "CNBC",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
-            "published_at": "2026-10-25T18:18:30.000Z"
-          },
-          {
-            "title": "Russian Offensive Campaign Assessment, October 28, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2VRamFSMmpfX2J2VlE1OXVFSnBMdFVZUEZUbWtKSnNPaV81b1FRU3dpT2UzZUtDcUxCVUN3OE9IZ1F0Znp2dmVhelJXSE9ZUFZCN0pNQVdlcWpRVk1sbWxzdE5XX0k3MmxnTWdQTWhTMVQxQW95MG1xa1NIMkFFQnNPb19yTmVrcm5NTFNFb0lfU0pNTEJ6VGR4b2xkVE5hb2RPSm1Oa2w3SUk?oc=5",
-            "published_at": "2026-10-29T02:04:13.000Z"
-          },
-          {
-            "title": "Ukraine pauses strikes on Russian refineries after pressure from Trump, WSJ reports - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTzRwZjRhSTRCWExya3Z3cXViLVE1MVRNT0hLOGlQUFBidEM4eVdBM0VkRWdKVU9pa1VDdTduV2F1X3dSMldRcVJ5RDY0UVItSFhTWWVYbzBraHZOZU12WU0xUmZCR1paTW9wRmV1bVdLTTZVX0tmUDdSbE16ZGtDNk1HWExsbEx6TG9QNkVGR0hBRDlscU1NaEVtRy1OaEI1RjRkaGxzSjhJMTVhOXpxcGl1TS1wWExHZ3c0QkFJMU1YLWhn?oc=5",
-            "published_at": "2026-10-30T00:28:00.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "ind-manipur-imphal-buffer-footprint",
       "geometry": {
         "type": "Polygon",
@@ -10532,10 +10258,10 @@
             "published_at": "2026-10-26T05:00:00.000Z"
           },
           {
-            "title": "Crisis in Gaza: What to know and how to help - International Rescue Committee",
-            "source": "International Rescue Committee",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
-            "published_at": "2026-10-28T15:26:20.000Z"
+            "title": "UN panel accuses Israel of ‘extermination’ in West Bank, genocide in Gaza - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRTR6dkhkUUFtWFkybVNYTlRKU2pEcENUZVZDR2xvN2RWZURVSE9HYUJ6ZUhTREV3ejhCLWtYaXAyWk1Nek5sM2RVOUNOYWJTbGtLUGVsTXo4WWNfOUtYUUhxaUwxWkdGSDJJZUkwOEJoY2wxQ1I2YmdKZ2dSTll0VlNjckR6NU5QVjh6Q2gyWVg2bU83ZzhUT2ZWeGxJaHYyeVVqM1hMLTBSQmNF0gGyAUFVX3lxTFAyeWNaVlNZdmptejJ5SFNxOHBiaUtpa0Nuak1BUGtCdHdPb0Z1R0NMNEcyVEswMHNYRy1RQkJkc2lfa0lRU0dJRkpMZUxqY21NdVpLS1ZBd05xT1lPWmtoQWJSWGNsRTdFQWwyRU42Y0NBdWNjR1J6X0xRbkZFaUFaWXdCNUNlcUV1X21yaFM1bG5YOXlxQnd6Nmpjb1g4eDZVYTFQOUg3U3lra2xyVjE3MkE?oc=5",
+            "published_at": "2026-10-27T04:07:06.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -20130,6 +19856,280 @@
           }
         ],
         "marker-color": "#ff9f1c",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.646,
+              49.0837
+            ],
+            [
+              38.7437,
+              49.079
+            ],
+            [
+              38.8394,
+              49.0653
+            ],
+            [
+              38.931,
+              49.0427
+            ],
+            [
+              39.0166,
+              49.0117
+            ],
+            [
+              39.0946,
+              48.973
+            ],
+            [
+              39.1632,
+              48.9273
+            ],
+            [
+              39.2212,
+              48.8757
+            ],
+            [
+              39.2672,
+              48.8191
+            ],
+            [
+              39.3005,
+              48.7588
+            ],
+            [
+              39.3203,
+              48.696
+            ],
+            [
+              39.3264,
+              48.632
+            ],
+            [
+              39.3186,
+              48.568
+            ],
+            [
+              39.2972,
+              48.5055
+            ],
+            [
+              39.2626,
+              48.4456
+            ],
+            [
+              39.2156,
+              48.3895
+            ],
+            [
+              39.1572,
+              48.3384
+            ],
+            [
+              39.0886,
+              48.2933
+            ],
+            [
+              39.0111,
+              48.2551
+            ],
+            [
+              38.9264,
+              48.2246
+            ],
+            [
+              38.8361,
+              48.2024
+            ],
+            [
+              38.742,
+              48.1889
+            ],
+            [
+              38.646,
+              48.1843
+            ],
+            [
+              38.55,
+              48.1889
+            ],
+            [
+              38.4559,
+              48.2024
+            ],
+            [
+              38.3656,
+              48.2246
+            ],
+            [
+              38.2809,
+              48.2551
+            ],
+            [
+              38.2034,
+              48.2933
+            ],
+            [
+              38.1348,
+              48.3384
+            ],
+            [
+              38.0764,
+              48.3895
+            ],
+            [
+              38.0294,
+              48.4456
+            ],
+            [
+              37.9948,
+              48.5055
+            ],
+            [
+              37.9734,
+              48.568
+            ],
+            [
+              37.9656,
+              48.632
+            ],
+            [
+              37.9717,
+              48.696
+            ],
+            [
+              37.9915,
+              48.7588
+            ],
+            [
+              38.0248,
+              48.8191
+            ],
+            [
+              38.0708,
+              48.8757
+            ],
+            [
+              38.1288,
+              48.9273
+            ],
+            [
+              38.1974,
+              48.973
+            ],
+            [
+              38.2754,
+              49.0117
+            ],
+            [
+              38.361,
+              49.0427
+            ],
+            [
+              38.4526,
+              49.0653
+            ],
+            [
+              38.5483,
+              49.079
+            ],
+            [
+              38.646,
+              49.0837
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict [S1 · 50km]",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "footprint_polygon",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 1,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "coverage_radius_km": 50,
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.32
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.646,
+          48.634
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict (UKR · S1)",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "epicenter_point",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 1,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 50,
+        "coverage_area_km2": 7854,
+        "start_date": "2014-02-21",
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
+        "key_actors": [
+          "Ukrainian Armed Forces",
+          "Russian-backed separatists"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-ukr-mvxwm8zi",
+        "citations": [
+          {
+            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
+            "published_at": "2026-10-25T18:18:30.000Z"
+          },
+          {
+            "title": "Russian Offensive Campaign Assessment, October 28, 2026 - Institute for the Study of War",
+            "source": "Institute for the Study of War",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2VRamFSMmpfX2J2VlE1OXVFSnBMdFVZUEZUbWtKSnNPaV81b1FRU3dpT2UzZUtDcUxCVUN3OE9IZ1F0Znp2dmVhelJXSE9ZUFZCN0pNQVdlcWpRVk1sbWxzdE5XX0k3MmxnTWdQTWhTMVQxQW95MG1xa1NIMkFFQnNPb19yTmVrcm5NTFNFb0lfU0pNTEJ6VGR4b2xkVE5hb2RPSm1Oa2w3SUk?oc=5",
+            "published_at": "2026-10-29T02:04:13.000Z"
+          },
+          {
+            "title": "Ukraine pauses strikes on Russian refineries after pressure from Trump, WSJ reports - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTzRwZjRhSTRCWExya3Z3cXViLVE1MVRNT0hLOGlQUFBidEM4eVdBM0VkRWdKVU9pa1VDdTduV2F1X3dSMldRcVJ5RDY0UVItSFhTWWVYbzBraHZOZU12WU0xUmZCR1paTW9wRmV1bVdLTTZVX0tmUDdSbE16ZGtDNk1HWExsbEx6TG9QNkVGR0hBRDlscU1NaEVtRy1OaEI1RjRkaGxzSjhJMTVhOXpxcGl1TS1wWExHZ3c0QkFJMU1YLWhn?oc=5",
+            "published_at": "2026-10-30T00:28:00.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
         "marker-size": "medium"
       }
     },

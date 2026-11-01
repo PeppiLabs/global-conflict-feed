@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-10-31T13:10:21.577Z",
+    "generated_at": "2026-10-31T23:52:48.252Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -9191,280 +9191,6 @@
           }
         ],
         "marker-color": "#d946ef",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-donbas-conflict-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              38.646,
-              49.983
-            ],
-            [
-              38.9444,
-              49.9689
-            ],
-            [
-              39.2363,
-              49.9269
-            ],
-            [
-              39.5152,
-              49.8579
-            ],
-            [
-              39.775,
-              49.7634
-            ],
-            [
-              40.0103,
-              49.6456
-            ],
-            [
-              40.2161,
-              49.5069
-            ],
-            [
-              40.3882,
-              49.3503
-            ],
-            [
-              40.5233,
-              49.1793
-            ],
-            [
-              40.619,
-              48.9973
-            ],
-            [
-              40.6737,
-              48.8082
-            ],
-            [
-              40.6867,
-              48.616
-            ],
-            [
-              40.6583,
-              48.4244
-            ],
-            [
-              40.5895,
-              48.2375
-            ],
-            [
-              40.4821,
-              48.0589
-            ],
-            [
-              40.3385,
-              47.8922
-            ],
-            [
-              40.162,
-              47.7405
-            ],
-            [
-              39.9563,
-              47.607
-            ],
-            [
-              39.7254,
-              47.494
-            ],
-            [
-              39.4739,
-              47.4039
-            ],
-            [
-              39.2068,
-              47.3383
-            ],
-            [
-              38.9291,
-              47.2984
-            ],
-            [
-              38.646,
-              47.285
-            ],
-            [
-              38.3629,
-              47.2984
-            ],
-            [
-              38.0852,
-              47.3383
-            ],
-            [
-              37.8181,
-              47.4039
-            ],
-            [
-              37.5666,
-              47.494
-            ],
-            [
-              37.3357,
-              47.607
-            ],
-            [
-              37.13,
-              47.7405
-            ],
-            [
-              36.9535,
-              47.8922
-            ],
-            [
-              36.8099,
-              48.0589
-            ],
-            [
-              36.7025,
-              48.2375
-            ],
-            [
-              36.6337,
-              48.4244
-            ],
-            [
-              36.6053,
-              48.616
-            ],
-            [
-              36.6183,
-              48.8082
-            ],
-            [
-              36.673,
-              48.9973
-            ],
-            [
-              36.7687,
-              49.1793
-            ],
-            [
-              36.9038,
-              49.3503
-            ],
-            [
-              37.0759,
-              49.5069
-            ],
-            [
-              37.2817,
-              49.6456
-            ],
-            [
-              37.517,
-              49.7634
-            ],
-            [
-              37.7768,
-              49.8579
-            ],
-            [
-              38.0557,
-              49.9269
-            ],
-            [
-              38.3476,
-              49.9689
-            ],
-            [
-              38.646,
-              49.983
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict [S3 · 150km]",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "footprint_polygon",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "coverage_radius_km": 150,
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-donbas-conflict-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.646,
-          48.634
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict (UKR · S3)",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "epicenter_point",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 150,
-        "coverage_area_km2": 70686,
-        "start_date": "2014-02-21",
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
-        "key_actors": [
-          "Ukrainian Armed Forces",
-          "Russian-backed separatists"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mvwf1bt9",
-        "citations": [
-          {
-            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
-            "source": "CNBC",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
-            "published_at": "2026-10-25T18:18:30.000Z"
-          },
-          {
-            "title": "Russian Offensive Campaign Assessment, October 28, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2VRamFSMmpfX2J2VlE1OXVFSnBMdFVZUEZUbWtKSnNPaV81b1FRU3dpT2UzZUtDcUxCVUN3OE9IZ1F0Znp2dmVhelJXSE9ZUFZCN0pNQVdlcWpRVk1sbWxzdE5XX0k3MmxnTWdQTWhTMVQxQW95MG1xa1NIMkFFQnNPb19yTmVrcm5NTFNFb0lfU0pNTEJ6VGR4b2xkVE5hb2RPSm1Oa2w3SUk?oc=5",
-            "published_at": "2026-10-29T02:04:13.000Z"
-          },
-          {
-            "title": "Ukraine pauses strikes on Russian refineries after pressure from Trump, WSJ reports - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTzRwZjRhSTRCWExya3Z3cXViLVE1MVRNT0hLOGlQUFBidEM4eVdBM0VkRWdKVU9pa1VDdTduV2F1X3dSMldRcVJ5RDY0UVItSFhTWWVYbzBraHZOZU12WU0xUmZCR1paTW9wRmV1bVdLTTZVX0tmUDdSbE16ZGtDNk1HWExsbEx6TG9QNkVGR0hBRDlscU1NaEVtRy1OaEI1RjRkaGxzSjhJMTVhOXpxcGl1TS1wWExHZ3c0QkFJMU1YLWhn?oc=5",
-            "published_at": "2026-10-30T00:28:00.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
         "marker-size": "medium"
       }
     },
@@ -20135,6 +19861,280 @@
     },
     {
       "type": "Feature",
+      "id": "ukr-donbas-conflict-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.646,
+              48.9038
+            ],
+            [
+              38.7044,
+              48.901
+            ],
+            [
+              38.7616,
+              48.8928
+            ],
+            [
+              38.8164,
+              48.8793
+            ],
+            [
+              38.8677,
+              48.8608
+            ],
+            [
+              38.9144,
+              48.8376
+            ],
+            [
+              38.9556,
+              48.8103
+            ],
+            [
+              38.9904,
+              48.7794
+            ],
+            [
+              39.0182,
+              48.7455
+            ],
+            [
+              39.0383,
+              48.7093
+            ],
+            [
+              39.0504,
+              48.6717
+            ],
+            [
+              39.0542,
+              48.6333
+            ],
+            [
+              39.0498,
+              48.5949
+            ],
+            [
+              39.0371,
+              48.5573
+            ],
+            [
+              39.0165,
+              48.5213
+            ],
+            [
+              38.9884,
+              48.4876
+            ],
+            [
+              38.9535,
+              48.4569
+            ],
+            [
+              38.9123,
+              48.4298
+            ],
+            [
+              38.8657,
+              48.4068
+            ],
+            [
+              38.8148,
+              48.3885
+            ],
+            [
+              38.7604,
+              48.3751
+            ],
+            [
+              38.7038,
+              48.3669
+            ],
+            [
+              38.646,
+              48.3642
+            ],
+            [
+              38.5882,
+              48.3669
+            ],
+            [
+              38.5316,
+              48.3751
+            ],
+            [
+              38.4772,
+              48.3885
+            ],
+            [
+              38.4263,
+              48.4068
+            ],
+            [
+              38.3797,
+              48.4298
+            ],
+            [
+              38.3385,
+              48.4569
+            ],
+            [
+              38.3036,
+              48.4876
+            ],
+            [
+              38.2755,
+              48.5213
+            ],
+            [
+              38.2549,
+              48.5573
+            ],
+            [
+              38.2422,
+              48.5949
+            ],
+            [
+              38.2378,
+              48.6333
+            ],
+            [
+              38.2416,
+              48.6717
+            ],
+            [
+              38.2537,
+              48.7093
+            ],
+            [
+              38.2738,
+              48.7455
+            ],
+            [
+              38.3016,
+              48.7794
+            ],
+            [
+              38.3364,
+              48.8103
+            ],
+            [
+              38.3776,
+              48.8376
+            ],
+            [
+              38.4243,
+              48.8608
+            ],
+            [
+              38.4756,
+              48.8793
+            ],
+            [
+              38.5304,
+              48.8928
+            ],
+            [
+              38.5876,
+              48.901
+            ],
+            [
+              38.646,
+              48.9038
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict [S1 · 30km]",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "footprint_polygon",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 1,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "coverage_radius_km": 30,
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.32
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.646,
+          48.634
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict (UKR · S1)",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "epicenter_point",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 1,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 30,
+        "coverage_area_km2": 2827,
+        "start_date": "2014-02-21",
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
+        "key_actors": [
+          "Ukrainian Armed Forces",
+          "Russian-backed separatists"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-ukr-mvx1uiwg",
+        "citations": [
+          {
+            "title": "Ukraine disputes Elon Musk's claim that its military violated Starlink's terms of service - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSzV4Qlk0OW83LXBJTXJtcXZDbk9vQlhyRUtDQmFLY0c2TnprZjFSd2NOTDk1OWdCOVBGdGcwNGJJbTZZRGRjcDZRUUVTT1lPc25qejE5OEhNMjBVbDhSdUM3S2Z0anU5VWs2SzdkZjBaRzdHNnQwX3NoYzhSVExPRTRHb2NPcDRaZkp1OXNuLWJnbUZ5dW5abTU1Ump3RXVTSEJpRTJSZUhOUUhZd251RllTWl9HNUJwQnV6T25vQdIBxAFBVV95cUxPUnhEanlZWUxoREpqVVdmbVc4bnVpbk1kbTlfQUV0eXdGb0hWR2pNMGIyX1QwOVAtdFpDSElEVlFCWVNHeDRzVFJ5NUQ2YkJZMzFOYmtycEswNjNYbDAxSmhlWTVTTUxnVjBocThsQWx1R0x3YzZNSzBCM092cjc3RkFCTHRaRXV4emFaYTNKMWhPcDBzWm1IZm42aGtGNmk1bnlXNGc4dUFNTV9WZk1OLTRoVVAwT2czM25wUUVHUGlMS1ZV?oc=5",
+            "published_at": "2026-10-25T15:35:22.000Z"
+          },
+          {
+            "title": "Russian Offensive Campaign Assessment, October 28, 2026 - Institute for the Study of War",
+            "source": "Institute for the Study of War",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2VRamFSMmpfX2J2VlE1OXVFSnBMdFVZUEZUbWtKSnNPaV81b1FRU3dpT2UzZUtDcUxCVUN3OE9IZ1F0Znp2dmVhelJXSE9ZUFZCN0pNQVdlcWpRVk1sbWxzdE5XX0k3MmxnTWdQTWhTMVQxQW95MG1xa1NIMkFFQnNPb19yTmVrcm5NTFNFb0lfU0pNTEJ6VGR4b2xkVE5hb2RPSm1Oa2w3SUk?oc=5",
+            "published_at": "2026-10-29T02:04:13.000Z"
+          },
+          {
+            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
+            "published_at": "2026-10-25T18:18:30.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "ukr-starlink-issue-footprint",
       "geometry": {
         "type": "Polygon",
@@ -20385,10 +20385,10 @@
         "review_case_id": "case-ukr-mvq307lw",
         "citations": [
           {
-            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
-            "source": "CNBC",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
-            "published_at": "2026-10-25T18:18:30.000Z"
+            "title": "Ukraine disputes Elon Musk's claim that its military violated Starlink's terms of service - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSzV4Qlk0OW83LXBJTXJtcXZDbk9vQlhyRUtDQmFLY0c2TnprZjFSd2NOTDk1OWdCOVBGdGcwNGJJbTZZRGRjcDZRUUVTT1lPc25qejE5OEhNMjBVbDhSdUM3S2Z0anU5VWs2SzdkZjBaRzdHNnQwX3NoYzhSVExPRTRHb2NPcDRaZkp1OXNuLWJnbUZ5dW5abTU1Ump3RXVTSEJpRTJSZUhOUUhZd251RllTWl9HNUJwQnV6T25vQdIBxAFBVV95cUxPUnhEanlZWUxoREpqVVdmbVc4bnVpbk1kbTlfQUV0eXdGb0hWR2pNMGIyX1QwOVAtdFpDSElEVlFCWVNHeDRzVFJ5NUQ2YkJZMzFOYmtycEswNjNYbDAxSmhlWTVTTUxnVjBocThsQWx1R0x3YzZNSzBCM092cjc3RkFCTHRaRXV4emFaYTNKMWhPcDBzWm1IZm42aGtGNmk1bnlXNGc4dUFNTV9WZk1OLTRoVVAwT2czM25wUUVHUGlMS1ZV?oc=5",
+            "published_at": "2026-10-25T15:35:22.000Z"
           },
           {
             "title": "Russian Offensive Campaign Assessment, October 28, 2026 - Institute for the Study of War",
@@ -20397,10 +20397,10 @@
             "published_at": "2026-10-29T02:04:13.000Z"
           },
           {
-            "title": "Ukraine pauses strikes on Russian refineries after pressure from Trump, WSJ reports - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTzRwZjRhSTRCWExya3Z3cXViLVE1MVRNT0hLOGlQUFBidEM4eVdBM0VkRWdKVU9pa1VDdTduV2F1X3dSMldRcVJ5RDY0UVItSFhTWWVYbzBraHZOZU12WU0xUmZCR1paTW9wRmV1bVdLTTZVX0tmUDdSbE16ZGtDNk1HWExsbEx6TG9QNkVGR0hBRDlscU1NaEVtRy1OaEI1RjRkaGxzSjhJMTVhOXpxcGl1TS1wWExHZ3c0QkFJMU1YLWhn?oc=5",
-            "published_at": "2026-10-30T00:28:00.000Z"
+            "title": "Ukraine disputes Elon Musk’s claim that its military violated Starlink terms during drone operations - CNBC",
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZEVnZGFIdVlkM2pfTFJET2U3V3lmOFRXN056cEtoTlEtMjNuYmlSSXdnNGM0dkJZQWx6c3Q2bFVRS2FFTzFZWHZDd0ZaY3BvVUhnNUNmSVlfZG1LdWxpM3lSR1R6anpqVmVYWmNqYmNoVGFkNjZMb19IeV_SAYIBQVVfeXFMT1NhaEV1bVRTRUp2LWRJTFRrQk9ZR2ViTkFaRnBaNTdLSXVLUnRBbTdmWHFOTm5vQU5obUFITGktQTJUMmxvbXdrVm0zQTlsQ3B3YVU4VXdKZmNkNjI2SC1rNjdWYy02YTZ4eUs3bW5Xdm8xXzktXzJ4cXRrajFNTFhpUQ?oc=5",
+            "published_at": "2026-10-25T18:18:30.000Z"
           }
         ],
         "marker-color": "#ff2442",
