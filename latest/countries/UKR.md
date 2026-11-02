@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Ukraine (UKR)
-**Update Date:** 2026-11-01 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
+**Update Date:** 2026-11-02 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Ukraine (UKR) on 2026-11-01 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Ukraine (UKR) on 2026-11-02 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 1 · Coverage 50 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.
