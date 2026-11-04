@@ -2,19 +2,19 @@
 
 Maintained by **Peppi Labs** ([`PeppiLabs/global-conflict-feed`](https://github.com/PeppiLabs/global-conflict-feed)) for the **Global Unrest** 3D globe layer in [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view).
 
-This repository contains the daily verified snapshot of global armed conflicts, civil unrest, insurgencies, political crises, and border/maritime standoffs across all **280 countries and territories**, audited by a multi-agent verification pipeline and a **3-Agent Review Board**.
+This repository contains the daily verified snapshot of global armed conflicts, civil unrest, insurgencies, political crises, and border/maritime standoffs across all **282 countries and territories**, audited by a multi-agent verification pipeline and a **3-Agent Review Board**.
 
 ---
 
 ## Latest Daily Batch Snapshot
 
-- **Batch Date**: `2026-11-03`
-- **Generated At**: `2026-11-03T14:10:20.316Z`
-- **Total Countries & Territories Monitored**: **280**
-- **Countries with Active Unrest / Conflict**: **69**
+- **Batch Date**: `2026-11-04`
+- **Generated At**: `2026-11-04T14:10:18.807Z`
+- **Total Countries & Territories Monitored**: **282**
+- **Countries with Active Unrest / Conflict**: **71**
 - **Baseline Peaceful / Stable Countries**: **211**
 - **Active Geocoded Conflict & Unrest Zones**: **76**
-- **3-Agent Review Board Rulings**: **468**
+- **3-Agent Review Board Rulings**: **518**
 
 ---
 
@@ -43,7 +43,7 @@ Each daily batch is produced by a three-tier verification workflow:
 
 ---
 
-## Active Country Dossiers (2026-11-03)
+## Active Country Dossiers (2026-11-04)
 
 | Country | Threat Level | Dominant Unrest Type | Active Zones | Verified / Board-Reviewed | Dossier Files |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -59,8 +59,10 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Sudan** (`SDN`) | Tier 5 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/SDN.json) · [1-Page Brief](latest/countries/SDN.md) |
 | **Democratic Republic of the Congo** (`COD`) | Tier 5 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/COD.json) · [1-Page Brief](latest/countries/COD.md) |
 | **Syria** (`SYR`) | Tier 5 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/SYR.json) · [1-Page Brief](latest/countries/SYR.md) |
+| **Ukraine** (`UKR`) | Tier 5 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Lebanon** (`LBN`) | Tier 5 | Armed Conflict / War | 1 | 1 / 0 | [JSON](latest/countries/LBN.json) · [1-Page Brief](latest/countries/LBN.md) |
 | **Russia** (`RUS`) | Tier 5 | Armed Conflict / War | 1 | 1 / 0 | [JSON](latest/countries/RUS.json) · [1-Page Brief](latest/countries/RUS.md) |
+| **Israel & Palestinian Territories** (`ISR`) | Tier 4 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 4 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 4 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 4 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
@@ -69,6 +71,7 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Mexico** (`MEX`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/MEX.json) · [1-Page Brief](latest/countries/MEX.md) |
 | **Nigeria** (`NGA`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/NGA.json) · [1-Page Brief](latest/countries/NGA.md) |
 | **Pakistan** (`PAK`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/PAK.json) · [1-Page Brief](latest/countries/PAK.md) |
+| **Ukraine** (`UKR`) | Tier 4 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Ukraine** (`UKR`) | Tier 4 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Yemen** (`YEM`) | Tier 4 | Border & Maritime Standoff | 2 | 2 / 0 | [JSON](latest/countries/YEM.json) · [1-Page Brief](latest/countries/YEM.md) |
 | **Burkina Faso** (`BFA`) | Tier 4 | Insurgency / Militia / Terror | 1 | 1 / 0 | [JSON](latest/countries/BFA.json) · [1-Page Brief](latest/countries/BFA.md) |
@@ -89,7 +92,6 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 2 | 2 / 1 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
-| **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 2 | 2 / 0 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Afghanistan** (`AFG`) | Tier 3 | Insurgency / Militia / Terror | 1 | 1 / 0 | [JSON](latest/countries/AFG.json) · [1-Page Brief](latest/countries/AFG.md) |
 | **Argentina** (`ARG`) | Tier 3 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/ARG.json) · [1-Page Brief](latest/countries/ARG.md) |
