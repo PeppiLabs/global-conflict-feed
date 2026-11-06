@@ -1,21 +1,21 @@
 {
-  "id": "ISR:2026-11-05",
+  "id": "ISR:2026-11-06",
   "country_iso": "ISR",
   "country_name": "Israel & Palestinian Territories",
-  "update_date": "2026-11-05",
-  "overall_threat_level": 4,
+  "update_date": "2026-11-06",
+  "overall_threat_level": 5,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-05 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Israel & Palestinian Territories (ISR) on 2026-11-05 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 4 · Coverage 15 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Upper Galilee & Blue Line Cross-Border Sector (Northern District / South Lebanon Frontier):** `armed_conflict` · Scale Tier 4 · Coverage 65 km (provincial_corridor) · Duration 1111d (entrenched) — Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gaza Strip, Northern District / South Lebanon Frontier, Tel Aviv District with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Gaza Strip High-Intensity Military & Humanitarian Theater\") was escalated to the 3-Agent Review Board (`case-isr-mw3mhif5`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Israel & Palestinian Territories (ISR) on 2026-11-06 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 5 · Coverage 30 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Upper Galilee & Blue Line Cross-Border Sector (Northern District / South Lebanon Frontier):** `armed_conflict` · Scale Tier 4 · Coverage 65 km (provincial_corridor) · Duration 1111d (entrenched) — Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gaza Strip, Northern District / South Lebanon Frontier, Tel Aviv District with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Gaza Strip High-Intensity Military & Humanitarian Theater\") was escalated to the 3-Agent Review Board (`case-isr-mw51xb7y`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 3,
   "verified_count": 3,
   "disputed_count": 1,
   "citations": [
     {
-      "title": "Displacement deepens as Israeli forces push Palestinians into shrinking space [EN/AR] - occupied Palestinian territory - ReliefWeb",
-      "source": "ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaFdoVlFod0ZkSWVWbnBUQlJ4dnVOQXFPUDVQN3N5emRJSjBYQTJWcEs0TUZIYnlSRXBZZUp0d2x3X3pZcHdEX19meExOSWh2TUtEcHJMOHFDSHZfcFVhdVZvOUpLb3VOSHNPMlRkWWtMMmxzYkc2S2FMSFc0ZEx1U3N3Rkhwczd1czdLdGFmTjhvOXc3WDhPOF9SbTBWVThBZUl0bHVMSFhZTkowRDZSYk5SVy1YVkZzNk8tczF3NFhYc2RKOVNSUTVjdGZwLTQ?oc=5",
-      "published_at": "2026-10-30T08:33:07.000Z"
+      "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+      "source": "Amnesty International",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
+      "published_at": "2026-11-05T13:13:38.000Z"
     },
     {
       "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
@@ -36,51 +36,51 @@
       "published_at": "2026-10-30T13:10:41.000Z"
     },
     {
-      "title": "Microsoft cloud in Ireland under fire for hosting Israeli app used to monitor Palestinians in occupied West Bank - EUobserver",
-      "source": "EUobserver",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM3RvUkNZcmlET0pUdzEtWjJPWm5mWF9talEtdFBmcXJnck0yRHhZa3dFSk42S3lnaWdtX0pNNDhsVGhhUW5yLTVBUHQ3OVVHMTRvVEw3dDhsYVJkSXUwaHh2a1pqTmRTczRzcUFfN2pjSHZmNDVMZmF5MW8yX1NnU0h5b2RvbGd1cHpUdExnRk1KUUJ2bU1BQ2RITlYwMHVtVlphZzUzT1dyTTR1QjdyQVRpOHBaOXFSMXVEa3I2YlBuWUJ6dUczN3Q0dmREM0xkTkhqVmhjdUtOeU0?oc=5",
-      "published_at": "2026-11-03T15:49:07.000Z"
+      "title": "Spotlight on Terrorism and the Israeli-Palestinian Conflict (October 28 – November 3, 2026) - The Amit Terrorism and Intelligence Research Institute",
+      "source": "The Amit Terrorism and Intelligence Research Institute",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVNzdktib1JSVExhRl9aSDRTTGZUYm0ydW0yTFFSSnB1VWI0YU5jRnJ4ZF9HWkVLUGtSYmxick9OcW9Ld2NaUkRQc2doWS1IdGQ2R2FoS2pORTFxVkNyZXJITmgxdGNXOERyUlZWTm12Z3RTSF9PQlFCVGdjS0ZCVUw2MXNIQUxTazJHb0RVSnRjZ243WEZIWEFyTloxSENLcUU0TmNuUjc4WXd0aU9Hcld1QjdiNDRDSUFiNmJJcExuUQ?oc=5",
+      "published_at": "2026-11-04T10:09:39.000Z"
     },
     {
-      "title": "Israel army withdraws after Hebron operation - Al-Monitor",
-      "source": "Al-Monitor",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOEtWSjR4Q0VjMUpMQU13TnZNd0s4ZUFrVXM5NTFEaVBzYS14TkJTLWFuNmdtdVlENGtid244ZHJFa3pXWUVHbVotSlRDRk9mQVdaY3N4UnFreFduZnEyb0MzcHhvTDZERGZFZDZjQlltVW9hNUhFY1R4dy1uWFhSeHh3ZHQtY1JLY2x0R3RHdGN3RnM?oc=5",
-      "published_at": "2026-11-02T10:52:12.000Z"
+      "title": "Issa Amro / Youth Against Settlements - Right Livelihood",
+      "source": "Right Livelihood",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0k2OVVFRGVDVXp2cERaeUVzVHlJRzE5UC1fZlFTWFFjcVlnOHNfTmZvemJod0RlSlBNUVpQS240VjFtU2NJSkxBSDlVX2tEV0JKbjVycEJNTXpYclJrX0x0UklwaGQ2X3RBT1d3RG1Ha1lWY1dLYy1oMi1NR2lyX2RGTjBpdm0ybXNMUHRGb3VEOE5tUVRZMkVSd1N6MjA?oc=5",
+      "published_at": "2026-11-01T00:00:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-11-05T14:08:41.941Z",
+      "timestamp": "2026-11-06T14:08:39.493Z",
       "status": "COMPLETED",
-      "durationMs": 11,
+      "durationMs": 6,
       "message": "Triaged 6 daily news items for Israel & Palestinian Territories (ISR) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (ISR)",
       "role": "country_collector",
-      "timestamp": "2026-11-05T14:08:41.943Z",
+      "timestamp": "2026-11-06T14:08:39.495Z",
       "status": "PROPOSED",
       "durationMs": 2,
-      "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" [armed_conflict, Scale 4, 15km]; \"Upper Galilee & Blue Line Cross-Border Sector\" [armed_conflict, Scale 4, 65km]; \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
+      "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" [armed_conflict, Scale 5, 30km]; \"Upper Galilee & Blue Line Cross-Border Sector\" [armed_conflict, Scale 4, 65km]; \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Auditing \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against 6 cited news URLs. Checking whether scale_level=4 and coverage_radius_km=15 are strictly proportional to today's documented events.",
-      "timestamp": "2026-11-05T14:09:26.950Z",
+      "thinking": "Auditing \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against 6 cited news URLs. Checking whether scale_level=5 and coverage_radius_km=30 are strictly proportional to today's documented events.",
+      "timestamp": "2026-11-06T14:09:24.499Z",
       "status": "DISAGREE_ESCALATE",
-      "durationMs": 45007,
+      "durationMs": 45003,
       "message": "[DISPUTE ESCALATION on \"Gaza Strip High-Intensity Military & Humanitarian Theater\"] Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
     },
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-11-05T14:10:11.970Z",
+      "timestamp": "2026-11-06T14:10:09.553Z",
       "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-isr-mw3mhif5",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 4 (15 km radius)."
+      "reviewCaseId": "case-isr-mw51xb7y",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 (30 km radius)."
     }
   ],
   "conflict_areas": [
@@ -88,7 +88,7 @@
       "id": "isr-gaza-theater",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-05",
+      "update_date": "2026-11-06",
       "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
       "region_name": "Gaza Strip",
       "lat": 31.416,
@@ -96,13 +96,13 @@
       "conflict_type": "armed_conflict",
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
-      "scale_level": 4,
+      "scale_level": 5,
       "scale_label": "Tier 5 · High-Intensity Urban Warfare & Siege Crisis",
       "estimated_impact": "1.9M+ displaced; critical infrastructure & medical system collapse",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 15,
-      "coverage_area_km2": 707,
+      "coverage_radius_km": 30,
+      "coverage_area_km2": 2827,
       "start_date": "2023-10-07",
       "duration_days": 1112,
       "duration_category": "entrenched",
@@ -115,13 +115,13 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-isr-mw3mhif5",
+      "review_case_id": "case-isr-mw51xb7y",
       "citations": [
         {
-          "title": "Displacement deepens as Israeli forces push Palestinians into shrinking space [EN/AR] - occupied Palestinian territory - ReliefWeb",
-          "source": "ReliefWeb",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaFdoVlFod0ZkSWVWbnBUQlJ4dnVOQXFPUDVQN3N5emRJSjBYQTJWcEs0TUZIYnlSRXBZZUp0d2x3X3pZcHdEX19meExOSWh2TUtEcHJMOHFDSHZfcFVhdVZvOUpLb3VOSHNPMlRkWWtMMmxzYkc2S2FMSFc0ZEx1U3N3Rkhwczd1czdLdGFmTjhvOXc3WDhPOF9SbTBWVThBZUl0bHVMSFhZTkowRDZSYk5SVy1YVkZzNk8tczF3NFhYc2RKOVNSUTVjdGZwLTQ?oc=5",
-          "published_at": "2026-10-30T08:33:07.000Z"
+          "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+          "source": "Amnesty International",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
+          "published_at": "2026-11-05T13:13:38.000Z"
         },
         {
           "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
@@ -136,13 +136,13 @@
           "published_at": "2026-10-31T17:55:26.000Z"
         }
       ],
-      "updated_at": "2026-11-05T14:10:11.970Z"
+      "updated_at": "2026-11-06T14:10:09.553Z"
     },
     {
       "id": "isr-northern-front",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-05",
+      "update_date": "2026-11-06",
       "title": "Upper Galilee & Blue Line Cross-Border Sector",
       "region_name": "Northern District / South Lebanon Frontier",
       "lat": 33.082,
@@ -172,10 +172,10 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Displacement deepens as Israeli forces push Palestinians into shrinking space [EN/AR] - occupied Palestinian territory - ReliefWeb",
-          "source": "ReliefWeb",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaFdoVlFod0ZkSWVWbnBUQlJ4dnVOQXFPUDVQN3N5emRJSjBYQTJWcEs0TUZIYnlSRXBZZUp0d2x3X3pZcHdEX19meExOSWh2TUtEcHJMOHFDSHZfcFVhdVZvOUpLb3VOSHNPMlRkWWtMMmxzYkc2S2FMSFc0ZEx1U3N3Rkhwczd1czdLdGFmTjhvOXc3WDhPOF9SbTBWVThBZUl0bHVMSFhZTkowRDZSYk5SVy1YVkZzNk8tczF3NFhYc2RKOVNSUTVjdGZwLTQ?oc=5",
-          "published_at": "2026-10-30T08:33:07.000Z"
+          "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+          "source": "Amnesty International",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
+          "published_at": "2026-11-05T13:13:38.000Z"
         },
         {
           "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
@@ -190,13 +190,13 @@
           "published_at": "2026-10-31T17:55:26.000Z"
         }
       ],
-      "updated_at": "2026-11-05T14:10:11.970Z"
+      "updated_at": "2026-11-06T14:10:09.553Z"
     },
     {
       "id": "isr-telaviv-protest",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-05",
+      "update_date": "2026-11-06",
       "title": "Tel Aviv Hostage Square & Kaplan Street Civic Rally",
       "region_name": "Tel Aviv District",
       "lat": 32.075,
@@ -227,10 +227,10 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Displacement deepens as Israeli forces push Palestinians into shrinking space [EN/AR] - occupied Palestinian territory - ReliefWeb",
-          "source": "ReliefWeb",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaFdoVlFod0ZkSWVWbnBUQlJ4dnVOQXFPUDVQN3N5emRJSjBYQTJWcEs0TUZIYnlSRXBZZUp0d2x3X3pZcHdEX19meExOSWh2TUtEcHJMOHFDSHZfcFVhdVZvOUpLb3VOSHNPMlRkWWtMMmxzYkc2S2FMSFc0ZEx1U3N3Rkhwczd1czdLdGFmTjhvOXc3WDhPOF9SbTBWVThBZUl0bHVMSFhZTkowRDZSYk5SVy1YVkZzNk8tczF3NFhYc2RKOVNSUTVjdGZwLTQ?oc=5",
-          "published_at": "2026-10-30T08:33:07.000Z"
+          "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+          "source": "Amnesty International",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
+          "published_at": "2026-11-05T13:13:38.000Z"
         },
         {
           "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
@@ -245,10 +245,110 @@
           "published_at": "2026-10-31T17:55:26.000Z"
         }
       ],
-      "updated_at": "2026-11-05T14:10:11.970Z"
+      "updated_at": "2026-11-06T14:10:09.553Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-isr-mw51xb7y",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-theater",
+      "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "update_date": "2026-11-06",
+      "dispute_reason": "Calibration of Scale Level (Tier 5) and Geographic Coverage Radius (30 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+      "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 5, 30 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-06T14:10:09.550Z",
+          "message": "Audited 6 primary news URLs for \"Gaza Strip High-Intensity Military & Humanitarian Theater\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-06T14:10:09.551Z",
+          "message": "Geospatial and scale check confirms Scale Tier 5 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-06T14:10:09.551Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 5 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 30,
+          "to": 30
+        }
+      },
+      "created_at": "2026-11-06T14:10:09.553Z"
+    },
+    {
+      "id": "case-isr-mw51vdnr",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-theater",
+      "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "update_date": "2026-11-06",
+      "dispute_reason": "The scale_level and coverage_radius_km do not fully capture the extensive geographic scope of the conflict.",
+      "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 4, 15 km radius).",
+      "verifier_thinking": "\nAlright, let's break this down. The Country Collector Agent has proposed a conflict area in the Gaza Strip as a high-intensity armed conflict. They've cited several news sources, including Amnesty International, Reuters, and Al Jazeera, which all report on casualties and humanitarian crises in Gaza due to Israeli strikes. \n\nLooking at the proposed area, it's categorized under \"armed_conflict\" with a scale_level of 4, which is labeled as Tier 5. The coverage radius is set at 15 km, which seems a bit narrow given the extensive operations in the Gaza Strip. The duration is over a thousand days, which definitely fits the \"entrenched\" category.\n\nHowever, I'm concerned about the scale_level. The Gaza Strip is a confined area, but the conflict's intensity and widespread impact might warrant a higher scale_level, maybe 5. Also, the coverage_radius_km of 15 km might not capture the full scope, especially since the conflict affects a significant portion of the area. Expanding it to 30 km could provide a more accurate representation.\n\nThe conflict_type is correctly identified as \"armed_conflict,\" but considering the ongoing nature and scale, maybe it should be re-evaluated to ensure it's the most appropriate classification. \n\nIn summary, while the proposed area is mostly accurate, adjusting the scale_level and coverage_radius_km would better reflect the current situation based on the cited news and schema rules.\n",
+      "verifier_objection": "The proposed coverage_radius_km of 15 km may underestimate the geographic extent of the conflict, as evidenced by news reports indicating widespread operations across the Gaza Strip. Adjusting the scale_level to 5 and increasing the coverage_radius_km to 30 km would better reflect the conflict's scope.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-06T14:08:39.399Z",
+          "message": "Audited 6 primary news URLs for \"Gaza Strip High-Intensity Military & Humanitarian Theater\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-06T14:08:39.399Z",
+          "message": "Geospatial and scale check confirms Scale Tier 5 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-06T14:08:39.399Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 5 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 15,
+          "to": 30
+        }
+      },
+      "created_at": "2026-11-06T14:08:39.400Z"
+    },
     {
       "id": "case-isr-mw3mhif5",
       "country_iso": "ISR",
@@ -1200,5 +1300,5 @@
       "created_at": "2026-10-27T13:08:55.809Z"
     }
   ],
-  "updated_at": "2026-11-05T14:10:11.970Z"
+  "updated_at": "2026-11-06T14:10:09.553Z"
 }
