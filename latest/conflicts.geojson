@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-11-06T14:10:14.461Z",
+    "generated_at": "2026-11-07T14:10:18.027Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -880,25 +880,25 @@
         ],
         "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
-        "review_case_id": "case-isr-mw51xb7y",
+        "review_case_id": "case-isr-mw6hd8rl",
         "citations": [
           {
-            "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+            "title": "Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
             "source": "Amnesty International",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
             "published_at": "2026-11-05T13:13:38.000Z"
-          },
-          {
-            "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY19KZDAxQzZjOUlldUhfSTJfRlBVUXVhVXprMkw3UXBfX2ZTWDBCa1ExcVpCSXU5NHhiUDloQk9XX2JRXzBtTzM0XzlsTHI1Z3FMODJISDRoSTYyTmFyNTBHaHFvUGxzRlljU0NPRHprVjZiNFBRSWtXeGhueFlGX1NGRG9fTjBwS3hlZVdlNDM1ejlEWmt3TDRhSTBPbTFDSlZQMHJR?oc=5",
-            "published_at": "2026-11-02T13:23:35.000Z"
           },
           {
             "title": "At least four Palestinians killed in Gaza as Israeli attacks continue - Al Jazeera",
             "source": "Al Jazeera",
             "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzNBRm5Tcjlhb25TTHRJOVdVd0tHRl9wTnY1Nk1lUmU1RlhtaVVsdEJ4Q1Y4Q01HallYV1VVcXpRaDFOVXRYN21CbHNRYlV6akI5Q0wyNEZTSWhwZ281bm5aek94WlpaZFUyVFcyTEZoNFFzeXlWZXYxVzJXdDRoMi1XamVtX1ZEVnFEVzhGTE9aUUw3UFNoRzlkaFpNTWJyYWV0TjJqdTZZbEZMS19rYtIBtgFBVV95cUxPTVdqUERHZnRLbGhqLU84MjljNjhack95TEMxaGxMWU9QdlpqYmk4b2tFWVFsY25peS12TF9HbGdCNlE0SWpSMnU4TUlPcHdwRHA1NENuN3Z3LTZpRGk0Yzg1WU5uYnVlQTloQzduY0ZLd0hoeXhiSnh1NmJXZjlSUm9KM09veWtUZTM0VDRBaEtlamYwdjFJRTV1M1BfekUyQWRXWW9UMmlqWUJPcXNlQWpYd1ZlZw?oc=5",
             "published_at": "2026-10-31T17:55:26.000Z"
+          },
+          {
+            "title": "Issa Amro / Youth Against Settlements - Right Livelihood",
+            "source": "Right Livelihood",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0k2OVVFRGVDVXp2cERaeUVzVHlJRzE5UC1fZlFTWFFjcVlnOHNfTmZvemJod0RlSlBNUVpQS240VjFtU2NJSkxBSDlVX2tEV0JKbjVycEJNTXpYclJrX0x0UklwaGQ2X3RBT1d3RG1Ha1lWY1dLYy1oMi1NR2lyX2RGTjBpdm0ybXNMUHRGb3VEOE5tUVRZMkVSd1N6MjA?oc=5",
+            "published_at": "2026-11-01T00:00:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -4924,6 +4924,280 @@
     },
     {
       "type": "Feature",
+      "id": "ukr-donbas-conflict-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.646,
+              49.983
+            ],
+            [
+              38.9444,
+              49.9689
+            ],
+            [
+              39.2363,
+              49.9269
+            ],
+            [
+              39.5152,
+              49.8579
+            ],
+            [
+              39.775,
+              49.7634
+            ],
+            [
+              40.0103,
+              49.6456
+            ],
+            [
+              40.2161,
+              49.5069
+            ],
+            [
+              40.3882,
+              49.3503
+            ],
+            [
+              40.5233,
+              49.1793
+            ],
+            [
+              40.619,
+              48.9973
+            ],
+            [
+              40.6737,
+              48.8082
+            ],
+            [
+              40.6867,
+              48.616
+            ],
+            [
+              40.6583,
+              48.4244
+            ],
+            [
+              40.5895,
+              48.2375
+            ],
+            [
+              40.4821,
+              48.0589
+            ],
+            [
+              40.3385,
+              47.8922
+            ],
+            [
+              40.162,
+              47.7405
+            ],
+            [
+              39.9563,
+              47.607
+            ],
+            [
+              39.7254,
+              47.494
+            ],
+            [
+              39.4739,
+              47.4039
+            ],
+            [
+              39.2068,
+              47.3383
+            ],
+            [
+              38.9291,
+              47.2984
+            ],
+            [
+              38.646,
+              47.285
+            ],
+            [
+              38.3629,
+              47.2984
+            ],
+            [
+              38.0852,
+              47.3383
+            ],
+            [
+              37.8181,
+              47.4039
+            ],
+            [
+              37.5666,
+              47.494
+            ],
+            [
+              37.3357,
+              47.607
+            ],
+            [
+              37.13,
+              47.7405
+            ],
+            [
+              36.9535,
+              47.8922
+            ],
+            [
+              36.8099,
+              48.0589
+            ],
+            [
+              36.7025,
+              48.2375
+            ],
+            [
+              36.6337,
+              48.4244
+            ],
+            [
+              36.6053,
+              48.616
+            ],
+            [
+              36.6183,
+              48.8082
+            ],
+            [
+              36.673,
+              48.9973
+            ],
+            [
+              36.7687,
+              49.1793
+            ],
+            [
+              36.9038,
+              49.3503
+            ],
+            [
+              37.0759,
+              49.5069
+            ],
+            [
+              37.2817,
+              49.6456
+            ],
+            [
+              37.517,
+              49.7634
+            ],
+            [
+              37.7768,
+              49.8579
+            ],
+            [
+              38.0557,
+              49.9269
+            ],
+            [
+              38.3476,
+              49.9689
+            ],
+            [
+              38.646,
+              49.983
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict [S4 · 150km]",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "footprint_polygon",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 4,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "coverage_radius_km": 150,
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.44000000000000006
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.646,
+          48.634
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict (UKR · S4)",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "epicenter_point",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 4,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 150,
+        "coverage_area_km2": 70686,
+        "start_date": "2014-02-21",
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
+        "key_actors": [
+          "Ukrainian Armed Forces",
+          "Russian-backed separatists"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-ukr-mw6h9abk",
+        "citations": [
+          {
+            "title": "War in Ukraine | Global Conflict Tracker - Council on Foreign Relations",
+            "source": "Council on Foreign Relations",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzNzUzWFZFa3dRQ094S3NlRzRSbVloSUU5ZGhYSHZBLUYxdTlvdGdaTmN6b09EOGZlYmVTaGRnSFVzbk12T0Z4bDJJTnF6bGI4S1ZaVXhNUDY3cEJweFJVVWZZQ2c4T0NOT3lWVy1BMHFFRGJNdUQ5Rg?oc=5",
+            "published_at": "2026-11-05T00:00:00.000Z"
+          },
+          {
+            "title": "Ukraine probes clashes at military recruitment dorm - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmhmRFBQSUg4SUNnYXlUZE1qdjlJb19HYzdkeHhFaXNSeHI5aW44LUhta3M0ckk2d0N3Z1dRcFB4U0Z2ZHdNMnVucl8tNTlyUGx6RU5UQmYxRFFmOTVjZEI3c1VjTU9vN1dyb1I4UGFmUDJzbWZCSm4tekxhLUowUzZSRXdmV1dLTmhsWklwdmI4bE05?oc=5",
+            "published_at": "2026-11-03T16:48:09.000Z"
+          },
+          {
+            "title": "Death toll hits 29 after Russian strike on Ukrainian aid site, with 48 still missing - NPR",
+            "source": "NPR",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KZVhsZ3BzZmM0STNOWllabDNURkFSNnctM0l6MkFmUFRHZW11RzI0TzB5bnZDbXlnTWYyTWc1OEQ4a0VQNktCNUl3RVdZc21rWk1xS0Z0UlhVTklyX3NoUC1YdC1SZnRrbS1ybEtR?oc=5",
+            "published_at": "2026-11-03T11:01:14.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "eth-amhara-gondar-gojjam-footprint",
       "geometry": {
         "type": "Polygon",
@@ -5442,22 +5716,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+            "title": "Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
             "source": "Amnesty International",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
             "published_at": "2026-11-05T13:13:38.000Z"
-          },
-          {
-            "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY19KZDAxQzZjOUlldUhfSTJfRlBVUXVhVXprMkw3UXBfX2ZTWDBCa1ExcVpCSXU5NHhiUDloQk9XX2JRXzBtTzM0XzlsTHI1Z3FMODJISDRoSTYyTmFyNTBHaHFvUGxzRlljU0NPRHprVjZiNFBRSWtXeGhueFlGX1NGRG9fTjBwS3hlZVdlNDM1ejlEWmt3TDRhSTBPbTFDSlZQMHJR?oc=5",
-            "published_at": "2026-11-02T13:23:35.000Z"
           },
           {
             "title": "At least four Palestinians killed in Gaza as Israeli attacks continue - Al Jazeera",
             "source": "Al Jazeera",
             "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzNBRm5Tcjlhb25TTHRJOVdVd0tHRl9wTnY1Nk1lUmU1RlhtaVVsdEJ4Q1Y4Q01HallYV1VVcXpRaDFOVXRYN21CbHNRYlV6akI5Q0wyNEZTSWhwZ281bm5aek94WlpaZFUyVFcyTEZoNFFzeXlWZXYxVzJXdDRoMi1XamVtX1ZEVnFEVzhGTE9aUUw3UFNoRzlkaFpNTWJyYWV0TjJqdTZZbEZMS19rYtIBtgFBVV95cUxPTVdqUERHZnRLbGhqLU84MjljNjhack95TEMxaGxMWU9QdlpqYmk4b2tFWVFsY25peS12TF9HbGdCNlE0SWpSMnU4TUlPcHdwRHA1NENuN3Z3LTZpRGk0Yzg1WU5uYnVlQTloQzduY0ZLd0hoeXhiSnh1NmJXZjlSUm9KM09veWtUZTM0VDRBaEtlamYwdjFJRTV1M1BfekUyQWRXWW9UMmlqWUJPcXNlQWpYd1ZlZw?oc=5",
             "published_at": "2026-10-31T17:55:26.000Z"
+          },
+          {
+            "title": "Issa Amro / Youth Against Settlements - Right Livelihood",
+            "source": "Right Livelihood",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0k2OVVFRGVDVXp2cERaeUVzVHlJRzE5UC1fZlFTWFFjcVlnOHNfTmZvemJod0RlSlBNUVpQS240VjFtU2NJSkxBSDlVX2tEV0JKbjVycEJNTXpYclJrX0x0UklwaGQ2X3RBT1d3RG1Ha1lWY1dLYy1oMi1NR2lyX2RGTjBpdm0ybXNMUHRGb3VEOE5tUVRZMkVSd1N6MjA?oc=5",
+            "published_at": "2026-11-01T00:00:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -9196,280 +9470,6 @@
     },
     {
       "type": "Feature",
-      "id": "ukr-donbas-conflict-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              38.646,
-              49.0837
-            ],
-            [
-              38.7437,
-              49.079
-            ],
-            [
-              38.8394,
-              49.0653
-            ],
-            [
-              38.931,
-              49.0427
-            ],
-            [
-              39.0166,
-              49.0117
-            ],
-            [
-              39.0946,
-              48.973
-            ],
-            [
-              39.1632,
-              48.9273
-            ],
-            [
-              39.2212,
-              48.8757
-            ],
-            [
-              39.2672,
-              48.8191
-            ],
-            [
-              39.3005,
-              48.7588
-            ],
-            [
-              39.3203,
-              48.696
-            ],
-            [
-              39.3264,
-              48.632
-            ],
-            [
-              39.3186,
-              48.568
-            ],
-            [
-              39.2972,
-              48.5055
-            ],
-            [
-              39.2626,
-              48.4456
-            ],
-            [
-              39.2156,
-              48.3895
-            ],
-            [
-              39.1572,
-              48.3384
-            ],
-            [
-              39.0886,
-              48.2933
-            ],
-            [
-              39.0111,
-              48.2551
-            ],
-            [
-              38.9264,
-              48.2246
-            ],
-            [
-              38.8361,
-              48.2024
-            ],
-            [
-              38.742,
-              48.1889
-            ],
-            [
-              38.646,
-              48.1843
-            ],
-            [
-              38.55,
-              48.1889
-            ],
-            [
-              38.4559,
-              48.2024
-            ],
-            [
-              38.3656,
-              48.2246
-            ],
-            [
-              38.2809,
-              48.2551
-            ],
-            [
-              38.2034,
-              48.2933
-            ],
-            [
-              38.1348,
-              48.3384
-            ],
-            [
-              38.0764,
-              48.3895
-            ],
-            [
-              38.0294,
-              48.4456
-            ],
-            [
-              37.9948,
-              48.5055
-            ],
-            [
-              37.9734,
-              48.568
-            ],
-            [
-              37.9656,
-              48.632
-            ],
-            [
-              37.9717,
-              48.696
-            ],
-            [
-              37.9915,
-              48.7588
-            ],
-            [
-              38.0248,
-              48.8191
-            ],
-            [
-              38.0708,
-              48.8757
-            ],
-            [
-              38.1288,
-              48.9273
-            ],
-            [
-              38.1974,
-              48.973
-            ],
-            [
-              38.2754,
-              49.0117
-            ],
-            [
-              38.361,
-              49.0427
-            ],
-            [
-              38.4526,
-              49.0653
-            ],
-            [
-              38.5483,
-              49.079
-            ],
-            [
-              38.646,
-              49.0837
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict [S3 · 50km]",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "footprint_polygon",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "coverage_radius_km": 50,
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-donbas-conflict-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.646,
-          48.634
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict (UKR · S3)",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "epicenter_point",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 50,
-        "coverage_area_km2": 7854,
-        "start_date": "2014-02-21",
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
-        "key_actors": [
-          "Ukrainian Armed Forces",
-          "Russian-backed separatists"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mw51tjae",
-        "citations": [
-          {
-            "title": "War in Ukraine | Global Conflict Tracker - Council on Foreign Relations",
-            "source": "Council on Foreign Relations",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzNzUzWFZFa3dRQ094S3NlRzRSbVloSUU5ZGhYSHZBLUYxdTlvdGdaTmN6b09EOGZlYmVTaGRnSFVzbk12T0Z4bDJJTnF6bGI4S1ZaVXhNUDY3cEJweFJVVWZZQ2c4T0NOT3lWVy1BMHFFRGJNdUQ5Rg?oc=5",
-            "published_at": "2026-11-05T00:00:00.000Z"
-          },
-          {
-            "title": "Ukraine probes clashes at military recruitment dorm - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmhmRFBQSUg4SUNnYXlUZE1qdjlJb19HYzdkeHhFaXNSeHI5aW44LUhta3M0ckk2d0N3Z1dRcFB4U0Z2ZHdNMnVucl8tNTlyUGx6RU5UQmYxRFFmOTVjZEI3c1VjTU9vN1dyb1I4UGFmUDJzbWZCSm4tekxhLUowUzZSRXdmV1dLTmhsWklwdmI4bE05?oc=5",
-            "published_at": "2026-11-03T16:48:09.000Z"
-          },
-          {
-            "title": "Death toll hits 29 after Russian strike on Ukrainian aid site, with 48 still missing - NPR",
-            "source": "NPR",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KZVhsZ3BzZmM0STNOWllabDNURkFSNnctM0l6MkFmUFRHZW11RzI0TzB5bnZDbXlnTWYyTWc1OEQ4a0VQNktCNUl3RVdZc21rWk1xS0Z0UlhVTklyX3NoUC1YdC1SZnRrbS1ybEtR?oc=5",
-            "published_at": "2026-11-03T11:01:14.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "ind-manipur-imphal-buffer-footprint",
       "geometry": {
         "type": "Polygon",
@@ -10520,22 +10520,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+            "title": "Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
             "source": "Amnesty International",
             "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
             "published_at": "2026-11-05T13:13:38.000Z"
-          },
-          {
-            "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY19KZDAxQzZjOUlldUhfSTJfRlBVUXVhVXprMkw3UXBfX2ZTWDBCa1ExcVpCSXU5NHhiUDloQk9XX2JRXzBtTzM0XzlsTHI1Z3FMODJISDRoSTYyTmFyNTBHaHFvUGxzRlljU0NPRHprVjZiNFBRSWtXeGhueFlGX1NGRG9fTjBwS3hlZVdlNDM1ejlEWmt3TDRhSTBPbTFDSlZQMHJR?oc=5",
-            "published_at": "2026-11-02T13:23:35.000Z"
           },
           {
             "title": "At least four Palestinians killed in Gaza as Israeli attacks continue - Al Jazeera",
             "source": "Al Jazeera",
             "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzNBRm5Tcjlhb25TTHRJOVdVd0tHRl9wTnY1Nk1lUmU1RlhtaVVsdEJ4Q1Y4Q01HallYV1VVcXpRaDFOVXRYN21CbHNRYlV6akI5Q0wyNEZTSWhwZ281bm5aek94WlpaZFUyVFcyTEZoNFFzeXlWZXYxVzJXdDRoMi1XamVtX1ZEVnFEVzhGTE9aUUw3UFNoRzlkaFpNTWJyYWV0TjJqdTZZbEZMS19rYtIBtgFBVV95cUxPTVdqUERHZnRLbGhqLU84MjljNjhack95TEMxaGxMWU9QdlpqYmk4b2tFWVFsY25peS12TF9HbGdCNlE0SWpSMnU4TUlPcHdwRHA1NENuN3Z3LTZpRGk0Yzg1WU5uYnVlQTloQzduY0ZLd0hoeXhiSnh1NmJXZjlSUm9KM09veWtUZTM0VDRBaEtlamYwdjFJRTV1M1BfekUyQWRXWW9UMmlqWUJPcXNlQWpYd1ZlZw?oc=5",
             "published_at": "2026-10-31T17:55:26.000Z"
+          },
+          {
+            "title": "Issa Amro / Youth Against Settlements - Right Livelihood",
+            "source": "Right Livelihood",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0k2OVVFRGVDVXp2cERaeUVzVHlJRzE5UC1fZlFTWFFjcVlnOHNfTmZvemJod0RlSlBNUVpQS240VjFtU2NJSkxBSDlVX2tEV0JKbjVycEJNTXpYclJrX0x0UklwaGQ2X3RBT1d3RG1Ha1lWY1dLYy1oMi1NR2lyX2RGTjBpdm0ybXNMUHRGb3VEOE5tUVRZMkVSd1N6MjA?oc=5",
+            "published_at": "2026-11-01T00:00:00.000Z"
           }
         ],
         "marker-color": "#ff9f1c",

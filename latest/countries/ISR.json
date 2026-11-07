@@ -1,27 +1,21 @@
 {
-  "id": "ISR:2026-11-06",
+  "id": "ISR:2026-11-07",
   "country_iso": "ISR",
   "country_name": "Israel & Palestinian Territories",
-  "update_date": "2026-11-06",
+  "update_date": "2026-11-07",
   "overall_threat_level": 5,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Israel & Palestinian Territories (ISR) on 2026-11-06 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 5 · Coverage 30 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Upper Galilee & Blue Line Cross-Border Sector (Northern District / South Lebanon Frontier):** `armed_conflict` · Scale Tier 4 · Coverage 65 km (provincial_corridor) · Duration 1111d (entrenched) — Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gaza Strip, Northern District / South Lebanon Frontier, Tel Aviv District with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Gaza Strip High-Intensity Military & Humanitarian Theater\") was escalated to the 3-Agent Review Board (`case-isr-mw51xb7y`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Israel & Palestinian Territories (ISR) on 2026-11-07 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 5 · Coverage 30 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Upper Galilee & Blue Line Cross-Border Sector (Northern District / South Lebanon Frontier):** `armed_conflict` · Scale Tier 4 · Coverage 65 km (provincial_corridor) · Duration 1111d (entrenched) — Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gaza Strip, Northern District / South Lebanon Frontier, Tel Aviv District with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Gaza Strip High-Intensity Military & Humanitarian Theater\") was escalated to the 3-Agent Review Board (`case-isr-mw6hd8rl`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 3,
   "verified_count": 3,
   "disputed_count": 1,
   "citations": [
     {
-      "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+      "title": "Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
       "source": "Amnesty International",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
       "published_at": "2026-11-05T13:13:38.000Z"
-    },
-    {
-      "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY19KZDAxQzZjOUlldUhfSTJfRlBVUXVhVXprMkw3UXBfX2ZTWDBCa1ExcVpCSXU5NHhiUDloQk9XX2JRXzBtTzM0XzlsTHI1Z3FMODJISDRoSTYyTmFyNTBHaHFvUGxzRlljU0NPRHprVjZiNFBRSWtXeGhueFlGX1NGRG9fTjBwS3hlZVdlNDM1ejlEWmt3TDRhSTBPbTFDSlZQMHJR?oc=5",
-      "published_at": "2026-11-02T13:23:35.000Z"
     },
     {
       "title": "At least four Palestinians killed in Gaza as Israeli attacks continue - Al Jazeera",
@@ -30,56 +24,62 @@
       "published_at": "2026-10-31T17:55:26.000Z"
     },
     {
-      "title": "UN rights office warns of deepening displacement ‘nightmare’ in Gaza - UN News",
-      "source": "UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0cXRXZG44UE5iNWxjc2V1QkVwNUNwYkdQeV9Ba2JybllILTdqMmtNUmw5UGZ2Tjl2LWp5WDhjUzhhckItWS0zZ21jM3dsM0hVTDBTZU5ZOA?oc=5",
-      "published_at": "2026-10-30T13:10:41.000Z"
-    },
-    {
-      "title": "Spotlight on Terrorism and the Israeli-Palestinian Conflict (October 28 – November 3, 2026) - The Amit Terrorism and Intelligence Research Institute",
-      "source": "The Amit Terrorism and Intelligence Research Institute",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVNzdktib1JSVExhRl9aSDRTTGZUYm0ydW0yTFFSSnB1VWI0YU5jRnJ4ZF9HWkVLUGtSYmxick9OcW9Ld2NaUkRQc2doWS1IdGQ2R2FoS2pORTFxVkNyZXJITmgxdGNXOERyUlZWTm12Z3RTSF9PQlFCVGdjS0ZCVUw2MXNIQUxTazJHb0RVSnRjZ243WEZIWEFyTloxSENLcUU0TmNuUjc4WXd0aU9Hcld1QjdiNDRDSUFiNmJJcExuUQ?oc=5",
-      "published_at": "2026-11-04T10:09:39.000Z"
-    },
-    {
       "title": "Issa Amro / Youth Against Settlements - Right Livelihood",
       "source": "Right Livelihood",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0k2OVVFRGVDVXp2cERaeUVzVHlJRzE5UC1fZlFTWFFjcVlnOHNfTmZvemJod0RlSlBNUVpQS240VjFtU2NJSkxBSDlVX2tEV0JKbjVycEJNTXpYclJrX0x0UklwaGQ2X3RBT1d3RG1Ha1lWY1dLYy1oMi1NR2lyX2RGTjBpdm0ybXNMUHRGb3VEOE5tUVRZMkVSd1N6MjA?oc=5",
       "published_at": "2026-11-01T00:00:00.000Z"
+    },
+    {
+      "title": "Israel and Palestine: France’s position in eight points - Ministère de l'Europe et des Affaires étrangères",
+      "source": "Ministère de l'Europe et des Affaires étrangères",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSXpFODJCWXNmaFhJcWxwRHVmNlplXzdLSW9iWkl2V21LbmFsOHJQRWFEdkV5bS1lQjBqVHhaNXhsc1FPZWFXRkV5RndtSmxvYVI1Y2x2QnMwMDZVUmZZT0ZhZmpkV2hVSnFLZTdQTlZ2OTVubFdGMkNoUzdjY0U0ODBwREZrOU1MOTlCQzhqdVJidzdiQldsVjlNbDE3emJVam5wNjB4VHJVamhhc3VSS2x3TEE3eEw4dEppV1o5NlJ2bW5FV1drSlVXbDJtRUQ2RE9Pdzk4NzdTTlpqS3k5RC1NdG1kRVl4VldLUy1vR19TcXNub2ZZbzdjZEZ2VTlJbmc?oc=5",
+      "published_at": "2026-11-03T08:00:00.000Z"
+    },
+    {
+      "title": "The Blogs: 3 Days in ‘Judea and Samaria’ - The Times of Israel",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrY3VQNVFQTTlwbmtGU2lnTU82djJTQkcxdTBiVEZlWkt4VXR6QjBvU1FGQm9wYXBYdk1LenhxR3lISWJLWDlMUFBQZUl5SWk1VjRzZU8xVTJGUTBURW1JTWtmMjE2NUJmczdEcA?oc=5",
+      "published_at": "2026-11-05T21:54:00.000Z"
+    },
+    {
+      "title": "Israel’s Shaky Democracy Continues to Crumble - Jacobin",
+      "source": "Jacobin",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdk14Nkw4UWJaSkpiYkxkLWdTTUpNZy1XcEpiRFFRWjc1ZHhYclhkbTNXNF82ckdHdEtZX05ZSWVrZU9icndUOTRtUlQzMnpnYXhmVXAzY18tc1U2dW5raXFWN3NTd3pnamxmRW9nWk9qSlpSSWtmUmo4YUlLRUl4LW1DVQ?oc=5",
+      "published_at": "2026-11-06T18:03:53.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-11-06T14:08:39.493Z",
+      "timestamp": "2026-11-07T14:08:40.624Z",
       "status": "COMPLETED",
-      "durationMs": 6,
+      "durationMs": 556,
       "message": "Triaged 6 daily news items for Israel & Palestinian Territories (ISR) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (ISR)",
       "role": "country_collector",
-      "timestamp": "2026-11-06T14:08:39.495Z",
+      "timestamp": "2026-11-07T14:08:43.248Z",
       "status": "PROPOSED",
-      "durationMs": 2,
+      "durationMs": 2624,
       "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" [armed_conflict, Scale 5, 30km]; \"Upper Galilee & Blue Line Cross-Border Sector\" [armed_conflict, Scale 4, 65km]; \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
       "thinking": "Auditing \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against 6 cited news URLs. Checking whether scale_level=5 and coverage_radius_km=30 are strictly proportional to today's documented events.",
-      "timestamp": "2026-11-06T14:09:24.499Z",
+      "timestamp": "2026-11-07T14:09:28.252Z",
       "status": "DISAGREE_ESCALATE",
-      "durationMs": 45003,
+      "durationMs": 45004,
       "message": "[DISPUTE ESCALATION on \"Gaza Strip High-Intensity Military & Humanitarian Theater\"] Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
     },
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-11-06T14:10:09.553Z",
+      "timestamp": "2026-11-07T14:10:13.282Z",
       "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-isr-mw51xb7y",
+      "reviewCaseId": "case-isr-mw6hd8rl",
       "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 (30 km radius)."
     }
   ],
@@ -88,7 +88,7 @@
       "id": "isr-gaza-theater",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-06",
+      "update_date": "2026-11-07",
       "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
       "region_name": "Gaza Strip",
       "lat": 31.416,
@@ -115,34 +115,34 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-isr-mw51xb7y",
+      "review_case_id": "case-isr-mw6hd8rl",
       "citations": [
         {
-          "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+          "title": "Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
           "source": "Amnesty International",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
           "published_at": "2026-11-05T13:13:38.000Z"
-        },
-        {
-          "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY19KZDAxQzZjOUlldUhfSTJfRlBVUXVhVXprMkw3UXBfX2ZTWDBCa1ExcVpCSXU5NHhiUDloQk9XX2JRXzBtTzM0XzlsTHI1Z3FMODJISDRoSTYyTmFyNTBHaHFvUGxzRlljU0NPRHprVjZiNFBRSWtXeGhueFlGX1NGRG9fTjBwS3hlZVdlNDM1ejlEWmt3TDRhSTBPbTFDSlZQMHJR?oc=5",
-          "published_at": "2026-11-02T13:23:35.000Z"
         },
         {
           "title": "At least four Palestinians killed in Gaza as Israeli attacks continue - Al Jazeera",
           "source": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzNBRm5Tcjlhb25TTHRJOVdVd0tHRl9wTnY1Nk1lUmU1RlhtaVVsdEJ4Q1Y4Q01HallYV1VVcXpRaDFOVXRYN21CbHNRYlV6akI5Q0wyNEZTSWhwZ281bm5aek94WlpaZFUyVFcyTEZoNFFzeXlWZXYxVzJXdDRoMi1XamVtX1ZEVnFEVzhGTE9aUUw3UFNoRzlkaFpNTWJyYWV0TjJqdTZZbEZMS19rYtIBtgFBVV95cUxPTVdqUERHZnRLbGhqLU84MjljNjhack95TEMxaGxMWU9QdlpqYmk4b2tFWVFsY25peS12TF9HbGdCNlE0SWpSMnU4TUlPcHdwRHA1NENuN3Z3LTZpRGk0Yzg1WU5uYnVlQTloQzduY0ZLd0hoeXhiSnh1NmJXZjlSUm9KM09veWtUZTM0VDRBaEtlamYwdjFJRTV1M1BfekUyQWRXWW9UMmlqWUJPcXNlQWpYd1ZlZw?oc=5",
           "published_at": "2026-10-31T17:55:26.000Z"
+        },
+        {
+          "title": "Issa Amro / Youth Against Settlements - Right Livelihood",
+          "source": "Right Livelihood",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0k2OVVFRGVDVXp2cERaeUVzVHlJRzE5UC1fZlFTWFFjcVlnOHNfTmZvemJod0RlSlBNUVpQS240VjFtU2NJSkxBSDlVX2tEV0JKbjVycEJNTXpYclJrX0x0UklwaGQ2X3RBT1d3RG1Ha1lWY1dLYy1oMi1NR2lyX2RGTjBpdm0ybXNMUHRGb3VEOE5tUVRZMkVSd1N6MjA?oc=5",
+          "published_at": "2026-11-01T00:00:00.000Z"
         }
       ],
-      "updated_at": "2026-11-06T14:10:09.553Z"
+      "updated_at": "2026-11-07T14:10:13.283Z"
     },
     {
       "id": "isr-northern-front",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-06",
+      "update_date": "2026-11-07",
       "title": "Upper Galilee & Blue Line Cross-Border Sector",
       "region_name": "Northern District / South Lebanon Frontier",
       "lat": 33.082,
@@ -172,31 +172,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+          "title": "Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
           "source": "Amnesty International",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
           "published_at": "2026-11-05T13:13:38.000Z"
-        },
-        {
-          "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY19KZDAxQzZjOUlldUhfSTJfRlBVUXVhVXprMkw3UXBfX2ZTWDBCa1ExcVpCSXU5NHhiUDloQk9XX2JRXzBtTzM0XzlsTHI1Z3FMODJISDRoSTYyTmFyNTBHaHFvUGxzRlljU0NPRHprVjZiNFBRSWtXeGhueFlGX1NGRG9fTjBwS3hlZVdlNDM1ejlEWmt3TDRhSTBPbTFDSlZQMHJR?oc=5",
-          "published_at": "2026-11-02T13:23:35.000Z"
         },
         {
           "title": "At least four Palestinians killed in Gaza as Israeli attacks continue - Al Jazeera",
           "source": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzNBRm5Tcjlhb25TTHRJOVdVd0tHRl9wTnY1Nk1lUmU1RlhtaVVsdEJ4Q1Y4Q01HallYV1VVcXpRaDFOVXRYN21CbHNRYlV6akI5Q0wyNEZTSWhwZ281bm5aek94WlpaZFUyVFcyTEZoNFFzeXlWZXYxVzJXdDRoMi1XamVtX1ZEVnFEVzhGTE9aUUw3UFNoRzlkaFpNTWJyYWV0TjJqdTZZbEZMS19rYtIBtgFBVV95cUxPTVdqUERHZnRLbGhqLU84MjljNjhack95TEMxaGxMWU9QdlpqYmk4b2tFWVFsY25peS12TF9HbGdCNlE0SWpSMnU4TUlPcHdwRHA1NENuN3Z3LTZpRGk0Yzg1WU5uYnVlQTloQzduY0ZLd0hoeXhiSnh1NmJXZjlSUm9KM09veWtUZTM0VDRBaEtlamYwdjFJRTV1M1BfekUyQWRXWW9UMmlqWUJPcXNlQWpYd1ZlZw?oc=5",
           "published_at": "2026-10-31T17:55:26.000Z"
+        },
+        {
+          "title": "Issa Amro / Youth Against Settlements - Right Livelihood",
+          "source": "Right Livelihood",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0k2OVVFRGVDVXp2cERaeUVzVHlJRzE5UC1fZlFTWFFjcVlnOHNfTmZvemJod0RlSlBNUVpQS240VjFtU2NJSkxBSDlVX2tEV0JKbjVycEJNTXpYclJrX0x0UklwaGQ2X3RBT1d3RG1Ha1lWY1dLYy1oMi1NR2lyX2RGTjBpdm0ybXNMUHRGb3VEOE5tUVRZMkVSd1N6MjA?oc=5",
+          "published_at": "2026-11-01T00:00:00.000Z"
         }
       ],
-      "updated_at": "2026-11-06T14:10:09.553Z"
+      "updated_at": "2026-11-07T14:10:13.283Z"
     },
     {
       "id": "isr-telaviv-protest",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-06",
+      "update_date": "2026-11-07",
       "title": "Tel Aviv Hostage Square & Kaplan Street Civic Rally",
       "region_name": "Tel Aviv District",
       "lat": 32.075,
@@ -227,28 +227,128 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Israel/OPT: Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
+          "title": "Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
           "source": "Amnesty International",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlVwMlcyYjR2eUdrRXpYWjM2SjZadjZOSVcyU2lMcWgwcWN5aVJ4TnVuRzN1SXI1QVlnQklSMVp6Tnl6dUhPWkY5MjBvM2dheGRrTlgtZDJ4WU5DaUZBLWYwdjVOdHdmSGZ1WG9ZNG9nY25BYkRlMWVwQ29PTGFEMnNWVDVGQ1dUSVlzdV9Oa0pqY0huRnloRGtSckJwbzBNSUpvbjVVcGlZekRiNGw1TmpxOUFXVmc?oc=5",
           "published_at": "2026-11-05T13:13:38.000Z"
-        },
-        {
-          "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY19KZDAxQzZjOUlldUhfSTJfRlBVUXVhVXprMkw3UXBfX2ZTWDBCa1ExcVpCSXU5NHhiUDloQk9XX2JRXzBtTzM0XzlsTHI1Z3FMODJISDRoSTYyTmFyNTBHaHFvUGxzRlljU0NPRHprVjZiNFBRSWtXeGhueFlGX1NGRG9fTjBwS3hlZVdlNDM1ejlEWmt3TDRhSTBPbTFDSlZQMHJR?oc=5",
-          "published_at": "2026-11-02T13:23:35.000Z"
         },
         {
           "title": "At least four Palestinians killed in Gaza as Israeli attacks continue - Al Jazeera",
           "source": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMzNBRm5Tcjlhb25TTHRJOVdVd0tHRl9wTnY1Nk1lUmU1RlhtaVVsdEJ4Q1Y4Q01HallYV1VVcXpRaDFOVXRYN21CbHNRYlV6akI5Q0wyNEZTSWhwZ281bm5aek94WlpaZFUyVFcyTEZoNFFzeXlWZXYxVzJXdDRoMi1XamVtX1ZEVnFEVzhGTE9aUUw3UFNoRzlkaFpNTWJyYWV0TjJqdTZZbEZMS19rYtIBtgFBVV95cUxPTVdqUERHZnRLbGhqLU84MjljNjhack95TEMxaGxMWU9QdlpqYmk4b2tFWVFsY25peS12TF9HbGdCNlE0SWpSMnU4TUlPcHdwRHA1NENuN3Z3LTZpRGk0Yzg1WU5uYnVlQTloQzduY0ZLd0hoeXhiSnh1NmJXZjlSUm9KM09veWtUZTM0VDRBaEtlamYwdjFJRTV1M1BfekUyQWRXWW9UMmlqWUJPcXNlQWpYd1ZlZw?oc=5",
           "published_at": "2026-10-31T17:55:26.000Z"
+        },
+        {
+          "title": "Issa Amro / Youth Against Settlements - Right Livelihood",
+          "source": "Right Livelihood",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0k2OVVFRGVDVXp2cERaeUVzVHlJRzE5UC1fZlFTWFFjcVlnOHNfTmZvemJod0RlSlBNUVpQS240VjFtU2NJSkxBSDlVX2tEV0JKbjVycEJNTXpYclJrX0x0UklwaGQ2X3RBT1d3RG1Ha1lWY1dLYy1oMi1NR2lyX2RGTjBpdm0ybXNMUHRGb3VEOE5tUVRZMkVSd1N6MjA?oc=5",
+          "published_at": "2026-11-01T00:00:00.000Z"
         }
       ],
-      "updated_at": "2026-11-06T14:10:09.553Z"
+      "updated_at": "2026-11-07T14:10:13.283Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-isr-mw6hd8rl",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-theater",
+      "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "update_date": "2026-11-07",
+      "dispute_reason": "Calibration of Scale Level (Tier 5) and Geographic Coverage Radius (30 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+      "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 5, 30 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-07T14:10:13.282Z",
+          "message": "Audited 6 primary news URLs for \"Gaza Strip High-Intensity Military & Humanitarian Theater\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-07T14:10:13.282Z",
+          "message": "Geospatial and scale check confirms Scale Tier 5 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-07T14:10:13.282Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 5 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 30,
+          "to": 30
+        }
+      },
+      "created_at": "2026-11-07T14:10:13.283Z"
+    },
+    {
+      "id": "case-isr-mw6hb8io",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-theater",
+      "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "update_date": "2026-11-07",
+      "dispute_reason": "Calibration of Scale Level (Tier 5) and Geographic Coverage Radius (30 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+      "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 5, 30 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-07T14:08:39.648Z",
+          "message": "Audited 6 primary news URLs for \"Gaza Strip High-Intensity Military & Humanitarian Theater\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-07T14:08:39.648Z",
+          "message": "Geospatial and scale check confirms Scale Tier 5 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-07T14:08:39.648Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 5 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 30,
+          "to": 30
+        }
+      },
+      "created_at": "2026-11-07T14:08:39.649Z"
+    },
     {
       "id": "case-isr-mw51xb7y",
       "country_iso": "ISR",
@@ -1300,5 +1400,5 @@
       "created_at": "2026-10-27T13:08:55.809Z"
     }
   ],
-  "updated_at": "2026-11-06T14:10:09.553Z"
+  "updated_at": "2026-11-07T14:10:13.283Z"
 }
