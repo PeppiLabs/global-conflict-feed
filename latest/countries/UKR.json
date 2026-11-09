@@ -52,17 +52,17 @@
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-11-09T14:04:54.191Z",
+      "timestamp": "2026-11-09T14:09:17.410Z",
       "status": "COMPLETED",
-      "durationMs": 61,
+      "durationMs": 105,
       "message": "Triaged 6 daily news items for Ukraine (UKR) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (UKR)",
       "role": "country_collector",
-      "timestamp": "2026-11-09T14:04:54.220Z",
+      "timestamp": "2026-11-09T14:09:17.826Z",
       "status": "PROPOSED",
-      "durationMs": 25,
+      "durationMs": 410,
       "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 4, 50km]; \"Starlink Service Slowdown\" [armed_conflict, Scale 1, 150km]. Submitting to Veracity-Checking Auditor."
     }
   ],
@@ -98,7 +98,7 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-ukr-mw9bi3z4",
+      "review_case_id": "case-ukr-mw9c4y45",
       "citations": [
         {
           "title": "War in Ukraine | Global Conflict Tracker - Council on Foreign Relations",
@@ -119,7 +119,7 @@
           "published_at": "2026-11-05T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-11-09T14:05:39.226Z"
+      "updated_at": "2026-11-09T14:10:02.833Z"
     },
     {
       "id": "ukr-starlink-issue",
@@ -173,10 +173,60 @@
           "published_at": "2026-11-05T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-11-09T14:05:39.226Z"
+      "updated_at": "2026-11-09T14:10:02.833Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-ukr-mw9c4y45",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-09",
+      "dispute_reason": "Calibration of Scale Level (Tier 4) and Geographic Coverage Radius (50 km) for \"Donbas Armed Conflict\" against daily news citations.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 50 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:07:06.677Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:07:06.677Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 50 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:07:06.677Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 50 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 50 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 50
+        }
+      },
+      "created_at": "2026-11-09T14:07:06.678Z"
+    },
     {
       "id": "case-ukr-mw9bi3z4",
       "country_iso": "UKR",
@@ -36978,5 +37028,5 @@
       "created_at": "2026-10-25T00:54:25.338Z"
     }
   ],
-  "updated_at": "2026-11-09T14:05:39.226Z"
+  "updated_at": "2026-11-09T14:10:02.833Z"
 }

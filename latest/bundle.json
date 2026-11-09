@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-11-09T14:07:00.863Z",
+  "generated_at": "2026-11-09T14:10:27.781Z",
   "batch_date": "2026-11-09",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
-    "total_countries": 291,
-    "active_hotspot_countries": 80,
+    "total_countries": 292,
+    "active_hotspot_countries": 81,
     "baseline_peaceful_countries": 211,
     "total_conflict_areas": 76,
-    "total_review_board_cases": 769
+    "total_review_board_cases": 772
   },
   "taxonomy": {
     "types": {
@@ -249,6 +249,20 @@
       "verified_count": 3,
       "disputed_count": 1,
       "updated_at": "2026-11-08T14:10:06.757Z"
+    },
+    {
+      "id": "ISR:2026-11-09",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "update_date": "2026-11-09",
+      "overall_threat_level": 5,
+      "dominant_type": "armed_conflict",
+      "dominant_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "active_conflict_count": 3,
+      "verified_count": 3,
+      "disputed_count": 1,
+      "updated_at": "2026-11-09T14:10:21.245Z"
     },
     {
       "id": "MMR:2026-10-23",
@@ -598,7 +612,7 @@
       "active_conflict_count": 2,
       "verified_count": 2,
       "disputed_count": 0,
-      "updated_at": "2026-11-09T14:05:39.226Z"
+      "updated_at": "2026-11-09T14:10:02.833Z"
     },
     {
       "id": "YEM:2026-10-23",
@@ -4275,7 +4289,7 @@
       "id": "isr-gaza-theater",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-08",
+      "update_date": "2026-11-09",
       "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
       "region_name": "Gaza Strip",
       "lat": 31.416,
@@ -4302,7 +4316,7 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-isr-mw7wsyea",
+      "review_case_id": "case-isr-mw9c948s",
       "citations": [
         {
           "title": "Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
@@ -4317,13 +4331,13 @@
           "published_at": "2026-11-05T11:42:39.000Z"
         },
         {
-          "title": "Israeli army withdraws from Hebron after operation displaces thousands of Palestinians - France 24",
-          "source": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW5nY05WbmVtT2FJTEF6eVBHRnpNeDVpYTZ4cXlMb3p2cExDUFNmeHcwcHpaenNvY2VWbWpNS1FlQkE2d3d1SGh1RFpTVkk4R0dUZ0VYX21CRUFlUDhlSU5uckNFSXRzZFBNSkI4SXJfem9EZFpzV3J2TUtqMVJ4LUdMdjZpZHVtdzdkN1Q0RHdoa0JpeU1takxEa3lWbXZuWFRZVUhjNWlmamNHYmdPVnZQMGJwc0l1aFJvWTJCeVZFbXBSTjNMTEhSX1NkQTVU?oc=5",
-          "published_at": "2026-11-02T09:51:45.000Z"
+          "title": "How Israel’s separation wall compares with the Berlin Wall - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWlQcXpTZ1FuTktOd0s4YjNxVW5fZjlMOUhBVVQ5ajUxa3JxVDAzSEFhS1FRSTJlVFp0eU5PazlYOGZXRUVaRGNVNi1zWlJXWlNLT25GcmlJOHVjdXM1cmNZTkhWTmdsWEE5LUNZcDV6dFlOQXUyODhzY0VNSnM0OGJrNG1xZ3RPRXlKd2tFeHExSjFJTV9iQTJ6WmNneHfSAaQBQVVfeXFMTS1GWlFfclBuMkpEYnhmOXdCYUZCcXBLZFdxVDBCb0FHYjlKajczcFVOZ1l4cnpxOEEwNWxpaFBUendqMnJTMG9QaXVwNEJUN09Sb1JoYkY2ZDJSQzE1MF9IWjkxRUhGUVZDSURJeFFGczZRUlFXeVZCX0tscW4xcm5OeEVvbE9JOERjX2NwdE1nTXVkblN2S2NCbHR5MXJCMW9sVUY?oc=5",
+          "published_at": "2026-11-09T06:34:53.000Z"
         }
       ],
-      "updated_at": "2026-11-08T14:10:06.757Z"
+      "updated_at": "2026-11-09T14:10:21.245Z"
     },
     {
       "id": "lbn-south-litani",
@@ -5073,7 +5087,7 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-ukr-mw9bi3z4",
+      "review_case_id": "case-ukr-mw9c4y45",
       "citations": [
         {
           "title": "War in Ukraine | Global Conflict Tracker - Council on Foreign Relations",
@@ -5094,7 +5108,7 @@
           "published_at": "2026-11-05T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-11-09T14:05:39.226Z"
+      "updated_at": "2026-11-09T14:10:02.833Z"
     },
     {
       "id": "eth-amhara-gondar-gojjam",
@@ -5148,7 +5162,7 @@
       "id": "isr-northern-front",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-08",
+      "update_date": "2026-11-09",
       "title": "Upper Galilee & Blue Line Cross-Border Sector",
       "region_name": "Northern District / South Lebanon Frontier",
       "lat": 33.082,
@@ -5190,13 +5204,13 @@
           "published_at": "2026-11-05T11:42:39.000Z"
         },
         {
-          "title": "Israeli army withdraws from Hebron after operation displaces thousands of Palestinians - France 24",
-          "source": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW5nY05WbmVtT2FJTEF6eVBHRnpNeDVpYTZ4cXlMb3p2cExDUFNmeHcwcHpaenNvY2VWbWpNS1FlQkE2d3d1SGh1RFpTVkk4R0dUZ0VYX21CRUFlUDhlSU5uckNFSXRzZFBNSkI4SXJfem9EZFpzV3J2TUtqMVJ4LUdMdjZpZHVtdzdkN1Q0RHdoa0JpeU1takxEa3lWbXZuWFRZVUhjNWlmamNHYmdPVnZQMGJwc0l1aFJvWTJCeVZFbXBSTjNMTEhSX1NkQTVU?oc=5",
-          "published_at": "2026-11-02T09:51:45.000Z"
+          "title": "How Israel’s separation wall compares with the Berlin Wall - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWlQcXpTZ1FuTktOd0s4YjNxVW5fZjlMOUhBVVQ5ajUxa3JxVDAzSEFhS1FRSTJlVFp0eU5PazlYOGZXRUVaRGNVNi1zWlJXWlNLT25GcmlJOHVjdXM1cmNZTkhWTmdsWEE5LUNZcDV6dFlOQXUyODhzY0VNSnM0OGJrNG1xZ3RPRXlKd2tFeHExSjFJTV9iQTJ6WmNneHfSAaQBQVVfeXFMTS1GWlFfclBuMkpEYnhmOXdCYUZCcXBLZFdxVDBCb0FHYjlKajczcFVOZ1l4cnpxOEEwNWxpaFBUendqMnJTMG9QaXVwNEJUN09Sb1JoYkY2ZDJSQzE1MF9IWjkxRUhGUVZDSURJeFFGczZRUlFXeVZCX0tscW4xcm5OeEVvbE9JOERjX2NwdE1nTXVkblN2S2NCbHR5MXJCMW9sVUY?oc=5",
+          "published_at": "2026-11-09T06:34:53.000Z"
         }
       ],
-      "updated_at": "2026-11-08T14:10:06.757Z"
+      "updated_at": "2026-11-09T14:10:21.245Z"
     },
     {
       "id": "mmr-rakhine-ann",
@@ -5991,7 +6005,7 @@
       "id": "isr-telaviv-protest",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-08",
+      "update_date": "2026-11-09",
       "title": "Tel Aviv Hostage Square & Kaplan Street Civic Rally",
       "region_name": "Tel Aviv District",
       "lat": 32.075,
@@ -6034,13 +6048,13 @@
           "published_at": "2026-11-05T11:42:39.000Z"
         },
         {
-          "title": "Israeli army withdraws from Hebron after operation displaces thousands of Palestinians - France 24",
-          "source": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW5nY05WbmVtT2FJTEF6eVBHRnpNeDVpYTZ4cXlMb3p2cExDUFNmeHcwcHpaenNvY2VWbWpNS1FlQkE2d3d1SGh1RFpTVkk4R0dUZ0VYX21CRUFlUDhlSU5uckNFSXRzZFBNSkI4SXJfem9EZFpzV3J2TUtqMVJ4LUdMdjZpZHVtdzdkN1Q0RHdoa0JpeU1takxEa3lWbXZuWFRZVUhjNWlmamNHYmdPVnZQMGJwc0l1aFJvWTJCeVZFbXBSTjNMTEhSX1NkQTVU?oc=5",
-          "published_at": "2026-11-02T09:51:45.000Z"
+          "title": "How Israel’s separation wall compares with the Berlin Wall - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWlQcXpTZ1FuTktOd0s4YjNxVW5fZjlMOUhBVVQ5ajUxa3JxVDAzSEFhS1FRSTJlVFp0eU5PazlYOGZXRUVaRGNVNi1zWlJXWlNLT25GcmlJOHVjdXM1cmNZTkhWTmdsWEE5LUNZcDV6dFlOQXUyODhzY0VNSnM0OGJrNG1xZ3RPRXlKd2tFeHExSjFJTV9iQTJ6WmNneHfSAaQBQVVfeXFMTS1GWlFfclBuMkpEYnhmOXdCYUZCcXBLZFdxVDBCb0FHYjlKajczcFVOZ1l4cnpxOEEwNWxpaFBUendqMnJTMG9QaXVwNEJUN09Sb1JoYkY2ZDJSQzE1MF9IWjkxRUhGUVZDSURJeFFGczZRUlFXeVZCX0tscW4xcm5OeEVvbE9JOERjX2NwdE1nTXVkblN2S2NCbHR5MXJCMW9sVUY?oc=5",
+          "published_at": "2026-11-09T06:34:53.000Z"
         }
       ],
-      "updated_at": "2026-11-08T14:10:06.757Z"
+      "updated_at": "2026-11-09T14:10:21.245Z"
     },
     {
       "id": "irn-sistan-baluchestan",
@@ -7765,10 +7779,160 @@
           "published_at": "2026-11-05T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-11-09T14:05:39.226Z"
+      "updated_at": "2026-11-09T14:10:02.833Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-isr-mw9c948s",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-theater",
+      "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "update_date": "2026-11-09",
+      "dispute_reason": "Calibration of Scale Level (Tier 5) and Geographic Coverage Radius (30 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+      "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 5, 30 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:10:21.245Z",
+          "message": "Audited 6 primary news URLs for \"Gaza Strip High-Intensity Military & Humanitarian Theater\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:10:21.245Z",
+          "message": "Geospatial and scale check confirms Scale Tier 5 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:10:21.245Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 5 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 30,
+          "to": 30
+        }
+      },
+      "created_at": "2026-11-09T14:10:21.245Z"
+    },
+    {
+      "id": "case-isr-mw9c6w99",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-theater",
+      "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "update_date": "2026-11-09",
+      "dispute_reason": "Calibration of Scale Level (Tier 5) and Geographic Coverage Radius (30 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+      "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 5, 30 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:08:37.586Z",
+          "message": "Audited 6 primary news URLs for \"Gaza Strip High-Intensity Military & Humanitarian Theater\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:08:37.586Z",
+          "message": "Geospatial and scale check confirms Scale Tier 5 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:08:37.586Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 5 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 30,
+          "to": 30
+        }
+      },
+      "created_at": "2026-11-09T14:08:37.600Z"
+    },
+    {
+      "id": "case-ukr-mw9c4y45",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-09",
+      "dispute_reason": "Calibration of Scale Level (Tier 4) and Geographic Coverage Radius (50 km) for \"Donbas Armed Conflict\" against daily news citations.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 50 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:07:06.677Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:07:06.677Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 50 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-09T14:07:06.677Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 50 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 50 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 50
+        }
+      },
+      "created_at": "2026-11-09T14:07:06.678Z"
+    },
     {
       "id": "case-ukr-mw9bi3z4",
       "country_iso": "UKR",
@@ -46254,17 +46418,17 @@
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-11-09T14:04:54.191Z",
+          "timestamp": "2026-11-09T14:09:17.410Z",
           "status": "COMPLETED",
-          "durationMs": 61,
+          "durationMs": 105,
           "message": "Triaged 6 daily news items for Ukraine (UKR) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (UKR)",
           "role": "country_collector",
-          "timestamp": "2026-11-09T14:04:54.220Z",
+          "timestamp": "2026-11-09T14:09:17.826Z",
           "status": "PROPOSED",
-          "durationMs": 25,
+          "durationMs": 410,
           "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 4, 50km]; \"Starlink Service Slowdown\" [armed_conflict, Scale 1, 150km]. Submitting to Veracity-Checking Auditor."
         }
       ],
@@ -46300,7 +46464,7 @@
           ],
           "verification_status": "BOARD_MODIFIED",
           "veracity_score": 0.94,
-          "review_case_id": "case-ukr-mw9bi3z4",
+          "review_case_id": "case-ukr-mw9c4y45",
           "citations": [
             {
               "title": "War in Ukraine | Global Conflict Tracker - Council on Foreign Relations",
@@ -46321,7 +46485,7 @@
               "published_at": "2026-11-05T08:00:00.000Z"
             }
           ],
-          "updated_at": "2026-11-09T14:05:39.226Z"
+          "updated_at": "2026-11-09T14:10:02.833Z"
         },
         {
           "id": "ukr-starlink-issue",
@@ -46375,10 +46539,60 @@
               "published_at": "2026-11-05T08:00:00.000Z"
             }
           ],
-          "updated_at": "2026-11-09T14:05:39.226Z"
+          "updated_at": "2026-11-09T14:10:02.833Z"
         }
       ],
       "review_board_cases": [
+        {
+          "id": "case-ukr-mw9c4y45",
+          "country_iso": "UKR",
+          "country_name": "Ukraine",
+          "conflict_area_id": "ukr-donbas-conflict",
+          "conflict_title": "Donbas Armed Conflict",
+          "update_date": "2026-11-09",
+          "dispute_reason": "Calibration of Scale Level (Tier 4) and Geographic Coverage Radius (50 km) for \"Donbas Armed Conflict\" against daily news citations.",
+          "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 50 km radius).",
+          "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+          "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+          "board_deliberation": [
+            {
+              "seat": 1,
+              "agentName": "Board Seat 1 — Source & Citation Auditor",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-09T14:07:06.677Z",
+              "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+            },
+            {
+              "seat": 2,
+              "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-09T14:07:06.677Z",
+              "message": "Geospatial and scale check confirms Scale Tier 4 and a 50 km coverage radius accurately bound the reported events."
+            },
+            {
+              "seat": 3,
+              "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+              "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-09T14:07:06.677Z",
+              "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 50 km coverage radius."
+            }
+          ],
+          "final_vote_tally": "3–0 BOARD_MODIFIED",
+          "final_determination": "BOARD_MODIFIED",
+          "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 50 km coverage radius.",
+          "applied_changes": {
+            "scale_level": {
+              "from": 4,
+              "to": 4
+            },
+            "coverage_radius_km": {
+              "from": 50,
+              "to": 50
+            }
+          },
+          "created_at": "2026-11-09T14:07:06.678Z"
+        },
         {
           "id": "case-ukr-mw9bi3z4",
           "country_iso": "UKR",
@@ -83180,17 +83394,17 @@
           "created_at": "2026-10-25T00:54:25.338Z"
         }
       ],
-      "updated_at": "2026-11-09T14:05:39.226Z"
+      "updated_at": "2026-11-09T14:10:02.833Z"
     },
     "ISR": {
-      "id": "ISR:2026-11-08",
+      "id": "ISR:2026-11-09",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-08",
+      "update_date": "2026-11-09",
       "overall_threat_level": 5,
       "dominant_type": "armed_conflict",
       "dominant_type_label": "Armed Conflict / War",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Israel & Palestinian Territories (ISR) on 2026-11-08 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 5 · Coverage 30 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Upper Galilee & Blue Line Cross-Border Sector (Northern District / South Lebanon Frontier):** `armed_conflict` · Scale Tier 4 · Coverage 65 km (provincial_corridor) · Duration 1111d (entrenched) — Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gaza Strip, Northern District / South Lebanon Frontier, Tel Aviv District with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Gaza Strip High-Intensity Military & Humanitarian Theater\") was escalated to the 3-Agent Review Board (`case-isr-mw7wsyea`) and resolved via 3–0 BOARD_MODIFIED.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-09 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Israel & Palestinian Territories (ISR) on 2026-11-09 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 5 · Coverage 30 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Upper Galilee & Blue Line Cross-Border Sector (Northern District / South Lebanon Frontier):** `armed_conflict` · Scale Tier 4 · Coverage 65 km (provincial_corridor) · Duration 1111d (entrenched) — Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gaza Strip, Northern District / South Lebanon Frontier, Tel Aviv District with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Gaza Strip High-Intensity Military & Humanitarian Theater\") was escalated to the 3-Agent Review Board (`case-isr-mw9c948s`) and resolved via 3–0 BOARD_MODIFIED.",
       "active_conflict_count": 3,
       "verified_count": 3,
       "disputed_count": 1,
@@ -83208,62 +83422,62 @@
           "published_at": "2026-11-05T11:42:39.000Z"
         },
         {
-          "title": "Israeli army withdraws from Hebron after operation displaces thousands of Palestinians - France 24",
-          "source": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW5nY05WbmVtT2FJTEF6eVBHRnpNeDVpYTZ4cXlMb3p2cExDUFNmeHcwcHpaenNvY2VWbWpNS1FlQkE2d3d1SGh1RFpTVkk4R0dUZ0VYX21CRUFlUDhlSU5uckNFSXRzZFBNSkI4SXJfem9EZFpzV3J2TUtqMVJ4LUdMdjZpZHVtdzdkN1Q0RHdoa0JpeU1takxEa3lWbXZuWFRZVUhjNWlmamNHYmdPVnZQMGJwc0l1aFJvWTJCeVZFbXBSTjNMTEhSX1NkQTVU?oc=5",
-          "published_at": "2026-11-02T09:51:45.000Z"
-        },
-        {
-          "title": "Israeli strikes kill four people in Gaza, medics say - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY19KZDAxQzZjOUlldUhfSTJfRlBVUXVhVXprMkw3UXBfX2ZTWDBCa1ExcVpCSXU5NHhiUDloQk9XX2JRXzBtTzM0XzlsTHI1Z3FMODJISDRoSTYyTmFyNTBHaHFvUGxzRlljU0NPRHprVjZiNFBRSWtXeGhueFlGX1NGRG9fTjBwS3hlZVdlNDM1ejlEWmt3TDRhSTBPbTFDSlZQMHJR?oc=5",
-          "published_at": "2026-11-02T07:23:36.000Z"
-        },
-        {
-          "title": "UN rights office warns of deepening displacement ‘nightmare’ in Gaza - United Nations in Palestine",
-          "source": "United Nations in Palestine",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGxNNmltZDV1SS1oOVMwN182NUZLb3VaQkxKSGN2SGFEQV9LZWpyVmxRTXgyOUJmZmFoMVl0WTJraVhLaUFNdG5JT0pqZVotU1lrTXQtQWlMNjNMYU4tM3Q5blBXNU5FRTcydl80TmRKZmI4QmllcEJFTDF4RTdLN0REbnVBci1EemIzXzBGc2NvdFhPdHV6NTNZem9SeHBGcW5aNW12YzR1eWZxSjdZWE0yWQ?oc=5",
-          "published_at": "2026-11-02T07:05:41.000Z"
+          "title": "How Israel’s separation wall compares with the Berlin Wall - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWlQcXpTZ1FuTktOd0s4YjNxVW5fZjlMOUhBVVQ5ajUxa3JxVDAzSEFhS1FRSTJlVFp0eU5PazlYOGZXRUVaRGNVNi1zWlJXWlNLT25GcmlJOHVjdXM1cmNZTkhWTmdsWEE5LUNZcDV6dFlOQXUyODhzY0VNSnM0OGJrNG1xZ3RPRXlKd2tFeHExSjFJTV9iQTJ6WmNneHfSAaQBQVVfeXFMTS1GWlFfclBuMkpEYnhmOXdCYUZCcXBLZFdxVDBCb0FHYjlKajczcFVOZ1l4cnpxOEEwNWxpaFBUendqMnJTMG9QaXVwNEJUN09Sb1JoYkY2ZDJSQzE1MF9IWjkxRUhGUVZDSURJeFFGczZRUlFXeVZCX0tscW4xcm5OeEVvbE9JOERjX2NwdE1nTXVkblN2S2NCbHR5MXJCMW9sVUY?oc=5",
+          "published_at": "2026-11-09T06:34:53.000Z"
         },
         {
           "title": "Conflict With Iran | Global Conflict Tracker - Council on Foreign Relations",
           "source": "Council on Foreign Relations",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMWduRExjZXhMUjFuYjV4Zzc0LS11OHVKUEhXSlpUNUdFMm9MVGlJeFd5eGh1ZWpEWWhFNEdJX0tOVTlJbnZ5NmpBQ3dYeGNpSTBOSWtISUduak5WSHhfQUhQcHBKbVpLdG1IVi1ySWVGd05NM18yektrem1TM3ZvaV9xVjR2eC04cE9RZ3FZajNCZWFHNzBaS0hhSS02dw?oc=5",
           "published_at": "2026-11-06T10:00:00.000Z"
+        },
+        {
+          "title": "Israel and Palestine: France’s position in eight points - Ministère de l'Europe et des Affaires étrangères",
+          "source": "Ministère de l'Europe et des Affaires étrangères",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSXpFODJCWXNmaFhJcWxwRHVmNlplXzdLSW9iWkl2V21LbmFsOHJQRWFEdkV5bS1lQjBqVHhaNXhsc1FPZWFXRkV5RndtSmxvYVI1Y2x2QnMwMDZVUmZZT0ZhZmpkV2hVSnFLZTdQTlZ2OTVubFdGMkNoUzdjY0U0ODBwREZrOU1MOTlCQzhqdVJidzdiQldsVjlNbDE3emJVam5wNjB4VHJVamhhc3VSS2x3TEE3eEw4dEppV1o5NlJ2bW5FV1drSlVXbDJtRUQ2RE9Pdzk4NzdTTlpqS3k5RC1NdG1kRVl4VldLUy1vR19TcXNub2ZZbzdjZEZ2VTlJbmc?oc=5",
+          "published_at": "2026-11-03T08:00:00.000Z"
+        },
+        {
+          "title": "UN warns of deepening displacement ‘nightmare’ in Gaza - Genocide Watch",
+          "source": "Genocide Watch",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeDRhclR5SDlyeHVQOGV2VmJ3Zno1QXVQd1FNckxxRlJLem8yRl9hc0hjcUh1dGZUX1JuM1haam1XVF9IV0VNVjV0M1BVN3ZZb1VYVDNVMFZRMWZOS24yX1ZjeHRza3hZSnNHaFlOQnpvUE9jLUIway1GRzhkT1RTZmtMbmF0YW8zeG9QUFhLeFNIV2lVTHNTWU1n?oc=5",
+          "published_at": "2026-11-03T17:28:04.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-11-08T14:08:36.586Z",
+          "timestamp": "2026-11-09T14:08:51.131Z",
           "status": "COMPLETED",
-          "durationMs": 4,
+          "durationMs": 12808,
           "message": "Triaged 6 daily news items for Israel & Palestinian Territories (ISR) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (ISR)",
           "role": "country_collector",
-          "timestamp": "2026-11-08T14:08:36.588Z",
+          "timestamp": "2026-11-09T14:08:51.155Z",
           "status": "PROPOSED",
-          "durationMs": 2,
+          "durationMs": 24,
           "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" [armed_conflict, Scale 5, 30km]; \"Upper Galilee & Blue Line Cross-Border Sector\" [armed_conflict, Scale 4, 65km]; \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
           "thinking": "Auditing \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against 6 cited news URLs. Checking whether scale_level=5 and coverage_radius_km=30 are strictly proportional to today's documented events.",
-          "timestamp": "2026-11-08T14:09:21.609Z",
+          "timestamp": "2026-11-09T14:09:36.168Z",
           "status": "DISAGREE_ESCALATE",
-          "durationMs": 45021,
+          "durationMs": 45011,
           "message": "[DISPUTE ESCALATION on \"Gaza Strip High-Intensity Military & Humanitarian Theater\"] Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
         },
         {
           "speaker": "3-Agent Review Board",
           "role": "review_board",
-          "timestamp": "2026-11-08T14:10:06.757Z",
+          "timestamp": "2026-11-09T14:10:21.245Z",
           "status": "BOARD_MODIFIED",
-          "reviewCaseId": "case-isr-mw7wsyea",
+          "reviewCaseId": "case-isr-mw9c948s",
           "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 (30 km radius)."
         }
       ],
@@ -83272,7 +83486,7 @@
           "id": "isr-gaza-theater",
           "country_iso": "ISR",
           "country_name": "Israel & Palestinian Territories",
-          "update_date": "2026-11-08",
+          "update_date": "2026-11-09",
           "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
           "region_name": "Gaza Strip",
           "lat": 31.416,
@@ -83299,7 +83513,7 @@
           ],
           "verification_status": "BOARD_MODIFIED",
           "veracity_score": 0.94,
-          "review_case_id": "case-isr-mw7wsyea",
+          "review_case_id": "case-isr-mw9c948s",
           "citations": [
             {
               "title": "Israel must immediately release Palestinian farmer and land defender Ghassan Najjar - Amnesty International",
@@ -83314,19 +83528,19 @@
               "published_at": "2026-11-05T11:42:39.000Z"
             },
             {
-              "title": "Israeli army withdraws from Hebron after operation displaces thousands of Palestinians - France 24",
-              "source": "France 24",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW5nY05WbmVtT2FJTEF6eVBHRnpNeDVpYTZ4cXlMb3p2cExDUFNmeHcwcHpaenNvY2VWbWpNS1FlQkE2d3d1SGh1RFpTVkk4R0dUZ0VYX21CRUFlUDhlSU5uckNFSXRzZFBNSkI4SXJfem9EZFpzV3J2TUtqMVJ4LUdMdjZpZHVtdzdkN1Q0RHdoa0JpeU1takxEa3lWbXZuWFRZVUhjNWlmamNHYmdPVnZQMGJwc0l1aFJvWTJCeVZFbXBSTjNMTEhSX1NkQTVU?oc=5",
-              "published_at": "2026-11-02T09:51:45.000Z"
+              "title": "How Israel’s separation wall compares with the Berlin Wall - Al Jazeera",
+              "source": "Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWlQcXpTZ1FuTktOd0s4YjNxVW5fZjlMOUhBVVQ5ajUxa3JxVDAzSEFhS1FRSTJlVFp0eU5PazlYOGZXRUVaRGNVNi1zWlJXWlNLT25GcmlJOHVjdXM1cmNZTkhWTmdsWEE5LUNZcDV6dFlOQXUyODhzY0VNSnM0OGJrNG1xZ3RPRXlKd2tFeHExSjFJTV9iQTJ6WmNneHfSAaQBQVVfeXFMTS1GWlFfclBuMkpEYnhmOXdCYUZCcXBLZFdxVDBCb0FHYjlKajczcFVOZ1l4cnpxOEEwNWxpaFBUendqMnJTMG9QaXVwNEJUN09Sb1JoYkY2ZDJSQzE1MF9IWjkxRUhGUVZDSURJeFFGczZRUlFXeVZCX0tscW4xcm5OeEVvbE9JOERjX2NwdE1nTXVkblN2S2NCbHR5MXJCMW9sVUY?oc=5",
+              "published_at": "2026-11-09T06:34:53.000Z"
             }
           ],
-          "updated_at": "2026-11-08T14:10:06.757Z"
+          "updated_at": "2026-11-09T14:10:21.245Z"
         },
         {
           "id": "isr-northern-front",
           "country_iso": "ISR",
           "country_name": "Israel & Palestinian Territories",
-          "update_date": "2026-11-08",
+          "update_date": "2026-11-09",
           "title": "Upper Galilee & Blue Line Cross-Border Sector",
           "region_name": "Northern District / South Lebanon Frontier",
           "lat": 33.082,
@@ -83368,19 +83582,19 @@
               "published_at": "2026-11-05T11:42:39.000Z"
             },
             {
-              "title": "Israeli army withdraws from Hebron after operation displaces thousands of Palestinians - France 24",
-              "source": "France 24",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW5nY05WbmVtT2FJTEF6eVBHRnpNeDVpYTZ4cXlMb3p2cExDUFNmeHcwcHpaenNvY2VWbWpNS1FlQkE2d3d1SGh1RFpTVkk4R0dUZ0VYX21CRUFlUDhlSU5uckNFSXRzZFBNSkI4SXJfem9EZFpzV3J2TUtqMVJ4LUdMdjZpZHVtdzdkN1Q0RHdoa0JpeU1takxEa3lWbXZuWFRZVUhjNWlmamNHYmdPVnZQMGJwc0l1aFJvWTJCeVZFbXBSTjNMTEhSX1NkQTVU?oc=5",
-              "published_at": "2026-11-02T09:51:45.000Z"
+              "title": "How Israel’s separation wall compares with the Berlin Wall - Al Jazeera",
+              "source": "Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWlQcXpTZ1FuTktOd0s4YjNxVW5fZjlMOUhBVVQ5ajUxa3JxVDAzSEFhS1FRSTJlVFp0eU5PazlYOGZXRUVaRGNVNi1zWlJXWlNLT25GcmlJOHVjdXM1cmNZTkhWTmdsWEE5LUNZcDV6dFlOQXUyODhzY0VNSnM0OGJrNG1xZ3RPRXlKd2tFeHExSjFJTV9iQTJ6WmNneHfSAaQBQVVfeXFMTS1GWlFfclBuMkpEYnhmOXdCYUZCcXBLZFdxVDBCb0FHYjlKajczcFVOZ1l4cnpxOEEwNWxpaFBUendqMnJTMG9QaXVwNEJUN09Sb1JoYkY2ZDJSQzE1MF9IWjkxRUhGUVZDSURJeFFGczZRUlFXeVZCX0tscW4xcm5OeEVvbE9JOERjX2NwdE1nTXVkblN2S2NCbHR5MXJCMW9sVUY?oc=5",
+              "published_at": "2026-11-09T06:34:53.000Z"
             }
           ],
-          "updated_at": "2026-11-08T14:10:06.757Z"
+          "updated_at": "2026-11-09T14:10:21.245Z"
         },
         {
           "id": "isr-telaviv-protest",
           "country_iso": "ISR",
           "country_name": "Israel & Palestinian Territories",
-          "update_date": "2026-11-08",
+          "update_date": "2026-11-09",
           "title": "Tel Aviv Hostage Square & Kaplan Street Civic Rally",
           "region_name": "Tel Aviv District",
           "lat": 32.075,
@@ -83423,16 +83637,116 @@
               "published_at": "2026-11-05T11:42:39.000Z"
             },
             {
-              "title": "Israeli army withdraws from Hebron after operation displaces thousands of Palestinians - France 24",
-              "source": "France 24",
-              "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMW5nY05WbmVtT2FJTEF6eVBHRnpNeDVpYTZ4cXlMb3p2cExDUFNmeHcwcHpaenNvY2VWbWpNS1FlQkE2d3d1SGh1RFpTVkk4R0dUZ0VYX21CRUFlUDhlSU5uckNFSXRzZFBNSkI4SXJfem9EZFpzV3J2TUtqMVJ4LUdMdjZpZHVtdzdkN1Q0RHdoa0JpeU1takxEa3lWbXZuWFRZVUhjNWlmamNHYmdPVnZQMGJwc0l1aFJvWTJCeVZFbXBSTjNMTEhSX1NkQTVU?oc=5",
-              "published_at": "2026-11-02T09:51:45.000Z"
+              "title": "How Israel’s separation wall compares with the Berlin Wall - Al Jazeera",
+              "source": "Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWlQcXpTZ1FuTktOd0s4YjNxVW5fZjlMOUhBVVQ5ajUxa3JxVDAzSEFhS1FRSTJlVFp0eU5PazlYOGZXRUVaRGNVNi1zWlJXWlNLT25GcmlJOHVjdXM1cmNZTkhWTmdsWEE5LUNZcDV6dFlOQXUyODhzY0VNSnM0OGJrNG1xZ3RPRXlKd2tFeHExSjFJTV9iQTJ6WmNneHfSAaQBQVVfeXFMTS1GWlFfclBuMkpEYnhmOXdCYUZCcXBLZFdxVDBCb0FHYjlKajczcFVOZ1l4cnpxOEEwNWxpaFBUendqMnJTMG9QaXVwNEJUN09Sb1JoYkY2ZDJSQzE1MF9IWjkxRUhGUVZDSURJeFFGczZRUlFXeVZCX0tscW4xcm5OeEVvbE9JOERjX2NwdE1nTXVkblN2S2NCbHR5MXJCMW9sVUY?oc=5",
+              "published_at": "2026-11-09T06:34:53.000Z"
             }
           ],
-          "updated_at": "2026-11-08T14:10:06.757Z"
+          "updated_at": "2026-11-09T14:10:21.245Z"
         }
       ],
       "review_board_cases": [
+        {
+          "id": "case-isr-mw9c948s",
+          "country_iso": "ISR",
+          "country_name": "Israel & Palestinian Territories",
+          "conflict_area_id": "isr-gaza-theater",
+          "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+          "update_date": "2026-11-09",
+          "dispute_reason": "Calibration of Scale Level (Tier 5) and Geographic Coverage Radius (30 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+          "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 5, 30 km radius).",
+          "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+          "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+          "board_deliberation": [
+            {
+              "seat": 1,
+              "agentName": "Board Seat 1 — Source & Citation Auditor",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-09T14:10:21.245Z",
+              "message": "Audited 6 primary news URLs for \"Gaza Strip High-Intensity Military & Humanitarian Theater\". Source corroboration supports retaining the area with calibrated metadata."
+            },
+            {
+              "seat": 2,
+              "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-09T14:10:21.245Z",
+              "message": "Geospatial and scale check confirms Scale Tier 5 and a 30 km coverage radius accurately bound the reported events."
+            },
+            {
+              "seat": 3,
+              "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+              "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-09T14:10:21.245Z",
+              "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 5 with a 30 km coverage radius."
+            }
+          ],
+          "final_vote_tally": "3–0 BOARD_MODIFIED",
+          "final_determination": "BOARD_MODIFIED",
+          "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 and 30 km coverage radius.",
+          "applied_changes": {
+            "scale_level": {
+              "from": 5,
+              "to": 5
+            },
+            "coverage_radius_km": {
+              "from": 30,
+              "to": 30
+            }
+          },
+          "created_at": "2026-11-09T14:10:21.245Z"
+        },
+        {
+          "id": "case-isr-mw9c6w99",
+          "country_iso": "ISR",
+          "country_name": "Israel & Palestinian Territories",
+          "conflict_area_id": "isr-gaza-theater",
+          "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+          "update_date": "2026-11-09",
+          "dispute_reason": "Calibration of Scale Level (Tier 5) and Geographic Coverage Radius (30 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+          "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 5, 30 km radius).",
+          "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+          "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+          "board_deliberation": [
+            {
+              "seat": 1,
+              "agentName": "Board Seat 1 — Source & Citation Auditor",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-09T14:08:37.586Z",
+              "message": "Audited 6 primary news URLs for \"Gaza Strip High-Intensity Military & Humanitarian Theater\". Source corroboration supports retaining the area with calibrated metadata."
+            },
+            {
+              "seat": 2,
+              "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-09T14:08:37.586Z",
+              "message": "Geospatial and scale check confirms Scale Tier 5 and a 30 km coverage radius accurately bound the reported events."
+            },
+            {
+              "seat": 3,
+              "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+              "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-09T14:08:37.586Z",
+              "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 5 with a 30 km coverage radius."
+            }
+          ],
+          "final_vote_tally": "3–0 BOARD_MODIFIED",
+          "final_determination": "BOARD_MODIFIED",
+          "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 and 30 km coverage radius.",
+          "applied_changes": {
+            "scale_level": {
+              "from": 5,
+              "to": 5
+            },
+            "coverage_radius_km": {
+              "from": 30,
+              "to": 30
+            }
+          },
+          "created_at": "2026-11-09T14:08:37.600Z"
+        },
         {
           "id": "case-isr-mw7wsyea",
           "country_iso": "ISR",
@@ -84684,7 +84998,7 @@
           "created_at": "2026-10-27T13:08:55.809Z"
         }
       ],
-      "updated_at": "2026-11-08T14:10:06.757Z"
+      "updated_at": "2026-11-09T14:10:21.245Z"
     },
     "MMR": {
       "id": "MMR:2026-10-27",

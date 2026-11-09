@@ -2,19 +2,19 @@
 
 Maintained by **Peppi Labs** ([`PeppiLabs/global-conflict-feed`](https://github.com/PeppiLabs/global-conflict-feed)) for the **Global Unrest** 3D globe layer in [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view).
 
-This repository contains the daily verified snapshot of global armed conflicts, civil unrest, insurgencies, political crises, and border/maritime standoffs across all **291 countries and territories**, audited by a multi-agent verification pipeline and a **3-Agent Review Board**.
+This repository contains the daily verified snapshot of global armed conflicts, civil unrest, insurgencies, political crises, and border/maritime standoffs across all **292 countries and territories**, audited by a multi-agent verification pipeline and a **3-Agent Review Board**.
 
 ---
 
 ## Latest Daily Batch Snapshot
 
 - **Batch Date**: `2026-11-09`
-- **Generated At**: `2026-11-09T14:07:00.863Z`
-- **Total Countries & Territories Monitored**: **291**
-- **Countries with Active Unrest / Conflict**: **80**
+- **Generated At**: `2026-11-09T14:10:27.781Z`
+- **Total Countries & Territories Monitored**: **292**
+- **Countries with Active Unrest / Conflict**: **81**
 - **Baseline Peaceful / Stable Countries**: **211**
 - **Active Geocoded Conflict & Unrest Zones**: **76**
-- **3-Agent Review Board Rulings**: **769**
+- **3-Agent Review Board Rulings**: **772**
 
 ---
 
@@ -49,6 +49,7 @@ Each daily batch is produced by a three-tier verification workflow:
 | :--- | :--- | :--- | :---: | :---: | :--- |
 | **Ukraine** (`UKR`) | Tier 5 | Armed Conflict / War | 4 | 4 / 0 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 5 | Armed Conflict / War | 3 | 3 / 0 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
+| **Israel & Palestinian Territories** (`ISR`) | Tier 5 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 5 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 5 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 5 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
