@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-11-12T14:10:11.020Z",
+    "generated_at": "2026-11-12T23:52:40.830Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -9196,280 +9196,6 @@
     },
     {
       "type": "Feature",
-      "id": "ukr-donbas-conflict-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              38.646,
-              49.5333
-            ],
-            [
-              38.8432,
-              49.524
-            ],
-            [
-              39.0361,
-              49.4962
-            ],
-            [
-              39.2207,
-              49.4506
-            ],
-            [
-              39.3929,
-              49.3882
-            ],
-            [
-              39.5493,
-              49.3102
-            ],
-            [
-              39.6866,
-              49.2183
-            ],
-            [
-              39.8019,
-              49.1145
-            ],
-            [
-              39.893,
-              49.0009
-            ],
-            [
-              39.9582,
-              48.8799
-            ],
-            [
-              39.9963,
-              48.7541
-            ],
-            [
-              40.0067,
-              48.626
-            ],
-            [
-              39.9894,
-              48.4982
-            ],
-            [
-              39.9451,
-              48.3733
-            ],
-            [
-              39.8747,
-              48.2538
-            ],
-            [
-              39.7798,
-              48.1422
-            ],
-            [
-              39.6625,
-              48.0406
-            ],
-            [
-              39.5253,
-              47.951
-            ],
-            [
-              39.3709,
-              47.8751
-            ],
-            [
-              39.2023,
-              47.8146
-            ],
-            [
-              39.023,
-              47.7705
-            ],
-            [
-              38.8363,
-              47.7437
-            ],
-            [
-              38.646,
-              47.7347
-            ],
-            [
-              38.4557,
-              47.7437
-            ],
-            [
-              38.269,
-              47.7705
-            ],
-            [
-              38.0897,
-              47.8146
-            ],
-            [
-              37.9211,
-              47.8751
-            ],
-            [
-              37.7667,
-              47.951
-            ],
-            [
-              37.6295,
-              48.0406
-            ],
-            [
-              37.5122,
-              48.1422
-            ],
-            [
-              37.4173,
-              48.2538
-            ],
-            [
-              37.3469,
-              48.3733
-            ],
-            [
-              37.3026,
-              48.4982
-            ],
-            [
-              37.2853,
-              48.626
-            ],
-            [
-              37.2957,
-              48.7541
-            ],
-            [
-              37.3338,
-              48.8799
-            ],
-            [
-              37.399,
-              49.0009
-            ],
-            [
-              37.4901,
-              49.1145
-            ],
-            [
-              37.6054,
-              49.2183
-            ],
-            [
-              37.7427,
-              49.3102
-            ],
-            [
-              37.8991,
-              49.3882
-            ],
-            [
-              38.0713,
-              49.4506
-            ],
-            [
-              38.2559,
-              49.4962
-            ],
-            [
-              38.4488,
-              49.524
-            ],
-            [
-              38.646,
-              49.5333
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict [S3 · 100km]",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "footprint_polygon",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "coverage_radius_km": 100,
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-donbas-conflict-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.646,
-          48.634
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict (UKR · S3)",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "epicenter_point",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 3,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 100,
-        "coverage_area_km2": 31416,
-        "start_date": "2014-02-21",
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
-        "key_actors": [
-          "Ukrainian Armed Forces",
-          "Russian-backed separatists"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mwdmghg4",
-        "citations": [
-          {
-            "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
-            "source": "Hudson Institute",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
-            "published_at": "2026-11-11T16:18:19.000Z"
-          },
-          {
-            "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
-            "source": "Council, European Union",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMm1aY25iSmJDSFhQa19YbDFyS2R4el8yYjBCNDBGaE9MQ1lzcldsSXlNUWJzZEdJRUxwUWlPbnRCWmtySVo4dVR2MFB3OTh5MWV5b3pSYWhubUdXeUFsem1QeE5lRGVmdGZ5a2dKNm5lQ2JySGE2eXlVbDZJUF9GQ0NDVVhVMl9sa05pTk92Z0VoN0t6Z29LOHJTLTVKa1oweHRTUEFibmhVR0hZYjBoa1d0OXlILUVqLXJzdy1Rak9tWFlxc0F5YWNPY0NyeUZBdDY3OUpjWlNESUlQ?oc=5",
-            "published_at": "2026-11-09T17:03:04.000Z"
-          },
-          {
-            "title": "Russian Offensive Campaign Assessment, November 9, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlI0bmFuSmpUc294a19RZG8wcjc3SHZVazlidGJNenA3cDNhLTB1bEwyZlZDVzB0cTVHQTc1OG5nNHRYdnVHYUQ1VEdHTmhmTkNJaHV2Zi13bm9CbzFXSnNERnlUSktObGNfaXVuc21KOGF3RGNKYUxVaElEa09jb01ncW1VZGIxbFpMVmhJMEVaZFJMZnQ5NzdDQXcydXZuaFZUQS1sUGpkYnM?oc=5",
-            "published_at": "2026-11-10T03:35:43.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "ind-manipur-imphal-buffer-footprint",
       "geometry": {
         "type": "Polygon",
@@ -14535,6 +14261,280 @@
           }
         ],
         "marker-color": "#ff9f1c",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.646,
+              48.9038
+            ],
+            [
+              38.7044,
+              48.901
+            ],
+            [
+              38.7616,
+              48.8928
+            ],
+            [
+              38.8164,
+              48.8793
+            ],
+            [
+              38.8677,
+              48.8608
+            ],
+            [
+              38.9144,
+              48.8376
+            ],
+            [
+              38.9556,
+              48.8103
+            ],
+            [
+              38.9904,
+              48.7794
+            ],
+            [
+              39.0182,
+              48.7455
+            ],
+            [
+              39.0383,
+              48.7093
+            ],
+            [
+              39.0504,
+              48.6717
+            ],
+            [
+              39.0542,
+              48.6333
+            ],
+            [
+              39.0498,
+              48.5949
+            ],
+            [
+              39.0371,
+              48.5573
+            ],
+            [
+              39.0165,
+              48.5213
+            ],
+            [
+              38.9884,
+              48.4876
+            ],
+            [
+              38.9535,
+              48.4569
+            ],
+            [
+              38.9123,
+              48.4298
+            ],
+            [
+              38.8657,
+              48.4068
+            ],
+            [
+              38.8148,
+              48.3885
+            ],
+            [
+              38.7604,
+              48.3751
+            ],
+            [
+              38.7038,
+              48.3669
+            ],
+            [
+              38.646,
+              48.3642
+            ],
+            [
+              38.5882,
+              48.3669
+            ],
+            [
+              38.5316,
+              48.3751
+            ],
+            [
+              38.4772,
+              48.3885
+            ],
+            [
+              38.4263,
+              48.4068
+            ],
+            [
+              38.3797,
+              48.4298
+            ],
+            [
+              38.3385,
+              48.4569
+            ],
+            [
+              38.3036,
+              48.4876
+            ],
+            [
+              38.2755,
+              48.5213
+            ],
+            [
+              38.2549,
+              48.5573
+            ],
+            [
+              38.2422,
+              48.5949
+            ],
+            [
+              38.2378,
+              48.6333
+            ],
+            [
+              38.2416,
+              48.6717
+            ],
+            [
+              38.2537,
+              48.7093
+            ],
+            [
+              38.2738,
+              48.7455
+            ],
+            [
+              38.3016,
+              48.7794
+            ],
+            [
+              38.3364,
+              48.8103
+            ],
+            [
+              38.3776,
+              48.8376
+            ],
+            [
+              38.4243,
+              48.8608
+            ],
+            [
+              38.4756,
+              48.8793
+            ],
+            [
+              38.5304,
+              48.8928
+            ],
+            [
+              38.5876,
+              48.901
+            ],
+            [
+              38.646,
+              48.9038
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict [S2 · 30km]",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "footprint_polygon",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 2,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "coverage_radius_km": 30,
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.36000000000000004
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.646,
+          48.634
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict (UKR · S2)",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "epicenter_point",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 2,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 30,
+        "coverage_area_km2": 2827,
+        "start_date": "2014-02-21",
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
+        "key_actors": [
+          "Ukrainian Armed Forces",
+          "Russian-backed separatists"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-ukr-mwe0gisi",
+        "citations": [
+          {
+            "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
+            "source": "Hudson Institute",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
+            "published_at": "2026-11-11T16:18:19.000Z"
+          },
+          {
+            "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
+            "source": "Council, European Union",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMm1aY25iSmJDSFhQa19YbDFyS2R4el8yYjBCNDBGaE9MQ1lzcldsSXlNUWJzZEdJRUxwUWlPbnRCWmtySVo4dVR2MFB3OTh5MWV5b3pSYWhubUdXeUFsem1QeE5lRGVmdGZ5a2dKNm5lQ2JySGE2eXlVbDZJUF9GQ0NDVVhVMl9sa05pTk92Z0VoN0t6Z29LOHJTLTVKa1oweHRTUEFibmhVR0hZYjBoa1d0OXlILUVqLXJzdy1Rak9tWFlxc0F5YWNPY0NyeUZBdDY3OUpjWlNESUlQ?oc=5",
+            "published_at": "2026-11-09T17:03:04.000Z"
+          },
+          {
+            "title": "EXCLUSIVE: Recent Ukrainian attacks have reduced Russia's oil processing capacity by 30%, sources say - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXJUZnFVTVJmR25VaW9YQkhwMTJEM0FzTWVHLXRZOFpXV09zN18zd1RIOThGTHdiVUVmbVFnbnJqRUhfQzdSQzBDTHFLUUxtSEI3YkZyNFQ0RzdlQ3oxMVRHb1d2YUNBa3hIbWQ3VWxmYTBNaWpiVmdjOXB4ZDlzMFhQQk10a1FZWkhWem81TGNaS0JFc25FNUV6eFVhd2RIYldEQTlCU051VUFlalpnSlBoYzdOVFFFNVN4cjNjRjVuX05jNGc?oc=5",
+            "published_at": "2026-11-10T12:19:36.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
         "marker-size": "medium"
       }
     },
@@ -20397,10 +20397,10 @@
             "published_at": "2026-11-09T17:03:04.000Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, November 9, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORlI0bmFuSmpUc294a19RZG8wcjc3SHZVazlidGJNenA3cDNhLTB1bEwyZlZDVzB0cTVHQTc1OG5nNHRYdnVHYUQ1VEdHTmhmTkNJaHV2Zi13bm9CbzFXSnNERnlUSktObGNfaXVuc21KOGF3RGNKYUxVaElEa09jb01ncW1VZGIxbFpMVmhJMEVaZFJMZnQ5NzdDQXcydXZuaFZUQS1sUGpkYnM?oc=5",
-            "published_at": "2026-11-10T03:35:43.000Z"
+            "title": "EXCLUSIVE: Recent Ukrainian attacks have reduced Russia's oil processing capacity by 30%, sources say - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTXJUZnFVTVJmR25VaW9YQkhwMTJEM0FzTWVHLXRZOFpXV09zN18zd1RIOThGTHdiVUVmbVFnbnJqRUhfQzdSQzBDTHFLUUxtSEI3YkZyNFQ0RzdlQ3oxMVRHb1d2YUNBa3hIbWQ3VWxmYTBNaWpiVmdjOXB4ZDlzMFhQQk10a1FZWkhWem81TGNaS0JFc25FNUV6eFVhd2RIYldEQTlCU051VUFlalpnSlBoYzdOVFFFNVN4cjNjRjVuX05jNGc?oc=5",
+            "published_at": "2026-11-10T12:19:36.000Z"
           }
         ],
         "marker-color": "#ff2442",
