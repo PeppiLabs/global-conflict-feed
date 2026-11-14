@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-11-13T14:11:16.410Z",
+    "generated_at": "2026-11-14T14:11:10.015Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -880,8 +880,14 @@
         ],
         "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
-        "review_case_id": "case-isr-mwf21i4c",
+        "review_case_id": "case-isr-mwghhb7e",
         "citations": [
+          {
+            "title": "Crisis in Gaza: What to know and how to help - International Rescue Committee",
+            "source": "International Rescue Committee",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
+            "published_at": "2026-11-10T20:55:03.000Z"
+          },
           {
             "title": "Israeli strike on Gaza hospital deadliest since election - Courthouse News",
             "source": "Courthouse News",
@@ -889,16 +895,10 @@
             "published_at": "2026-11-12T16:22:30.000Z"
           },
           {
-            "title": "Two states, one homeland: The federal roots of the Israeli-Palestinian peace process - The New Federalist",
-            "source": "The New Federalist",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkZuVldDRGJEV0ExZjVqQ1BrR3JuUGtibUtzNmc2czFWMmJIaEdQY25LQVFJVFpLbGpCdVRvRlRxbHZLcXpCTXBCMkIzRTUxbVRDM09aTzN1cE1LYkFJQU4xQ0ZjYWJfNzFEZ1p6RXFNOWRGTGJKbnZOaEpfQXFoT0VyWXJwcjNCUTJoUXdpY3puWTU4bWMybFJ6Rk9yTmdMQzljUlpTZEFFZw?oc=5",
-            "published_at": "2026-11-12T17:15:54.000Z"
-          },
-          {
             "title": "Israeli strike on Gaza hospital kills six, including surgeon, medics say - Reuters",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOekJqQTlDSnpyUHhBeEEwb0V2X2s4NzdhSzR3a0NvbDZoR0FWXzR0X2k5YV9zaHlhU0M3YlVMWk9RTDltZXZiajZGdlVMSmxrMnJkWEI4QXU4bUFGSWppTDJFcVh4amhHR1lkYkdKT3VvT1BicUZnWTRBb3JuU3lHYVBScHhIdkc2bC1DZWpOVWNlbkJiTTRIQXdxYlE2a1hndlV5R3pwOVY4WVhvVXYwNVJ0UXU3WGJuTFAxZlhNU3YyeVhB?oc=5",
-            "published_at": "2026-11-11T23:26:00.000Z"
+            "published_at": "2026-11-12T18:30:37.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -4924,280 +4924,6 @@
     },
     {
       "type": "Feature",
-      "id": "ukr-donbas-conflict-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              38.646,
-              50.4326
-            ],
-            [
-              39.0476,
-              50.4137
-            ],
-            [
-              39.4402,
-              50.3571
-            ],
-            [
-              39.8147,
-              50.2643
-            ],
-            [
-              40.1631,
-              50.1374
-            ],
-            [
-              40.4776,
-              49.9791
-            ],
-            [
-              40.7518,
-              49.793
-            ],
-            [
-              40.9801,
-              49.5832
-            ],
-            [
-              41.1581,
-              49.3542
-            ],
-            [
-              41.2829,
-              49.1109
-            ],
-            [
-              41.3526,
-              48.8584
-            ],
-            [
-              41.3665,
-              48.602
-            ],
-            [
-              41.3253,
-              48.3468
-            ],
-            [
-              41.2305,
-              48.0981
-            ],
-            [
-              41.0849,
-              47.8608
-            ],
-            [
-              40.8919,
-              47.6394
-            ],
-            [
-              40.6558,
-              47.4384
-            ],
-            [
-              40.3816,
-              47.2614
-            ],
-            [
-              40.0747,
-              47.1119
-            ],
-            [
-              39.7413,
-              46.9926
-            ],
-            [
-              39.3876,
-              46.9058
-            ],
-            [
-              39.0202,
-              46.853
-            ],
-            [
-              38.646,
-              46.8354
-            ],
-            [
-              38.2718,
-              46.853
-            ],
-            [
-              37.9044,
-              46.9058
-            ],
-            [
-              37.5507,
-              46.9926
-            ],
-            [
-              37.2173,
-              47.1119
-            ],
-            [
-              36.9104,
-              47.2614
-            ],
-            [
-              36.6362,
-              47.4384
-            ],
-            [
-              36.4001,
-              47.6394
-            ],
-            [
-              36.2071,
-              47.8608
-            ],
-            [
-              36.0615,
-              48.0981
-            ],
-            [
-              35.9667,
-              48.3468
-            ],
-            [
-              35.9255,
-              48.602
-            ],
-            [
-              35.9394,
-              48.8584
-            ],
-            [
-              36.0091,
-              49.1109
-            ],
-            [
-              36.1339,
-              49.3542
-            ],
-            [
-              36.3119,
-              49.5832
-            ],
-            [
-              36.5402,
-              49.793
-            ],
-            [
-              36.8144,
-              49.9791
-            ],
-            [
-              37.1289,
-              50.1374
-            ],
-            [
-              37.4773,
-              50.2643
-            ],
-            [
-              37.8518,
-              50.3571
-            ],
-            [
-              38.2444,
-              50.4137
-            ],
-            [
-              38.646,
-              50.4326
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict [S4 · 200km]",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "footprint_polygon",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "coverage_radius_km": 200,
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.44000000000000006
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-donbas-conflict-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.646,
-          48.634
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict (UKR · S4)",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "epicenter_point",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · High Intensity",
-        "estimated_impact": "High / sporadic / intense",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 200,
-        "coverage_area_km2": 125664,
-        "start_date": "2014-02-21",
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
-        "key_actors": [
-          "Ukrainian Armed Forces",
-          "Russian-backed separatists"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mwezq783",
-        "citations": [
-          {
-            "title": "Zelensky says Musk-owned satellite system throttled again, Space X denies it - Axios",
-            "source": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzQyRDlJZHdQMzRHV1lGenRGbk5FLUM3R3BGNFZ1U0ZYRXFpQk9ZY2tUeFRTQ3o3UW1pcmgwcHlEaWVfa2tPT2VQSkVCelJMLWlydWRLSUU2X3VHZTJmYXM5QUY0ekhSTUE4R1hXQ3hjWURxNUp3YmFUX1Y0dXRBaHNiTGljcVdOdkliYmxR?oc=5",
-            "published_at": "2026-11-12T17:08:04.000Z"
-          },
-          {
-            "title": "Russia says it launched a massive overnight strike on Ukrainian military factories - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXQzWEgtelNiMHRMRXFkQU15NEo2a3ZDRmdFRU5nWllrcV9mNm5BbVFkcjdEc19uVTlJYlpLTjg5UXFQUElJRXNwRmxhMTZUY2JvSGliRjExOUlZWm9iS2Q2QjRPZElPWGlpVmRsTGJPaXkxdDBmSDM1XzhHaVZwS2QxcElkaFl4aDRpUXRWY0JkUFduc3dTaGZuWm8wTDllQmhiZ3c4T19mOW9wcVU3Rw?oc=5",
-            "published_at": "2026-11-12T02:14:00.000Z"
-          },
-          {
-            "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
-            "source": "Council, European Union",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMm1aY25iSmJDSFhQa19YbDFyS2R4el8yYjBCNDBGaE9MQ1lzcldsSXlNUWJzZEdJRUxwUWlPbnRCWmtySVo4dVR2MFB3OTh5MWV5b3pSYWhubUdXeUFsem1QeE5lRGVmdGZ5a2dKNm5lQ2JySGE2eXlVbDZJUF9GQ0NDVVhVMl9sa05pTk92Z0VoN0t6Z29LOHJTLTVKa1oweHRTUEFibmhVR0hZYjBoa1d0OXlILUVqLXJzdy1Rak9tWFlxc0F5YWNPY0NyeUZBdDY3OUpjWlNESUlQ?oc=5",
-            "published_at": "2026-11-09T17:03:04.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "eth-amhara-gondar-gojjam-footprint",
       "geometry": {
         "type": "Polygon",
@@ -5716,22 +5442,22 @@
         "review_case_id": null,
         "citations": [
           {
+            "title": "Crisis in Gaza: What to know and how to help - International Rescue Committee",
+            "source": "International Rescue Committee",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
+            "published_at": "2026-11-10T20:55:03.000Z"
+          },
+          {
             "title": "Israeli strike on Gaza hospital deadliest since election - Courthouse News",
             "source": "Courthouse News",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUJnT0g0MzhMcmphUjhuczgxRlplekRmVFlVb3RKejc3MDFrT2loUlhiTWx6VDFkTS0xSXJTZGlHYlNtbjZ3NUZaRVpsTE1nWGFMTzVMX0lISmRwOHdFcDVCcV80OWN3OVpkSWlKeE1BajFTX09OQnZFVGZFX0Vjc1RQeW5uOTdtMzE1S245UU4?oc=5",
             "published_at": "2026-11-12T16:22:30.000Z"
           },
           {
-            "title": "Two states, one homeland: The federal roots of the Israeli-Palestinian peace process - The New Federalist",
-            "source": "The New Federalist",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkZuVldDRGJEV0ExZjVqQ1BrR3JuUGtibUtzNmc2czFWMmJIaEdQY25LQVFJVFpLbGpCdVRvRlRxbHZLcXpCTXBCMkIzRTUxbVRDM09aTzN1cE1LYkFJQU4xQ0ZjYWJfNzFEZ1p6RXFNOWRGTGJKbnZOaEpfQXFoT0VyWXJwcjNCUTJoUXdpY3puWTU4bWMybFJ6Rk9yTmdMQzljUlpTZEFFZw?oc=5",
-            "published_at": "2026-11-12T17:15:54.000Z"
-          },
-          {
             "title": "Israeli strike on Gaza hospital kills six, including surgeon, medics say - Reuters",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOekJqQTlDSnpyUHhBeEEwb0V2X2s4NzdhSzR3a0NvbDZoR0FWXzR0X2k5YV9zaHlhU0M3YlVMWk9RTDltZXZiajZGdlVMSmxrMnJkWEI4QXU4bUFGSWppTDJFcVh4amhHR1lkYkdKT3VvT1BicUZnWTRBb3JuU3lHYVBScHhIdkc2bC1DZWpOVWNlbkJiTTRIQXdxYlE2a1hndlV5R3pwOVY4WVhvVXYwNVJ0UXU3WGJuTFAxZlhNU3YyeVhB?oc=5",
-            "published_at": "2026-11-11T23:26:00.000Z"
+            "published_at": "2026-11-12T18:30:37.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -9470,6 +9196,280 @@
     },
     {
       "type": "Feature",
+      "id": "ukr-donbas-conflict-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.646,
+              49.0837
+            ],
+            [
+              38.7437,
+              49.079
+            ],
+            [
+              38.8394,
+              49.0653
+            ],
+            [
+              38.931,
+              49.0427
+            ],
+            [
+              39.0166,
+              49.0117
+            ],
+            [
+              39.0946,
+              48.973
+            ],
+            [
+              39.1632,
+              48.9273
+            ],
+            [
+              39.2212,
+              48.8757
+            ],
+            [
+              39.2672,
+              48.8191
+            ],
+            [
+              39.3005,
+              48.7588
+            ],
+            [
+              39.3203,
+              48.696
+            ],
+            [
+              39.3264,
+              48.632
+            ],
+            [
+              39.3186,
+              48.568
+            ],
+            [
+              39.2972,
+              48.5055
+            ],
+            [
+              39.2626,
+              48.4456
+            ],
+            [
+              39.2156,
+              48.3895
+            ],
+            [
+              39.1572,
+              48.3384
+            ],
+            [
+              39.0886,
+              48.2933
+            ],
+            [
+              39.0111,
+              48.2551
+            ],
+            [
+              38.9264,
+              48.2246
+            ],
+            [
+              38.8361,
+              48.2024
+            ],
+            [
+              38.742,
+              48.1889
+            ],
+            [
+              38.646,
+              48.1843
+            ],
+            [
+              38.55,
+              48.1889
+            ],
+            [
+              38.4559,
+              48.2024
+            ],
+            [
+              38.3656,
+              48.2246
+            ],
+            [
+              38.2809,
+              48.2551
+            ],
+            [
+              38.2034,
+              48.2933
+            ],
+            [
+              38.1348,
+              48.3384
+            ],
+            [
+              38.0764,
+              48.3895
+            ],
+            [
+              38.0294,
+              48.4456
+            ],
+            [
+              37.9948,
+              48.5055
+            ],
+            [
+              37.9734,
+              48.568
+            ],
+            [
+              37.9656,
+              48.632
+            ],
+            [
+              37.9717,
+              48.696
+            ],
+            [
+              37.9915,
+              48.7588
+            ],
+            [
+              38.0248,
+              48.8191
+            ],
+            [
+              38.0708,
+              48.8757
+            ],
+            [
+              38.1288,
+              48.9273
+            ],
+            [
+              38.1974,
+              48.973
+            ],
+            [
+              38.2754,
+              49.0117
+            ],
+            [
+              38.361,
+              49.0427
+            ],
+            [
+              38.4526,
+              49.0653
+            ],
+            [
+              38.5483,
+              49.079
+            ],
+            [
+              38.646,
+              49.0837
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict [S3 · 50km]",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "footprint_polygon",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "coverage_radius_km": 50,
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.646,
+          48.634
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict (UKR · S3)",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "epicenter_point",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · High Intensity",
+        "estimated_impact": "High / sporadic / intense",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 50,
+        "coverage_area_km2": 7854,
+        "start_date": "2014-02-21",
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
+        "key_actors": [
+          "Ukrainian Armed Forces",
+          "Russian-backed separatists"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-ukr-mwg7wy08",
+        "citations": [
+          {
+            "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
+            "source": "Hudson Institute",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
+            "published_at": "2026-11-11T16:18:19.000Z"
+          },
+          {
+            "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
+            "source": "Council, European Union",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMm1aY25iSmJDSFhQa19YbDFyS2R4el8yYjBCNDBGaE9MQ1lzcldsSXlNUWJzZEdJRUxwUWlPbnRCWmtySVo4dVR2MFB3OTh5MWV5b3pSYWhubUdXeUFsem1QeE5lRGVmdGZ5a2dKNm5lQ2JySGE2eXlVbDZJUF9GQ0NDVVhVMl9sa05pTk92Z0VoN0t6Z29LOHJTLTVKa1oweHRTUEFibmhVR0hZYjBoa1d0OXlILUVqLXJzdy1Rak9tWFlxc0F5YWNPY0NyeUZBdDY3OUpjWlNESUlQ?oc=5",
+            "published_at": "2026-11-09T17:03:04.000Z"
+          },
+          {
+            "title": "Russian Offensive Campaign Assessment, November 12, 2026 - Institute for the Study of War",
+            "source": "Institute for the Study of War",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0ZCNWtnS014SUc5a0VIUWswMkMtaW85LWRaTFdLc1pIRHdtTE5OMG9kNGh6TVF1RE4zTnBuQXc2dG80RHhOdkRkMlZicDhCOG5oZ0pqS0xrcGNwSWg4SlFlV0Q0WXJtTkpfenBwZ0tWX1JCNVdldnJTOHlHQ09oVm5tMXRqY21TbGJLTXN1dzZuRmtidmZfeFhVeHcwTlBOczFrenpfb25aWGVI?oc=5",
+            "published_at": "2026-11-13T03:18:55.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "ind-manipur-imphal-buffer-footprint",
       "geometry": {
         "type": "Polygon",
@@ -10520,22 +10520,22 @@
         "review_case_id": null,
         "citations": [
           {
+            "title": "Crisis in Gaza: What to know and how to help - International Rescue Committee",
+            "source": "International Rescue Committee",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
+            "published_at": "2026-11-10T20:55:03.000Z"
+          },
+          {
             "title": "Israeli strike on Gaza hospital deadliest since election - Courthouse News",
             "source": "Courthouse News",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUJnT0g0MzhMcmphUjhuczgxRlplekRmVFlVb3RKejc3MDFrT2loUlhiTWx6VDFkTS0xSXJTZGlHYlNtbjZ3NUZaRVpsTE1nWGFMTzVMX0lISmRwOHdFcDVCcV80OWN3OVpkSWlKeE1BajFTX09OQnZFVGZFX0Vjc1RQeW5uOTdtMzE1S245UU4?oc=5",
             "published_at": "2026-11-12T16:22:30.000Z"
           },
           {
-            "title": "Two states, one homeland: The federal roots of the Israeli-Palestinian peace process - The New Federalist",
-            "source": "The New Federalist",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkZuVldDRGJEV0ExZjVqQ1BrR3JuUGtibUtzNmc2czFWMmJIaEdQY25LQVFJVFpLbGpCdVRvRlRxbHZLcXpCTXBCMkIzRTUxbVRDM09aTzN1cE1LYkFJQU4xQ0ZjYWJfNzFEZ1p6RXFNOWRGTGJKbnZOaEpfQXFoT0VyWXJwcjNCUTJoUXdpY3puWTU4bWMybFJ6Rk9yTmdMQzljUlpTZEFFZw?oc=5",
-            "published_at": "2026-11-12T17:15:54.000Z"
-          },
-          {
             "title": "Israeli strike on Gaza hospital kills six, including surgeon, medics say - Reuters",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOekJqQTlDSnpyUHhBeEEwb0V2X2s4NzdhSzR3a0NvbDZoR0FWXzR0X2k5YV9zaHlhU0M3YlVMWk9RTDltZXZiajZGdlVMSmxrMnJkWEI4QXU4bUFGSWppTDJFcVh4amhHR1lkYkdKT3VvT1BicUZnWTRBb3JuU3lHYVBScHhIdkc2bC1DZWpOVWNlbkJiTTRIQXdxYlE2a1hndlV5R3pwOVY4WVhvVXYwNVJ0UXU3WGJuTFAxZlhNU3YyeVhB?oc=5",
-            "published_at": "2026-11-11T23:26:00.000Z"
+            "published_at": "2026-11-12T18:30:37.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -20385,22 +20385,22 @@
         "review_case_id": "case-ukr-mvq307lw",
         "citations": [
           {
-            "title": "Zelensky says Musk-owned satellite system throttled again, Space X denies it - Axios",
-            "source": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzQyRDlJZHdQMzRHV1lGenRGbk5FLUM3R3BGNFZ1U0ZYRXFpQk9ZY2tUeFRTQ3o3UW1pcmgwcHlEaWVfa2tPT2VQSkVCelJMLWlydWRLSUU2X3VHZTJmYXM5QUY0ekhSTUE4R1hXQ3hjWURxNUp3YmFUX1Y0dXRBaHNiTGljcVdOdkliYmxR?oc=5",
-            "published_at": "2026-11-12T17:08:04.000Z"
-          },
-          {
-            "title": "Russia says it launched a massive overnight strike on Ukrainian military factories - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQXQzWEgtelNiMHRMRXFkQU15NEo2a3ZDRmdFRU5nWllrcV9mNm5BbVFkcjdEc19uVTlJYlpLTjg5UXFQUElJRXNwRmxhMTZUY2JvSGliRjExOUlZWm9iS2Q2QjRPZElPWGlpVmRsTGJPaXkxdDBmSDM1XzhHaVZwS2QxcElkaFl4aDRpUXRWY0JkUFduc3dTaGZuWm8wTDllQmhiZ3c4T19mOW9wcVU3Rw?oc=5",
-            "published_at": "2026-11-12T02:14:00.000Z"
+            "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
+            "source": "Hudson Institute",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
+            "published_at": "2026-11-11T16:18:19.000Z"
           },
           {
             "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
             "source": "Council, European Union",
             "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMm1aY25iSmJDSFhQa19YbDFyS2R4el8yYjBCNDBGaE9MQ1lzcldsSXlNUWJzZEdJRUxwUWlPbnRCWmtySVo4dVR2MFB3OTh5MWV5b3pSYWhubUdXeUFsem1QeE5lRGVmdGZ5a2dKNm5lQ2JySGE2eXlVbDZJUF9GQ0NDVVhVMl9sa05pTk92Z0VoN0t6Z29LOHJTLTVKa1oweHRTUEFibmhVR0hZYjBoa1d0OXlILUVqLXJzdy1Rak9tWFlxc0F5YWNPY0NyeUZBdDY3OUpjWlNESUlQ?oc=5",
             "published_at": "2026-11-09T17:03:04.000Z"
+          },
+          {
+            "title": "Russian Offensive Campaign Assessment, November 12, 2026 - Institute for the Study of War",
+            "source": "Institute for the Study of War",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0ZCNWtnS014SUc5a0VIUWswMkMtaW85LWRaTFdLc1pIRHdtTE5OMG9kNGh6TVF1RE4zTnBuQXc2dG80RHhOdkRkMlZicDhCOG5oZ0pqS0xrcGNwSWg4SlFlV0Q0WXJtTkpfenBwZ0tWX1JCNVdldnJTOHlHQ09oVm5tMXRqY21TbGJLTXN1dzZuRmtidmZfeFhVeHcwTlBOczFrenpfb25aWGVI?oc=5",
+            "published_at": "2026-11-13T03:18:55.000Z"
           }
         ],
         "marker-color": "#ff2442",
