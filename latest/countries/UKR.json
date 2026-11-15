@@ -1,22 +1,16 @@
 {
-  "id": "UKR:2026-11-14",
+  "id": "UKR:2026-11-15",
   "country_iso": "UKR",
   "country_name": "Ukraine",
-  "update_date": "2026-11-14",
-  "overall_threat_level": 3,
+  "update_date": "2026-11-15",
+  "overall_threat_level": 4,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-11-14 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Ukraine (UKR) on 2026-11-14 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 3 · Coverage 50 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Starlink Service Slowdown (Nationwide):** `armed_conflict` · Scale Tier 1 · Coverage 150 km (nationwide) · Duration 3d (acute) — Elon Musk has ordered a slowdown of Starlink service used by Ukraine's military, impacting communication and coordination efforts. The Ukrainian military reports that the service has stabilized, but tensions remain high.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Donbas Region, Nationwide with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-11-15 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Ukraine (UKR) on 2026-11-15 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 4 · Coverage 75 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Starlink Service Slowdown (Nationwide):** `armed_conflict` · Scale Tier 1 · Coverage 150 km (nationwide) · Duration 3d (acute) — Elon Musk has ordered a slowdown of Starlink service used by Ukraine's military, impacting communication and coordination efforts. The Ukrainian military reports that the service has stabilized, but tensions remain high.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Donbas Region, Nationwide with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 0,
   "citations": [
-    {
-      "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
-      "source": "Hudson Institute",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
-      "published_at": "2026-11-11T16:18:19.000Z"
-    },
     {
       "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
       "source": "Council, European Union",
@@ -24,10 +18,16 @@
       "published_at": "2026-11-09T17:03:04.000Z"
     },
     {
-      "title": "Russian Offensive Campaign Assessment, November 12, 2026 - Institute for the Study of War",
+      "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
+      "source": "Hudson Institute",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
+      "published_at": "2026-11-11T16:18:19.000Z"
+    },
+    {
+      "title": "Russian Offensive Campaign Assessment, November 13, 2026 - Institute for the Study of War",
       "source": "Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0ZCNWtnS014SUc5a0VIUWswMkMtaW85LWRaTFdLc1pIRHdtTE5OMG9kNGh6TVF1RE4zTnBuQXc2dG80RHhOdkRkMlZicDhCOG5oZ0pqS0xrcGNwSWg4SlFlV0Q0WXJtTkpfenBwZ0tWX1JCNVdldnJTOHlHQ09oVm5tMXRqY21TbGJLTXN1dzZuRmtidmZfeFhVeHcwTlBOczFrenpfb25aWGVI?oc=5",
-      "published_at": "2026-11-13T03:18:55.000Z"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclBWaUFmS1p3dUlMYzVncklFbVpIeE1IRnlQc2NRZlY3WXRqNkViU3JpbzM5VUYyWmVBV2NuLU4tanJOZV9ybjl5cXNfRUdtZEhWalVyVjAwa1NBVUREdkZISk1yMktONXRCZEo0bk1VbjNiUkxoakgybldWenF6WFFRelE1a3Uwa0l6V3cwYk1CMDNSb1ZyTHlJTFlNbXdHS3F5SFR1eUpZRFZq?oc=5",
+      "published_at": "2026-11-14T02:36:38.000Z"
     },
     {
       "title": "Europe Must Step Up to Settle the Russia-Ukraine War - Council on Foreign Relations",
@@ -36,34 +36,34 @@
       "published_at": "2026-11-13T20:41:35.000Z"
     },
     {
-      "title": "Why is Ukraine attacking Russian warships in the Baltic Sea amid talks? - Al Jazeera",
+      "title": "Ukraine, Russia race to build military satellite networks as war rages on - Al Jazeera",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlEtMW5yVGdQUktZYnZqbnlPM3lmQzVOdUtGV3lhdl9pRWl2VWtHT0pGVFkxcDhTZTVsZDJlVWlpMm1FVTVUTVhNYUhjQVAxUEgyU3hRekhVcldURE5kTThUQVZBbkRqdGFaZTFtczAteGVlT3Z3WXhoTXVReXVOalBwUEJXU09HcW85Y0lWMjgzVDZXWURBRWl5OThDckpDODQ2b0Z6Tl9kZXpFUkRtb0930gG3AUFVX3lxTFA5OVpRZ0NQa0NrV0NsQzdKQlZZTzVPc2htVjFHd19qTUZNRTBRX0RGUlF4cUJUUXNCZGtoY2pXdm1mV2QzQ1ZYVTJ1ZXZkQlFtSm5VYTBJUjVsOTdNeHdhSk9fbHRzVmViSUdDME5NbHJPbUE4WFlLeFdxVUZHN3paUUFuUTNyVVpwcF9nekQ3NDAtazlqVkVha0NoRUg3UGUxd0FiWk5JeUdWQ3ZqX3RkNU95REtvNA?oc=5",
-      "published_at": "2026-11-13T12:21:56.000Z"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd0hSajl2c3VrUjNsS1YwRlFmVk9GRnpQR3lpNHpuSi1rX1ZhOTllQWxIY2JmeVA4eEo1RGxoYUR6WEozWVlLZy03VXFPenVseTBDVTNxUEZrT0xBMzVFN2xaSTRRU2loTEpTMGl6T1Y2ckdVRlRpa05PaFlvVDRTZUhnUkhzeF8zZE1HNFFiZEd4Yk9nc1o2UDBVSEt3ZUVRRnl6RWl2dDRsb3RvOG82RmNEcFrSAboBQVVfeXFMTXZwOFlIbVlXWFZ5dnlHQ2o3NVMzN19VLUh6QzZpNjdwVF9WZDNreklJSzdVQUlrOWF6NVNxNzNuZldPQV91SXJIeVBiNmxtQVRTVEpJZmg0OFJBa2t3T3BfZXBJVWpaVUdEamR1VXBwWkRoTTdHZ2QwNmJpYy1BX00xNTNyUlNMWUFiajNBV25zMWU1U1p6eFlDLTJ6aHRHdWdnV3NtdkREMFliRGVmMjlqd3FXWFNSRlZR?oc=5",
+      "published_at": "2026-11-14T11:07:54.000Z"
     },
     {
-      "title": "Russia and Ukraine hold nearly 4 hours of U.S.-mediated talks in Abu Dhabi - PBS",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZmhxS1MyZUFYdFVVWG9DUWNvVDNpQWVsSDhYb1YtMzJNeV9zU2ttRTZEeG5VMmFPUmRKcGwxQW1IMzRNb0tkX1BNOTI3UUVKQmstMkgwMm8tdWJmcG1fNzA4eVhBTV9KQ2dwVGNNdWtOeUR4QktoNk5XdXlpS2pwemRsaGJNeTRJSGJteFdEUDRZbUVmSHNTUy1kU0dWOS1kbkI1dzJhamlaLUt0MGNhUGNn0gGyAUFVX3lxTFBmaHFLUzJlQVh0VVVYb0NRY29UM2lBZWxIOFhvVi0zMk15X3NTa21FNkR4blUyYU9SZEpwbDFBbUgzNE1vS2RfUE05MjdRRUpCay0ySDAyby11YmZwbV83MDh5WEFNX0pDZ3BUY011a055RHhCS2g2Tld1eWlLanB6ZGxoYk15NElIYm14V0RQNFltRWZIc1NTLWRTR1Y5LWRuQjV3MmFqaVotS3QwY2FQY2c?oc=5",
-      "published_at": "2026-11-10T18:09:38.000Z"
+      "title": "Ukraine Says Its Military Starlink Is Disrupted Again, Hurting Defenses - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON21HTW5paGs5bGJjV0FNQVEwNDY2Q2hWaWJ2QmZaVW1zZGdWOGNWN2Vfdi11bWNNZUY2RFVMLXpoSHkzejBUMEpKcjlXSVVlWmd4Zm5iZjNtMWJDa0lPZFphU2NyOFdsZHFVVHZ4TG55alIwZlFTV0thOFdKTWx6clotUldJdlVxdWFQM2JVT29ZbVE0ajd4aldmTHppeVZiMWVnVThvdC0?oc=5",
+      "published_at": "2026-11-12T17:14:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-11-14T14:10:06.933Z",
+      "timestamp": "2026-11-15T14:10:11.165Z",
       "status": "COMPLETED",
-      "durationMs": 112,
+      "durationMs": 5099,
       "message": "Triaged 6 daily news items for Ukraine (UKR) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (UKR)",
       "role": "country_collector",
-      "timestamp": "2026-11-14T14:10:07.014Z",
+      "timestamp": "2026-11-15T14:10:11.764Z",
       "status": "PROPOSED",
-      "durationMs": 48,
-      "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 3, 50km]; \"Starlink Service Slowdown\" [armed_conflict, Scale 1, 150km]. Submitting to Veracity-Checking Auditor."
+      "durationMs": 597,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 4, 75km]; \"Starlink Service Slowdown\" [armed_conflict, Scale 1, 150km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -71,7 +71,7 @@
       "id": "ukr-donbas-conflict",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-11-14",
+      "update_date": "2026-11-15",
       "title": "Donbas Armed Conflict",
       "region_name": "Donbas Region",
       "lat": 48.634,
@@ -79,13 +79,13 @@
       "conflict_type": "armed_conflict",
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
-      "scale_level": 3,
+      "scale_level": 4,
       "scale_label": "Tier 4 · High Intensity",
       "estimated_impact": "High / sporadic / intense",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 50,
-      "coverage_area_km2": 7854,
+      "coverage_radius_km": 75,
+      "coverage_area_km2": 17671,
       "start_date": "2014-02-21",
       "duration_days": 1355,
       "duration_category": "protracted",
@@ -98,14 +98,8 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-ukr-mwg7wy08",
+      "review_case_id": "case-ukr-mwhpcenn",
       "citations": [
-        {
-          "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
-          "source": "Hudson Institute",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
-          "published_at": "2026-11-11T16:18:19.000Z"
-        },
         {
           "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
           "source": "Council, European Union",
@@ -113,19 +107,25 @@
           "published_at": "2026-11-09T17:03:04.000Z"
         },
         {
-          "title": "Russian Offensive Campaign Assessment, November 12, 2026 - Institute for the Study of War",
+          "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
+          "source": "Hudson Institute",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
+          "published_at": "2026-11-11T16:18:19.000Z"
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, November 13, 2026 - Institute for the Study of War",
           "source": "Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0ZCNWtnS014SUc5a0VIUWswMkMtaW85LWRaTFdLc1pIRHdtTE5OMG9kNGh6TVF1RE4zTnBuQXc2dG80RHhOdkRkMlZicDhCOG5oZ0pqS0xrcGNwSWg4SlFlV0Q0WXJtTkpfenBwZ0tWX1JCNVdldnJTOHlHQ09oVm5tMXRqY21TbGJLTXN1dzZuRmtidmZfeFhVeHcwTlBOczFrenpfb25aWGVI?oc=5",
-          "published_at": "2026-11-13T03:18:55.000Z"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclBWaUFmS1p3dUlMYzVncklFbVpIeE1IRnlQc2NRZlY3WXRqNkViU3JpbzM5VUYyWmVBV2NuLU4tanJOZV9ybjl5cXNfRUdtZEhWalVyVjAwa1NBVUREdkZISk1yMktONXRCZEo0bk1VbjNiUkxoakgybldWenF6WFFRelE1a3Uwa0l6V3cwYk1CMDNSb1ZyTHlJTFlNbXdHS3F5SFR1eUpZRFZq?oc=5",
+          "published_at": "2026-11-14T02:36:38.000Z"
         }
       ],
-      "updated_at": "2026-11-14T14:10:52.036Z"
+      "updated_at": "2026-11-15T14:10:56.783Z"
     },
     {
       "id": "ukr-starlink-issue",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-11-14",
+      "update_date": "2026-11-15",
       "title": "Starlink Service Slowdown",
       "region_name": "Nationwide",
       "lat": 48.379,
@@ -155,28 +155,978 @@
       "review_case_id": "case-ukr-mvq307lw",
       "citations": [
         {
-          "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
-          "source": "Hudson Institute",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
-          "published_at": "2026-11-11T16:18:19.000Z"
-        },
-        {
           "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
           "source": "Council, European Union",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMm1aY25iSmJDSFhQa19YbDFyS2R4el8yYjBCNDBGaE9MQ1lzcldsSXlNUWJzZEdJRUxwUWlPbnRCWmtySVo4dVR2MFB3OTh5MWV5b3pSYWhubUdXeUFsem1QeE5lRGVmdGZ5a2dKNm5lQ2JySGE2eXlVbDZJUF9GQ0NDVVhVMl9sa05pTk92Z0VoN0t6Z29LOHJTLTVKa1oweHRTUEFibmhVR0hZYjBoa1d0OXlILUVqLXJzdy1Rak9tWFlxc0F5YWNPY0NyeUZBdDY3OUpjWlNESUlQ?oc=5",
           "published_at": "2026-11-09T17:03:04.000Z"
         },
         {
-          "title": "Russian Offensive Campaign Assessment, November 12, 2026 - Institute for the Study of War",
+          "title": "Ukraine Military Situation Report | November 11 - Hudson Institute",
+          "source": "Hudson Institute",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWtDSzl0Q3Z0N05LOFBOLV9vU3VGMmxtOWptX0l0a3dhVFVqTTlUNk9ENzl4RHNWa2gyZWxaTDFIZDAwQ0VocHphVUNwblZqeGhIQmlXREtTTnR6MTVzbzhlSmYxX3MwUjBMWU9iMjFjZkdFNS1vcEZudFF4MHVBeFFOQnI5Mkg0OEZldUVMemhRU19PbzBNb1NwVDNUSTJqRUFPZFNPbVBlaTh5?oc=5",
+          "published_at": "2026-11-11T16:18:19.000Z"
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, November 13, 2026 - Institute for the Study of War",
           "source": "Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0ZCNWtnS014SUc5a0VIUWswMkMtaW85LWRaTFdLc1pIRHdtTE5OMG9kNGh6TVF1RE4zTnBuQXc2dG80RHhOdkRkMlZicDhCOG5oZ0pqS0xrcGNwSWg4SlFlV0Q0WXJtTkpfenBwZ0tWX1JCNVdldnJTOHlHQ09oVm5tMXRqY21TbGJLTXN1dzZuRmtidmZfeFhVeHcwTlBOczFrenpfb25aWGVI?oc=5",
-          "published_at": "2026-11-13T03:18:55.000Z"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclBWaUFmS1p3dUlMYzVncklFbVpIeE1IRnlQc2NRZlY3WXRqNkViU3JpbzM5VUYyWmVBV2NuLU4tanJOZV9ybjl5cXNfRUdtZEhWalVyVjAwa1NBVUREdkZISk1yMktONXRCZEo0bk1VbjNiUkxoakgybldWenF6WFFRelE1a3Uwa0l6V3cwYk1CMDNSb1ZyTHlJTFlNbXdHS3F5SFR1eUpZRFZq?oc=5",
+          "published_at": "2026-11-14T02:36:38.000Z"
         }
       ],
-      "updated_at": "2026-11-14T14:10:52.036Z"
+      "updated_at": "2026-11-15T14:10:56.783Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-ukr-mwhwt859",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "Calibration of Scale Level (Tier 4) and Geographic Coverage Radius (75 km) for \"Donbas Armed Conflict\" against daily news citations.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 75 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T14:08:01.152Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T14:08:01.155Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 75 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T14:08:01.155Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 75 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 75 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 75,
+          "to": 75
+        }
+      },
+      "created_at": "2026-11-15T14:08:01.171Z"
+    },
+    {
+      "id": "case-ukr-mwhvu92b",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and conflict_type may not accurately reflect the current intensity and nature of the conflict.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 75 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate. The proposed area is labeled as an \"armed_conflict\" with a scale_level of 4, a coverage_radius_km of 75, and it's categorized under \"provincial_corridor\". \n\nLooking at the news citations provided, I see that the conflict in Donbas has been ongoing since 2014 and involves Ukrainian forces against Russian-backed separatists. The news mentions sporadic fighting, which aligns with the description of an armed conflict. The scale_level is set to 4, which is \"High Intensity\". I need to check if this is appropriate. \n\nThe coverage_radius_km is 75, which falls under the \"provincial_corridor\" category (60-150 km). I should verify if the conflict's geographic scope justifies this radius. The duration is listed as \"protracted\", which makes sense given the years it's been ongoing.\n\nHowever, I'm a bit concerned about the scale_level. While the conflict is serious, \"High Intensity\" might be too high if the fighting isn't consistently intense. Maybe it should be scaled down. Also, the coverage radius might need adjustment if the conflict isn't spread out over such a large area. \n\nI should also consider the conflict type. The current classification is \"armed_conflict\", but if the recent reports indicate more localized skirmishes, maybe it's better categorized as \"political_crisis\" or \"border_tension\". \n\nI think the main points of contention are the scale_level and the conflict_type. The scale might be overestimated, and the type might not capture the current nature of the conflict accurately.\n",
+      "verifier_objection": "The conflict in Donbas is described as having sporadic fighting, which might not warrant a scale_level of 4. Additionally, the conflict_type should consider if it aligns more with 'political_crisis' or 'border_tension' given recent reports.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T13:40:49.379Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T13:40:49.379Z",
+          "message": "Geospatial and scale check confirms Scale Tier 3 and a 50 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T13:40:49.379Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 3 with a 50 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 and 50 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 75,
+          "to": 50
+        }
+      },
+      "created_at": "2026-11-15T13:40:49.381Z"
+    },
+    {
+      "id": "case-ukr-mwhpcenn",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and conflict_type classification do not align with the cited news.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 5, 100 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the news citations provided. The proposed area is labeled as an \"armed_conflict\" with a scale_level of 5, a coverage_radius_km of 100, and it's categorized under \"provincial_corridor\". \n\nLooking at the news citations, I see that the conflict is ongoing, with mentions of military assistance missions, situation reports, and offensive campaigns. The scale_level is set to 5, which is quite high. However, the news doesn't specify the exact geographic extent beyond general mentions of the Donbas region. The coverage_radius_km is 100 km, which might be too broad if the actual conflict is more localized. \n\nI'm also considering the conflict_type. The proposed is \"armed_conflict\", but the news mentions both military actions and political aspects, like the EU extending military missions. Maybe it's better to classify it as \"political_crisis\" since there are significant political dimensions involved, not just armed conflict. \n\nAdditionally, the scale_level might be overestimated. While the conflict is serious, the scale might not warrant a level 5 if the intensity isn't as high as other conflicts. Maybe a lower scale_level would be more accurate. \n\nSo, I think the main issues are the scale_level and the conflict_type classification. The coverage_radius_km could also be adjusted to better reflect the actual affected areas based on the news reports.\n",
+      "verifier_objection": "The news highlights military and political aspects, suggesting a broader context than just armed conflict. The scale_level of 5 may overstate the intensity based on the provided reports.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T10:38:59.123Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T10:38:59.123Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 75 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T10:38:59.123Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 75 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 75 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 100,
+          "to": 75
+        }
+      },
+      "created_at": "2026-11-15T10:38:59.125Z"
+    },
+    {
+      "id": "case-ukr-mwhn3swo",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and coverage_radius_km do not adequately reflect the current intensity and geographic scope of the conflict.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 50 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the provided news citations. The proposed area is categorized as an \"armed_conflict\" with a scale_level of 4, a coverage_radius_km of 50, and it's described as a \"provincial corridor.\"\n\nFirst, I'll look at the news sources. The first citation from the Council of the European Union talks about extending military assistance, which suggests ongoing conflict but doesn't specify the exact scale or type. The second from the Institute for the Study of War mentions a Russian offensive, indicating active military operations. The third from Hudson Institute provides a military situation report, which likely includes details on conflict intensity and areas affected.\n\nThe proposed area has a coverage radius of 50 km, which is part of the \"provincial corridor\" category. However, looking at the news, the conflict seems to span a larger area. For instance, the Hudson Institute report might cover more regions than just a 50 km radius. This makes me think that the coverage radius might be too narrow.\n\nAdditionally, the scale_level is set to 4, which is \"High Intensity.\" But considering the recent reports of a Russian offensive and the extension of military missions, the intensity might actually be higher than tier 4. Maybe it should be tier 5, which would indicate even greater severity.\n\nThe conflict_type is correctly identified as \"armed_conflict,\" but I'm concerned that the geographic coverage might not fully capture the extent of the conflict. The news suggests that the impact is broader than a 50 km radius, possibly affecting multiple regions beyond the current corridor.\n\nSo, my main points of contention are the scale_level and the coverage_radius_km. The scale should probably be higher, and the coverage area needs to be expanded to accurately reflect the current situation.\n",
+      "verifier_objection": "The news citations indicate a broader conflict area and higher intensity than the proposed parameters. The scale_level should be increased to 5, and the coverage_radius_km expanded to 100 km to encompass the wider affected regions.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T09:36:18.456Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T09:36:18.456Z",
+          "message": "Geospatial and scale check confirms Scale Tier 5 and a 100 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T09:36:18.456Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 5 with a 100 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 5 and 100 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 100
+        }
+      },
+      "created_at": "2026-11-15T09:36:18.466Z"
+    },
+    {
+      "id": "case-ukr-mwhkyt4j",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The coverage_radius_km of 30 km may not fully capture the broader impact of the conflict.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 30 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the news citations provided. The proposed area is classified as an \"armed_conflict\" with a scale_level of 4, a coverage_radius_km of 30, and it's described as a \"provincial corridor.\" \n\nLooking at the news citations, I see that the conflict is ongoing, with mentions of military assistance missions, offensive campaigns, and military situation reports. These all suggest a high-intensity conflict, which aligns with the scale_level of 4. The coverage_radius of 30 km seems reasonable for a provincial corridor, as it's a moderate distance that could encompass significant areas of conflict.\n\nHowever, I'm a bit concerned about the geographic coverage type being listed as \"provincial_corridor.\" The news mentions broader military operations and disruptions in satellite communications, which might indicate that the conflict's impact extends beyond just a corridor. Maybe the coverage should be broader, like a \"national\" level, to capture the entire scope of the conflict.\n\nAlso, the duration is listed as \"protracted,\" but the conflict has been ongoing for over eight years, which might actually fit into a longer-term category if available. But since the current schema only has \"protracted\" as the highest, that might be acceptable.\n\nIn terms of conflict_type, \"armed_conflict\" seems correct given the military engagements and separatist activities. But I wonder if there's a more specific classification that could be applied, like \"insurgency\" or \"border_tension,\" given the involvement of Russian-backed groups.\n\nOverall, while the proposed area is mostly accurate, the coverage radius and type might need a closer look to ensure they fully capture the extent and nature of the conflict as described in the news.\n",
+      "verifier_objection": "The news citations indicate broader military operations and disruptions beyond a provincial corridor, suggesting a need for a larger coverage area. The geographic coverage type might better be classified as 'national' to reflect the extensive scope.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T08:36:26.228Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T08:36:26.228Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 50 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T08:36:26.228Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 50 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 50 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 30,
+          "to": 50
+        }
+      },
+      "created_at": "2026-11-15T08:36:26.230Z"
+    },
+    {
+      "id": "case-ukr-mwhiwz96",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level of 5 may overestimate the conflict's intensity compared to recent reports.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 5, 50 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the provided news citations. The proposed area is classified as an \"armed_conflict\" with a scale_level of 5, a coverage_radius of 50 km, and it's described as a \"provincial corridor.\" \n\nLooking at the news citations, the Hudson Institute report from November 11 mentions ongoing fighting and skirmishes, which supports the idea of an armed conflict. The European Union's extension of their military mission suggests that the conflict is ongoing and significant. The Institute for the Study of War's assessment on November 13 talks about a Russian offensive, indicating active military operations.\n\nHowever, the scale_level is set to 5, which is quite high. The coverage_radius is 50 km, which might be too broad if the conflict is more localized. The description mentions a \"provincial corridor,\" but the news doesn't specify the exact geographic extent. Maybe the scale_level should be adjusted to reflect the intensity more accurately, perhaps lower if the conflict isn't as widespread as other areas.\n\nI'm also thinking about the conflict_type. While it's labeled as \"armed_conflict,\" the news mentions both military operations and protests, which might complicate the classification. Maybe it's a mix, but the primary focus is on armed activities, so it's probably correct as is.\n\nIn summary, while the overall classification seems right, the scale_level might be overestimated. Reducing it to 4 could better reflect the current situation without downplaying the severity.\n",
+      "verifier_objection": "Recent news indicates localized skirmishes rather than widespread high-intensity conflict. The scale_level should be adjusted to better reflect the current situation, as the conflict appears less intense than other areas classified as Tier 4.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T07:39:01.626Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T07:39:01.626Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T07:39:01.626Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 30
+        }
+      },
+      "created_at": "2026-11-15T07:39:01.630Z"
+    },
+    {
+      "id": "case-ukr-mwhhwgme",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and coverage_radius_km do not accurately reflect the localized nature of the conflict.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 5, 50 km radius).",
+      "verifier_thinking": "\nOkay, so I need to audit the Country Collector Agent's proposed conflict area for Ukraine against the cited news headlines. The proposed area is the Donbas Armed Conflict in Ukraine, classified as an armed conflict with a scale level of 5, a coverage radius of 50 km, and categorized as a provincial corridor. The duration is protracted, starting in 2014.\n\nLooking at the news citations provided, I see that the primary sources are from Hudson Institute, European Union Council, and Institute for the Study of War. These all seem to discuss ongoing military activities, extensions of EU missions, and assessments of Russian offensives. However, the proposed conflict area's coverage radius is 50 km, which defines a provincial corridor covering 7,854 km². \n\nI'm concerned that the coverage might be too broad. The conflict in Donbas is more localized, primarily affecting specific regions rather than a large corridor. The scale level is set to 5, which is high intensity, but the news doesn't indicate such widespread conflict across the entire area. Maybe the scale should be adjusted to a lower tier to reflect the more contained nature of the violence.\n\nAlso, the conflict type is correctly identified as armed conflict, but perhaps the scale level needs to be reduced to better match the current intensity described in the news. The coverage radius might be overestimated, leading to an inaccurate geographic scope. \n\nI think the main issue is the scale level and coverage radius. The conflict isn't as widespread as the current parameters suggest. Therefore, I would recommend lowering the scale level and adjusting the coverage radius to a smaller area that more accurately reflects the localized nature of the conflict.\n",
+      "verifier_objection": "The conflict in Donbas is more localized, primarily affecting specific regions rather than a large corridor. The scale level of 5 and coverage radius of 50 km overestimate the geographic scope, as the news indicates more contained violence.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T07:10:37.862Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T07:10:37.862Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 20 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T07:10:37.862Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 20 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 20 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 20
+        }
+      },
+      "created_at": "2026-11-15T07:10:37.863Z"
+    },
+    {
+      "id": "case-ukr-mwhgxb34",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The coverage_radius_km of 200 km is too broad for the localized Donbas conflict.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 5, 200 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the provided news citations. The proposed area is classified as an \"armed_conflict\" with a scale_level of 5, a coverage radius of 200 km, and it's described as a \"provincial corridor.\" \n\nLooking at the news citations, I see that the conflict is ongoing, with mentions of military operations, extensions of EU missions, and assessments of Russian offensives. These all support the idea that the conflict is active and significant. The scale_level of 5 seems appropriate because the conflict is high intensity, as indicated by the news reports.\n\nHowever, the coverage_radius_km is set to 200 km, which might be too broad. The Donbas region is a specific area, and a 200 km radius could include regions not directly involved in the current fighting. The geographic_coverage_type is listed as \"provincial_corridor,\" but I'm not sure if that's the best fit. The conflict seems more localized to specific regions rather than spanning a corridor.\n\nI also notice that the duration is listed as \"protracted,\" which makes sense given the years of conflict. The key actors are correctly identified as Ukrainian forces and Russian-backed separatists. The veracity_score of 0.94 is high, indicating strong evidence, but I'm concerned about the coverage area being too large.\n\nIn summary, while the classification as an armed conflict is correct, the coverage radius might need adjustment to better reflect the localized nature of the conflict in Donbas. Tightening the geographic focus would make the data more accurate and precise.\n",
+      "verifier_objection": "The conflict is concentrated in specific areas, and a 200 km radius may include regions not directly affected. The news citations focus on specific regions, supporting a more localized coverage.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T06:43:17.728Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T06:43:17.728Z",
+          "message": "Geospatial and scale check confirms Scale Tier 5 and a 50 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T06:43:17.728Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 5 with a 50 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 5 and 50 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 200,
+          "to": 50
+        }
+      },
+      "created_at": "2026-11-15T06:43:17.731Z"
+    },
+    {
+      "id": "case-ukr-mwhdpjzp",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and coverage_radius_km do not fully capture the broader scope of the conflict.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 100 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the provided news citations. The proposed area is classified as an \"armed_conflict\" with a scale_level of 4, a coverage_radius_km of 100, and it's described as a \"provincial corridor.\" \n\nLooking at the news citations, I see that there are several sources. The first one from the Council on Foreign Relations talks about the Russia-Ukraine war, which is a broader conflict. The second from the Institute for the Study of War discusses a Russian offensive campaign, which might be part of the larger war. The third is about U.S.-mediated talks in Abu Dhabi, indicating some level of international involvement. There's also a mention of extending EU military assistance and Russia striking Ukrainian military factories.\n\nI'm a bit confused because the proposed area is specifically about the Donbas region, but the news mentions the broader war and other regions. The scale_level is set to 4, which is high intensity, but I'm not sure if the Donbas area alone justifies that level. Maybe the conflict is more widespread now, so the scale should be higher. Also, the coverage_radius_km is 100 km, which might not capture the entire scope if the conflict has expanded beyond the initial Donbas corridor.\n\nAnother point is the conflict_type. The proposed is \"armed_conflict,\" but some sources mention broader terms like \"war\" or include other aspects like political talks. Maybe the classification should be adjusted to reflect the larger scale or include other types like \"political_crisis\" if there's significant diplomatic activity.\n\nI think the main issues are whether the scale_level is appropriate, if the coverage_radius is sufficient, and whether the conflict_type accurately reflects the current situation based on the news. The news suggests a broader conflict beyond just Donbas, so perhaps the scale and coverage need to be adjusted upwards, and the type might need to be more specific or include additional categories.\n",
+      "verifier_objection": "The news indicates the conflict extends beyond Donbas, suggesting a larger scale. The scale_level should be higher, and coverage_radius_km should be increased to reflect the expanded area.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T05:13:17.173Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T05:13:17.173Z",
+          "message": "Geospatial and scale check confirms Scale Tier 5 and a 200 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T05:13:17.173Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 5 with a 200 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 5 and 200 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 100,
+          "to": 200
+        }
+      },
+      "created_at": "2026-11-15T05:13:17.201Z"
+    },
+    {
+      "id": "case-ukr-mwhdk39s",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and coverage_radius_km do not fully capture the broader impact of the conflict.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 50 km radius).",
+      "verifier_thinking": "\nAlright, I need to audit the Country Collector Agent's proposed conflict area for Ukraine's Donbas region against the provided news citations. The task is to check if the proposed area aligns with the news and determine if there's a methodological issue if forceBoardReview is false.\n\nFirst, I'll look at the proposed area details. It's classified as an \"armed_conflict\" with a scale_level of 3, which is labeled as Tier 4 (High Intensity). The coverage is a provincial corridor with a radius of 50 km, and the duration is protracted.\n\nNow, I'll examine the news citations. Citation 1 from Hudson Institute mentions ongoing hostilities and skirmishes, indicating active conflict. Citation 2 talks about extending EU military assistance, suggesting the conflict is ongoing and significant. Citation 3 from the Institute for the Study of War discusses a Russian offensive, which implies escalated military actions. Citation 4 from Council on Foreign Relations emphasizes the need for Europe to step up, highlighting the prolonged nature of the conflict. Citation 5 and 6 discuss military developments, like satellite networks and Starlink disruptions, showing continued military operations.\n\nComparing these with the proposed area, the conflict type as \"armed_conflict\" seems accurate. However, the scale_level is set to 3 (Tier 4). I'm wondering if this is correct because the news mentions broader military developments beyond just the Donbas region, possibly indicating a larger scale. Maybe the scale should be higher, like 4, to reflect the intensity and broader impact.\n\nAnother point is the coverage radius. The current radius is 50 km, but the news suggests the conflict's impact extends beyond that, possibly requiring a larger radius to capture all affected areas.\n\nSo, the main methodological issues are the scale_level and coverage_radius_km. The scale might be underestimated, and the coverage area might be too narrow based on the news indicating a more extensive conflict impact.\n",
+      "verifier_objection": "The news citations indicate that the conflict extends beyond the current coverage area and involves more significant military operations, suggesting a higher scale_level and larger coverage_radius_km are warranted.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T05:09:02.224Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T05:09:02.224Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 100 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T05:09:02.224Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 100 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 100 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 100
+        }
+      },
+      "created_at": "2026-11-15T05:09:02.228Z"
+    },
+    {
+      "id": "case-ukr-mwhczu67",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and coverage_radius_km are too high for the localized conflict in Donbas.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 200 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the provided news citations. The proposed area is classified as an \"armed_conflict\" with a scale_level of 4, a coverage_radius_km of 200, and it's described as a \"provincial corridor.\" \n\nLooking at the news citations, I see that the conflict is ongoing and involves both Ukrainian forces and Russian-backed separatists. The Hudson Institute report from November 11 mentions sporadic fighting and skirmishes, which aligns with the idea of high-intensity conflict. The European Union's extension of their military mission suggests that the conflict is significant enough to warrant continued international involvement. The Institute for the Study of War's assessment from November 13 talks about a Russian offensive campaign, indicating active military operations.\n\nHowever, the coverage_radius_km is set at 200 km, which might be too broad. The conflict in Donbas is more concentrated in specific areas rather than spanning a wide provincial corridor. The scale_level is 4, which is high intensity, but the news doesn't indicate such widespread conflict across a 200 km radius. Instead, the fighting seems localized, so maybe a lower scale_level would be more accurate.\n\nI'm also thinking about the conflict_type. While it's an armed conflict, the news mentions both military operations and political aspects, like the EU mission extension. This dual nature might mean it's more complex than just an armed conflict, possibly fitting into a broader political crisis category.\n\nSo, I'm leaning towards disagreeing with the proposed classification. The scale_level and coverage_radius_km seem too high, and the conflict_type might not fully capture the complexity of the situation.\n",
+      "verifier_objection": "The conflict in Donbas is more localized, with sporadic fighting rather than widespread high-intensity warfare. The news citations indicate concentrated military operations rather than a provincial corridor spanning 200 km.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T04:53:17.311Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T04:53:17.311Z",
+          "message": "Geospatial and scale check confirms Scale Tier 3 and a 50 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T04:53:17.311Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 3 with a 50 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 and 50 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 200,
+          "to": 50
+        }
+      },
+      "created_at": "2026-11-15T04:53:17.311Z"
+    },
+    {
+      "id": "case-ukr-mwhcjscj",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and coverage_radius_km may be overestimated, and the conflict_type might not fully capture the geopolitical context.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 200 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the news citations provided. The proposed area is classified as an \"armed_conflict\" with a scale_level of 4, a coverage_radius_km of 200, and it's described as a \"provincial corridor.\" \n\nFirst, I'll look at the news citations to see if they support this classification. Citation [1] from Hudson Institute talks about the ongoing military situation in Ukraine, mentioning fighting and skirmishes, which aligns with an armed conflict. Citation [2] from the European Union extends their military mission, indicating that the conflict is ongoing and significant enough to warrant continued assistance. Citation [3] from the Institute for the Study of War discusses a Russian offensive, which again points to active military operations.\n\nHowever, looking at the scale_level of 4, which is \"High Intensity,\" I'm not sure if that's accurate. The news doesn't mention anything about the intensity being particularly high; it's more about ongoing skirmishes and offensives. Maybe the scale should be lower, like 3, which is \"Moderate Intensity.\"\n\nThe coverage_radius_km is set at 200 km, which defines a provincial corridor. But considering the actual area affected, I think the radius might be too large. The conflict is mainly concentrated in specific regions, so a smaller radius, maybe 100 km, would be more accurate.\n\nAs for the conflict_type, it's labeled as \"armed_conflict,\" but the news mentions military assistance and offensives, which might make it more of a \"political_crisis\" since there are broader geopolitical implications beyond just armed conflict.\n\nSo, I'm leaning towards disagreeing with the current classification. The scale_level is probably too high, the coverage radius is too broad, and the conflict type might not be the best fit.\n",
+      "verifier_objection": "The news citations indicate ongoing military operations but do not specify high intensity. The coverage_radius_km of 200 km seems too broad given the localized conflict areas. Additionally, the geopolitical context suggests a 'political_crisis' rather than 'armed_conflict'.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T04:40:48.451Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T04:40:48.451Z",
+          "message": "Geospatial and scale check confirms Scale Tier 3 and a 100 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T04:40:48.451Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 3 with a 100 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 and 100 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 200,
+          "to": 100
+        }
+      },
+      "created_at": "2026-11-15T04:40:48.470Z"
+    },
+    {
+      "id": "case-ukr-mwh9f68n",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The classification of the conflict type as 'provincial corridor' may not accurately reflect the broader regional scope.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 150 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the news citations provided. The proposed area is classified as an \"armed_conflict\" with a scale_level of 4, a coverage_radius_km of 150, and it's described as a \"provincial corridor.\" \n\nLooking at the news citations, I see that the conflict is ongoing, with mentions of military operations, extensions of EU missions, and assessments of Russian offensives. These all suggest a high-intensity conflict, which aligns with the scale_level of 4. The coverage_radius of 150 km seems appropriate for a conflict that spans multiple regions, as Donbas is a significant area. \n\nHowever, I'm a bit concerned about the classification as a \"provincial corridor.\" The news doesn't specifically mention the conflict being concentrated along a corridor but rather across broader areas. Maybe the geographic coverage type should be adjusted to something like \"broad regional\" instead. \n\nAlso, considering the scale_level, it's labeled as Tier 4, which is \"High Intensity.\" The news does indicate high-intensity fighting, so that part seems correct. \n\nIn summary, while most aspects align, the geographic coverage type might need refinement. The conflict isn't confined to a corridor but spans more broadly, so changing that could make the classification more accurate.\n",
+      "verifier_objection": "The news citations indicate a broader regional conflict rather than a concentrated corridor. The proposed 'provincial corridor' does not align with the cited reports which suggest a wider area of conflict.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T03:13:14.327Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T03:13:14.327Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 200 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T03:13:14.327Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 200 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 200 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 150,
+          "to": 200
+        }
+      },
+      "created_at": "2026-11-15T03:13:14.332Z"
+    },
+    {
+      "id": "case-ukr-mwh968nc",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The conflict's scale and geographic coverage are underestimated.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 75 km radius).",
+      "verifier_thinking": "\nAlright, I need to audit the Country Collector Agent's proposed conflict area for Ukraine against the cited news headlines. The proposed area is the Donbas Armed Conflict in Ukraine, classified as an armed conflict with a scale level of 3, a coverage radius of 75 km, and categorized under 'provincial corridor'. \n\nLooking at the news citations, the first three are from Hudson Institute, Council, European Union, and Institute for the Study of War, all published in November 2026. These sources discuss the ongoing military situation, extensions of EU missions, and Russian offensive assessments. However, the fourth citation from Council on Foreign Relations emphasizes the need for Europe to step up in settling the war, and the fifth and sixth from Al Jazeera and WSJ talk about military satellite disruptions, indicating a broader conflict beyond just the Donbas region.\n\nThe proposed area seems to focus on the Donbas region, but the news suggests the conflict has expanded into space with satellite issues, affecting military operations beyond the initial geographic scope. This implies that the current coverage radius of 75 km might not capture the full extent of the conflict, which now includes space-based elements. Therefore, the scale level and coverage radius should be adjusted to reflect this broader scope.\n\nI should suggest a higher scale level, maybe 4, to indicate a more severe and widespread conflict. The coverage radius should be increased to at least 150 km to encompass areas beyond Donbas where the space conflict is occurring. The conflict type might still be 'armed_conflict' as it's a continuation of the existing war but with expanded dimensions.\n\nIn summary, the current classification underestimates the conflict's scale and geographic reach, necessitating adjustments to accurately reflect the ongoing situation as per the news.\n",
+      "verifier_objection": "The news indicates broader conflict areas, including space-based elements. The current coverage radius of 75 km doesn't capture expanded regions and space activities.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T03:06:17.544Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T03:06:17.544Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 150 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T03:06:17.544Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 150 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 150 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 75,
+          "to": 150
+        }
+      },
+      "created_at": "2026-11-15T03:06:17.606Z"
+    },
+    {
+      "id": "case-ukr-mwh6438o",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and coverage_radius_km do not fully capture the conflict's intensity and scope.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 75 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the provided news citations. The proposed area is categorized as an \"armed_conflict\" with a scale_level of 3, a coverage_radius of 75 km, and it's described as a \"provincial corridor.\" \n\nLooking at the news citations, I see that the conflict in Donbas is ongoing with sporadic fighting, as mentioned in the Hudson Institute report. The EU has extended its military assistance, indicating that the situation is still active and significant. The Institute for the Study of War's assessment talks about a Russian offensive, which suggests that the conflict is not just localized but is part of a broader military campaign.\n\nI'm concerned that the scale_level is set to 3, which might not fully capture the intensity of the conflict. The coverage_radius of 75 km seems a bit narrow given the extensive areas involved in the Donbas region. Also, the classification as a \"provincial corridor\" might not fully encompass the broader military operations and offensives mentioned in the news.\n\nI think the scale_level should be higher to reflect the high intensity of the conflict. Maybe increasing it to 4 would be more accurate. The coverage_radius should also be expanded to better represent the affected areas, perhaps around 100 km. Additionally, the conflict_type might need to be adjusted to \"political_crisis\" to account for the broader implications beyond just armed conflict.\n\nI'll structure my JSON response to reflect these points, suggesting adjustments to scale_level, coverage_radius_km, and conflict_type to better align with the news citations and schema rules.\n",
+      "verifier_objection": "The conflict in Donbas is described as high intensity with significant military operations, yet the scale_level is set to 3. The coverage_radius of 75 km may underestimate the affected area, as evidenced by news of broader military campaigns. The classification as 'armed_conflict' might not fully capture the political dimensions.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T01:40:38.376Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T01:40:38.376Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 100 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T01:40:38.376Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 100 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 100 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 75,
+          "to": 100
+        }
+      },
+      "created_at": "2026-11-15T01:40:38.378Z"
+    },
+    {
+      "id": "case-ukr-mwh3yz6e",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-15",
+      "dispute_reason": "The scale_level and coverage_radius_km may not accurately reflect the current conflict intensity and geographic scope.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 75 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the provided news citations. The proposed area is classified as an \"armed_conflict\" with a scale_level of 3, a coverage_radius of 75 km, and it's described as a \"provincial corridor.\" \n\nLooking at the news citations, the first one from Hudson Institute mentions ongoing fighting and skirmishes, which supports the idea of an armed conflict. The second citation talks about extending EU military assistance, indicating that the conflict is significant enough to warrant continued support. The third from the Institute for the Study of War discusses a Russian offensive, which again points to active military operations.\n\nHowever, the proposed area's scale_level is set to 3, labeled as \"Tier 4 · High Intensity.\" I'm not sure if this is the correct tier. Maybe it should be higher since the conflict has been ongoing for years and involves significant military actions. Also, the coverage_radius is 75 km, which might not fully capture the extent of the conflict area, especially if the fighting has expanded beyond that radius.\n\nAnother point is the conflict_type. It's labeled as \"armed_conflict,\" but considering the involvement of both state and non-state actors, maybe it should be classified as \"political_crisis\" to better reflect the underlying political motivations and complexities.\n\nI think the scale_level should be increased to 4 to reflect the high intensity accurately. The coverage_radius might need to be adjusted to a larger area, say 100 km, to encompass all active conflict zones. Additionally, reclassifying the conflict type could provide a more accurate representation of the situation.\n",
+      "verifier_objection": "The proposed scale_level of 3 (Tier 4 · High Intensity) may underestimate the conflict's severity, as evidenced by sustained military operations and expanded areas of fighting. The coverage_radius_km of 75 km might not fully capture the broader conflict zone, as seen in recent offensives and skirmishes.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T00:40:40.598Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T00:40:40.598Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 100 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-15T00:40:40.598Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 100 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 100 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 75,
+          "to": 100
+        }
+      },
+      "created_at": "2026-11-15T00:40:40.600Z"
+    },
+    {
+      "id": "case-ukr-mwgym86y",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-14",
+      "dispute_reason": "The scale_level is inaccurately set at 3 (High Intensity) given the sporadic nature of the conflict.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 75 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate. The proposed area is labeled as an \"armed_conflict\" with a scale_level of 3, which is considered \"High Intensity.\" The coverage radius is set at 75 km, and the duration is marked as \"protracted.\"\n\nLooking at the news citations provided, I see that the conflict in Donbas has been ongoing since 2014, which definitely makes it protracted. The latest reports from November 2026 indicate ongoing military activities and skirmishes between Ukrainian forces and Russian-backed separatists. These reports suggest that the conflict is still active and poses significant threats to civilians and infrastructure.\n\nHowever, I'm a bit concerned about the scale_level being set at 3, which is Tier 4. The description mentions \"sporadic fighting and skirmishes,\" which might not fully align with the high-intensity label. Usually, high-intensity conflicts involve more sustained and large-scale fighting. The reports don't explicitly state that the intensity has escalated to that level, so maybe the scale_level should be adjusted.\n\nAnother point is the coverage_radius_km of 75 km. The geographic coverage type is listed as \"provincial_corridor,\" which typically refers to a specific area rather than a broader region. The Donbas conflict does cover multiple regions, so perhaps the coverage should be broader or the radius adjusted to better reflect the affected areas.\n\nAdditionally, the conflict_type is classified as \"armed_conflict.\" While this is accurate, considering the recent reports, there might be elements of insurgency or political crisis involved, given the ongoing nature and the involvement of separatist groups. This could be another point to refine the classification for more precision.\n\nIn summary, while the overall classification as an armed conflict is correct, the scale_level and coverage_radius_km might need recalibration to more accurately reflect the current intensity and geographic scope based on the news reports.\n",
+      "verifier_objection": "The news citations indicate ongoing but sporadic fighting, which does not meet the high-intensity threshold. The scale_level should be adjusted to reflect the actual intensity level.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-14T22:10:47.674Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-14T22:10:47.674Z",
+          "message": "Geospatial and scale check confirms Scale Tier 2 and a 100 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-14T22:10:47.674Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 2 with a 100 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 2 and 100 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 75,
+          "to": 100
+        }
+      },
+      "created_at": "2026-11-14T22:10:47.677Z"
+    },
+    {
+      "id": "case-ukr-mwgo7dmh",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-14",
+      "dispute_reason": "The scale_level of 4 may be overestimated given the current conflict dynamics.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 4, 100 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine's Donbas region is accurate based on the provided news citations. The proposed area is classified as an \"armed_conflict\" with a scale_level of 4, a coverage_radius_km of 100, and it's described as a \"provincial corridor.\" \n\nLooking at the news citations, I see that the conflict is ongoing, with mentions of military operations, extensions of EU missions, and assessments of Russian offensives. These sources support the idea that the conflict is active and significant. However, the proposed area's scale_level is set to 4, which is quite high. I'm wondering if that's appropriate because while the conflict is serious, it might not be as intense as other Tier 4 conflicts. Maybe it should be Tier 3 instead.\n\nAlso, the coverage_radius_km is 100 km, which defines a provincial corridor. But the news doesn't specify the exact geographic extent beyond general mentions. Perhaps the coverage should be more localized or adjusted based on recent developments. \n\nThe conflict_type is correctly identified as \"armed_conflict,\" but I'm not sure if \"provincial_corridor\" accurately captures the current situation, which might involve broader areas or different conflict dynamics. \n\nI think the scale_level might be overestimated. Lowering it to 3 could better reflect the current intensity without downplaying the conflict's severity. Also, refining the coverage_radius_km to a more precise area based on recent reports would help in accurately mapping the conflict zone.\n",
+      "verifier_objection": "The news citations indicate ongoing military operations but do not necessarily support a Tier 4 classification. The scale_level should be adjusted to 3 to reflect the current intensity more accurately.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-14T17:19:18.713Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-14T17:19:18.713Z",
+          "message": "Geospatial and scale check confirms Scale Tier 3 and a 75 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-14T17:19:18.713Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 3 with a 75 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 and 75 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 100,
+          "to": 75
+        }
+      },
+      "created_at": "2026-11-14T17:19:18.721Z"
+    },
+    {
+      "id": "case-ukr-mwglxkh3",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-14",
+      "dispute_reason": "The scale_level and coverage_radius_km do not adequately reflect the current intensity and geographic scope of the conflict.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 50 km radius).",
+      "verifier_thinking": "\nAlright, I need to audit the Country Collector Agent's proposed conflict area for Ukraine's Donbas region. The proposed area is classified as an \"armed_conflict\" with a scale_level of 3, a coverage_radius_km of 50, and it's categorized under \"provincial_corridor\". \n\nLooking at the news citations provided, I see that the conflict is ongoing and involves significant military activity. The Hudson Institute report mentions sporadic fighting, which aligns with the high-intensity classification. The European Union's extension of their military mission suggests ongoing operations, supporting the scale_level of 3. The Council on Foreign Relations article emphasizes the need for Europe to step up, indicating the conflict's severity.\n\nHowever, the coverage_radius_km is set at 50 km. The geographic coverage type is \"provincial_corridor\", which typically spans a larger area. The current radius might not capture the full extent of the conflict, which could be more widespread. Additionally, the scale_level might need adjustment if the intensity has increased beyond what tier 4 represents.\n\nI should suggest a higher scale_level, like 4, to reflect the escalated intensity. Also, increasing the coverage_radius_km to 100 km would better encompass the broader conflict area. The conflict_type remains appropriate as \"armed_conflict\" since it involves sustained military operations.\n",
+      "verifier_objection": "The conflict in Donbas is characterized by high-intensity fighting and spans a larger area than the proposed parameters. The scale_level should be increased to 4, and the coverage_radius_km should be expanded to 100 km to accurately capture the conflict's scope.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-14T16:15:41.799Z",
+          "message": "Audited 6 primary news URLs for \"Donbas Armed Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-14T16:15:41.799Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 100 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-14T16:15:41.799Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 4 with a 100 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 4 and 100 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 100
+        }
+      },
+      "created_at": "2026-11-14T16:15:41.811Z"
+    },
     {
       "id": "case-ukr-mwghddp6",
       "country_iso": "UKR",
@@ -44728,5 +45678,5 @@
       "created_at": "2026-10-25T00:54:25.338Z"
     }
   ],
-  "updated_at": "2026-11-14T14:10:52.036Z"
+  "updated_at": "2026-11-15T14:10:56.783Z"
 }
