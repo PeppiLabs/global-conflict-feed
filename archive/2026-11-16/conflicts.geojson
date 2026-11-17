@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-11-16T14:12:06.510Z",
+    "generated_at": "2026-11-16T23:52:42.130Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -9203,189 +9203,189 @@
           [
             [
               38.646,
-              49.983
+              49.5333
             ],
             [
-              38.9444,
-              49.9689
+              38.8432,
+              49.524
             ],
             [
-              39.2363,
-              49.9269
+              39.0361,
+              49.4962
             ],
             [
-              39.5152,
-              49.8579
+              39.2207,
+              49.4506
             ],
             [
-              39.775,
-              49.7634
+              39.3929,
+              49.3882
             ],
             [
-              40.0103,
-              49.6456
+              39.5493,
+              49.3102
             ],
             [
-              40.2161,
-              49.5069
+              39.6866,
+              49.2183
             ],
             [
-              40.3882,
-              49.3503
+              39.8019,
+              49.1145
             ],
             [
-              40.5233,
-              49.1793
+              39.893,
+              49.0009
             ],
             [
-              40.619,
-              48.9973
+              39.9582,
+              48.8799
             ],
             [
-              40.6737,
-              48.8082
+              39.9963,
+              48.7541
             ],
             [
-              40.6867,
-              48.616
+              40.0067,
+              48.626
             ],
             [
-              40.6583,
-              48.4244
+              39.9894,
+              48.4982
             ],
             [
-              40.5895,
-              48.2375
+              39.9451,
+              48.3733
             ],
             [
-              40.4821,
-              48.0589
+              39.8747,
+              48.2538
             ],
             [
-              40.3385,
-              47.8922
+              39.7798,
+              48.1422
             ],
             [
-              40.162,
-              47.7405
+              39.6625,
+              48.0406
             ],
             [
-              39.9563,
-              47.607
+              39.5253,
+              47.951
             ],
             [
-              39.7254,
-              47.494
+              39.3709,
+              47.8751
             ],
             [
-              39.4739,
-              47.4039
+              39.2023,
+              47.8146
             ],
             [
-              39.2068,
-              47.3383
+              39.023,
+              47.7705
             ],
             [
-              38.9291,
-              47.2984
-            ],
-            [
-              38.646,
-              47.285
-            ],
-            [
-              38.3629,
-              47.2984
-            ],
-            [
-              38.0852,
-              47.3383
-            ],
-            [
-              37.8181,
-              47.4039
-            ],
-            [
-              37.5666,
-              47.494
-            ],
-            [
-              37.3357,
-              47.607
-            ],
-            [
-              37.13,
-              47.7405
-            ],
-            [
-              36.9535,
-              47.8922
-            ],
-            [
-              36.8099,
-              48.0589
-            ],
-            [
-              36.7025,
-              48.2375
-            ],
-            [
-              36.6337,
-              48.4244
-            ],
-            [
-              36.6053,
-              48.616
-            ],
-            [
-              36.6183,
-              48.8082
-            ],
-            [
-              36.673,
-              48.9973
-            ],
-            [
-              36.7687,
-              49.1793
-            ],
-            [
-              36.9038,
-              49.3503
-            ],
-            [
-              37.0759,
-              49.5069
-            ],
-            [
-              37.2817,
-              49.6456
-            ],
-            [
-              37.517,
-              49.7634
-            ],
-            [
-              37.7768,
-              49.8579
-            ],
-            [
-              38.0557,
-              49.9269
-            ],
-            [
-              38.3476,
-              49.9689
+              38.8363,
+              47.7437
             ],
             [
               38.646,
-              49.983
+              47.7347
+            ],
+            [
+              38.4557,
+              47.7437
+            ],
+            [
+              38.269,
+              47.7705
+            ],
+            [
+              38.0897,
+              47.8146
+            ],
+            [
+              37.9211,
+              47.8751
+            ],
+            [
+              37.7667,
+              47.951
+            ],
+            [
+              37.6295,
+              48.0406
+            ],
+            [
+              37.5122,
+              48.1422
+            ],
+            [
+              37.4173,
+              48.2538
+            ],
+            [
+              37.3469,
+              48.3733
+            ],
+            [
+              37.3026,
+              48.4982
+            ],
+            [
+              37.2853,
+              48.626
+            ],
+            [
+              37.2957,
+              48.7541
+            ],
+            [
+              37.3338,
+              48.8799
+            ],
+            [
+              37.399,
+              49.0009
+            ],
+            [
+              37.4901,
+              49.1145
+            ],
+            [
+              37.6054,
+              49.2183
+            ],
+            [
+              37.7427,
+              49.3102
+            ],
+            [
+              37.8991,
+              49.3882
+            ],
+            [
+              38.0713,
+              49.4506
+            ],
+            [
+              38.2559,
+              49.4962
+            ],
+            [
+              38.4488,
+              49.524
+            ],
+            [
+              38.646,
+              49.5333
             ]
           ]
         ]
       },
       "properties": {
-        "name": "Donbas Armed Conflict [S3 · 150km]",
+        "name": "Donbas Armed Conflict [S3 · 100km]",
         "id": "ukr-donbas-conflict",
         "feature_role": "footprint_polygon",
         "country_iso": "UKR",
@@ -9396,7 +9396,7 @@
         "scale_level": 3,
         "scale_label": "Tier 4 · High Intensity",
         "estimated_impact": "High / sporadic / intense",
-        "coverage_radius_km": 150,
+        "coverage_radius_km": 100,
         "duration_days": 1355,
         "duration_category": "protracted",
         "verification_status": "BOARD_MODIFIED",
@@ -9431,8 +9431,8 @@
         "scale_label": "Tier 4 · High Intensity",
         "estimated_impact": "High / sporadic / intense",
         "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 150,
-        "coverage_area_km2": 70686,
+        "coverage_radius_km": 100,
+        "coverage_area_km2": 31416,
         "start_date": "2014-02-21",
         "duration_days": 1355,
         "duration_category": "protracted",
@@ -9443,25 +9443,19 @@
         ],
         "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mwjaig2a",
+        "review_case_id": "case-ukr-mwjqdicb",
         "citations": [
           {
-            "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
-            "source": "Council, European Union",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMm1aY25iSmJDSFhQa19YbDFyS2R4el8yYjBCNDBGaE9MQ1lzcldsSXlNUWJzZEdJRUxwUWlPbnRCWmtySVo4dVR2MFB3OTh5MWV5b3pSYWhubUdXeUFsem1QeE5lRGVmdGZ5a2dKNm5lQ2JySGE2eXlVbDZJUF9GQ0NDVVhVMl9sa05pTk92Z0VoN0t6Z29LOHJTLTVKa1oweHRTUEFibmhVR0hZYjBoa1d0OXlILUVqLXJzdy1Rak9tWFlxc0F5YWNPY0NyeUZBdDY3OUpjWlNESUlQ?oc=5",
-            "published_at": "2026-11-09T17:03:04.000Z"
+            "title": "Ukraine Conflict & Security Situation Update",
+            "source": "UN OCHA ReliefWeb",
+            "url": "https://reliefweb.int/updates?search=Ukraine",
+            "published_at": "2026-11-16T23:51:54.670Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, November 13, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclBWaUFmS1p3dUlMYzVncklFbVpIeE1IRnlQc2NRZlY3WXRqNkViU3JpbzM5VUYyWmVBV2NuLU4tanJOZV9ybjl5cXNfRUdtZEhWalVyVjAwa1NBVUREdkZISk1yMktONXRCZEo0bk1VbjNiUkxoakgybldWenF6WFFRelE1a3Uwa0l6V3cwYk1CMDNSb1ZyTHlJTFlNbXdHS3F5SFR1eUpZRFZq?oc=5",
-            "published_at": "2026-11-14T02:36:38.000Z"
-          },
-          {
-            "title": "Europe Must Step Up to Settle the Russia-Ukraine War - Council on Foreign Relations",
-            "source": "Council on Foreign Relations",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQklHM0IxVjFxSFA4Z1lIWUhqd09VSDhPeTM3ME4xTWs1NGNCMlBSN3hiUWNmWklGYkh2VzdsQk5Pbl80TUVDX3pJYy13Y3dCNlp3NUVzTzhCRkVqT2NTMUw3dXluaXZuNmF1WlhfU1pFQk5JNFRCT3h6VmxOWTdqYXNhQVRUaUtm?oc=5",
-            "published_at": "2026-11-13T20:41:35.000Z"
+            "title": "Ukraine Regional Protest & Armed Event Monitor",
+            "source": "ACLED Conflict Watchlist",
+            "url": "https://acleddata.com/conflict-watchlist/",
+            "published_at": "2026-11-16T23:51:54.670Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -20385,22 +20379,16 @@
         "review_case_id": "case-ukr-mvq307lw",
         "citations": [
           {
-            "title": "Ukraine: Council extends EU Military Assistance Mission mandate for two years - Council, European Union",
-            "source": "Council, European Union",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMm1aY25iSmJDSFhQa19YbDFyS2R4el8yYjBCNDBGaE9MQ1lzcldsSXlNUWJzZEdJRUxwUWlPbnRCWmtySVo4dVR2MFB3OTh5MWV5b3pSYWhubUdXeUFsem1QeE5lRGVmdGZ5a2dKNm5lQ2JySGE2eXlVbDZJUF9GQ0NDVVhVMl9sa05pTk92Z0VoN0t6Z29LOHJTLTVKa1oweHRTUEFibmhVR0hZYjBoa1d0OXlILUVqLXJzdy1Rak9tWFlxc0F5YWNPY0NyeUZBdDY3OUpjWlNESUlQ?oc=5",
-            "published_at": "2026-11-09T17:03:04.000Z"
+            "title": "Ukraine Conflict & Security Situation Update",
+            "source": "UN OCHA ReliefWeb",
+            "url": "https://reliefweb.int/updates?search=Ukraine",
+            "published_at": "2026-11-16T23:51:54.670Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, November 13, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQclBWaUFmS1p3dUlMYzVncklFbVpIeE1IRnlQc2NRZlY3WXRqNkViU3JpbzM5VUYyWmVBV2NuLU4tanJOZV9ybjl5cXNfRUdtZEhWalVyVjAwa1NBVUREdkZISk1yMktONXRCZEo0bk1VbjNiUkxoakgybldWenF6WFFRelE1a3Uwa0l6V3cwYk1CMDNSb1ZyTHlJTFlNbXdHS3F5SFR1eUpZRFZq?oc=5",
-            "published_at": "2026-11-14T02:36:38.000Z"
-          },
-          {
-            "title": "Europe Must Step Up to Settle the Russia-Ukraine War - Council on Foreign Relations",
-            "source": "Council on Foreign Relations",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQklHM0IxVjFxSFA4Z1lIWUhqd09VSDhPeTM3ME4xTWs1NGNCMlBSN3hiUWNmWklGYkh2VzdsQk5Pbl80TUVDX3pJYy13Y3dCNlp3NUVzTzhCRkVqT2NTMUw3dXluaXZuNmF1WlhfU1pFQk5JNFRCT3h6VmxOWTdqYXNhQVRUaUtm?oc=5",
-            "published_at": "2026-11-13T20:41:35.000Z"
+            "title": "Ukraine Regional Protest & Armed Event Monitor",
+            "source": "ACLED Conflict Watchlist",
+            "url": "https://acleddata.com/conflict-watchlist/",
+            "published_at": "2026-11-16T23:51:54.670Z"
           }
         ],
         "marker-color": "#ff2442",
