@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-11-17T14:11:45.681Z",
+    "generated_at": "2026-11-18T14:16:53.150Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -880,14 +880,8 @@
         ],
         "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
-        "review_case_id": "case-isr-mwkrtlnh",
+        "review_case_id": "case-isr-mwm7g15s",
         "citations": [
-          {
-            "title": "Crisis in Gaza: What to know and how to help - International Rescue Committee",
-            "source": "International Rescue Committee",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
-            "published_at": "2026-11-10T20:55:03.000Z"
-          },
           {
             "title": "Arab-Israeli wars | History, Conflict, Causes, List, Summary, & Facts - Britannica",
             "source": "Britannica",
@@ -899,6 +893,12 @@
             "source": "Courthouse News Service",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUJnT0g0MzhMcmphUjhuczgxRlplekRmVFlVb3RKejc3MDFrT2loUlhiTWx6VDFkTS0xSXJTZGlHYlNtbjZ3NUZaRVpsTE1nWGFMTzVMX0lISmRwOHdFcDVCcV80OWN3OVpkSWlKeE1BajFTX09OQnZFVGZFX0Vjc1RQeW5uOTdtMzE1S245UU4?oc=5",
             "published_at": "2026-11-12T16:22:30.000Z"
+          },
+          {
+            "title": "Israel hits Gaza with deadly hospital strike, says senior Hamas figure inside - DW.com",
+            "source": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVBKY3oxdlRJdEFXTDR0M3V1N3BsR3BfLTRzYXBVdWN6bkVKUVlvMlNhUDRWSVN2OXlwU2wtekc1ZzlXb1F3U2RaU0hxOFZMdWFkZVdkbXNTMkttdWpwejk0ZjdMd3Z0TUR2LTl3X05hYXg4eFFHM1RId0dOTS1tTEEzR1dpM3RKNjR0WVd6Ql80WGkybUNWQdIBmAFBVV95cUxQcWdyZXA3bWpud1AyUXhzRHBia2k4VDVZRnBKTDAzNVI2OVZBUTNfamhobWJvNEtfSmI0aDNocjJSUDZRWFR3ZXZhWlczY0hMUURtTlA0TjFfWjd3TkI5dTlRZXZkM2hsVzNDR1NfQks3NXJpZEtDZnhwLWpkM3VwRm40Z2dqLThaZ3NkYjlueHdJcW5GdUZCQQ?oc=5",
+            "published_at": "2026-11-12T13:00:24.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -4931,189 +4931,189 @@
           [
             [
               38.646,
-              49.5333
+              49.3085
             ],
             [
-              38.8432,
-              49.524
+              38.7932,
+              49.3015
             ],
             [
-              39.0361,
-              49.4962
+              38.9373,
+              49.2808
             ],
             [
-              39.2207,
-              49.4506
+              39.0752,
+              49.2467
             ],
             [
-              39.3929,
-              49.3882
+              39.2041,
+              49.2001
             ],
             [
-              39.5493,
-              49.3102
+              39.3212,
+              49.1418
             ],
             [
-              39.6866,
-              49.2183
+              39.4241,
+              49.0731
             ],
             [
-              39.8019,
-              49.1145
+              39.5108,
+              48.9954
             ],
             [
-              39.893,
-              49.0009
+              39.5795,
+              48.9104
             ],
             [
-              39.9582,
-              48.8799
+              39.6289,
+              48.8199
             ],
             [
-              39.9963,
-              48.7541
+              39.6581,
+              48.7256
             ],
             [
-              40.0067,
-              48.626
+              39.6666,
+              48.6295
             ],
             [
-              39.9894,
-              48.4982
+              39.6543,
+              48.5336
             ],
             [
-              39.9451,
-              48.3733
+              39.6216,
+              48.4398
             ],
             [
-              39.8747,
-              48.2538
+              39.5692,
+              48.3501
             ],
             [
-              39.7798,
-              48.1422
+              39.4984,
+              48.2662
             ],
             [
-              39.6625,
-              48.0406
+              39.4106,
+              48.1898
             ],
             [
-              39.5253,
-              47.951
+              39.3077,
+              48.1223
             ],
             [
-              39.3709,
-              47.8751
+              39.1917,
+              48.0653
             ],
             [
-              39.2023,
-              47.8146
+              39.0649,
+              48.0197
             ],
             [
-              39.023,
-              47.7705
+              38.9299,
+              47.9865
             ],
             [
-              38.8363,
-              47.7437
-            ],
-            [
-              38.646,
-              47.7347
-            ],
-            [
-              38.4557,
-              47.7437
-            ],
-            [
-              38.269,
-              47.7705
-            ],
-            [
-              38.0897,
-              47.8146
-            ],
-            [
-              37.9211,
-              47.8751
-            ],
-            [
-              37.7667,
-              47.951
-            ],
-            [
-              37.6295,
-              48.0406
-            ],
-            [
-              37.5122,
-              48.1422
-            ],
-            [
-              37.4173,
-              48.2538
-            ],
-            [
-              37.3469,
-              48.3733
-            ],
-            [
-              37.3026,
-              48.4982
-            ],
-            [
-              37.2853,
-              48.626
-            ],
-            [
-              37.2957,
-              48.7541
-            ],
-            [
-              37.3338,
-              48.8799
-            ],
-            [
-              37.399,
-              49.0009
-            ],
-            [
-              37.4901,
-              49.1145
-            ],
-            [
-              37.6054,
-              49.2183
-            ],
-            [
-              37.7427,
-              49.3102
-            ],
-            [
-              37.8991,
-              49.3882
-            ],
-            [
-              38.0713,
-              49.4506
-            ],
-            [
-              38.2559,
-              49.4962
-            ],
-            [
-              38.4488,
-              49.524
+              38.7894,
+              47.9663
             ],
             [
               38.646,
-              49.5333
+              47.9595
+            ],
+            [
+              38.5026,
+              47.9663
+            ],
+            [
+              38.3621,
+              47.9865
+            ],
+            [
+              38.2271,
+              48.0197
+            ],
+            [
+              38.1003,
+              48.0653
+            ],
+            [
+              37.9843,
+              48.1223
+            ],
+            [
+              37.8814,
+              48.1898
+            ],
+            [
+              37.7936,
+              48.2662
+            ],
+            [
+              37.7228,
+              48.3501
+            ],
+            [
+              37.6704,
+              48.4398
+            ],
+            [
+              37.6377,
+              48.5336
+            ],
+            [
+              37.6254,
+              48.6295
+            ],
+            [
+              37.6339,
+              48.7256
+            ],
+            [
+              37.6631,
+              48.8199
+            ],
+            [
+              37.7125,
+              48.9104
+            ],
+            [
+              37.7812,
+              48.9954
+            ],
+            [
+              37.8679,
+              49.0731
+            ],
+            [
+              37.9708,
+              49.1418
+            ],
+            [
+              38.0879,
+              49.2001
+            ],
+            [
+              38.2168,
+              49.2467
+            ],
+            [
+              38.3547,
+              49.2808
+            ],
+            [
+              38.4988,
+              49.3015
+            ],
+            [
+              38.646,
+              49.3085
             ]
           ]
         ]
       },
       "properties": {
-        "name": "Donbas Armed Conflict [S4 · 100km]",
+        "name": "Donbas Armed Conflict [S4 · 75km]",
         "id": "ukr-donbas-conflict",
         "feature_role": "footprint_polygon",
         "country_iso": "UKR",
@@ -5124,7 +5124,7 @@
         "scale_level": 4,
         "scale_label": "Tier 4 · High Intensity",
         "estimated_impact": "High / sporadic / intense",
-        "coverage_radius_km": 100,
+        "coverage_radius_km": 75,
         "duration_days": 1355,
         "duration_category": "protracted",
         "verification_status": "BOARD_MODIFIED",
@@ -5159,8 +5159,8 @@
         "scale_label": "Tier 4 · High Intensity",
         "estimated_impact": "High / sporadic / intense",
         "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 100,
-        "coverage_area_km2": 31416,
+        "coverage_radius_km": 75,
+        "coverage_area_km2": 17671,
         "start_date": "2014-02-21",
         "duration_days": 1355,
         "duration_category": "protracted",
@@ -5171,7 +5171,7 @@
         ],
         "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mwkrmmjy",
+        "review_case_id": "case-ukr-mwm7c4lp",
         "citations": [
           {
             "title": "Russian Offensive Campaign Assessment, November 16, 2026 - Institute for the Study of War",
@@ -5186,10 +5186,10 @@
             "published_at": "2026-11-11T16:18:19.000Z"
           },
           {
-            "title": "Ukraine holds peace talks with US, Europe as conflict escalates - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3dzRnQ3eTJYSU9YS3AxRFl6NzhfNDZ4OXdTcmoyd1NXOFlJT015eHM3bGFjWnhSWWZJckIzRkFkUEJzQi1icEZ2TnpRRlZTM2l6X1k1Q2RFUk5fWmJyNFByRzhlbURlU0dlQURpVEFUODEzYmY2U1hjR0pWSlVKaXBUel8wMXlzUF83alBWRjVVRUNwc0lSSGNGYW1ZUWlQM2RUYk44QdIBrAFBVV95cUxOUU9INmQ3TGVsSWozY2hQNWxuTlluaXREeTR6OHljdUJrOFNHc0hielJqMUFnUXZXeWxsUkRrMFh6eWFOVGJmVGYyMVVGOFNnUnFsdGlMNG1nME40T1AyVjFjcVQ5d2hHUHJhZjIyVHlLck9USHY1c19CU1gtelYyTFNfY05lUEdVWm42MjN2azNPMmJkOHlDdkkzb3pPc05OcS0yb0FndGVpY2Qt?oc=5",
-            "published_at": "2026-11-17T00:52:46.000Z"
+            "title": "Ukrainian attack partly collapses Putin’s crucial bridge to Crimea - The Times",
+            "source": "The Times",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT19VVHBqRGRJUnNsek1WOVEzWW9Jd2RRbFpIT1RKQnQtbGdPOW52RWVMSkF4SGZpbjktVm5IUlU0YmtlVTJ2SUNhMjBUc1ViUERYdTZUbWpxNTJzLVVDMDNZdkM1a2szQktSMzJlbzNKZU5jQm1sR2FoMWVYSERZSnpYRVY1NC1kVkFTMllSYWRWblhiZXlTMHpUWWRqcGNMWjFZMXJOb1FxUHZpLTFER0RCdFZHS1lO?oc=5",
+            "published_at": "2026-11-17T16:30:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -5716,12 +5716,6 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Crisis in Gaza: What to know and how to help - International Rescue Committee",
-            "source": "International Rescue Committee",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
-            "published_at": "2026-11-10T20:55:03.000Z"
-          },
-          {
             "title": "Arab-Israeli wars | History, Conflict, Causes, List, Summary, & Facts - Britannica",
             "source": "Britannica",
             "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5VFFUejZncjlvVEIwVG42MGhtQUpLdmluTk13YnEwbU5HSmg0cE5lOERRNXhYUW9jNm82MmdlZnQ4bHhUQ3c4V3lWNE12WThOOEtDeU5VR2xFeDFtQ2JF?oc=5",
@@ -5732,6 +5726,12 @@
             "source": "Courthouse News Service",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUJnT0g0MzhMcmphUjhuczgxRlplekRmVFlVb3RKejc3MDFrT2loUlhiTWx6VDFkTS0xSXJTZGlHYlNtbjZ3NUZaRVpsTE1nWGFMTzVMX0lISmRwOHdFcDVCcV80OWN3OVpkSWlKeE1BajFTX09OQnZFVGZFX0Vjc1RQeW5uOTdtMzE1S245UU4?oc=5",
             "published_at": "2026-11-12T16:22:30.000Z"
+          },
+          {
+            "title": "Israel hits Gaza with deadly hospital strike, says senior Hamas figure inside - DW.com",
+            "source": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVBKY3oxdlRJdEFXTDR0M3V1N3BsR3BfLTRzYXBVdWN6bkVKUVlvMlNhUDRWSVN2OXlwU2wtekc1ZzlXb1F3U2RaU0hxOFZMdWFkZVdkbXNTMkttdWpwejk0ZjdMd3Z0TUR2LTl3X05hYXg4eFFHM1RId0dOTS1tTEEzR1dpM3RKNjR0WVd6Ql80WGkybUNWQdIBmAFBVV95cUxQcWdyZXA3bWpud1AyUXhzRHBia2k4VDVZRnBKTDAzNVI2OVZBUTNfamhobWJvNEtfSmI0aDNocjJSUDZRWFR3ZXZhWlczY0hMUURtTlA0TjFfWjd3TkI5dTlRZXZkM2hsVzNDR1NfQks3NXJpZEtDZnhwLWpkM3VwRm40Z2dqLThaZ3NkYjlueHdJcW5GdUZCQQ?oc=5",
+            "published_at": "2026-11-12T13:00:24.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -10520,12 +10520,6 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Crisis in Gaza: What to know and how to help - International Rescue Committee",
-            "source": "International Rescue Committee",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XSXl4OU5zMkZoRkpWTHlwQnNRV3VsUU9USU5sWEVTMmV5SXo4SnNUaGMteHBTSjhWRW9ENjM5M1F1VW10c2l1QmQzUHllaHpmMnppT1dIYmUyWHJ1UkZPT3dRWjZzM05iZE9RZUVHR1NORVk?oc=5",
-            "published_at": "2026-11-10T20:55:03.000Z"
-          },
-          {
             "title": "Arab-Israeli wars | History, Conflict, Causes, List, Summary, & Facts - Britannica",
             "source": "Britannica",
             "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5VFFUejZncjlvVEIwVG42MGhtQUpLdmluTk13YnEwbU5HSmg0cE5lOERRNXhYUW9jNm82MmdlZnQ4bHhUQ3c4V3lWNE12WThOOEtDeU5VR2xFeDFtQ2JF?oc=5",
@@ -10536,6 +10530,12 @@
             "source": "Courthouse News Service",
             "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUJnT0g0MzhMcmphUjhuczgxRlplekRmVFlVb3RKejc3MDFrT2loUlhiTWx6VDFkTS0xSXJTZGlHYlNtbjZ3NUZaRVpsTE1nWGFMTzVMX0lISmRwOHdFcDVCcV80OWN3OVpkSWlKeE1BajFTX09OQnZFVGZFX0Vjc1RQeW5uOTdtMzE1S245UU4?oc=5",
             "published_at": "2026-11-12T16:22:30.000Z"
+          },
+          {
+            "title": "Israel hits Gaza with deadly hospital strike, says senior Hamas figure inside - DW.com",
+            "source": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVBKY3oxdlRJdEFXTDR0M3V1N3BsR3BfLTRzYXBVdWN6bkVKUVlvMlNhUDRWSVN2OXlwU2wtekc1ZzlXb1F3U2RaU0hxOFZMdWFkZVdkbXNTMkttdWpwejk0ZjdMd3Z0TUR2LTl3X05hYXg4eFFHM1RId0dOTS1tTEEzR1dpM3RKNjR0WVd6Ql80WGkybUNWQdIBmAFBVV95cUxQcWdyZXA3bWpud1AyUXhzRHBia2k4VDVZRnBKTDAzNVI2OVZBUTNfamhobWJvNEtfSmI0aDNocjJSUDZRWFR3ZXZhWlczY0hMUURtTlA0TjFfWjd3TkI5dTlRZXZkM2hsVzNDR1NfQks3NXJpZEtDZnhwLWpkM3VwRm40Z2dqLThaZ3NkYjlueHdJcW5GdUZCQQ?oc=5",
+            "published_at": "2026-11-12T13:00:24.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -20397,10 +20397,10 @@
             "published_at": "2026-11-11T16:18:19.000Z"
           },
           {
-            "title": "Ukraine holds peace talks with US, Europe as conflict escalates - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3dzRnQ3eTJYSU9YS3AxRFl6NzhfNDZ4OXdTcmoyd1NXOFlJT015eHM3bGFjWnhSWWZJckIzRkFkUEJzQi1icEZ2TnpRRlZTM2l6X1k1Q2RFUk5fWmJyNFByRzhlbURlU0dlQURpVEFUODEzYmY2U1hjR0pWSlVKaXBUel8wMXlzUF83alBWRjVVRUNwc0lSSGNGYW1ZUWlQM2RUYk44QdIBrAFBVV95cUxOUU9INmQ3TGVsSWozY2hQNWxuTlluaXREeTR6OHljdUJrOFNHc0hielJqMUFnUXZXeWxsUkRrMFh6eWFOVGJmVGYyMVVGOFNnUnFsdGlMNG1nME40T1AyVjFjcVQ5d2hHUHJhZjIyVHlLck9USHY1c19CU1gtelYyTFNfY05lUEdVWm42MjN2azNPMmJkOHlDdkkzb3pPc05OcS0yb0FndGVpY2Qt?oc=5",
-            "published_at": "2026-11-17T00:52:46.000Z"
+            "title": "Ukrainian attack partly collapses Putin’s crucial bridge to Crimea - The Times",
+            "source": "The Times",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT19VVHBqRGRJUnNsek1WOVEzWW9Jd2RRbFpIT1RKQnQtbGdPOW52RWVMSkF4SGZpbjktVm5IUlU0YmtlVTJ2SUNhMjBUc1ViUERYdTZUbWpxNTJzLVVDMDNZdkM1a2szQktSMzJlbzNKZU5jQm1sR2FoMWVYSERZSnpYRVY1NC1kVkFTMllSYWRWblhiZXlTMHpUWWRqcGNMWjFZMXJOb1FxUHZpLTFER0RCdFZHS1lO?oc=5",
+            "published_at": "2026-11-17T16:30:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
