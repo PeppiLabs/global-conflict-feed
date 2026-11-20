@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-11-19T14:16:22.123Z",
+    "generated_at": "2026-11-19T19:15:58.372Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 76,
     "total_features": 152,
@@ -9203,189 +9203,189 @@
           [
             [
               38.646,
-              49.0837
+              49.5333
             ],
             [
-              38.7437,
-              49.079
+              38.8432,
+              49.524
             ],
             [
-              38.8394,
-              49.0653
+              39.0361,
+              49.4962
             ],
             [
-              38.931,
-              49.0427
+              39.2207,
+              49.4506
             ],
             [
-              39.0166,
-              49.0117
+              39.3929,
+              49.3882
             ],
             [
-              39.0946,
-              48.973
+              39.5493,
+              49.3102
             ],
             [
-              39.1632,
-              48.9273
+              39.6866,
+              49.2183
             ],
             [
-              39.2212,
-              48.8757
+              39.8019,
+              49.1145
             ],
             [
-              39.2672,
-              48.8191
+              39.893,
+              49.0009
             ],
             [
-              39.3005,
-              48.7588
+              39.9582,
+              48.8799
             ],
             [
-              39.3203,
-              48.696
+              39.9963,
+              48.7541
             ],
             [
-              39.3264,
-              48.632
+              40.0067,
+              48.626
             ],
             [
-              39.3186,
-              48.568
+              39.9894,
+              48.4982
             ],
             [
-              39.2972,
-              48.5055
+              39.9451,
+              48.3733
             ],
             [
-              39.2626,
-              48.4456
+              39.8747,
+              48.2538
             ],
             [
-              39.2156,
-              48.3895
+              39.7798,
+              48.1422
             ],
             [
-              39.1572,
-              48.3384
+              39.6625,
+              48.0406
             ],
             [
-              39.0886,
-              48.2933
+              39.5253,
+              47.951
             ],
             [
-              39.0111,
-              48.2551
+              39.3709,
+              47.8751
             ],
             [
-              38.9264,
-              48.2246
+              39.2023,
+              47.8146
             ],
             [
-              38.8361,
-              48.2024
+              39.023,
+              47.7705
             ],
             [
-              38.742,
-              48.1889
-            ],
-            [
-              38.646,
-              48.1843
-            ],
-            [
-              38.55,
-              48.1889
-            ],
-            [
-              38.4559,
-              48.2024
-            ],
-            [
-              38.3656,
-              48.2246
-            ],
-            [
-              38.2809,
-              48.2551
-            ],
-            [
-              38.2034,
-              48.2933
-            ],
-            [
-              38.1348,
-              48.3384
-            ],
-            [
-              38.0764,
-              48.3895
-            ],
-            [
-              38.0294,
-              48.4456
-            ],
-            [
-              37.9948,
-              48.5055
-            ],
-            [
-              37.9734,
-              48.568
-            ],
-            [
-              37.9656,
-              48.632
-            ],
-            [
-              37.9717,
-              48.696
-            ],
-            [
-              37.9915,
-              48.7588
-            ],
-            [
-              38.0248,
-              48.8191
-            ],
-            [
-              38.0708,
-              48.8757
-            ],
-            [
-              38.1288,
-              48.9273
-            ],
-            [
-              38.1974,
-              48.973
-            ],
-            [
-              38.2754,
-              49.0117
-            ],
-            [
-              38.361,
-              49.0427
-            ],
-            [
-              38.4526,
-              49.0653
-            ],
-            [
-              38.5483,
-              49.079
+              38.8363,
+              47.7437
             ],
             [
               38.646,
-              49.0837
+              47.7347
+            ],
+            [
+              38.4557,
+              47.7437
+            ],
+            [
+              38.269,
+              47.7705
+            ],
+            [
+              38.0897,
+              47.8146
+            ],
+            [
+              37.9211,
+              47.8751
+            ],
+            [
+              37.7667,
+              47.951
+            ],
+            [
+              37.6295,
+              48.0406
+            ],
+            [
+              37.5122,
+              48.1422
+            ],
+            [
+              37.4173,
+              48.2538
+            ],
+            [
+              37.3469,
+              48.3733
+            ],
+            [
+              37.3026,
+              48.4982
+            ],
+            [
+              37.2853,
+              48.626
+            ],
+            [
+              37.2957,
+              48.7541
+            ],
+            [
+              37.3338,
+              48.8799
+            ],
+            [
+              37.399,
+              49.0009
+            ],
+            [
+              37.4901,
+              49.1145
+            ],
+            [
+              37.6054,
+              49.2183
+            ],
+            [
+              37.7427,
+              49.3102
+            ],
+            [
+              37.8991,
+              49.3882
+            ],
+            [
+              38.0713,
+              49.4506
+            ],
+            [
+              38.2559,
+              49.4962
+            ],
+            [
+              38.4488,
+              49.524
+            ],
+            [
+              38.646,
+              49.5333
             ]
           ]
         ]
       },
       "properties": {
-        "name": "Donbas Armed Conflict [S3 · 50km]",
+        "name": "Donbas Armed Conflict [S3 · 100km]",
         "id": "ukr-donbas-conflict",
         "feature_role": "footprint_polygon",
         "country_iso": "UKR",
@@ -9396,7 +9396,7 @@
         "scale_level": 3,
         "scale_label": "Tier 4 · High Intensity",
         "estimated_impact": "High / sporadic / intense",
-        "coverage_radius_km": 50,
+        "coverage_radius_km": 100,
         "duration_days": 1355,
         "duration_category": "protracted",
         "verification_status": "BOARD_MODIFIED",
@@ -9431,8 +9431,8 @@
         "scale_label": "Tier 4 · High Intensity",
         "estimated_impact": "High / sporadic / intense",
         "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 50,
-        "coverage_area_km2": 7854,
+        "coverage_radius_km": 100,
+        "coverage_area_km2": 31416,
         "start_date": "2014-02-21",
         "duration_days": 1355,
         "duration_category": "protracted",
@@ -9443,25 +9443,25 @@
         ],
         "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mwnmmngf",
+        "review_case_id": "case-ukr-mwnu9dd7",
         "citations": [
           {
-            "title": "Prince Harry exclusive interview: I’d rejoin the military to fight Russia - The Telegraph",
-            "source": "The Telegraph",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYmljNG9IZE1jeGZJTHZLVHp3c19UTE43eExEdlY2MnZDZmEyX0Fxc0tkcjNDTHYwTTNaOVNpZUNIU0dsQ3JiZi1YVEZkaFMySVRxNGxWQVQ4aUw1X19raV8yS1pYTDdGQXVsVXQ2N3NGcUFiXzl4bFVPZWF0MDF5Szg3LVJwSmZNMXVsVVo3d3VibzRibkstMWppb2JxMlh0aWdBbzJBN0Q?oc=5",
-            "published_at": "2026-11-18T17:00:00.000Z"
+            "title": "Ukrainian drones and missiles strike Kerch Bridge that links Russia with Crimea - AP News",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN1lMdEV1WEtKYTVkZHVmeDh1cEhybHluUVd1eGRuVHdfMkt6ekpEbXFVWHpMN254eURaczMwUVg4RXBmay14U0l4R3l2bUxBQWl3alU4ajNLbGtSdlBha0JPY2ZBelkxMlJUU3RHNVBKNWpwWS0xOGlEbklYNHBhZHZ2T2lzako2TzlkMk9sQmZzMmF2V3pYYUpjdnVqZzU2ZFFORzUyNEpDYi14?oc=5",
+            "published_at": "2026-11-18T01:32:00.000Z"
+          },
+          {
+            "title": "Dispatch from Kyiv: Let Ukraine strike Russia’s missile launchers at the source - Atlantic Council",
+            "source": "Atlantic Council",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTgtX08zaGpfcXJJU2h1eFRFT1VLd2M3RjlHMkZqN3FfMzlJdWZIZnhoZWtvTEZKTktEc2VCRE1mcHJ6UmxyYVV3WEZBZERIZ3R3X0gtZlBXaF9IUDQyWWZrUi1INXQxRVRoUHJJcjN2UjNIY1FCSFphNGJXU1M5ZlJhdGxfV3o5bzdDbTAxN09aVUFTblV0VHNkN09rOG1hV2ZuZnV5cVgxTFRCcHJ4MUhfV0s4UVI1eDdkS21B?oc=5",
+            "published_at": "2026-11-18T21:12:04.000Z"
           },
           {
             "title": "Russian Offensive Campaign Assessment, November 17, 2026 - Institute for the Study of War",
             "source": "Institute for the Study of War",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHBmWHZqTF9fb3NJN0RkTjd1bWZSSXp0aUNMT0VSRDJuU3UwTXk4aHUxVWNhUEpYQVlTd1NSZXlBdFhINXdKeWJPdjd5NkJKZUZhV25KN2FzN0hKRVB0R0dzMVJVcFRtYmE3NUdOb08zejdBZDdxWlYySWJlVWw2bzZPNzFienVwckdqRTFmMEdXbzlkTWlZbWh6NnFEWE1lZlVsQ2NuT0FsaF95?oc=5",
             "published_at": "2026-11-18T02:31:50.000Z"
-          },
-          {
-            "title": "Vladimir Putin’s prized bridge is partially destroyed in Ukrainian strike - NBC News",
-            "source": "NBC News",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjlyREctVlhIbFZKYlFsRFBDOEcyZzlnQnJIWVllVFk1SXN4dlBaVkZhajNZV2ZLU0MtS1hMUG5Nd1NGREFaV1pzbHZET2hPQTFIV25aWXhRTzkxX2hsY1lqanpvTmUyQmhKUV9oRGk5ck9ldUFoeVdtX3JZT05QcmlCd09DUXNDa2lPaGdOWnBOOEpjbWU0bF9OVDFtRTV0WE1USnhISGw?oc=5",
-            "published_at": "2026-11-17T11:38:22.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -20385,22 +20385,22 @@
         "review_case_id": "case-ukr-mvq307lw",
         "citations": [
           {
-            "title": "Prince Harry exclusive interview: I’d rejoin the military to fight Russia - The Telegraph",
-            "source": "The Telegraph",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYmljNG9IZE1jeGZJTHZLVHp3c19UTE43eExEdlY2MnZDZmEyX0Fxc0tkcjNDTHYwTTNaOVNpZUNIU0dsQ3JiZi1YVEZkaFMySVRxNGxWQVQ4aUw1X19raV8yS1pYTDdGQXVsVXQ2N3NGcUFiXzl4bFVPZWF0MDF5Szg3LVJwSmZNMXVsVVo3d3VibzRibkstMWppb2JxMlh0aWdBbzJBN0Q?oc=5",
-            "published_at": "2026-11-18T17:00:00.000Z"
+            "title": "Ukrainian drones and missiles strike Kerch Bridge that links Russia with Crimea - AP News",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN1lMdEV1WEtKYTVkZHVmeDh1cEhybHluUVd1eGRuVHdfMkt6ekpEbXFVWHpMN254eURaczMwUVg4RXBmay14U0l4R3l2bUxBQWl3alU4ajNLbGtSdlBha0JPY2ZBelkxMlJUU3RHNVBKNWpwWS0xOGlEbklYNHBhZHZ2T2lzako2TzlkMk9sQmZzMmF2V3pYYUpjdnVqZzU2ZFFORzUyNEpDYi14?oc=5",
+            "published_at": "2026-11-18T01:32:00.000Z"
+          },
+          {
+            "title": "Dispatch from Kyiv: Let Ukraine strike Russia’s missile launchers at the source - Atlantic Council",
+            "source": "Atlantic Council",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTgtX08zaGpfcXJJU2h1eFRFT1VLd2M3RjlHMkZqN3FfMzlJdWZIZnhoZWtvTEZKTktEc2VCRE1mcHJ6UmxyYVV3WEZBZERIZ3R3X0gtZlBXaF9IUDQyWWZrUi1INXQxRVRoUHJJcjN2UjNIY1FCSFphNGJXU1M5ZlJhdGxfV3o5bzdDbTAxN09aVUFTblV0VHNkN09rOG1hV2ZuZnV5cVgxTFRCcHJ4MUhfV0s4UVI1eDdkS21B?oc=5",
+            "published_at": "2026-11-18T21:12:04.000Z"
           },
           {
             "title": "Russian Offensive Campaign Assessment, November 17, 2026 - Institute for the Study of War",
             "source": "Institute for the Study of War",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHBmWHZqTF9fb3NJN0RkTjd1bWZSSXp0aUNMT0VSRDJuU3UwTXk4aHUxVWNhUEpYQVlTd1NSZXlBdFhINXdKeWJPdjd5NkJKZUZhV25KN2FzN0hKRVB0R0dzMVJVcFRtYmE3NUdOb08zejdBZDdxWlYySWJlVWw2bzZPNzFienVwckdqRTFmMEdXbzlkTWlZbWh6NnFEWE1lZlVsQ2NuT0FsaF95?oc=5",
             "published_at": "2026-11-18T02:31:50.000Z"
-          },
-          {
-            "title": "Vladimir Putin’s prized bridge is partially destroyed in Ukrainian strike - NBC News",
-            "source": "NBC News",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjlyREctVlhIbFZKYlFsRFBDOEcyZzlnQnJIWVllVFk1SXN4dlBaVkZhajNZV2ZLU0MtS1hMUG5Nd1NGREFaV1pzbHZET2hPQTFIV25aWXhRTzkxX2hsY1lqanpvTmUyQmhKUV9oRGk5ck9ldUFoeVdtX3JZT05QcmlCd09DUXNDa2lPaGdOWnBOOEpjbWU0bF9OVDFtRTV0WE1USnhISGw?oc=5",
-            "published_at": "2026-11-17T11:38:22.000Z"
           }
         ],
         "marker-color": "#ff2442",
