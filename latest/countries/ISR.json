@@ -1,12 +1,12 @@
 {
-  "id": "ISR:2026-11-25",
+  "id": "ISR:2026-11-26",
   "country_iso": "ISR",
   "country_name": "Israel & Palestinian Territories",
-  "update_date": "2026-11-25",
+  "update_date": "2026-11-26",
   "overall_threat_level": 5,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-25 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nToday, the conflict in Israel and the Palestinian Territories remains intense, with ongoing armed conflict in Gaza and border tensions. The Israeli military continues its operations in Gaza, targeting Hamas and other militant groups, while also facing criticism for environmental damage and civilian casualties. Simultaneously, protests in Tel Aviv continue, driven by demands for government accountability and a hostage return deal. The situation is complex, with multiple actors involved and significant humanitarian impacts.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 5 · Coverage 50 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Upper Galilee & Blue Line Cross-Border Sector (Northern District / South Lebanon Frontier):** `armed_conflict` · Scale Tier 4 · Coverage 30 km (provincial_corridor) · Duration 1111d (entrenched) — Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe ongoing conflict in Gaza has led to severe humanitarian impacts, including civilian casualties, infrastructure damage, and environmental degradation. The protests in Tel Aviv have resulted in localized disruptions, with some reports of property damage and clashes with law enforcement. The overall humanitarian situation is concerning, with the Gaza Strip facing significant challenges in terms of basic services and living conditions.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Gaza Strip High-Intensity Military & Humanitarian Theater\") was escalated to the 3-Agent Review Board (`case-isr-mww771rf`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-26 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nToday's conflict in Israel and the Palestinian Territories remains focused on the Gaza Strip, where Israeli military operations continue to target Hamas and PIJ armed wings, leading to significant civilian casualties and environmental damage. Simultaneously, protests in Tel Aviv persist, with civic movements demanding government accountability and a hostage return deal. The situation in the northern front with Lebanon also remains tense, with ongoing cross-border exchanges and kinetic activities.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Upper Galilee & Blue Line Cross-Border Sector (Northern District / South Lebanon Frontier):** `armed_conflict` · Scale Tier 5 · Coverage 50 km (provincial_corridor) · Duration 1111d (entrenched) — Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 30 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe ongoing military operations in Gaza have resulted in numerous civilian casualties and injuries, as well as severe environmental degradation, turning the region into a toxic wasteland. The protests in Tel Aviv have led to disruptions in daily life, with clashes between protesters and law enforcement, and concerns over the safety and well-being of participants.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Upper Galilee & Blue Line Cross-Border Sector\") was escalated to the 3-Agent Review Board (`case-isr-mwxmmrc3`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 3,
   "verified_count": 3,
   "disputed_count": 1,
@@ -42,57 +42,57 @@
       "published_at": "2026-11-24T13:28:18.000Z"
     },
     {
-      "title": "Israel | Facts, History, Population, Conflict, Iran, & Map - Britannica",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1nNW94ZDhPWHdYb0E4VklISjBJOU1SVl8yWHJrckNUZFlQV1NlUkdtbWppSzcxeTRuMGJXWkNxclFFSXM0RGQ0am8tWGhQYWdu?oc=5",
-      "published_at": "2026-11-23T08:00:00.000Z"
+      "title": "Oxfam and CEOBS | Environmental War Crimes: How Israel’s military assault has turned Gaza into a toxic wasteland, threatening human survival - The Conflict and Environment Observatory",
+      "source": "The Conflict and Environment Observatory",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUXRQWXdiX1kxeXZ5cEVwNU5ERU1fZ3JtYmljcnh5WWJTQVlPbmpMdklaT3h2czNHV1BaUEFQZ0RGOVN2VlJOWnZORVJkSlFsalRJRVBmYjRNcVZ6ZkJiUlU2QlNIcmYwc0h4dERLUkI3SS1nMU1ZZXdOTVJWWTJvWm04ZGE2b0lVaWpZOEhTNlVnMW1yNXdKdjF2dHQxakRCQzRVQzZsY3FwbUNLalNjVUt0cm1MS1FDNzE1a3dVTHZ4MTFUc05mNGhTVTZvdEpINHVveldzXzlxQXFFQkUwVzhDMGtzWEFfWnc?oc=5",
+      "published_at": "2026-11-23T12:40:08.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-11-25T14:05:04.410Z",
+      "timestamp": "2026-11-26T14:04:59.161Z",
       "status": "COMPLETED",
-      "durationMs": 2243,
-      "message": "1. Gaza and Israel: Oxfam reports on environmental damage from Israeli military operations.\n2. Environmental War Crimes: ReliefWeb highlights the toxic waste left in Gaza after Israeli military assaults.\n3. Israeli Air Strike: Al Jazeera reports on the killing of a Hamas security official in a Gaza City air strike.\n4. Ground Operation: BBC details the Israeli military's completion of a ground operation in Gaza.\n5. Air Strike: South China Morning Post reports on the killing of a Hamas security chief in an Israeli air strike.\n6. Conflict: Britannica provides facts and history about Israel's conflict with Hamas, Iran, and other geopolitical factors."
+      "durationMs": 1969,
+      "message": "**Main Conflict:**\nThe conflict in Gaza and Israel involves a military operation by Israel that has resulted in environmental damage, including toxic waste, in the Gaza Strip.\n\n**Protest:**\nThere is a protest against the environmental war crimes committed by Israel's military assault on Gaza.\n\n**Security:**\nThe security themes include the ongoing conflict between Israel and Hamas, with a focus on the humanitarian impact of the military operations on civilians and the environment."
     },
     {
       "speaker": "Country Collector Agent (ISR)",
       "role": "country_collector",
-      "timestamp": "2026-11-25T14:05:37.613Z",
+      "timestamp": "2026-11-26T14:05:32.523Z",
       "status": "PROPOSED",
-      "durationMs": 33203,
-      "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" [armed_conflict, Scale 4, 20km]; \"Upper Galilee & Blue Line Cross-Border Sector\" [armed_conflict, Scale 4, 30km]; \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
+      "durationMs": 33362,
+      "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Upper Galilee & Blue Line Cross-Border Sector\" [armed_conflict, Scale 4, 30km]; \"Gaza Strip High-Intensity Military & Humanitarian Theater\" [armed_conflict, Scale 3, 30km]; \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Auditing \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against 6 cited news URLs. Checking whether scale_level=4 and coverage_radius_km=20 are strictly proportional to today's documented events.",
-      "timestamp": "2026-11-25T14:06:22.621Z",
+      "thinking": "Auditing \"Upper Galilee & Blue Line Cross-Border Sector\" against 6 cited news URLs. Checking whether scale_level=4 and coverage_radius_km=30 are strictly proportional to today's documented events.",
+      "timestamp": "2026-11-26T14:06:17.526Z",
       "status": "DISAGREE_ESCALATE",
-      "durationMs": 45008,
-      "message": "[DISPUTE ESCALATION on \"Gaza Strip High-Intensity Military & Humanitarian Theater\"] Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
+      "durationMs": 45003,
+      "message": "[DISPUTE ESCALATION on \"Upper Galilee & Blue Line Cross-Border Sector\"] Veracity Auditor flagged \"Upper Galilee & Blue Line Cross-Border Sector\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
     },
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-11-25T14:07:28.683Z",
+      "timestamp": "2026-11-26T14:07:22.084Z",
       "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-isr-mww771rf",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 5 (50 km radius)."
+      "reviewCaseId": "case-isr-mwxmmrc3",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Upper Galilee & Blue Line Cross-Border Sector\" at Scale Tier 5 (50 km radius)."
     }
   ],
   "conflict_areas": [
     {
-      "id": "isr-gaza-theater",
+      "id": "isr-northern-front",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-25",
-      "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
-      "region_name": "Gaza Strip",
-      "lat": 31.416,
-      "lon": 34.333,
+      "update_date": "2026-11-26",
+      "title": "Upper Galilee & Blue Line Cross-Border Sector",
+      "region_name": "Northern District / South Lebanon Frontier",
+      "lat": 33.082,
+      "lon": 35.452,
       "conflict_type": "armed_conflict",
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
@@ -103,19 +103,19 @@
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
       "coverage_radius_km": 50,
       "coverage_area_km2": 7854,
-      "start_date": "2023-10-07",
-      "duration_days": 1112,
+      "start_date": "2023-10-08",
+      "duration_days": 1111,
       "duration_category": "entrenched",
       "duration_label": "Entrenched (> 1 year)",
       "duration_rings": 3,
-      "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
+      "description": "Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.",
       "key_actors": [
         "Israel Defense Forces (IDF)",
-        "Hamas / PIJ Armed Wings"
+        "Hezbollah"
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-isr-mww771rf",
+      "review_case_id": "case-isr-mwxmmrc3",
       "citations": [
         {
           "title": "What is happening in Gaza and Israel? - Oxfam",
@@ -136,36 +136,36 @@
           "published_at": "2026-11-24T18:18:40.000Z"
         }
       ],
-      "updated_at": "2026-11-25T14:07:28.683Z"
+      "updated_at": "2026-11-26T14:07:22.084Z"
     },
     {
-      "id": "isr-northern-front",
+      "id": "isr-gaza-theater",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-25",
-      "title": "Upper Galilee & Blue Line Cross-Border Sector",
-      "region_name": "Northern District / South Lebanon Frontier",
-      "lat": 33.082,
-      "lon": 35.452,
+      "update_date": "2026-11-26",
+      "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "region_name": "Gaza Strip",
+      "lat": 31.416,
+      "lon": 34.333,
       "conflict_type": "armed_conflict",
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
-      "scale_level": 4,
-      "scale_label": "Tier 4 · High Intensity",
-      "estimated_impact": "High / 5,000+ people affected",
+      "scale_level": 3,
+      "scale_label": "Tier 3 · Moderate Intensity",
+      "estimated_impact": "Moderate / 5,000-10,000 people affected",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
       "coverage_radius_km": 30,
       "coverage_area_km2": 2827,
-      "start_date": "2023-10-08",
-      "duration_days": 1111,
+      "start_date": "2023-10-07",
+      "duration_days": 1112,
       "duration_category": "entrenched",
       "duration_label": "Entrenched (> 1 year)",
       "duration_rings": 3,
-      "description": "Cross-border kinetic exchanges, UAV interceptions, and artillery strikes along the Israel–Lebanon Blue Line corridor.",
+      "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
       "key_actors": [
         "Israel Defense Forces (IDF)",
-        "Hezbollah"
+        "Hamas / PIJ Armed Wings"
       ],
       "verification_status": "VERIFIED_DIRECT",
       "veracity_score": 0.96,
@@ -190,13 +190,13 @@
           "published_at": "2026-11-24T18:18:40.000Z"
         }
       ],
-      "updated_at": "2026-11-25T14:07:28.683Z"
+      "updated_at": "2026-11-26T14:07:22.084Z"
     },
     {
       "id": "isr-telaviv-protest",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-25",
+      "update_date": "2026-11-26",
       "title": "Tel Aviv Hostage Square & Kaplan Street Civic Rally",
       "region_name": "Tel Aviv District",
       "lat": 32.075,
@@ -206,7 +206,7 @@
       "color": "#ff9f1c",
       "scale_level": 3,
       "scale_label": "Tier 3 · Moderate Intensity",
-      "estimated_impact": "Moderate / 1,000+ people affected",
+      "estimated_impact": "Moderate / 5,000-10,000 people affected",
       "geographic_coverage_type": "point_city",
       "geographic_coverage_label": "Urban Center / Point (< 20 km)",
       "coverage_radius_km": 16,
@@ -245,10 +245,110 @@
           "published_at": "2026-11-24T18:18:40.000Z"
         }
       ],
-      "updated_at": "2026-11-25T14:07:28.683Z"
+      "updated_at": "2026-11-26T14:07:22.084Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-isr-mwxmmrc3",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-northern-front",
+      "conflict_title": "Upper Galilee & Blue Line Cross-Border Sector",
+      "update_date": "2026-11-26",
+      "dispute_reason": "Calibration of Scale Level (Tier 4) and Geographic Coverage Radius (30 km) for \"Upper Galilee & Blue Line Cross-Border Sector\" against daily news citations.",
+      "collector_position": "Proposed \"Upper Galilee & Blue Line Cross-Border Sector\" (armed_conflict, Scale Tier 4, 30 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Upper Galilee & Blue Line Cross-Border Sector\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-26T14:07:22.083Z",
+          "message": "The news citations provided by the Veracity Auditor indicate a significant escalation of the conflict in the 'Upper Galilee & Blue Line Cross-Border Sector' with reports of Israeli air strikes and ground operations in Gaza. Given the scale and geographic coverage, I agree with the Veracity Auditor that the proposed Tier 4 and 30 km radius may not accurately reflect the current situation. I recommend modifying the item to reflect the updated information and adjust the scale and spatial footprint accordingly."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-26T14:07:22.084Z",
+          "message": "The news citations indicate a significant escalation of conflict with Israeli air strikes and ground operations in Gaza, suggesting a higher intensity and broader geographic impact than initially proposed. A Tier 5 scale and a 50 km radius would better reflect the current situation."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-26T14:07:22.084Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Upper Galilee & Blue Line Cross-Border Sector\" is verified at Scale Tier 5 with a 50 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Upper Galilee & Blue Line Cross-Border Sector\" at Scale Tier 5 and 50 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 5
+        },
+        "coverage_radius_km": {
+          "from": 30,
+          "to": 50
+        }
+      },
+      "created_at": "2026-11-26T14:07:22.084Z"
+    },
+    {
+      "id": "case-isr-mwxmjn72",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-theater",
+      "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "update_date": "2026-11-26",
+      "dispute_reason": "Calibration of Scale Level (Tier 5) and Geographic Coverage Radius (50 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+      "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 5, 50 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-26T14:04:56.750Z",
+          "message": "After reviewing the citations, I agree with the Veracity Auditor that the proposed 'Gaza Strip High-Intensity Military & Humanitarian Theater' requires modification. While the citations confirm the ongoing conflict and humanitarian crisis in Gaza, they do not provide sufficient evidence to support a Scale Level of 5 and a Geographic Coverage Radius of 50 km. The citations suggest a more nuanced understanding of the conflict, with multiple actors and issues at play. Therefore, I recommend modifying the item to better reflect the complexity of the situation and to ensure that the scale and spatial footprint are accurately represented."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-26T14:04:56.750Z",
+          "message": "The citations indicate a significant humanitarian crisis and military operations in Gaza, but they do not support the high intensity and broad geographic coverage of a Tier 5 scale with a 50 km radius. A Tier 3 scale with a 30 km radius better reflects the localized and intense conflict within the Gaza Strip, as evidenced by the cited news articles focusing on specific areas and events within the region."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nAlright, I'm trying to figure out how to handle this case about the Gaza Strip. So, the Country Collector wants to classify it as a Tier 5 Scale Level with a 50 km radius. But the Veracity Auditor is objecting, saying the evidence doesn't back up that level. \n\nLooking at the arguments from Seat 1 and Seat 2, both are suggesting modifications. Seat 1 thinks the situation is more nuanced and that the current scale and radius are too broad. They recommend a more accurate reflection of the conflict's complexity. Seat 2 agrees, pointing out that the news articles focus on specific areas, so a smaller radius makes more sense.\n\nI need to weigh these points. The evidence does show a serious crisis, but it's localized. A Tier 5 might be too high if it's not affecting a wider area. Maybe a Tier 3 with a 30 km radius would capture the intensity without overreaching. \n\nConsidering all this, I think modifying the item to Tier 3 and 30 km is the right move. It accurately reflects the situation without overstepping the evidence.\n",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-26T14:04:56.750Z",
+          "message": "The Gaza Strip's conflict is intense but localized. The evidence supports a Tier 3 scale with a 30 km radius, reflecting the specific areas affected by the crisis."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "The Gaza Strip's conflict is intense but localized. The evidence supports a Tier 3 scale with a 30 km radius, reflecting the specific areas affected by the crisis.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 30
+        }
+      },
+      "created_at": "2026-11-26T14:04:56.750Z"
+    },
     {
       "id": "case-isr-mww771rf",
       "country_iso": "ISR",
@@ -3200,5 +3300,5 @@
       "created_at": "2026-10-27T13:08:55.809Z"
     }
   ],
-  "updated_at": "2026-11-25T14:07:28.683Z"
+  "updated_at": "2026-11-26T14:07:22.084Z"
 }

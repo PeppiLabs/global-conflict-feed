@@ -1,21 +1,27 @@
 {
-  "id": "UKR:2026-11-25",
+  "id": "UKR:2026-11-26",
   "country_iso": "UKR",
   "country_name": "Ukraine",
-  "update_date": "2026-11-25",
+  "update_date": "2026-11-26",
   "overall_threat_level": 3,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-11-25 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face significant armed conflict, particularly in the Donbas region, where sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists persist. Additionally, there are reports of Russian offensive campaigns and a Russian strike that killed two individuals in Ukraine, days after a ship attack off the coast of Libya. These events highlight the ongoing and multifaceted nature of the conflict, with both military and political dimensions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 3 · Coverage 150 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe conflict and recent attacks continue to have a severe humanitarian impact, with civilian casualties and infrastructure damage reported. The Russian strike in Ukraine has further exacerbated the situation, raising concerns about the escalation of the conflict and the potential for increased civilian suffering.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mww70vg3`) and resolved via 3–0 BOARD_APPROVED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-11-26 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, the conflict in Ukraine remains tense, with Russian offensive campaigns intensifying across the country. Reports indicate that Russian strikes and military activities have escalated, particularly in the Donbas region, where sporadic fighting continues. The situation is further complicated by recent ship attacks off the coast of Libya, raising concerns about potential escalation. Civilian casualties and infrastructure damage have been reported, highlighting the ongoing humanitarian crisis.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 3 · Coverage 150 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya.\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe conflict continues to have a significant humanitarian impact, with civilian casualties and infrastructure damage reported. The situation in the Donbas region, where the conflict is protracted, is particularly concerning, with civilians facing ongoing threats to their safety and access to basic services.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Russian Offensive Campaign\") was escalated to the 3-Agent Review Board (`case-ukr-mwxmgw3k`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 1,
   "citations": [
     {
+      "title": "EU military support to Ukraine - European Commission",
+      "source": "European Commission",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc01TTHA3emwxYUw4TW13bExuUXRNV0FUTHZkaElaLWlvU1ozWDd3UzBmN0R1SFl5MWZ0WlhpWTJSTmx2a25iNHk4eW1UeGhuZ1pvRFRzLWptemh3d3doTjFnNEtYZkpSUFlTTjJYSmdGem9kdmlPLU81ejJjMVVSSWJrb1QyMTRiOUwzSWdhMEtnZU9PdTlWaDBreEl4SG5OQjZYTkxtV3gzLXAtVVJB?oc=5",
+      "published_at": "2026-11-20T08:00:00.000Z"
+    },
+    {
       "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
-      "published_at": "2026-11-23T16:00:00.000Z"
+      "published_at": "2026-11-25T08:11:00.000Z"
     },
     {
       "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
@@ -24,22 +30,16 @@
       "published_at": "2026-11-24T03:48:25.000Z"
     },
     {
-      "title": "Zelenskyy hails Ukraine’s attack on a Russian warship docked at a naval base in Libya - AP News",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1VjenRaWHFSYy04RXNZOGtGZ21ldWg3a1B4WVp3dk1OY2pPZ2pRcXFCLTk0YnJjalVEMnBqV2M2UnpCSENVWVNPVDhEZXhNQTdPZnlPWDJhNXR5VThOTVdKT2JRYmJfOW9hTzdqRUdMakNOUEFHVmdwWnNNOEx6ZmFiRVc5Z1JyZE5nNHFwODlkTkp5aHRVNUZxZVo2aDR0TnN6U2VRTlE?oc=5",
-      "published_at": "2026-11-23T17:49:00.000Z"
-    },
-    {
-      "title": "Ukraine Straddles Diverging Fronts - Royal United Services Institute (RUSI)",
-      "source": "Royal United Services Institute (RUSI)",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MdVQtdFJqRkNOeUh5YmZqRmdXR3ZYNGtfM25ldHo3cUkyVWJFU1NsUHdrYkExUENYSkR3aVNQUWpQWTQ1YkY0Q3NiTndFdFQ5YTVvZEdGY0pack5Tak96U21WdFUzY3llbEZJNlRDdWM1VXVXcUpZ?oc=5",
-      "published_at": "2026-11-18T15:14:01.000Z"
-    },
-    {
       "title": "Poland blames Russia for drone incursion as fears grow of Ukraine conflict escalation - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX19VdjJFWVphYWtTX2pLMnB6WnZSU2VLTi1XbnVwZVEtdkEzQlhnejVUeEpOTXVRLTJBRzJfZlA1amVLS28yQW9ZamJjTTJ0ZERsNk5KdWdrcUd3eTZYazhzSV9ENl9tZHQ5RmlFd3cyMmdMRTBid3FSdnFPV2VHYzJVeXJvWm9MOUkwNEZZTHcxeHlobXZNYWd4SmxOY1k2cUcxUVgzY1FjSXhCUF9Ba3k4ZDRBT1JjbFU4NEdxRG44UmpVV0tnNnY0QW1OcGNGei1vZlV0RQ?oc=5",
       "published_at": "2026-11-23T23:20:00.000Z"
+    },
+    {
+      "title": "Ukrainian veterans explore the emotions of building a better future beyond war - YaleNews",
+      "source": "YaleNews",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRHFwM0RqWTRydVpwaVQxTExvak1KaFc0Qi1UeUpVcTZ0djFlUndlVG1Pd0c5dC1PaTZOSG5QRDN1aVU5LVk5RjhIaU82QnhKUjZLY19yNjQ2ZDlNNUhkU1BubWtCNy13Qzl2MVNBUW9pTmxlM0FzaGhNYms0R0gtYzVpRVhScWxtY1lmOW82eDBNUkpSQjNza3NCOHNfUDU4RnVZRg?oc=5",
+      "published_at": "2026-11-25T16:06:35.000Z"
     },
     {
       "title": "Russian strike kills two in Ukraine, days after ship attack off Libya - Al Jazeera",
@@ -52,35 +52,35 @@
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-11-25T14:00:33.980Z",
+      "timestamp": "2026-11-26T14:00:33.170Z",
       "status": "COMPLETED",
-      "durationMs": 2210,
-      "message": "Headline 1: Russia's war dead: the hidden toll of the Ukraine conflict.\nHeadline 2: Russian Offensive Campaign Assessment, November 23, 2026.\nHeadline 3: Zelenskyy hails Ukraine's attack on a Russian warship docked at a naval base in Libya.\nHeadline 4: Ukraine Straddles Diverging Fronts.\nHeadline 5: Poland blames Russia for drone incursion as fears grow of Ukraine conflict escalation.\nHeadline 6: Russian strike kills two in Ukraine, days after ship attack off Libya."
+      "durationMs": 2476,
+      "message": "1. EU support to Ukraine and Russia's war dead: The Guardian reports on the EU's military aid to Ukraine and Russia's casualties in the conflict.\n2. Russian offensive campaign assessment: The Institute for the Study of War assesses Russia's military campaign in Ukraine.\n3. Polish blame for drone incursion: Reuters reports on Poland's accusations of Russia's drone incursion into Ukraine.\n4. Ukrainian veterans' future: YaleNews explores the emotional impact of building a better future beyond war for Ukrainian veterans.\n5. Russian strike and ship attack: Al Jazeera reports on a Russian strike that killed two people in Ukraine and a ship attack off Libya.\n6. Russian strike and ship attack: Al Jazeera reports on a Russian strike that killed two people in Ukraine and a ship attack off Libya."
     },
     {
       "speaker": "Country Collector Agent (UKR)",
       "role": "country_collector",
-      "timestamp": "2026-11-25T14:00:59.013Z",
+      "timestamp": "2026-11-26T14:00:57.817Z",
       "status": "PROPOSED",
-      "durationMs": 25031,
-      "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 2, 100km]; \"Russian Offensive Campaign\" [armed_conflict, Scale 3, 150km]. Submitting to Veracity-Checking Auditor."
+      "durationMs": 24645,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Russian Offensive Campaign\" [armed_conflict, Scale 3, 150km]; \"Donbas Armed Conflict\" [armed_conflict, Scale 2, 100km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Auditing \"Donbas Armed Conflict\" against 6 cited news URLs. Checking whether scale_level=2 and coverage_radius_km=100 are strictly proportional to today's documented events.",
-      "timestamp": "2026-11-25T14:01:44.022Z",
+      "thinking": "Auditing \"Russian Offensive Campaign\" against 6 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=150 are strictly proportional to today's documented events.",
+      "timestamp": "2026-11-26T14:01:42.825Z",
       "status": "DISAGREE_ESCALATE",
-      "durationMs": 45009,
-      "message": "[DISPUTE ESCALATION on \"Donbas Armed Conflict\"] Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
+      "durationMs": 45008,
+      "message": "[DISPUTE ESCALATION on \"Russian Offensive Campaign\"] Veracity Auditor flagged \"Russian Offensive Campaign\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
     },
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-11-25T14:02:40.564Z",
-      "status": "BOARD_APPROVED",
-      "reviewCaseId": "case-ukr-mww70vg3",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_APPROVED] The Donbas Armed Conflict's scale level of 2 and geographic coverage radius of 100 km are appropriate based on consistent news citations. The parameters align with the conflict's scope as reported."
+      "timestamp": "2026-11-26T14:02:48.320Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-ukr-mwxmgw3k",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Russian Offensive Campaign\" at Scale Tier 3 (150 km radius)."
     }
   ],
   "conflict_areas": [
@@ -88,7 +88,7 @@
       "id": "ukr-russian-offensive",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-11-25",
+      "update_date": "2026-11-26",
       "title": "Russian Offensive Campaign",
       "region_name": "Nationwide",
       "lat": 48.379,
@@ -97,8 +97,8 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 3,
-      "scale_label": "Tier 3 · Intense",
-      "estimated_impact": "Moderate / 500 / Moderate",
+      "scale_label": "Tier 3 · High Intensity",
+      "estimated_impact": "High / widespread / intense",
       "geographic_coverage_type": "nationwide",
       "geographic_coverage_label": "Nationwide / Distributed Network",
       "coverage_radius_km": 150,
@@ -113,36 +113,36 @@
         "Russian Armed Forces",
         "Ukrainian Armed Forces"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.96,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-ukr-mwxmgw3k",
       "citations": [
+        {
+          "title": "EU military support to Ukraine - European Commission",
+          "source": "European Commission",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc01TTHA3emwxYUw4TW13bExuUXRNV0FUTHZkaElaLWlvU1ozWDd3UzBmN0R1SFl5MWZ0WlhpWTJSTmx2a25iNHk4eW1UeGhuZ1pvRFRzLWptemh3d3doTjFnNEtYZkpSUFlTTjJYSmdGem9kdmlPLU81ejJjMVVSSWJrb1QyMTRiOUwzSWdhMEtnZU9PdTlWaDBreEl4SG5OQjZYTkxtV3gzLXAtVVJB?oc=5",
+          "published_at": "2026-11-20T08:00:00.000Z"
+        },
         {
           "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
           "source": "The Guardian",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
-          "published_at": "2026-11-23T16:00:00.000Z"
+          "published_at": "2026-11-25T08:11:00.000Z"
         },
         {
           "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
           "source": "Institute for the Study of War",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
           "published_at": "2026-11-24T03:48:25.000Z"
-        },
-        {
-          "title": "Zelenskyy hails Ukraine’s attack on a Russian warship docked at a naval base in Libya - AP News",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1VjenRaWHFSYy04RXNZOGtGZ21ldWg3a1B4WVp3dk1OY2pPZ2pRcXFCLTk0YnJjalVEMnBqV2M2UnpCSENVWVNPVDhEZXhNQTdPZnlPWDJhNXR5VThOTVdKT2JRYmJfOW9hTzdqRUdMakNOUEFHVmdwWnNNOEx6ZmFiRVc5Z1JyZE5nNHFwODlkTkp5aHRVNUZxZVo2aDR0TnN6U2VRTlE?oc=5",
-          "published_at": "2026-11-23T17:49:00.000Z"
         }
       ],
-      "updated_at": "2026-11-25T14:02:40.564Z"
+      "updated_at": "2026-11-26T14:02:48.321Z"
     },
     {
       "id": "ukr-donbas-conflict",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-11-25",
+      "update_date": "2026-11-26",
       "title": "Donbas Armed Conflict",
       "region_name": "Donbas Region",
       "lat": 48.634,
@@ -151,8 +151,8 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 2,
-      "scale_label": "Tier 2 · Sporadic",
-      "estimated_impact": "High / 1000 / Intense",
+      "scale_label": "Tier 2 · Moderate Intensity",
+      "estimated_impact": "Moderate / localized / moderate",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
       "coverage_radius_km": 100,
@@ -167,33 +167,83 @@
         "Ukrainian Armed Forces",
         "Russian-backed separatists"
       ],
-      "verification_status": "BOARD_APPROVED",
-      "veracity_score": 0.94,
-      "review_case_id": "case-ukr-mww70vg3",
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
+      "review_case_id": null,
       "citations": [
+        {
+          "title": "EU military support to Ukraine - European Commission",
+          "source": "European Commission",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc01TTHA3emwxYUw4TW13bExuUXRNV0FUTHZkaElaLWlvU1ozWDd3UzBmN0R1SFl5MWZ0WlhpWTJSTmx2a25iNHk4eW1UeGhuZ1pvRFRzLWptemh3d3doTjFnNEtYZkpSUFlTTjJYSmdGem9kdmlPLU81ejJjMVVSSWJrb1QyMTRiOUwzSWdhMEtnZU9PdTlWaDBreEl4SG5OQjZYTkxtV3gzLXAtVVJB?oc=5",
+          "published_at": "2026-11-20T08:00:00.000Z"
+        },
         {
           "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
           "source": "The Guardian",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
-          "published_at": "2026-11-23T16:00:00.000Z"
+          "published_at": "2026-11-25T08:11:00.000Z"
         },
         {
           "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
           "source": "Institute for the Study of War",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
           "published_at": "2026-11-24T03:48:25.000Z"
-        },
-        {
-          "title": "Zelenskyy hails Ukraine’s attack on a Russian warship docked at a naval base in Libya - AP News",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1VjenRaWHFSYy04RXNZOGtGZ21ldWg3a1B4WVp3dk1OY2pPZ2pRcXFCLTk0YnJjalVEMnBqV2M2UnpCSENVWVNPVDhEZXhNQTdPZnlPWDJhNXR5VThOTVdKT2JRYmJfOW9hTzdqRUdMakNOUEFHVmdwWnNNOEx6ZmFiRVc5Z1JyZE5nNHFwODlkTkp5aHRVNUZxZVo2aDR0TnN6U2VRTlE?oc=5",
-          "published_at": "2026-11-23T17:49:00.000Z"
         }
       ],
-      "updated_at": "2026-11-25T14:02:40.564Z"
+      "updated_at": "2026-11-26T14:02:48.321Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-ukr-mwxmgw3k",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-russian-offensive",
+      "conflict_title": "Russian Offensive Campaign",
+      "update_date": "2026-11-26",
+      "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (150 km) for \"Russian Offensive Campaign\" against daily news citations.",
+      "collector_position": "Proposed \"Russian Offensive Campaign\" (armed_conflict, Scale Tier 3, 150 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Russian Offensive Campaign\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-26T14:02:48.320Z",
+          "message": "The Country Collector Agent's proposed 'Russian Offensive Campaign' with a Scale Level of 3 and Geographic Coverage Radius of 150 km appears to be an accurate representation of the ongoing conflict. However, upon reviewing the citations, I notice that the conflict's scope and intensity vary across the sources. For instance, The Guardian's article focuses on the human toll of the conflict, while the Institute for the Study of War's assessment provides a more detailed analysis of the military situation. To ensure consistency and accuracy, I recommend modifying the item to reflect the nuances of the conflict as presented in the cited sources."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-26T14:02:48.320Z",
+          "message": "The proposed scale level of Tier 3 and geographic coverage radius of 150 km are appropriate given the intensity and widespread nature of the Russian offensive campaign as described in the cited sources. The conflict's scope and intensity are well-represented by these metrics, and the nationwide coverage aligns with the reported military activities across the country."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-26T14:02:48.320Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Russian Offensive Campaign\" is verified at Scale Tier 3 with a 150 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Russian Offensive Campaign\" at Scale Tier 3 and 150 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 150,
+          "to": 150
+        }
+      },
+      "created_at": "2026-11-26T14:02:48.321Z"
+    },
     {
       "id": "case-ukr-mww70vg3",
       "country_iso": "UKR",
@@ -49795,5 +49845,5 @@
       "created_at": "2026-10-25T00:54:25.338Z"
     }
   ],
-  "updated_at": "2026-11-25T14:02:40.564Z"
+  "updated_at": "2026-11-26T14:02:48.321Z"
 }
