@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
   "repository": "https://github.com/PeppiLabs/global-conflict-feed",
-  "updated_at": "2026-11-26T14:07:26.199Z",
-  "batch_date": "2026-11-26",
+  "updated_at": "2026-11-27T14:07:21.192Z",
+  "batch_date": "2026-11-27",
   "stats": {
-    "total_countries": 326,
-    "active_hotspot_countries": 115,
+    "total_countries": 328,
+    "active_hotspot_countries": 117,
     "baseline_peaceful_countries": 211,
-    "total_conflict_areas": 76,
-    "total_review_board_cases": 1062
+    "total_conflict_areas": 75,
+    "total_review_board_cases": 1065
   },
   "endpoints": {
     "bundle_json": "/conflict-feed/latest/bundle.json",
@@ -16,7 +16,7 @@
     "conflicts_kml": "/conflict-feed/latest/conflicts.kml",
     "country_json_template": "/conflict-feed/latest/countries/{ISO3}.json",
     "country_markdown_template": "/conflict-feed/latest/countries/{ISO3}.md",
-    "dated_archive_bundle": "/conflict-feed/archive/2026-11-26/bundle.json"
+    "dated_archive_bundle": "/conflict-feed/archive/2026-11-27/bundle.json"
   },
   "remote_endpoints": {
     "github_pages_bundle_json": "https://peppilabs.github.io/global-conflict-feed/latest/bundle.json",
