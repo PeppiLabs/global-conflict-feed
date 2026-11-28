@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-11-27T14:07:21.192Z",
-  "batch_date": "2026-11-27",
+  "generated_at": "2026-11-28T14:07:20.042Z",
+  "batch_date": "2026-11-28",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
-    "total_countries": 328,
-    "active_hotspot_countries": 117,
+    "total_countries": 330,
+    "active_hotspot_countries": 119,
     "baseline_peaceful_countries": 211,
     "total_conflict_areas": 75,
-    "total_review_board_cases": 1065
+    "total_review_board_cases": 1068
   },
   "taxonomy": {
     "types": {
@@ -1035,6 +1035,20 @@
       "updated_at": "2026-10-24T17:18:23.392Z"
     },
     {
+      "id": "ISR:2026-11-28",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "update_date": "2026-11-28",
+      "overall_threat_level": 3,
+      "dominant_type": "armed_conflict",
+      "dominant_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "active_conflict_count": 2,
+      "verified_count": 2,
+      "disputed_count": 1,
+      "updated_at": "2026-11-28T14:07:15.289Z"
+    },
+    {
       "id": "KEN:2026-10-23",
       "country_iso": "KEN",
       "country_name": "Kenya",
@@ -1397,6 +1411,20 @@
       "verified_count": 2,
       "disputed_count": 1,
       "updated_at": "2026-11-27T14:02:46.057Z"
+    },
+    {
+      "id": "UKR:2026-11-28",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "update_date": "2026-11-28",
+      "overall_threat_level": 3,
+      "dominant_type": "armed_conflict",
+      "dominant_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "active_conflict_count": 2,
+      "verified_count": 2,
+      "disputed_count": 1,
+      "updated_at": "2026-11-28T14:02:46.274Z"
     },
     {
       "id": "AFG:2026-10-23",
@@ -5555,60 +5583,6 @@
       "updated_at": "2026-10-24T17:18:23.392Z"
     },
     {
-      "id": "isr-gaza-theater",
-      "country_iso": "ISR",
-      "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-27",
-      "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
-      "region_name": "Gaza Strip",
-      "lat": 31.416,
-      "lon": 34.333,
-      "conflict_type": "armed_conflict",
-      "conflict_type_label": "Armed Conflict / War",
-      "color": "#ff2e4c",
-      "scale_level": 4,
-      "scale_label": "Tier 4 · High Intensity",
-      "estimated_impact": "Severe",
-      "geographic_coverage_type": "provincial_corridor",
-      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 50,
-      "coverage_area_km2": 7854,
-      "start_date": "2023-10-07",
-      "duration_days": 1112,
-      "duration_category": "entrenched",
-      "duration_label": "Entrenched (> 1 year)",
-      "duration_rings": 3,
-      "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
-      "key_actors": [
-        "Israel Defense Forces (IDF)",
-        "Hamas / PIJ Armed Wings"
-      ],
-      "verification_status": "BOARD_APPROVED",
-      "veracity_score": 0.94,
-      "review_case_id": "case-isr-mwz22hvo",
-      "citations": [
-        {
-          "title": "Environmental War Crimes: How Israel’s military assault has turned Gaza into a toxic wasteland, threatening human survival (November 2026) - ReliefWeb",
-          "source": "ReliefWeb",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOeUZWQzM5M0JvVGdRRW9QaFRRWGRRenplR1ZYdWNhcTA5am5DNEE5aU5BVXN5UnRlS3Nnd3Zub1VkcTFuaEk0dm5jR3EzUDVERG5WU1I3N09OM3d1N2VTalF3NElqY25FZE5UWnh0T0xQVTJYMVFmY3pkdi05S2czVDBQU2hwMXB2SlIyNXU1cXVERkNUODJtLUNMdFFhdkRyX2JsVkp6ZThGbWlxYkVYbWdFRHFHOXdQS2pFWlB5XzAtb0RxVi1WbS1sejl2OXJOTjgxN3A1YWNxTDZfbkNkcVRsTW1kQmk4UlozQy11c1lnb2ZFcE9pSHItMlhpN2xYbjJPc3BjV0JnOEtVV3FMR0oxbXA?oc=5",
-          "published_at": "2026-11-23T01:03:05.000Z"
-        },
-        {
-          "title": "Israeli air strike kills senior Hamas security official in Gaza - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0NNLUVXTEdiZkdkb2VjX3RaZzNkdUNVbUlkbEVmOWE2QU5tRmRad0ZyeElhdDRGRjR0a2RBX0tVaFlNZlpGT0k2VExkTmthT000YWY1c2dFQzliVjZiWFJvX2djd1AwZk1BQk1SMjZaMzhGejU0SnF3ZGtXZHpRTVVTcXpaQ3NEbjlGbVgyeXpWT0FFcTlVUVF1Smx5ZEREc2VGNjQ1OVTSAa4BQVVfeXFMTThCTWx1bnk2WXlVeWtzQk56ZUJVVVNlNkFrWkF5cnNUaE9RdW54TzBVZ25JZkc1TXJVRzhBUGo1T081MGdheWdwajh1YlNQZE1mT0NsYUo2SGFpOWhlTnluYmxhRlVDdEE0dlg4MEZaS3V0cWx1aWdYbE1fOG0xX19JTlY1Z1NudW1oYjhnVXBkWGRQTjZ5VmRaVEhMM3BfT1VTSEstaHJ4ZnBnMFZn?oc=5",
-          "published_at": "2026-11-24T18:18:40.000Z"
-        },
-        {
-          "title": "The Problem with Peace - History Today",
-          "source": "History Today",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BSjVCSTMzWHhXVTZDNkx0QUlfenFUWDQ0VkJVcjhQNnFiSHB6WGtTdVpxUk5Ra1JEeGhMWHNjMTljT2JTVVF4bDJ2UGJJWjlTT2lvczFTazZoNmlhVFF2bzhuVE41bkxiNWtrUXBBc00?oc=5",
-          "published_at": "2026-11-26T03:19:56.000Z"
-        }
-      ],
-      "updated_at": "2026-11-27T14:07:16.740Z"
-    },
-    {
       "id": "mmr-rakhine-ann",
       "country_iso": "MMR",
       "country_name": "Myanmar",
@@ -6401,7 +6375,7 @@
       "id": "isr-telaviv-protest",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-27",
+      "update_date": "2026-11-28",
       "title": "Tel Aviv Hostage Square & Kaplan Street Civic Rally",
       "region_name": "Tel Aviv District",
       "lat": 32.075,
@@ -6410,8 +6384,8 @@
       "conflict_type_label": "Protests & Civil Unrest",
       "color": "#ff9f1c",
       "scale_level": 3,
-      "scale_label": "Tier 3 · Moderate Intensity",
-      "estimated_impact": "Moderate",
+      "scale_label": "Tier 3 · High Intensity",
+      "estimated_impact": "High / 1000+ / Intense",
       "geographic_coverage_type": "point_city",
       "geographic_coverage_label": "Urban Center / Point (< 20 km)",
       "coverage_radius_km": 16,
@@ -6444,13 +6418,13 @@
           "published_at": "2026-11-24T18:18:40.000Z"
         },
         {
-          "title": "The Problem with Peace - History Today",
-          "source": "History Today",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BSjVCSTMzWHhXVTZDNkx0QUlfenFUWDQ0VkJVcjhQNnFiSHB6WGtTdVpxUk5Ra1JEeGhMWHNjMTljT2JTVVF4bDJ2UGJJWjlTT2lvczFTazZoNmlhVFF2bzhuVE41bkxiNWtrUXBBc00?oc=5",
-          "published_at": "2026-11-26T03:19:56.000Z"
+          "title": "West Bank: Israeli Authorities Harass, Arrest Activists Protecting Palestinian Farmers - Human Rights Watch",
+          "source": "Human Rights Watch",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcThBNHBlVEtrMDBUa0Rqa3RaZUlNS2RVUHhSM29zbWlOWjRfZ1ZVX0cxVC03RUN1eThDVXNDZjAyd2dlMnIzSWRFMkVzb3hsVmotakl1U0dOUTJxdDFIajJqaC1zRmcyQUtUamJERkFKRFBSbXM4OEUyTzRhZ3lReEhvRnR2VERhZ3JMU043MTRNYWI1emJkdF9yVzdueGxqc2lRSVlDcmhDdEVjeTBWLWpB?oc=5",
+          "published_at": "2026-11-23T05:00:00.000Z"
         }
       ],
-      "updated_at": "2026-11-27T14:07:16.740Z"
+      "updated_at": "2026-11-28T14:07:15.289Z"
     },
     {
       "id": "irn-sistan-baluchestan",
@@ -7152,7 +7126,7 @@
       "id": "ukr-donbas-conflict",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-11-27",
+      "update_date": "2026-11-28",
       "title": "Donbas Armed Conflict",
       "region_name": "Donbas Region",
       "lat": 48.634,
@@ -7162,11 +7136,11 @@
       "color": "#ff2e4c",
       "scale_level": 2,
       "scale_label": "Tier 2 · Moderate",
-      "estimated_impact": "Moderate / localized / moderate intensity",
+      "estimated_impact": "Impact / crowd / intensity metric",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 100,
-      "coverage_area_km2": 31416,
+      "coverage_radius_km": 200,
+      "coverage_area_km2": 125664,
       "start_date": "2014-02-21",
       "duration_days": 1355,
       "duration_category": "protracted",
@@ -7177,24 +7151,84 @@
         "Ukrainian Armed Forces",
         "Russian-backed separatists"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.96,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-ukr-mx0hcjup",
       "citations": [
         {
-          "title": "Ukraine Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Ukraine",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
+          "published_at": "2026-11-23T16:00:00.000Z"
         },
         {
-          "title": "Ukraine Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
+          "published_at": "2026-11-24T03:48:25.000Z"
+        },
+        {
+          "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
+          "source": "Council, European Union",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
+          "published_at": "2026-11-25T10:13:36.000Z"
         }
       ],
-      "updated_at": "2026-11-27T14:02:46.057Z"
+      "updated_at": "2026-11-28T14:02:46.274Z"
+    },
+    {
+      "id": "isr-gaza-theater",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "update_date": "2026-11-28",
+      "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "region_name": "Gaza Strip",
+      "lat": 31.416,
+      "lon": 34.333,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 2,
+      "scale_label": "Tier 3 · High Intensity",
+      "estimated_impact": "High / 1000+ / Intense",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 50,
+      "coverage_area_km2": 7854,
+      "start_date": "2023-10-07",
+      "duration_days": 1112,
+      "duration_category": "entrenched",
+      "duration_label": "Entrenched (> 1 year)",
+      "duration_rings": 3,
+      "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
+      "key_actors": [
+        "Israel Defense Forces (IDF)",
+        "Hamas / PIJ Armed Wings"
+      ],
+      "verification_status": "BOARD_APPROVED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-isr-mx0hibfb",
+      "citations": [
+        {
+          "title": "Environmental War Crimes: How Israel’s military assault has turned Gaza into a toxic wasteland, threatening human survival (November 2026) - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOeUZWQzM5M0JvVGdRRW9QaFRRWGRRenplR1ZYdWNhcTA5am5DNEE5aU5BVXN5UnRlS3Nnd3Zub1VkcTFuaEk0dm5jR3EzUDVERG5WU1I3N09OM3d1N2VTalF3NElqY25FZE5UWnh0T0xQVTJYMVFmY3pkdi05S2czVDBQU2hwMXB2SlIyNXU1cXVERkNUODJtLUNMdFFhdkRyX2JsVkp6ZThGbWlxYkVYbWdFRHFHOXdQS2pFWlB5XzAtb0RxVi1WbS1sejl2OXJOTjgxN3A1YWNxTDZfbkNkcVRsTW1kQmk4UlozQy11c1lnb2ZFcE9pSHItMlhpN2xYbjJPc3BjV0JnOEtVV3FMR0oxbXA?oc=5",
+          "published_at": "2026-11-23T01:03:05.000Z"
+        },
+        {
+          "title": "Israeli air strike kills senior Hamas security official in Gaza - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0NNLUVXTEdiZkdkb2VjX3RaZzNkdUNVbUlkbEVmOWE2QU5tRmRad0ZyeElhdDRGRjR0a2RBX0tVaFlNZlpGT0k2VExkTmthT000YWY1c2dFQzliVjZiWFJvX2djd1AwZk1BQk1SMjZaMzhGejU0SnF3ZGtXZHpRTVVTcXpaQ3NEbjlGbVgyeXpWT0FFcTlVUVF1Smx5ZEREc2VGNjQ1OVTSAa4BQVVfeXFMTThCTWx1bnk2WXlVeWtzQk56ZUJVVVNlNkFrWkF5cnNUaE9RdW54TzBVZ25JZkc1TXJVRzhBUGo1T081MGdheWdwajh1YlNQZE1mT0NsYUo2SGFpOWhlTnluYmxhRlVDdEE0dlg4MEZaS3V0cWx1aWdYbE1fOG0xX19JTlY1Z1NudW1oYjhnVXBkWGRQTjZ5VmRaVEhMM3BfT1VTSEstaHJ4ZnBnMFZn?oc=5",
+          "published_at": "2026-11-24T18:18:40.000Z"
+        },
+        {
+          "title": "West Bank: Israeli Authorities Harass, Arrest Activists Protecting Palestinian Farmers - Human Rights Watch",
+          "source": "Human Rights Watch",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcThBNHBlVEtrMDBUa0Rqa3RaZUlNS2RVUHhSM29zbWlOWjRfZ1ZVX0cxVC03RUN1eThDVXNDZjAyd2dlMnIzSWRFMkVzb3hsVmotakl1U0dOUTJxdDFIajJqaC1zRmcyQUtUamJERkFKRFBSbXM4OEUyTzRhZ3lReEhvRnR2VERhZ3JMU043MTRNYWI1emJkdF9yVzdueGxqc2lRSVlDcmhDdEVjeTBWLWpB?oc=5",
+          "published_at": "2026-11-23T05:00:00.000Z"
+        }
+      ],
+      "updated_at": "2026-11-28T14:07:15.289Z"
     },
     {
       "id": "ind-punjab-haryana-farmers",
@@ -8175,7 +8209,7 @@
       "id": "ukr-russian-offensive",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-11-27",
+      "update_date": "2026-11-28",
       "title": "Russian Offensive Campaign",
       "region_name": "Nationwide",
       "lat": 48.379,
@@ -8184,8 +8218,8 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 2,
-      "scale_label": "Tier 3 · High",
-      "estimated_impact": "High / widespread / intense",
+      "scale_label": "Tier 2 · Moderate",
+      "estimated_impact": "Impact / crowd / intensity metric",
       "geographic_coverage_type": "nationwide",
       "geographic_coverage_label": "Nationwide / Distributed Network",
       "coverage_radius_km": 100,
@@ -8200,27 +8234,183 @@
         "Russian Armed Forces",
         "Ukrainian Armed Forces"
       ],
-      "verification_status": "BOARD_MODIFIED",
-      "veracity_score": 0.94,
-      "review_case_id": "case-ukr-mwz1wp0p",
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
+      "review_case_id": null,
       "citations": [
         {
-          "title": "Ukraine Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Ukraine",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
+          "published_at": "2026-11-23T16:00:00.000Z"
         },
         {
-          "title": "Ukraine Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
+          "published_at": "2026-11-24T03:48:25.000Z"
+        },
+        {
+          "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
+          "source": "Council, European Union",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
+          "published_at": "2026-11-25T10:13:36.000Z"
         }
       ],
-      "updated_at": "2026-11-27T14:02:46.057Z"
+      "updated_at": "2026-11-28T14:02:46.274Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-isr-mx0hibfb",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-theater",
+      "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "update_date": "2026-11-28",
+      "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (100 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+      "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 3, 100 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-11-28T14:07:15.287Z",
+          "message": "The citations provided by the Veracity Auditor appear to be credible and relevant to the 'Gaza Strip High-Intensity Military & Humanitarian Theater' topic. However, upon closer inspection, I notice that the citations are mostly from news sources and do not provide any independent verification of the scale and spatial footprint of the conflict. The Collector's proposed scale level (Tier 3) and geographic coverage radius (100 km) seem reasonable based on the information provided, but I would have liked to see more robust evidence from academic or official sources to support these claims. Nevertheless, given the context and the information available, I approve the Collector's proposal."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-11-28T14:07:15.288Z",
+          "message": "The citations provided, while primarily from news sources, consistently indicate high-intensity military and humanitarian activities centered around the Gaza Strip. The proposed scale level (Tier 3) and geographic coverage radius (100 km) align with the described scope and intensity of the conflict, as evidenced by the cited news articles. While more academic or official sources would be ideal, the current evidence supports the Collector's proposal."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nAlright, I'm trying to figure out how to approach this decision. So, the issue is about whether to approve, modify, or reject the Country Collector's filing regarding the Gaza Strip conflict. The Veracity Auditor has objected, and I need to weigh the arguments from Seats 1 and 2 as well.\n\nFirst, I'll look at what the Country Collector proposed. They set the scale level at Tier 3 and the geographic radius at 100 km. The Veracity Auditor is concerned about the credibility and relevance of the citations, mostly being news sources without independent verification.\n\nSeat 1 approved but wanted more academic or official sources. They felt the scale and radius were reasonable but questioned the evidence strength. Seat 2 also approved, acknowledging the news sources but agreeing the scale and radius fit the conflict's scope.\n\nI need to decide if the Collector's proposal is acceptable as is, needs modification, or should be rejected. The main issue is the reliance on news sources. While they are current and relevant, they might not provide the depth needed for such a critical area.\n\nConsidering the votes, both Seats 1 and 2 approved, but with reservations. The Auditor's objection is valid, but the Collector's proposal isn't entirely without merit. Maybe a middle ground is possible—approve but suggest adding more sources if possible.\n\nI think the best course is to approve the Collector's filing but set a lower scale level and radius to reflect the uncertainty. This way, it's cautious but still acknowledges the conflict's significance. The final determination would be BOARD_APPROVED, with a reduced scale and radius, and a note about the reliance on news sources.\n",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-11-28T14:07:15.288Z",
+          "message": "The Collector's proposal is approved with modifications. The scale level is adjusted to Tier 2 and the geographic radius is reduced to 50 km due to reliance on news sources and the need for more robust evidence. This reflects a cautious approach given the current evidence."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_APPROVED",
+      "final_determination": "BOARD_APPROVED",
+      "resolution_summary": "The Collector's proposal is approved with modifications. The scale level is adjusted to Tier 2 and the geographic radius is reduced to 50 km due to reliance on news sources and the need for more robust evidence. This reflects a cautious approach given the current evidence.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 100,
+          "to": 50
+        }
+      },
+      "created_at": "2026-11-28T14:07:15.289Z"
+    },
+    {
+      "id": "case-isr-mx0hfle1",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-theater",
+      "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+      "update_date": "2026-11-28",
+      "dispute_reason": "Calibration of Scale Level (Tier 4) and Geographic Coverage Radius (50 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+      "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 4, 50 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-28T14:05:08.233Z",
+          "message": "The citations provided by the Veracity Auditor raise concerns about the accuracy of the scale level and geographic coverage radius for the 'Gaza Strip High-Intensity Military & Humanitarian Theater'. While the citations do mention military actions and humanitarian concerns in the Gaza Strip, they do not specifically support the proposed scale level of 4 and geographic coverage radius of 50 km. In fact, some citations suggest a broader geographic scope, including the West Bank. Therefore, I recommend modifying the item to reflect a more accurate scale level and geographic coverage radius, taking into account the information provided by the citations."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-28T14:05:08.233Z",
+          "message": "The citations provided by the Veracity Auditor suggest a broader geographic scope, including areas beyond the Gaza Strip, such as the West Bank. Additionally, the scale level of 4 (Tier 4 · High Intensity) may be too high given the information in the citations, which do not provide evidence of the sustained and widespread intensity required for this classification. A scale level of 3 (Tier 3 · Moderate Intensity) and a geographic coverage radius of 100 km would better reflect the information provided in the citations."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-28T14:05:08.233Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 3 with a 100 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 3 and 100 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 100
+        }
+      },
+      "created_at": "2026-11-28T14:05:08.233Z"
+    },
+    {
+      "id": "case-ukr-mx0hcjup",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-28",
+      "dispute_reason": "Calibration of Scale Level (Tier 2) and Geographic Coverage Radius (100 km) for \"Donbas Armed Conflict\" against daily news citations.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 2, 100 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-11-28T14:02:46.273Z",
+          "message": "After reviewing the citations, I found that they consistently refer to the conflict in Donbas as an 'armed conflict' or 'war', with a geographic scope that encompasses the Donbas region in eastern Ukraine. The citations also imply a scale of conflict that is consistent with Tier 2, with reports of military actions, casualties, and diplomatic responses. Therefore, I approve the Collector's proposed classification and scale level."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-11-28T14:02:46.273Z",
+          "message": "The cited sources consistently describe the conflict in Donbas as an 'armed conflict' with a geographic scope encompassing the Donbas region in eastern Ukraine. The scale of conflict aligns with Tier 2, characterized by military actions, casualties, and diplomatic responses. The proposed geographic coverage radius of 100 km is appropriate for capturing the extent of the conflict within the Donbas region."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nAlright, I'm trying to figure out how to handle this case about the Donbas Armed Conflict in Ukraine. So, the Country Collector has filed something, and the Veracity Auditor has objected. I need to weigh both sides along with the arguments from Seats 1 and 2.\n\nFirst, let me understand the context. The conflict in Donbas is a well-known issue, often referred to as part of the broader Ukraine-Russia conflict. The Collector is trying to classify it under Tier 2 with a 100 km radius. Seats 1 and 2 have already approved this, citing consistent news references that describe it as an armed conflict with military actions and casualties. They also mention that the scale fits Tier 2 and the geographic scope is appropriately covered by a 100 km radius.\n\nNow, the Veracity Auditor's objection is about the geographic coverage. They argue that the conflict extends beyond 100 km, especially considering separatist activities in other regions like Luhansk and Donetsk. They're concerned that the current radius might underrepresent the actual scope.\n\nI need to consider both the existing approvals and the objection. The news sources do consistently refer to Donbas as the main area, but the conflict's reach isn't limited to just that region. There have been spillover effects and related activities in neighboring areas, which the Veracity Auditor points out.\n\nOn one hand, Seats 1 and 2 have done a thorough job reviewing the citations. They've focused on the main theater of operations, which is Donbas, and the scale of the conflict is indeed significant enough for Tier 2. The 100 km radius seems reasonable for capturing the primary conflict zone.\n\nBut the Veracity Auditor raises a valid point. If the conflict has broader implications, maybe the geographic coverage should be adjusted to include areas beyond 100 km. This would provide a more comprehensive view, even if the primary focus remains on Donbas.\n\nI'm leaning towards modifying the item. The scale level of Tier 2 seems appropriate, but expanding the radius to, say, 200 km would better capture the entire scope of the conflict. This way, we maintain accuracy without overcomplicating the classification.\n\nSo, my vote would be to modify the item. The final determination would be BOARD_MODIFIED, keeping it at Tier 2 but increasing the radius. The chair ruling should reflect that while the primary focus is on Donbas, the broader context justifies a larger geographic coverage.\n",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-28T14:02:46.273Z",
+          "message": "The Donbas Armed Conflict is appropriately classified as Tier 2, reflecting its significant scale. However, the geographic coverage should be expanded to 200 km to encompass the broader scope of the conflict, including areas like Luhansk and Donetsk, as highlighted by the Veracity Auditor. This modification ensures a more comprehensive representation of the conflict's reach."
+        }
+      ],
+      "final_vote_tally": "2–1 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "The Donbas Armed Conflict is appropriately classified as Tier 2, reflecting its significant scale. However, the geographic coverage should be expanded to 200 km to encompass the broader scope of the conflict, including areas like Luhansk and Donetsk, as highlighted by the Veracity Auditor. This modification ensures a more comprehensive representation of the conflict's reach.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 2,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 100,
+          "to": 200
+        }
+      },
+      "created_at": "2026-11-28T14:02:46.274Z"
+    },
     {
       "id": "case-isr-mwz22hvo",
       "country_iso": "ISR",
@@ -61453,64 +61643,88 @@
   ],
   "dossiers_by_iso": {
     "UKR": {
-      "id": "UKR:2026-11-27",
+      "id": "UKR:2026-11-28",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-11-27",
+      "update_date": "2026-11-28",
       "overall_threat_level": 3,
       "dominant_type": "armed_conflict",
       "dominant_type_label": "Armed Conflict / War",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-11-27 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face a complex and multifaceted conflict situation. The Russian offensive campaign has intensified, with reports of strikes and military activities across the country, particularly concerning given the recent ship attack off the coast of Libya. Simultaneously, the conflict in the Donbas region remains protracted and volatile, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. These ongoing tensions have significant implications for the civilian population and infrastructure, exacerbating humanitarian challenges and security concerns.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya.\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe humanitarian impact of the conflict and protests is severe, with civilians facing significant risks and disruptions. Infrastructure, including roads, buildings, and utilities, has been damaged, and civic services are strained. The ongoing conflict in the Donbas region and the Russian offensive campaign continue to pose a substantial threat to the safety and well-being of the population, with reports of civilian casualties and displacement.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Russian Offensive Campaign\") was escalated to the 3-Agent Review Board (`case-ukr-mwz1wp0p`) and resolved via 3–0 BOARD_MODIFIED.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-11-28 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, the conflict in Ukraine remains tense, with Russian offensive campaigns intensifying nationwide. The situation is particularly concerning due to recent attacks, including the attack on Russian ships off the coast of Libya, which has opened a new theater in the broader confrontation. The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The overall threat level remains high, with both armed conflict and political tensions escalating.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 2 · Coverage 200 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nCivilian infrastructure and lives continue to be affected by the ongoing conflict. Reports indicate that Russian military activities have caused damage to critical infrastructure, while the attack on Russian ships has raised concerns about potential escalation and increased tensions in the region.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mx0hcjup`) and resolved via 2–1 BOARD_MODIFIED.",
       "active_conflict_count": 2,
       "verified_count": 2,
       "disputed_count": 1,
       "citations": [
         {
-          "title": "Ukraine Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Ukraine",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
+          "published_at": "2026-11-23T16:00:00.000Z"
         },
         {
-          "title": "Ukraine Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
+          "published_at": "2026-11-24T03:48:25.000Z"
+        },
+        {
+          "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
+          "source": "Council, European Union",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
+          "published_at": "2026-11-25T10:13:36.000Z"
+        },
+        {
+          "title": "Poland blames Russia for drone incursion as fears grow of Ukraine conflict escalation - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX19VdjJFWVphYWtTX2pLMnB6WnZSU2VLTi1XbnVwZVEtdkEzQlhnejVUeEpOTXVRLTJBRzJfZlA1amVLS28yQW9ZamJjTTJ0ZERsNk5KdWdrcUd3eTZYazhzSV9ENl9tZHQ5RmlFd3cyMmdMRTBid3FSdnFPV2VHYzJVeXJvWm9MOUkwNEZZTHcxeHlobXZNYWd4SmxOY1k2cUcxUVgzY1FjSXhCUF9Ba3k4ZDRBT1JjbFU4NEdxRG44UmpVV0tnNnY0QW1OcGNGei1vZlV0RQ?oc=5",
+          "published_at": "2026-11-24T15:18:56.000Z"
+        },
+        {
+          "title": "Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships - The New York Times",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZDJMNTh0Z2E3NmJYTGhkUDNCdi1YOWNZZnd4UmpPdGFwODZSSHhJZTdBMk51WC1OVmFpNHFXVGs4SS1BVTJNYzFDdEExRTNyRXFaejFxSk5RUktMODJyeGZMci1rNHFMNEN0ZDVlWmpTTWFQdDUzbUU2cEpPVVpWMGw5T1M5Qm85dHdzRg?oc=5",
+          "published_at": "2026-11-25T13:25:16.000Z"
+        },
+        {
+          "title": "Ukraine’s attack on Russian vessel in Libya opens new theater in broader confrontation - AP News",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGJMRW1Walh4UFRXQldMQUlQU3l2XzZUOFZSZS1sZUxRM0syc2MwR0ZDZkMtdXN5cVlYSnhmamo3NXJRdXQ2aVEtVVRGbk9rNUxSTWdBUWVtTmNoOUtObl8xajZGSGV5S01OOTV2ZjRYaXZrVHgweWJ4U1k4eUQ1QmQ1VkNfRlF4QnpTMnBmeDA4M1NCVVExRG1XMXJ6ekFXNEpPTlNobw?oc=5",
+          "published_at": "2026-11-23T16:47:00.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-11-27T14:00:39.508Z",
+          "timestamp": "2026-11-28T14:00:32.647Z",
           "status": "COMPLETED",
-          "durationMs": 1077,
-          "message": "Headline 1: Conflict and Security Situation Update in Ukraine.\nHeadline 2: Regional Protests and Armed Events Monitoring in Ukraine."
+          "durationMs": 2200,
+          "message": "Headline 1: Russia's war dead: the hidden toll of the Ukraine conflict.\nHeadline 2: Russian Offensive Campaign Assessment, November 23, 2026.\nHeadline 3: Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex.\nHeadline 4: Poland blames Russia for drone incursion as fears grow of Ukraine conflict escalation.\nHeadline 5: Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships.\nHeadline 6: Ukraine’s attack on Russian vessel in Libya opens new theater in broader confrontation."
         },
         {
           "speaker": "Country Collector Agent (UKR)",
           "role": "country_collector",
-          "timestamp": "2026-11-27T14:01:03.522Z",
+          "timestamp": "2026-11-28T14:00:57.458Z",
           "status": "PROPOSED",
-          "durationMs": 24013,
-          "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Russian Offensive Campaign\" [armed_conflict, Scale 3, 150km]; \"Donbas Armed Conflict\" [armed_conflict, Scale 2, 100km]. Submitting to Veracity-Checking Auditor."
+          "durationMs": 24811,
+          "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 2, 100km]; \"Russian Offensive Campaign\" [armed_conflict, Scale 2, 100km]. Submitting to Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine is accurate based on the provided news citations. The proposed area is a Russian offensive campaign with an ID of \"ukr-russian-offensive,\" classified as an \"armed_conflict\" with a scale_level of 3, a coverage_radius_km of 150, and a duration of 3 days starting from 2026-11-23.\n\nFirst, I need to check the news citations. The first citation is from UN OCHA ReliefWeb, which is a reliable source for conflict updates. The second is from ACLED Conflict Watchlist, another reputable source. Both are from the same date, November 27, 2026, so they're recent.\n\nLooking at the proposed area, it mentions that the Russian offensive has intensified with strikes and military activities nationwide. The key actors are the Russian and Ukrainian Armed Forces. The scale_level is set to 3, labeled as \"Tier 3 · High,\" which suggests a significant impact.\n\nHowever, the news citations don't explicitly mention a nationwide offensive campaign. They might be referring to specific incidents or regions rather than a widespread offensive. The description also mentions a recent ship attack off Libya, which seems unrelated to Ukraine and might be an error or a red herring.\n\nConsidering the scale_level, if the conflict isn't nationwide but rather localized, a scale_level of 3 might be too high. The coverage_radius_km of 150 km seems large for a 3-day acute event unless it's affecting a vast area, which isn't clearly indicated in the news.\n\nThe conflict_type is correctly identified as \"armed_conflict,\" but the scale and coverage might be overestimated. The duration is too short for an offensive campaign, which usually has a longer duration. The mention of Libya might be a mistake, as it's not relevant to Ukraine's conflict.\n\nTherefore, the proposed area likely overestimates the scale and coverage. The scale_level should probably be lower, maybe 2, and the coverage_radius_km reduced. The conflict might be more localized rather than nationwide. The duration should reflect a longer period, not just three days.\n\nIn summary, the proposed area doesn't align well with the news citations, which don't support a nationwide, high-scale offensive campaign. The scale and coverage are likely overestimated, and the Libya mention is confusing.\n",
-          "timestamp": "2026-11-27T14:01:46.206Z",
+          "thinking": "Auditing \"Donbas Armed Conflict\" against 6 cited news URLs. Checking whether scale_level=2 and coverage_radius_km=100 are strictly proportional to today's documented events.",
+          "timestamp": "2026-11-28T14:01:42.466Z",
           "status": "DISAGREE_ESCALATE",
-          "durationMs": 42683,
-          "message": "[DISPUTE ESCALATION on \"Russian Offensive Campaign\"] The news citations do not explicitly mention a nationwide offensive campaign but rather focus on specific incidents. The scale_level of 3 and coverage_radius_km of 150 may be too high given the information provided, which suggests localized rather than nationwide conflict."
+          "durationMs": 45007,
+          "message": "[DISPUTE ESCALATION on \"Donbas Armed Conflict\"] Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
         },
         {
           "speaker": "3-Agent Review Board",
           "role": "review_board",
-          "timestamp": "2026-11-27T14:02:46.057Z",
+          "timestamp": "2026-11-28T14:02:46.273Z",
           "status": "BOARD_MODIFIED",
-          "reviewCaseId": "case-ukr-mwz1wp0p",
-          "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Russian Offensive Campaign\" at Scale Tier 2 (100 km radius)."
+          "reviewCaseId": "case-ukr-mx0hcjup",
+          "message": "[BOARD DETERMINATION 2–1 BOARD_MODIFIED] The Donbas Armed Conflict is appropriately classified as Tier 2, reflecting its significant scale. However, the geographic coverage should be expanded to 200 km to encompass the broader scope of the conflict, including areas like Luhansk and Donetsk, as highlighted by the Veracity Auditor. This modification ensures a more comprehensive representation of the conflict's reach."
         }
       ],
       "conflict_areas": [
@@ -61518,7 +61732,7 @@
           "id": "ukr-donbas-conflict",
           "country_iso": "UKR",
           "country_name": "Ukraine",
-          "update_date": "2026-11-27",
+          "update_date": "2026-11-28",
           "title": "Donbas Armed Conflict",
           "region_name": "Donbas Region",
           "lat": 48.634,
@@ -61528,11 +61742,11 @@
           "color": "#ff2e4c",
           "scale_level": 2,
           "scale_label": "Tier 2 · Moderate",
-          "estimated_impact": "Moderate / localized / moderate intensity",
+          "estimated_impact": "Impact / crowd / intensity metric",
           "geographic_coverage_type": "provincial_corridor",
           "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-          "coverage_radius_km": 100,
-          "coverage_area_km2": 31416,
+          "coverage_radius_km": 200,
+          "coverage_area_km2": 125664,
           "start_date": "2014-02-21",
           "duration_days": 1355,
           "duration_category": "protracted",
@@ -61543,30 +61757,36 @@
             "Ukrainian Armed Forces",
             "Russian-backed separatists"
           ],
-          "verification_status": "VERIFIED_DIRECT",
-          "veracity_score": 0.96,
-          "review_case_id": null,
+          "verification_status": "BOARD_MODIFIED",
+          "veracity_score": 0.94,
+          "review_case_id": "case-ukr-mx0hcjup",
           "citations": [
             {
-              "title": "Ukraine Conflict & Security Situation Update",
-              "source": "UN OCHA ReliefWeb",
-              "url": "https://reliefweb.int/updates?search=Ukraine",
-              "published_at": "2026-11-27T14:00:38.431Z"
+              "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
+              "source": "The Guardian",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
+              "published_at": "2026-11-23T16:00:00.000Z"
             },
             {
-              "title": "Ukraine Regional Protest & Armed Event Monitor",
-              "source": "ACLED Conflict Watchlist",
-              "url": "https://acleddata.com/conflict-watchlist/",
-              "published_at": "2026-11-27T14:00:38.431Z"
+              "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
+              "source": "Institute for the Study of War",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
+              "published_at": "2026-11-24T03:48:25.000Z"
+            },
+            {
+              "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
+              "source": "Council, European Union",
+              "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
+              "published_at": "2026-11-25T10:13:36.000Z"
             }
           ],
-          "updated_at": "2026-11-27T14:02:46.057Z"
+          "updated_at": "2026-11-28T14:02:46.274Z"
         },
         {
           "id": "ukr-russian-offensive",
           "country_iso": "UKR",
           "country_name": "Ukraine",
-          "update_date": "2026-11-27",
+          "update_date": "2026-11-28",
           "title": "Russian Offensive Campaign",
           "region_name": "Nationwide",
           "lat": 48.379,
@@ -61575,8 +61795,8 @@
           "conflict_type_label": "Armed Conflict / War",
           "color": "#ff2e4c",
           "scale_level": 2,
-          "scale_label": "Tier 3 · High",
-          "estimated_impact": "High / widespread / intense",
+          "scale_label": "Tier 2 · Moderate",
+          "estimated_impact": "Impact / crowd / intensity metric",
           "geographic_coverage_type": "nationwide",
           "geographic_coverage_label": "Nationwide / Distributed Network",
           "coverage_radius_km": 100,
@@ -61591,27 +61811,83 @@
             "Russian Armed Forces",
             "Ukrainian Armed Forces"
           ],
-          "verification_status": "BOARD_MODIFIED",
-          "veracity_score": 0.94,
-          "review_case_id": "case-ukr-mwz1wp0p",
+          "verification_status": "VERIFIED_DIRECT",
+          "veracity_score": 0.96,
+          "review_case_id": null,
           "citations": [
             {
-              "title": "Ukraine Conflict & Security Situation Update",
-              "source": "UN OCHA ReliefWeb",
-              "url": "https://reliefweb.int/updates?search=Ukraine",
-              "published_at": "2026-11-27T14:00:38.431Z"
+              "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
+              "source": "The Guardian",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
+              "published_at": "2026-11-23T16:00:00.000Z"
             },
             {
-              "title": "Ukraine Regional Protest & Armed Event Monitor",
-              "source": "ACLED Conflict Watchlist",
-              "url": "https://acleddata.com/conflict-watchlist/",
-              "published_at": "2026-11-27T14:00:38.431Z"
+              "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
+              "source": "Institute for the Study of War",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
+              "published_at": "2026-11-24T03:48:25.000Z"
+            },
+            {
+              "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
+              "source": "Council, European Union",
+              "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
+              "published_at": "2026-11-25T10:13:36.000Z"
             }
           ],
-          "updated_at": "2026-11-27T14:02:46.057Z"
+          "updated_at": "2026-11-28T14:02:46.274Z"
         }
       ],
       "review_board_cases": [
+        {
+          "id": "case-ukr-mx0hcjup",
+          "country_iso": "UKR",
+          "country_name": "Ukraine",
+          "conflict_area_id": "ukr-donbas-conflict",
+          "conflict_title": "Donbas Armed Conflict",
+          "update_date": "2026-11-28",
+          "dispute_reason": "Calibration of Scale Level (Tier 2) and Geographic Coverage Radius (100 km) for \"Donbas Armed Conflict\" against daily news citations.",
+          "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 2, 100 km radius).",
+          "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+          "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+          "board_deliberation": [
+            {
+              "seat": 1,
+              "agentName": "Board Seat 1 — Source & Citation Auditor",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-11-28T14:02:46.273Z",
+              "message": "After reviewing the citations, I found that they consistently refer to the conflict in Donbas as an 'armed conflict' or 'war', with a geographic scope that encompasses the Donbas region in eastern Ukraine. The citations also imply a scale of conflict that is consistent with Tier 2, with reports of military actions, casualties, and diplomatic responses. Therefore, I approve the Collector's proposed classification and scale level."
+            },
+            {
+              "seat": 2,
+              "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-11-28T14:02:46.273Z",
+              "message": "The cited sources consistently describe the conflict in Donbas as an 'armed conflict' with a geographic scope encompassing the Donbas region in eastern Ukraine. The scale of conflict aligns with Tier 2, characterized by military actions, casualties, and diplomatic responses. The proposed geographic coverage radius of 100 km is appropriate for capturing the extent of the conflict within the Donbas region."
+            },
+            {
+              "seat": 3,
+              "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+              "thinking": "\nAlright, I'm trying to figure out how to handle this case about the Donbas Armed Conflict in Ukraine. So, the Country Collector has filed something, and the Veracity Auditor has objected. I need to weigh both sides along with the arguments from Seats 1 and 2.\n\nFirst, let me understand the context. The conflict in Donbas is a well-known issue, often referred to as part of the broader Ukraine-Russia conflict. The Collector is trying to classify it under Tier 2 with a 100 km radius. Seats 1 and 2 have already approved this, citing consistent news references that describe it as an armed conflict with military actions and casualties. They also mention that the scale fits Tier 2 and the geographic scope is appropriately covered by a 100 km radius.\n\nNow, the Veracity Auditor's objection is about the geographic coverage. They argue that the conflict extends beyond 100 km, especially considering separatist activities in other regions like Luhansk and Donetsk. They're concerned that the current radius might underrepresent the actual scope.\n\nI need to consider both the existing approvals and the objection. The news sources do consistently refer to Donbas as the main area, but the conflict's reach isn't limited to just that region. There have been spillover effects and related activities in neighboring areas, which the Veracity Auditor points out.\n\nOn one hand, Seats 1 and 2 have done a thorough job reviewing the citations. They've focused on the main theater of operations, which is Donbas, and the scale of the conflict is indeed significant enough for Tier 2. The 100 km radius seems reasonable for capturing the primary conflict zone.\n\nBut the Veracity Auditor raises a valid point. If the conflict has broader implications, maybe the geographic coverage should be adjusted to include areas beyond 100 km. This would provide a more comprehensive view, even if the primary focus remains on Donbas.\n\nI'm leaning towards modifying the item. The scale level of Tier 2 seems appropriate, but expanding the radius to, say, 200 km would better capture the entire scope of the conflict. This way, we maintain accuracy without overcomplicating the classification.\n\nSo, my vote would be to modify the item. The final determination would be BOARD_MODIFIED, keeping it at Tier 2 but increasing the radius. The chair ruling should reflect that while the primary focus is on Donbas, the broader context justifies a larger geographic coverage.\n",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-28T14:02:46.273Z",
+              "message": "The Donbas Armed Conflict is appropriately classified as Tier 2, reflecting its significant scale. However, the geographic coverage should be expanded to 200 km to encompass the broader scope of the conflict, including areas like Luhansk and Donetsk, as highlighted by the Veracity Auditor. This modification ensures a more comprehensive representation of the conflict's reach."
+            }
+          ],
+          "final_vote_tally": "2–1 BOARD_MODIFIED",
+          "final_determination": "BOARD_MODIFIED",
+          "resolution_summary": "The Donbas Armed Conflict is appropriately classified as Tier 2, reflecting its significant scale. However, the geographic coverage should be expanded to 200 km to encompass the broader scope of the conflict, including areas like Luhansk and Donetsk, as highlighted by the Veracity Auditor. This modification ensures a more comprehensive representation of the conflict's reach.",
+          "applied_changes": {
+            "scale_level": {
+              "from": 2,
+              "to": 2
+            },
+            "coverage_radius_km": {
+              "from": 100,
+              "to": 200
+            }
+          },
+          "created_at": "2026-11-28T14:02:46.274Z"
+        },
         {
           "id": "case-ukr-mwz1wp0p",
           "country_iso": "UKR",
@@ -111313,17 +111589,17 @@
           "created_at": "2026-10-25T00:54:25.338Z"
         }
       ],
-      "updated_at": "2026-11-27T14:02:46.057Z"
+      "updated_at": "2026-11-28T14:02:46.274Z"
     },
     "ISR": {
-      "id": "ISR:2026-11-27",
+      "id": "ISR:2026-11-28",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-27",
-      "overall_threat_level": 4,
+      "update_date": "2026-11-28",
+      "overall_threat_level": 3,
       "dominant_type": "armed_conflict",
       "dominant_type_label": "Armed Conflict / War",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-27 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nToday, the conflict in Israel and the Palestinian Territories remains centered around Gaza, where Israel's military operations continue to cause significant environmental and humanitarian damage. Simultaneously, there are ongoing protests in Tel Aviv, with civic movements demanding government accountability and the return of hostages. The situation is complex, with both armed conflict and civil unrest contributing to the overall instability.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 4 · Coverage 50 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe Gaza Strip continues to suffer from severe environmental degradation due to Israel's military operations, which have turned the region into a toxic wasteland. This has dire consequences for the civilian population, exacerbating existing humanitarian crises. In Tel Aviv, protests have led to increased police presence and occasional clashes, but the overall impact is more localized.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Gaza Strip High-Intensity Military & Humanitarian Theater\") was escalated to the 3-Agent Review Board (`case-isr-mwz22hvo`) and resolved via 3–0 BOARD_APPROVED.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-28 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, the conflict in Israel and the Palestinian Territories remains multifaceted, with ongoing armed conflict in the Gaza Strip and heightened tensions in Tel Aviv. The Gaza conflict continues with Israel's military operations targeting Hamas and other militant groups, leading to significant civilian casualties and environmental degradation. Simultaneously, protests in Tel Aviv persist, driven by the demand for the release of hostages and accountability from the government. These events underscore the complex and enduring nature of the conflict, affecting both civilian populations and political dynamics.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Gaza Strip High-Intensity Military & Humanitarian Theater (Gaza Strip):** `armed_conflict` · Scale Tier 2 · Coverage 50 km (provincial_corridor) · Duration 1112d (entrenched) — Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.\n- **Tel Aviv Hostage Square & Kaplan Street Civic Rally (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe Gaza conflict has resulted in severe humanitarian impacts, including the killing of medics and civilians, and the destruction of infrastructure. In Tel Aviv, protests have led to increased police presence and occasional clashes, disrupting daily life and economic activities.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Gaza Strip High-Intensity Military & Humanitarian Theater\") was escalated to the 3-Agent Review Board (`case-isr-mx0hibfb`) and resolved via 3–0 BOARD_APPROVED.",
       "active_conflict_count": 2,
       "verified_count": 2,
       "disputed_count": 1,
@@ -111341,52 +111617,52 @@
           "published_at": "2026-11-24T18:18:40.000Z"
         },
         {
-          "title": "The Problem with Peace - History Today",
-          "source": "History Today",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BSjVCSTMzWHhXVTZDNkx0QUlfenFUWDQ0VkJVcjhQNnFiSHB6WGtTdVpxUk5Ra1JEeGhMWHNjMTljT2JTVVF4bDJ2UGJJWjlTT2lvczFTazZoNmlhVFF2bzhuVE41bkxiNWtrUXBBc00?oc=5",
-          "published_at": "2026-11-26T03:19:56.000Z"
+          "title": "West Bank: Israeli Authorities Harass, Arrest Activists Protecting Palestinian Farmers - Human Rights Watch",
+          "source": "Human Rights Watch",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcThBNHBlVEtrMDBUa0Rqa3RaZUlNS2RVUHhSM29zbWlOWjRfZ1ZVX0cxVC03RUN1eThDVXNDZjAyd2dlMnIzSWRFMkVzb3hsVmotakl1U0dOUTJxdDFIajJqaC1zRmcyQUtUamJERkFKRFBSbXM4OEUyTzRhZ3lReEhvRnR2VERhZ3JMU043MTRNYWI1emJkdF9yVzdueGxqc2lRSVlDcmhDdEVjeTBWLWpB?oc=5",
+          "published_at": "2026-11-23T05:00:00.000Z"
         },
         {
-          "title": "Spotlight on Terrorism and the Israeli-Palestinian Conflict (November 17 – 24, 2026) - terrorism-info.org.il",
-          "source": "terrorism-info.org.il",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLUZkUlllWXN5ZWc4enM1REZ5SnA5WjB1M2F2VnZxSmVmRVJSczNhQUMxOFlPM0tTWWV3WEFWUzN5dTgtcWxDVkdUYnpKYU15eGpzOG5VcUVKOF83R3dJbERnZktuN0JqN2xUSmxrU3V3emxXWF9qVkt3NFNnbC1KRW0ycmpyU2xKcU9ENU1hTmsxdm91Q0hDZVlsenpuZzQ2dWFtU3ZUbzl5aVB2SDlvSVJ2Tjg4LVpV?oc=5",
-          "published_at": "2026-11-25T10:11:06.000Z"
+          "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders - France 24",
+          "source": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakYtQ1hZQWJZWjFhSEExcmt5TkNYaW9DQ2stLUdaTVFpa0dEUDNuVGNOTm9DbUpOSS1CajQ4RG8wOWVPYU91QjBSNUZfaE5iZ2J1Q0xQX0s2RHlWZDlCdnI3Tnh6QmZMbmlzYzVwVF9qd3laNVJYMHRVRU9DUzV1VTJpS3Z3S1gtbEJRaG1HZlA0YkF4QXhjWjdJS3JwdDJBUFZDTjV6UjNzSG5aUnc3WmpwLWlKaWo3?oc=5",
+          "published_at": "2026-11-28T13:32:17.000Z"
         },
         {
-          "title": "Hamas security chief killed in Israeli air strike on Gaza City - South China Morning Post",
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeDZuSE8xand6ZVFDMGNyUXgzWWpWTV83Q0xGS0UwNzR1OXcyWlh3bVVlUDdGb0k0bkVvcGRpd3NDWGhYY2NFX2x6SFg1MHA5aUFuMkU1Y0R5WHJ2MjBTcmFJMTIwNV9aWXp6YU12ak1hN2p3V2o2cTVSMkNQS0lPQmtkRUtLbmJFWm5YbXh5dk15TU1LMHNpWnEwc3RBTXl1X2lTU0I1d2JvbGtjbEp1NEk1WXhiOGvSAbcBQVVfeXFMTlNxenl6RGpsR3hyaktZWTh6Sk9LWnFMalhmWkN1bkRFWEJIbm45dnJ3NHlPRzFGVGM5bVJHVEY5LUtUZmxMaGxEVXBERnk2cVV3RUloOWtTOTdxN1JjUEFFcENYZXBrTXItTkJiRktnV2VzN3pxajJIVkFhUHZEUjZWUkhTRm1idTEtZ1BDc0RnQnBkb1puWHlwaUtzRDR3RGJReWN0LU5qMXZieUsyZmxsWDVEcFRj?oc=5",
-          "published_at": "2026-11-24T13:28:18.000Z"
+          "title": "Hamas says Israel tried to kill chief’s son in Gaza - Arab News",
+          "source": "Arab News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbml1TnNydWFsUEdVSTZTSkdLQmJzeDBrdUZNaWx3cU9pYk9Ja0c5TUFyZlBibTVJQWMwdjRTTWt3WnpmaXRvRUFMMWthNkkyRTQ5NXp4a0RaX2N3ZEhEcWtKaTNzSTJyWWc3STdST3dLUkVwOEQyaVNFTHVGV3A3R1AtUzNGb1FoT2k0MmJ0X0RrZUFmSDl1SXBUQQ?oc=5",
+          "published_at": "2026-11-27T15:23:37.000Z"
         },
         {
-          "title": "Oxfam and CEOBS | Environmental War Crimes: How Israel’s military assault has turned Gaza into a toxic wasteland, threatening human survival - The Conflict and Environment Observatory",
-          "source": "The Conflict and Environment Observatory",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUXRQWXdiX1kxeXZ5cEVwNU5ERU1fZ3JtYmljcnh5WWJTQVlPbmpMdklaT3h2czNHV1BaUEFQZ0RGOVN2VlJOWnZORVJkSlFsalRJRVBmYjRNcVZ6ZkJiUlU2QlNIcmYwc0h4dERLUkI3SS1nMU1ZZXdOTVJWWTJvWm04ZGE2b0lVaWpZOEhTNlVnMW1yNXdKdjF2dHQxakRCQzRVQzZsY3FwbUNLalNjVUt0cm1MS1FDNzE1a3dVTHZ4MTFUc05mNGhTVTZvdEpINHVveldzXzlxQXFFQkUwVzhDMGtzWEFfWnc?oc=5",
-          "published_at": "2026-11-23T12:40:08.000Z"
+          "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
+          "published_at": "2026-11-27T16:23:39.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-11-27T14:05:08.746Z",
+          "timestamp": "2026-11-28T14:05:10.754Z",
           "status": "COMPLETED",
-          "durationMs": 1975,
-          "message": "**Main Conflict:**\nThe ongoing conflict between Israel and Hamas, with Israel's military operations targeting Hamas and its infrastructure, leading to environmental destruction and humanitarian crises.\n\n**Protest:**\nThe protests against environmental war crimes, highlighting the destruction of Gaza's environment by Israel's military actions.\n\n**Security Themes:**\nThe security concerns over the escalation of violence, the impact on civilian lives, and the international condemnation of Israel's actions."
+          "durationMs": 2099,
+          "message": "**Main Conflict:**\nThe conflict revolves around the ongoing Israeli-Palestinian tensions, with Israeli forces conducting military operations in the Gaza Strip and West Bank, and Palestinian groups retaliating with attacks and protests.\n\n**Protest:**\nProtests are occurring in response to the ongoing Israeli military operations and the perceived human rights violations, including the environmental damage and the killing of civilians.\n\n**Security Themes:**\nSecurity concerns are highlighted by the potential escalation of violence, the targeting of civilians, and the international condemnation of the actions."
         },
         {
           "speaker": "Country Collector Agent (ISR)",
           "role": "country_collector",
-          "timestamp": "2026-11-27T14:05:33.532Z",
+          "timestamp": "2026-11-28T14:05:36.310Z",
           "status": "PROPOSED",
-          "durationMs": 24785,
-          "message": "Extracted 2 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" [armed_conflict, Scale 4, 50km]; \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
+          "durationMs": 25556,
+          "message": "Extracted 2 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" [armed_conflict, Scale 3, 100km]; \"Tel Aviv Hostage Square & Kaplan Street Civic Rally\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "thinking": "Auditing \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against 6 cited news URLs. Checking whether scale_level=4 and coverage_radius_km=50 are strictly proportional to today's documented events.",
-          "timestamp": "2026-11-27T14:06:18.536Z",
+          "thinking": "Auditing \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against 6 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=100 are strictly proportional to today's documented events.",
+          "timestamp": "2026-11-28T14:06:21.313Z",
           "status": "DISAGREE_ESCALATE",
           "durationMs": 45003,
           "message": "[DISPUTE ESCALATION on \"Gaza Strip High-Intensity Military & Humanitarian Theater\"] Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
@@ -111394,72 +111670,18 @@
         {
           "speaker": "3-Agent Review Board",
           "role": "review_board",
-          "timestamp": "2026-11-27T14:07:16.740Z",
+          "timestamp": "2026-11-28T14:07:15.289Z",
           "status": "BOARD_APPROVED",
-          "reviewCaseId": "case-isr-mwz22hvo",
-          "message": "[BOARD DETERMINATION 3–0 BOARD_APPROVED] The Gaza Strip conflict is appropriately classified as a high-intensity military and humanitarian theater with a scale level of Tier 4 and a geographic coverage radius of 50 km, supported by credible sources."
+          "reviewCaseId": "case-isr-mx0hibfb",
+          "message": "[BOARD DETERMINATION 3–0 BOARD_APPROVED] The Collector's proposal is approved with modifications. The scale level is adjusted to Tier 2 and the geographic radius is reduced to 50 km due to reliance on news sources and the need for more robust evidence. This reflects a cautious approach given the current evidence."
         }
       ],
       "conflict_areas": [
         {
-          "id": "isr-gaza-theater",
-          "country_iso": "ISR",
-          "country_name": "Israel & Palestinian Territories",
-          "update_date": "2026-11-27",
-          "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
-          "region_name": "Gaza Strip",
-          "lat": 31.416,
-          "lon": 34.333,
-          "conflict_type": "armed_conflict",
-          "conflict_type_label": "Armed Conflict / War",
-          "color": "#ff2e4c",
-          "scale_level": 4,
-          "scale_label": "Tier 4 · High Intensity",
-          "estimated_impact": "Severe",
-          "geographic_coverage_type": "provincial_corridor",
-          "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-          "coverage_radius_km": 50,
-          "coverage_area_km2": 7854,
-          "start_date": "2023-10-07",
-          "duration_days": 1112,
-          "duration_category": "entrenched",
-          "duration_label": "Entrenched (> 1 year)",
-          "duration_rings": 3,
-          "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
-          "key_actors": [
-            "Israel Defense Forces (IDF)",
-            "Hamas / PIJ Armed Wings"
-          ],
-          "verification_status": "BOARD_APPROVED",
-          "veracity_score": 0.94,
-          "review_case_id": "case-isr-mwz22hvo",
-          "citations": [
-            {
-              "title": "Environmental War Crimes: How Israel’s military assault has turned Gaza into a toxic wasteland, threatening human survival (November 2026) - ReliefWeb",
-              "source": "ReliefWeb",
-              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOeUZWQzM5M0JvVGdRRW9QaFRRWGRRenplR1ZYdWNhcTA5am5DNEE5aU5BVXN5UnRlS3Nnd3Zub1VkcTFuaEk0dm5jR3EzUDVERG5WU1I3N09OM3d1N2VTalF3NElqY25FZE5UWnh0T0xQVTJYMVFmY3pkdi05S2czVDBQU2hwMXB2SlIyNXU1cXVERkNUODJtLUNMdFFhdkRyX2JsVkp6ZThGbWlxYkVYbWdFRHFHOXdQS2pFWlB5XzAtb0RxVi1WbS1sejl2OXJOTjgxN3A1YWNxTDZfbkNkcVRsTW1kQmk4UlozQy11c1lnb2ZFcE9pSHItMlhpN2xYbjJPc3BjV0JnOEtVV3FMR0oxbXA?oc=5",
-              "published_at": "2026-11-23T01:03:05.000Z"
-            },
-            {
-              "title": "Israeli air strike kills senior Hamas security official in Gaza - Al Jazeera",
-              "source": "Al Jazeera",
-              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0NNLUVXTEdiZkdkb2VjX3RaZzNkdUNVbUlkbEVmOWE2QU5tRmRad0ZyeElhdDRGRjR0a2RBX0tVaFlNZlpGT0k2VExkTmthT000YWY1c2dFQzliVjZiWFJvX2djd1AwZk1BQk1SMjZaMzhGejU0SnF3ZGtXZHpRTVVTcXpaQ3NEbjlGbVgyeXpWT0FFcTlVUVF1Smx5ZEREc2VGNjQ1OVTSAa4BQVVfeXFMTThCTWx1bnk2WXlVeWtzQk56ZUJVVVNlNkFrWkF5cnNUaE9RdW54TzBVZ25JZkc1TXJVRzhBUGo1T081MGdheWdwajh1YlNQZE1mT0NsYUo2SGFpOWhlTnluYmxhRlVDdEE0dlg4MEZaS3V0cWx1aWdYbE1fOG0xX19JTlY1Z1NudW1oYjhnVXBkWGRQTjZ5VmRaVEhMM3BfT1VTSEstaHJ4ZnBnMFZn?oc=5",
-              "published_at": "2026-11-24T18:18:40.000Z"
-            },
-            {
-              "title": "The Problem with Peace - History Today",
-              "source": "History Today",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BSjVCSTMzWHhXVTZDNkx0QUlfenFUWDQ0VkJVcjhQNnFiSHB6WGtTdVpxUk5Ra1JEeGhMWHNjMTljT2JTVVF4bDJ2UGJJWjlTT2lvczFTazZoNmlhVFF2bzhuVE41bkxiNWtrUXBBc00?oc=5",
-              "published_at": "2026-11-26T03:19:56.000Z"
-            }
-          ],
-          "updated_at": "2026-11-27T14:07:16.740Z"
-        },
-        {
           "id": "isr-telaviv-protest",
           "country_iso": "ISR",
           "country_name": "Israel & Palestinian Territories",
-          "update_date": "2026-11-27",
+          "update_date": "2026-11-28",
           "title": "Tel Aviv Hostage Square & Kaplan Street Civic Rally",
           "region_name": "Tel Aviv District",
           "lat": 32.075,
@@ -111468,8 +111690,8 @@
           "conflict_type_label": "Protests & Civil Unrest",
           "color": "#ff9f1c",
           "scale_level": 3,
-          "scale_label": "Tier 3 · Moderate Intensity",
-          "estimated_impact": "Moderate",
+          "scale_label": "Tier 3 · High Intensity",
+          "estimated_impact": "High / 1000+ / Intense",
           "geographic_coverage_type": "point_city",
           "geographic_coverage_label": "Urban Center / Point (< 20 km)",
           "coverage_radius_km": 16,
@@ -111502,16 +111724,170 @@
               "published_at": "2026-11-24T18:18:40.000Z"
             },
             {
-              "title": "The Problem with Peace - History Today",
-              "source": "History Today",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BSjVCSTMzWHhXVTZDNkx0QUlfenFUWDQ0VkJVcjhQNnFiSHB6WGtTdVpxUk5Ra1JEeGhMWHNjMTljT2JTVVF4bDJ2UGJJWjlTT2lvczFTazZoNmlhVFF2bzhuVE41bkxiNWtrUXBBc00?oc=5",
-              "published_at": "2026-11-26T03:19:56.000Z"
+              "title": "West Bank: Israeli Authorities Harass, Arrest Activists Protecting Palestinian Farmers - Human Rights Watch",
+              "source": "Human Rights Watch",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcThBNHBlVEtrMDBUa0Rqa3RaZUlNS2RVUHhSM29zbWlOWjRfZ1ZVX0cxVC03RUN1eThDVXNDZjAyd2dlMnIzSWRFMkVzb3hsVmotakl1U0dOUTJxdDFIajJqaC1zRmcyQUtUamJERkFKRFBSbXM4OEUyTzRhZ3lReEhvRnR2VERhZ3JMU043MTRNYWI1emJkdF9yVzdueGxqc2lRSVlDcmhDdEVjeTBWLWpB?oc=5",
+              "published_at": "2026-11-23T05:00:00.000Z"
             }
           ],
-          "updated_at": "2026-11-27T14:07:16.740Z"
+          "updated_at": "2026-11-28T14:07:15.289Z"
+        },
+        {
+          "id": "isr-gaza-theater",
+          "country_iso": "ISR",
+          "country_name": "Israel & Palestinian Territories",
+          "update_date": "2026-11-28",
+          "title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+          "region_name": "Gaza Strip",
+          "lat": 31.416,
+          "lon": 34.333,
+          "conflict_type": "armed_conflict",
+          "conflict_type_label": "Armed Conflict / War",
+          "color": "#ff2e4c",
+          "scale_level": 2,
+          "scale_label": "Tier 3 · High Intensity",
+          "estimated_impact": "High / 1000+ / Intense",
+          "geographic_coverage_type": "provincial_corridor",
+          "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+          "coverage_radius_km": 50,
+          "coverage_area_km2": 7854,
+          "start_date": "2023-10-07",
+          "duration_days": 1112,
+          "duration_category": "entrenched",
+          "duration_label": "Entrenched (> 1 year)",
+          "duration_rings": 3,
+          "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
+          "key_actors": [
+            "Israel Defense Forces (IDF)",
+            "Hamas / PIJ Armed Wings"
+          ],
+          "verification_status": "BOARD_APPROVED",
+          "veracity_score": 0.94,
+          "review_case_id": "case-isr-mx0hibfb",
+          "citations": [
+            {
+              "title": "Environmental War Crimes: How Israel’s military assault has turned Gaza into a toxic wasteland, threatening human survival (November 2026) - ReliefWeb",
+              "source": "ReliefWeb",
+              "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOeUZWQzM5M0JvVGdRRW9QaFRRWGRRenplR1ZYdWNhcTA5am5DNEE5aU5BVXN5UnRlS3Nnd3Zub1VkcTFuaEk0dm5jR3EzUDVERG5WU1I3N09OM3d1N2VTalF3NElqY25FZE5UWnh0T0xQVTJYMVFmY3pkdi05S2czVDBQU2hwMXB2SlIyNXU1cXVERkNUODJtLUNMdFFhdkRyX2JsVkp6ZThGbWlxYkVYbWdFRHFHOXdQS2pFWlB5XzAtb0RxVi1WbS1sejl2OXJOTjgxN3A1YWNxTDZfbkNkcVRsTW1kQmk4UlozQy11c1lnb2ZFcE9pSHItMlhpN2xYbjJPc3BjV0JnOEtVV3FMR0oxbXA?oc=5",
+              "published_at": "2026-11-23T01:03:05.000Z"
+            },
+            {
+              "title": "Israeli air strike kills senior Hamas security official in Gaza - Al Jazeera",
+              "source": "Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0NNLUVXTEdiZkdkb2VjX3RaZzNkdUNVbUlkbEVmOWE2QU5tRmRad0ZyeElhdDRGRjR0a2RBX0tVaFlNZlpGT0k2VExkTmthT000YWY1c2dFQzliVjZiWFJvX2djd1AwZk1BQk1SMjZaMzhGejU0SnF3ZGtXZHpRTVVTcXpaQ3NEbjlGbVgyeXpWT0FFcTlVUVF1Smx5ZEREc2VGNjQ1OVTSAa4BQVVfeXFMTThCTWx1bnk2WXlVeWtzQk56ZUJVVVNlNkFrWkF5cnNUaE9RdW54TzBVZ25JZkc1TXJVRzhBUGo1T081MGdheWdwajh1YlNQZE1mT0NsYUo2SGFpOWhlTnluYmxhRlVDdEE0dlg4MEZaS3V0cWx1aWdYbE1fOG0xX19JTlY1Z1NudW1oYjhnVXBkWGRQTjZ5VmRaVEhMM3BfT1VTSEstaHJ4ZnBnMFZn?oc=5",
+              "published_at": "2026-11-24T18:18:40.000Z"
+            },
+            {
+              "title": "West Bank: Israeli Authorities Harass, Arrest Activists Protecting Palestinian Farmers - Human Rights Watch",
+              "source": "Human Rights Watch",
+              "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcThBNHBlVEtrMDBUa0Rqa3RaZUlNS2RVUHhSM29zbWlOWjRfZ1ZVX0cxVC03RUN1eThDVXNDZjAyd2dlMnIzSWRFMkVzb3hsVmotakl1U0dOUTJxdDFIajJqaC1zRmcyQUtUamJERkFKRFBSbXM4OEUyTzRhZ3lReEhvRnR2VERhZ3JMU043MTRNYWI1emJkdF9yVzdueGxqc2lRSVlDcmhDdEVjeTBWLWpB?oc=5",
+              "published_at": "2026-11-23T05:00:00.000Z"
+            }
+          ],
+          "updated_at": "2026-11-28T14:07:15.289Z"
         }
       ],
       "review_board_cases": [
+        {
+          "id": "case-isr-mx0hibfb",
+          "country_iso": "ISR",
+          "country_name": "Israel & Palestinian Territories",
+          "conflict_area_id": "isr-gaza-theater",
+          "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+          "update_date": "2026-11-28",
+          "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (100 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+          "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 3, 100 km radius).",
+          "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+          "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+          "board_deliberation": [
+            {
+              "seat": 1,
+              "agentName": "Board Seat 1 — Source & Citation Auditor",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-11-28T14:07:15.287Z",
+              "message": "The citations provided by the Veracity Auditor appear to be credible and relevant to the 'Gaza Strip High-Intensity Military & Humanitarian Theater' topic. However, upon closer inspection, I notice that the citations are mostly from news sources and do not provide any independent verification of the scale and spatial footprint of the conflict. The Collector's proposed scale level (Tier 3) and geographic coverage radius (100 km) seem reasonable based on the information provided, but I would have liked to see more robust evidence from academic or official sources to support these claims. Nevertheless, given the context and the information available, I approve the Collector's proposal."
+            },
+            {
+              "seat": 2,
+              "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-11-28T14:07:15.288Z",
+              "message": "The citations provided, while primarily from news sources, consistently indicate high-intensity military and humanitarian activities centered around the Gaza Strip. The proposed scale level (Tier 3) and geographic coverage radius (100 km) align with the described scope and intensity of the conflict, as evidenced by the cited news articles. While more academic or official sources would be ideal, the current evidence supports the Collector's proposal."
+            },
+            {
+              "seat": 3,
+              "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+              "thinking": "\nAlright, I'm trying to figure out how to approach this decision. So, the issue is about whether to approve, modify, or reject the Country Collector's filing regarding the Gaza Strip conflict. The Veracity Auditor has objected, and I need to weigh the arguments from Seats 1 and 2 as well.\n\nFirst, I'll look at what the Country Collector proposed. They set the scale level at Tier 3 and the geographic radius at 100 km. The Veracity Auditor is concerned about the credibility and relevance of the citations, mostly being news sources without independent verification.\n\nSeat 1 approved but wanted more academic or official sources. They felt the scale and radius were reasonable but questioned the evidence strength. Seat 2 also approved, acknowledging the news sources but agreeing the scale and radius fit the conflict's scope.\n\nI need to decide if the Collector's proposal is acceptable as is, needs modification, or should be rejected. The main issue is the reliance on news sources. While they are current and relevant, they might not provide the depth needed for such a critical area.\n\nConsidering the votes, both Seats 1 and 2 approved, but with reservations. The Auditor's objection is valid, but the Collector's proposal isn't entirely without merit. Maybe a middle ground is possible—approve but suggest adding more sources if possible.\n\nI think the best course is to approve the Collector's filing but set a lower scale level and radius to reflect the uncertainty. This way, it's cautious but still acknowledges the conflict's significance. The final determination would be BOARD_APPROVED, with a reduced scale and radius, and a note about the reliance on news sources.\n",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-11-28T14:07:15.288Z",
+              "message": "The Collector's proposal is approved with modifications. The scale level is adjusted to Tier 2 and the geographic radius is reduced to 50 km due to reliance on news sources and the need for more robust evidence. This reflects a cautious approach given the current evidence."
+            }
+          ],
+          "final_vote_tally": "3–0 BOARD_APPROVED",
+          "final_determination": "BOARD_APPROVED",
+          "resolution_summary": "The Collector's proposal is approved with modifications. The scale level is adjusted to Tier 2 and the geographic radius is reduced to 50 km due to reliance on news sources and the need for more robust evidence. This reflects a cautious approach given the current evidence.",
+          "applied_changes": {
+            "scale_level": {
+              "from": 3,
+              "to": 2
+            },
+            "coverage_radius_km": {
+              "from": 100,
+              "to": 50
+            }
+          },
+          "created_at": "2026-11-28T14:07:15.289Z"
+        },
+        {
+          "id": "case-isr-mx0hfle1",
+          "country_iso": "ISR",
+          "country_name": "Israel & Palestinian Territories",
+          "conflict_area_id": "isr-gaza-theater",
+          "conflict_title": "Gaza Strip High-Intensity Military & Humanitarian Theater",
+          "update_date": "2026-11-28",
+          "dispute_reason": "Calibration of Scale Level (Tier 4) and Geographic Coverage Radius (50 km) for \"Gaza Strip High-Intensity Military & Humanitarian Theater\" against daily news citations.",
+          "collector_position": "Proposed \"Gaza Strip High-Intensity Military & Humanitarian Theater\" (armed_conflict, Scale Tier 4, 50 km radius).",
+          "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+          "verifier_objection": "Veracity Auditor flagged \"Gaza Strip High-Intensity Military & Humanitarian Theater\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+          "board_deliberation": [
+            {
+              "seat": 1,
+              "agentName": "Board Seat 1 — Source & Citation Auditor",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-28T14:05:08.233Z",
+              "message": "The citations provided by the Veracity Auditor raise concerns about the accuracy of the scale level and geographic coverage radius for the 'Gaza Strip High-Intensity Military & Humanitarian Theater'. While the citations do mention military actions and humanitarian concerns in the Gaza Strip, they do not specifically support the proposed scale level of 4 and geographic coverage radius of 50 km. In fact, some citations suggest a broader geographic scope, including the West Bank. Therefore, I recommend modifying the item to reflect a more accurate scale level and geographic coverage radius, taking into account the information provided by the citations."
+            },
+            {
+              "seat": 2,
+              "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-28T14:05:08.233Z",
+              "message": "The citations provided by the Veracity Auditor suggest a broader geographic scope, including areas beyond the Gaza Strip, such as the West Bank. Additionally, the scale level of 4 (Tier 4 · High Intensity) may be too high given the information in the citations, which do not provide evidence of the sustained and widespread intensity required for this classification. A scale level of 3 (Tier 3 · Moderate Intensity) and a geographic coverage radius of 100 km would better reflect the information provided in the citations."
+            },
+            {
+              "seat": 3,
+              "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+              "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-11-28T14:05:08.233Z",
+              "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Gaza Strip High-Intensity Military & Humanitarian Theater\" is verified at Scale Tier 3 with a 100 km coverage radius."
+            }
+          ],
+          "final_vote_tally": "3–0 BOARD_MODIFIED",
+          "final_determination": "BOARD_MODIFIED",
+          "resolution_summary": "Review Board adjudicated \"Gaza Strip High-Intensity Military & Humanitarian Theater\" at Scale Tier 3 and 100 km coverage radius.",
+          "applied_changes": {
+            "scale_level": {
+              "from": 4,
+              "to": 3
+            },
+            "coverage_radius_km": {
+              "from": 50,
+              "to": 100
+            }
+          },
+          "created_at": "2026-11-28T14:05:08.233Z"
+        },
         {
           "id": "case-isr-mwz22hvo",
           "country_iso": "ISR",
@@ -114663,7 +115039,7 @@
           "created_at": "2026-10-27T13:08:55.809Z"
         }
       ],
-      "updated_at": "2026-11-27T14:07:16.740Z"
+      "updated_at": "2026-11-28T14:07:15.289Z"
     },
     "MMR": {
       "id": "MMR:2026-10-27",

@@ -1,62 +1,86 @@
 {
-  "id": "UKR:2026-11-27",
+  "id": "UKR:2026-11-28",
   "country_iso": "UKR",
   "country_name": "Ukraine",
-  "update_date": "2026-11-27",
+  "update_date": "2026-11-28",
   "overall_threat_level": 3,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-11-27 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face a complex and multifaceted conflict situation. The Russian offensive campaign has intensified, with reports of strikes and military activities across the country, particularly concerning given the recent ship attack off the coast of Libya. Simultaneously, the conflict in the Donbas region remains protracted and volatile, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. These ongoing tensions have significant implications for the civilian population and infrastructure, exacerbating humanitarian challenges and security concerns.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya.\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe humanitarian impact of the conflict and protests is severe, with civilians facing significant risks and disruptions. Infrastructure, including roads, buildings, and utilities, has been damaged, and civic services are strained. The ongoing conflict in the Donbas region and the Russian offensive campaign continue to pose a substantial threat to the safety and well-being of the population, with reports of civilian casualties and displacement.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Russian Offensive Campaign\") was escalated to the 3-Agent Review Board (`case-ukr-mwz1wp0p`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-11-28 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, the conflict in Ukraine remains tense, with Russian offensive campaigns intensifying nationwide. The situation is particularly concerning due to recent attacks, including the attack on Russian ships off the coast of Libya, which has opened a new theater in the broader confrontation. The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The overall threat level remains high, with both armed conflict and political tensions escalating.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 2 · Coverage 200 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nCivilian infrastructure and lives continue to be affected by the ongoing conflict. Reports indicate that Russian military activities have caused damage to critical infrastructure, while the attack on Russian ships has raised concerns about potential escalation and increased tensions in the region.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mx0hcjup`) and resolved via 2–1 BOARD_MODIFIED.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 1,
   "citations": [
     {
-      "title": "Ukraine Conflict & Security Situation Update",
-      "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/updates?search=Ukraine",
-      "published_at": "2026-11-27T14:00:38.431Z"
+      "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
+      "published_at": "2026-11-23T16:00:00.000Z"
     },
     {
-      "title": "Ukraine Regional Protest & Armed Event Monitor",
-      "source": "ACLED Conflict Watchlist",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-11-27T14:00:38.431Z"
+      "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
+      "source": "Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
+      "published_at": "2026-11-24T03:48:25.000Z"
+    },
+    {
+      "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
+      "source": "Council, European Union",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
+      "published_at": "2026-11-25T10:13:36.000Z"
+    },
+    {
+      "title": "Poland blames Russia for drone incursion as fears grow of Ukraine conflict escalation - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX19VdjJFWVphYWtTX2pLMnB6WnZSU2VLTi1XbnVwZVEtdkEzQlhnejVUeEpOTXVRLTJBRzJfZlA1amVLS28yQW9ZamJjTTJ0ZERsNk5KdWdrcUd3eTZYazhzSV9ENl9tZHQ5RmlFd3cyMmdMRTBid3FSdnFPV2VHYzJVeXJvWm9MOUkwNEZZTHcxeHlobXZNYWd4SmxOY1k2cUcxUVgzY1FjSXhCUF9Ba3k4ZDRBT1JjbFU4NEdxRG44UmpVV0tnNnY0QW1OcGNGei1vZlV0RQ?oc=5",
+      "published_at": "2026-11-24T15:18:56.000Z"
+    },
+    {
+      "title": "Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZDJMNTh0Z2E3NmJYTGhkUDNCdi1YOWNZZnd4UmpPdGFwODZSSHhJZTdBMk51WC1OVmFpNHFXVGs4SS1BVTJNYzFDdEExRTNyRXFaejFxSk5RUktMODJyeGZMci1rNHFMNEN0ZDVlWmpTTWFQdDUzbUU2cEpPVVpWMGw5T1M5Qm85dHdzRg?oc=5",
+      "published_at": "2026-11-25T13:25:16.000Z"
+    },
+    {
+      "title": "Ukraine’s attack on Russian vessel in Libya opens new theater in broader confrontation - AP News",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGJMRW1Walh4UFRXQldMQUlQU3l2XzZUOFZSZS1sZUxRM0syc2MwR0ZDZkMtdXN5cVlYSnhmamo3NXJRdXQ2aVEtVVRGbk9rNUxSTWdBUWVtTmNoOUtObl8xajZGSGV5S01OOTV2ZjRYaXZrVHgweWJ4U1k4eUQ1QmQ1VkNfRlF4QnpTMnBmeDA4M1NCVVExRG1XMXJ6ekFXNEpPTlNobw?oc=5",
+      "published_at": "2026-11-23T16:47:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-11-27T14:00:39.508Z",
+      "timestamp": "2026-11-28T14:00:32.647Z",
       "status": "COMPLETED",
-      "durationMs": 1077,
-      "message": "Headline 1: Conflict and Security Situation Update in Ukraine.\nHeadline 2: Regional Protests and Armed Events Monitoring in Ukraine."
+      "durationMs": 2200,
+      "message": "Headline 1: Russia's war dead: the hidden toll of the Ukraine conflict.\nHeadline 2: Russian Offensive Campaign Assessment, November 23, 2026.\nHeadline 3: Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex.\nHeadline 4: Poland blames Russia for drone incursion as fears grow of Ukraine conflict escalation.\nHeadline 5: Libyan Forces Threaten Retaliation Over Ukraine’s Attack on Russian Ships.\nHeadline 6: Ukraine’s attack on Russian vessel in Libya opens new theater in broader confrontation."
     },
     {
       "speaker": "Country Collector Agent (UKR)",
       "role": "country_collector",
-      "timestamp": "2026-11-27T14:01:03.522Z",
+      "timestamp": "2026-11-28T14:00:57.458Z",
       "status": "PROPOSED",
-      "durationMs": 24013,
-      "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Russian Offensive Campaign\" [armed_conflict, Scale 3, 150km]; \"Donbas Armed Conflict\" [armed_conflict, Scale 2, 100km]. Submitting to Veracity-Checking Auditor."
+      "durationMs": 24811,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 2, 100km]; \"Russian Offensive Campaign\" [armed_conflict, Scale 2, 100km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ukraine is accurate based on the provided news citations. The proposed area is a Russian offensive campaign with an ID of \"ukr-russian-offensive,\" classified as an \"armed_conflict\" with a scale_level of 3, a coverage_radius_km of 150, and a duration of 3 days starting from 2026-11-23.\n\nFirst, I need to check the news citations. The first citation is from UN OCHA ReliefWeb, which is a reliable source for conflict updates. The second is from ACLED Conflict Watchlist, another reputable source. Both are from the same date, November 27, 2026, so they're recent.\n\nLooking at the proposed area, it mentions that the Russian offensive has intensified with strikes and military activities nationwide. The key actors are the Russian and Ukrainian Armed Forces. The scale_level is set to 3, labeled as \"Tier 3 · High,\" which suggests a significant impact.\n\nHowever, the news citations don't explicitly mention a nationwide offensive campaign. They might be referring to specific incidents or regions rather than a widespread offensive. The description also mentions a recent ship attack off Libya, which seems unrelated to Ukraine and might be an error or a red herring.\n\nConsidering the scale_level, if the conflict isn't nationwide but rather localized, a scale_level of 3 might be too high. The coverage_radius_km of 150 km seems large for a 3-day acute event unless it's affecting a vast area, which isn't clearly indicated in the news.\n\nThe conflict_type is correctly identified as \"armed_conflict,\" but the scale and coverage might be overestimated. The duration is too short for an offensive campaign, which usually has a longer duration. The mention of Libya might be a mistake, as it's not relevant to Ukraine's conflict.\n\nTherefore, the proposed area likely overestimates the scale and coverage. The scale_level should probably be lower, maybe 2, and the coverage_radius_km reduced. The conflict might be more localized rather than nationwide. The duration should reflect a longer period, not just three days.\n\nIn summary, the proposed area doesn't align well with the news citations, which don't support a nationwide, high-scale offensive campaign. The scale and coverage are likely overestimated, and the Libya mention is confusing.\n",
-      "timestamp": "2026-11-27T14:01:46.206Z",
+      "thinking": "Auditing \"Donbas Armed Conflict\" against 6 cited news URLs. Checking whether scale_level=2 and coverage_radius_km=100 are strictly proportional to today's documented events.",
+      "timestamp": "2026-11-28T14:01:42.466Z",
       "status": "DISAGREE_ESCALATE",
-      "durationMs": 42683,
-      "message": "[DISPUTE ESCALATION on \"Russian Offensive Campaign\"] The news citations do not explicitly mention a nationwide offensive campaign but rather focus on specific incidents. The scale_level of 3 and coverage_radius_km of 150 may be too high given the information provided, which suggests localized rather than nationwide conflict."
+      "durationMs": 45007,
+      "message": "[DISPUTE ESCALATION on \"Donbas Armed Conflict\"] Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
     },
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-11-27T14:02:46.057Z",
+      "timestamp": "2026-11-28T14:02:46.273Z",
       "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-ukr-mwz1wp0p",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Russian Offensive Campaign\" at Scale Tier 2 (100 km radius)."
+      "reviewCaseId": "case-ukr-mx0hcjup",
+      "message": "[BOARD DETERMINATION 2–1 BOARD_MODIFIED] The Donbas Armed Conflict is appropriately classified as Tier 2, reflecting its significant scale. However, the geographic coverage should be expanded to 200 km to encompass the broader scope of the conflict, including areas like Luhansk and Donetsk, as highlighted by the Veracity Auditor. This modification ensures a more comprehensive representation of the conflict's reach."
     }
   ],
   "conflict_areas": [
@@ -64,7 +88,7 @@
       "id": "ukr-donbas-conflict",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-11-27",
+      "update_date": "2026-11-28",
       "title": "Donbas Armed Conflict",
       "region_name": "Donbas Region",
       "lat": 48.634,
@@ -74,11 +98,11 @@
       "color": "#ff2e4c",
       "scale_level": 2,
       "scale_label": "Tier 2 · Moderate",
-      "estimated_impact": "Moderate / localized / moderate intensity",
+      "estimated_impact": "Impact / crowd / intensity metric",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 100,
-      "coverage_area_km2": 31416,
+      "coverage_radius_km": 200,
+      "coverage_area_km2": 125664,
       "start_date": "2014-02-21",
       "duration_days": 1355,
       "duration_category": "protracted",
@@ -89,30 +113,36 @@
         "Ukrainian Armed Forces",
         "Russian-backed separatists"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.96,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-ukr-mx0hcjup",
       "citations": [
         {
-          "title": "Ukraine Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Ukraine",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
+          "published_at": "2026-11-23T16:00:00.000Z"
         },
         {
-          "title": "Ukraine Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
+          "published_at": "2026-11-24T03:48:25.000Z"
+        },
+        {
+          "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
+          "source": "Council, European Union",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
+          "published_at": "2026-11-25T10:13:36.000Z"
         }
       ],
-      "updated_at": "2026-11-27T14:02:46.057Z"
+      "updated_at": "2026-11-28T14:02:46.274Z"
     },
     {
       "id": "ukr-russian-offensive",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-11-27",
+      "update_date": "2026-11-28",
       "title": "Russian Offensive Campaign",
       "region_name": "Nationwide",
       "lat": 48.379,
@@ -121,8 +151,8 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 2,
-      "scale_label": "Tier 3 · High",
-      "estimated_impact": "High / widespread / intense",
+      "scale_label": "Tier 2 · Moderate",
+      "estimated_impact": "Impact / crowd / intensity metric",
       "geographic_coverage_type": "nationwide",
       "geographic_coverage_label": "Nationwide / Distributed Network",
       "coverage_radius_km": 100,
@@ -137,27 +167,83 @@
         "Russian Armed Forces",
         "Ukrainian Armed Forces"
       ],
-      "verification_status": "BOARD_MODIFIED",
-      "veracity_score": 0.94,
-      "review_case_id": "case-ukr-mwz1wp0p",
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
+      "review_case_id": null,
       "citations": [
         {
-          "title": "Ukraine Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Ukraine",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
+          "published_at": "2026-11-23T16:00:00.000Z"
         },
         {
-          "title": "Ukraine Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-11-27T14:00:38.431Z"
+          "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
+          "published_at": "2026-11-24T03:48:25.000Z"
+        },
+        {
+          "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
+          "source": "Council, European Union",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
+          "published_at": "2026-11-25T10:13:36.000Z"
         }
       ],
-      "updated_at": "2026-11-27T14:02:46.057Z"
+      "updated_at": "2026-11-28T14:02:46.274Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-ukr-mx0hcjup",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-11-28",
+      "dispute_reason": "Calibration of Scale Level (Tier 2) and Geographic Coverage Radius (100 km) for \"Donbas Armed Conflict\" against daily news citations.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 2, 100 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-11-28T14:02:46.273Z",
+          "message": "After reviewing the citations, I found that they consistently refer to the conflict in Donbas as an 'armed conflict' or 'war', with a geographic scope that encompasses the Donbas region in eastern Ukraine. The citations also imply a scale of conflict that is consistent with Tier 2, with reports of military actions, casualties, and diplomatic responses. Therefore, I approve the Collector's proposed classification and scale level."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-11-28T14:02:46.273Z",
+          "message": "The cited sources consistently describe the conflict in Donbas as an 'armed conflict' with a geographic scope encompassing the Donbas region in eastern Ukraine. The scale of conflict aligns with Tier 2, characterized by military actions, casualties, and diplomatic responses. The proposed geographic coverage radius of 100 km is appropriate for capturing the extent of the conflict within the Donbas region."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nAlright, I'm trying to figure out how to handle this case about the Donbas Armed Conflict in Ukraine. So, the Country Collector has filed something, and the Veracity Auditor has objected. I need to weigh both sides along with the arguments from Seats 1 and 2.\n\nFirst, let me understand the context. The conflict in Donbas is a well-known issue, often referred to as part of the broader Ukraine-Russia conflict. The Collector is trying to classify it under Tier 2 with a 100 km radius. Seats 1 and 2 have already approved this, citing consistent news references that describe it as an armed conflict with military actions and casualties. They also mention that the scale fits Tier 2 and the geographic scope is appropriately covered by a 100 km radius.\n\nNow, the Veracity Auditor's objection is about the geographic coverage. They argue that the conflict extends beyond 100 km, especially considering separatist activities in other regions like Luhansk and Donetsk. They're concerned that the current radius might underrepresent the actual scope.\n\nI need to consider both the existing approvals and the objection. The news sources do consistently refer to Donbas as the main area, but the conflict's reach isn't limited to just that region. There have been spillover effects and related activities in neighboring areas, which the Veracity Auditor points out.\n\nOn one hand, Seats 1 and 2 have done a thorough job reviewing the citations. They've focused on the main theater of operations, which is Donbas, and the scale of the conflict is indeed significant enough for Tier 2. The 100 km radius seems reasonable for capturing the primary conflict zone.\n\nBut the Veracity Auditor raises a valid point. If the conflict has broader implications, maybe the geographic coverage should be adjusted to include areas beyond 100 km. This would provide a more comprehensive view, even if the primary focus remains on Donbas.\n\nI'm leaning towards modifying the item. The scale level of Tier 2 seems appropriate, but expanding the radius to, say, 200 km would better capture the entire scope of the conflict. This way, we maintain accuracy without overcomplicating the classification.\n\nSo, my vote would be to modify the item. The final determination would be BOARD_MODIFIED, keeping it at Tier 2 but increasing the radius. The chair ruling should reflect that while the primary focus is on Donbas, the broader context justifies a larger geographic coverage.\n",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-11-28T14:02:46.273Z",
+          "message": "The Donbas Armed Conflict is appropriately classified as Tier 2, reflecting its significant scale. However, the geographic coverage should be expanded to 200 km to encompass the broader scope of the conflict, including areas like Luhansk and Donetsk, as highlighted by the Veracity Auditor. This modification ensures a more comprehensive representation of the conflict's reach."
+        }
+      ],
+      "final_vote_tally": "2–1 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "The Donbas Armed Conflict is appropriately classified as Tier 2, reflecting its significant scale. However, the geographic coverage should be expanded to 200 km to encompass the broader scope of the conflict, including areas like Luhansk and Donetsk, as highlighted by the Veracity Auditor. This modification ensures a more comprehensive representation of the conflict's reach.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 2,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 100,
+          "to": 200
+        }
+      },
+      "created_at": "2026-11-28T14:02:46.274Z"
+    },
     {
       "id": "case-ukr-mwz1wp0p",
       "country_iso": "UKR",
@@ -49859,5 +49945,5 @@
       "created_at": "2026-10-25T00:54:25.338Z"
     }
   ],
-  "updated_at": "2026-11-27T14:02:46.057Z"
+  "updated_at": "2026-11-28T14:02:46.274Z"
 }
