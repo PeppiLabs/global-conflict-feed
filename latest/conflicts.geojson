@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-11-28T14:07:20.044Z",
+    "generated_at": "2026-11-29T14:07:07.479Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 75,
     "total_features": 150,
@@ -8648,6 +8648,280 @@
     },
     {
       "type": "Feature",
+      "id": "ukr-donbas-conflict-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.646,
+              50.8823
+            ],
+            [
+              39.1528,
+              50.8583
+            ],
+            [
+              39.6477,
+              50.787
+            ],
+            [
+              40.1194,
+              50.67
+            ],
+            [
+              40.5572,
+              50.51
+            ],
+            [
+              40.9515,
+              50.3107
+            ],
+            [
+              41.2939,
+              50.0766
+            ],
+            [
+              41.5776,
+              49.813
+            ],
+            [
+              41.7975,
+              49.5256
+            ],
+            [
+              41.9498,
+              49.2206
+            ],
+            [
+              42.0327,
+              48.9045
+            ],
+            [
+              42.0458,
+              48.5839
+            ],
+            [
+              41.9901,
+              48.2654
+            ],
+            [
+              41.868,
+              47.9552
+            ],
+            [
+              41.6831,
+              47.6595
+            ],
+            [
+              41.4398,
+              47.3841
+            ],
+            [
+              41.1439,
+              47.1341
+            ],
+            [
+              40.8013,
+              46.9142
+            ],
+            [
+              40.4191,
+              46.7286
+            ],
+            [
+              40.0046,
+              46.5806
+            ],
+            [
+              39.5655,
+              46.473
+            ],
+            [
+              39.1099,
+              46.4076
+            ],
+            [
+              38.646,
+              46.3857
+            ],
+            [
+              38.1821,
+              46.4076
+            ],
+            [
+              37.7265,
+              46.473
+            ],
+            [
+              37.2874,
+              46.5806
+            ],
+            [
+              36.8729,
+              46.7286
+            ],
+            [
+              36.4907,
+              46.9142
+            ],
+            [
+              36.1481,
+              47.1341
+            ],
+            [
+              35.8522,
+              47.3841
+            ],
+            [
+              35.6089,
+              47.6595
+            ],
+            [
+              35.424,
+              47.9552
+            ],
+            [
+              35.3019,
+              48.2654
+            ],
+            [
+              35.2462,
+              48.5839
+            ],
+            [
+              35.2593,
+              48.9045
+            ],
+            [
+              35.3422,
+              49.2206
+            ],
+            [
+              35.4945,
+              49.5256
+            ],
+            [
+              35.7144,
+              49.813
+            ],
+            [
+              35.9981,
+              50.0766
+            ],
+            [
+              36.3405,
+              50.3107
+            ],
+            [
+              36.7348,
+              50.51
+            ],
+            [
+              37.1726,
+              50.67
+            ],
+            [
+              37.6443,
+              50.787
+            ],
+            [
+              38.1392,
+              50.8583
+            ],
+            [
+              38.646,
+              50.8823
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict [S3 · 250km]",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "footprint_polygon",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 3,
+        "scale_label": "Tier 2 · Sporadic",
+        "estimated_impact": "Impact / crowd / intensity metric",
+        "coverage_radius_km": 250,
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ukr-donbas-conflict-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.646,
+          48.634
+        ]
+      },
+      "properties": {
+        "name": "Donbas Armed Conflict (UKR · S3)",
+        "id": "ukr-donbas-conflict",
+        "feature_role": "epicenter_point",
+        "country_iso": "UKR",
+        "country_name": "Ukraine",
+        "region_name": "Donbas Region",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 3,
+        "scale_label": "Tier 2 · Sporadic",
+        "estimated_impact": "Impact / crowd / intensity metric",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 250,
+        "coverage_area_km2": 196350,
+        "start_date": "2014-02-21",
+        "duration_days": 1355,
+        "duration_category": "protracted",
+        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
+        "key_actors": [
+          "Ukrainian Armed Forces",
+          "Russian-backed separatists"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-ukr-mx1wsbxc",
+        "citations": [
+          {
+            "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+            "published_at": "2026-11-28T10:02:16.000Z"
+          },
+          {
+            "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
+            "published_at": "2026-11-28T18:22:24.000Z"
+          },
+          {
+            "title": "Russian Offensive Campaign Assessment, November 24, 2026 - Institute for the Study of War",
+            "source": "Institute for the Study of War",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2JjMTBsdS1sQUQyU0xPaVNLWjBrSkJOcm12WHBFTU5XMjFXTGF2Rl9tMGgwTnBaZmNLdnRzbThfRDN5Z0JfYml2OG1RdWtxRUUtMXlaWjFfYlJ2R281VVREM0J2b2Z2Unl2aUxUaVRic1VqeHR2OFFGY2gwdW9yZk4ybE9jeDYySERwM0pMa3BJY3B4NzJTamZsSWtYeW1yaThEN0M3c0lVYjha?oc=5",
+            "published_at": "2026-11-25T02:13:30.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "ind-manipur-imphal-buffer-footprint",
       "geometry": {
         "type": "Polygon",
@@ -9447,7 +9721,7 @@
     },
     {
       "type": "Feature",
-      "id": "isr-telaviv-protest-footprint",
+      "id": "isr-telaviv-protest-continues-footprint",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -9636,8 +9910,8 @@
         ]
       },
       "properties": {
-        "name": "Tel Aviv Hostage Square & Kaplan Street Civic Rally [S3 · 16km]",
-        "id": "isr-telaviv-protest",
+        "name": "Tel Aviv Civic Protests [S3 · 16km]",
+        "id": "isr-telaviv-protest-continues",
         "feature_role": "footprint_polygon",
         "country_iso": "ISR",
         "country_name": "Israel & Palestinian Territories",
@@ -9645,8 +9919,8 @@
         "conflict_type": "protest",
         "conflict_type_label": "Protests & Civil Unrest",
         "scale_level": 3,
-        "scale_label": "Tier 3 · High Intensity",
-        "estimated_impact": "High / 1000+ / Intense",
+        "scale_label": "Tier 3 · Severe",
+        "estimated_impact": "High / 10000+ / Intense",
         "coverage_radius_km": 16,
         "duration_days": 1105,
         "duration_category": "entrenched",
@@ -9661,7 +9935,7 @@
     },
     {
       "type": "Feature",
-      "id": "isr-telaviv-protest-epicenter",
+      "id": "isr-telaviv-protest-continues-epicenter",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -9670,8 +9944,8 @@
         ]
       },
       "properties": {
-        "name": "Tel Aviv Hostage Square & Kaplan Street Civic Rally (ISR · S3)",
-        "id": "isr-telaviv-protest",
+        "name": "Tel Aviv Civic Protests (ISR · S3)",
+        "id": "isr-telaviv-protest-continues",
         "feature_role": "epicenter_point",
         "country_iso": "ISR",
         "country_name": "Israel & Palestinian Territories",
@@ -9679,15 +9953,15 @@
         "conflict_type": "protest",
         "conflict_type_label": "Protests & Civil Unrest",
         "scale_level": 3,
-        "scale_label": "Tier 3 · High Intensity",
-        "estimated_impact": "High / 1000+ / Intense",
+        "scale_label": "Tier 3 · Severe",
+        "estimated_impact": "High / 10000+ / Intense",
         "geographic_coverage_type": "point_city",
         "coverage_radius_km": 16,
         "coverage_area_km2": 804,
         "start_date": "2023-10-14",
         "duration_days": 1105,
         "duration_category": "entrenched",
-        "description": "Mass civic demonstrations in central Tel Aviv demanding a hostage return deal and government accountability.",
+        "description": "Mass civic demonstrations in central Tel Aviv continue to demand a hostage return deal and government accountability.",
         "key_actors": [
           "Hostages and Missing Families Forum",
           "Civic Protest Movements",
@@ -9704,10 +9978,10 @@
             "published_at": "2026-11-23T01:03:05.000Z"
           },
           {
-            "title": "Israeli air strike kills senior Hamas security official in Gaza - Al Jazeera",
+            "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0NNLUVXTEdiZkdkb2VjX3RaZzNkdUNVbUlkbEVmOWE2QU5tRmRad0ZyeElhdDRGRjR0a2RBX0tVaFlNZlpGT0k2VExkTmthT000YWY1c2dFQzliVjZiWFJvX2djd1AwZk1BQk1SMjZaMzhGejU0SnF3ZGtXZHpRTVVTcXpaQ3NEbjlGbVgyeXpWT0FFcTlVUVF1Smx5ZEREc2VGNjQ1OVTSAa4BQVVfeXFMTThCTWx1bnk2WXlVeWtzQk56ZUJVVVNlNkFrWkF5cnNUaE9RdW54TzBVZ25JZkc1TXJVRzhBUGo1T081MGdheWdwajh1YlNQZE1mT0NsYUo2SGFpOWhlTnluYmxhRlVDdEE0dlg4MEZaS3V0cWx1aWdYbE1fOG0xX19JTlY1Z1NudW1oYjhnVXBkWGRQTjZ5VmRaVEhMM3BfT1VTSEstaHJ4ZnBnMFZn?oc=5",
-            "published_at": "2026-11-24T18:18:40.000Z"
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
+            "published_at": "2026-11-27T16:23:39.000Z"
           },
           {
             "title": "West Bank: Israeli Authorities Harass, Arrest Activists Protecting Palestinian Farmers - Human Rights Watch",
@@ -13718,281 +13992,7 @@
     },
     {
       "type": "Feature",
-      "id": "ukr-donbas-conflict-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              38.646,
-              50.4326
-            ],
-            [
-              39.0476,
-              50.4137
-            ],
-            [
-              39.4402,
-              50.3571
-            ],
-            [
-              39.8147,
-              50.2643
-            ],
-            [
-              40.1631,
-              50.1374
-            ],
-            [
-              40.4776,
-              49.9791
-            ],
-            [
-              40.7518,
-              49.793
-            ],
-            [
-              40.9801,
-              49.5832
-            ],
-            [
-              41.1581,
-              49.3542
-            ],
-            [
-              41.2829,
-              49.1109
-            ],
-            [
-              41.3526,
-              48.8584
-            ],
-            [
-              41.3665,
-              48.602
-            ],
-            [
-              41.3253,
-              48.3468
-            ],
-            [
-              41.2305,
-              48.0981
-            ],
-            [
-              41.0849,
-              47.8608
-            ],
-            [
-              40.8919,
-              47.6394
-            ],
-            [
-              40.6558,
-              47.4384
-            ],
-            [
-              40.3816,
-              47.2614
-            ],
-            [
-              40.0747,
-              47.1119
-            ],
-            [
-              39.7413,
-              46.9926
-            ],
-            [
-              39.3876,
-              46.9058
-            ],
-            [
-              39.0202,
-              46.853
-            ],
-            [
-              38.646,
-              46.8354
-            ],
-            [
-              38.2718,
-              46.853
-            ],
-            [
-              37.9044,
-              46.9058
-            ],
-            [
-              37.5507,
-              46.9926
-            ],
-            [
-              37.2173,
-              47.1119
-            ],
-            [
-              36.9104,
-              47.2614
-            ],
-            [
-              36.6362,
-              47.4384
-            ],
-            [
-              36.4001,
-              47.6394
-            ],
-            [
-              36.2071,
-              47.8608
-            ],
-            [
-              36.0615,
-              48.0981
-            ],
-            [
-              35.9667,
-              48.3468
-            ],
-            [
-              35.9255,
-              48.602
-            ],
-            [
-              35.9394,
-              48.8584
-            ],
-            [
-              36.0091,
-              49.1109
-            ],
-            [
-              36.1339,
-              49.3542
-            ],
-            [
-              36.3119,
-              49.5832
-            ],
-            [
-              36.5402,
-              49.793
-            ],
-            [
-              36.8144,
-              49.9791
-            ],
-            [
-              37.1289,
-              50.1374
-            ],
-            [
-              37.4773,
-              50.2643
-            ],
-            [
-              37.8518,
-              50.3571
-            ],
-            [
-              38.2444,
-              50.4137
-            ],
-            [
-              38.646,
-              50.4326
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict [S2 · 200km]",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "footprint_polygon",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 2,
-        "scale_label": "Tier 2 · Moderate",
-        "estimated_impact": "Impact / crowd / intensity metric",
-        "coverage_radius_km": 200,
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.36000000000000004
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ukr-donbas-conflict-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.646,
-          48.634
-        ]
-      },
-      "properties": {
-        "name": "Donbas Armed Conflict (UKR · S2)",
-        "id": "ukr-donbas-conflict",
-        "feature_role": "epicenter_point",
-        "country_iso": "UKR",
-        "country_name": "Ukraine",
-        "region_name": "Donbas Region",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 2,
-        "scale_label": "Tier 2 · Moderate",
-        "estimated_impact": "Impact / crowd / intensity metric",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 200,
-        "coverage_area_km2": 125664,
-        "start_date": "2014-02-21",
-        "duration_days": 1355,
-        "duration_category": "protracted",
-        "description": "The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.",
-        "key_actors": [
-          "Ukrainian Armed Forces",
-          "Russian-backed separatists"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mx0hcjup",
-        "citations": [
-          {
-            "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
-            "source": "The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
-            "published_at": "2026-11-23T16:00:00.000Z"
-          },
-          {
-            "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
-            "published_at": "2026-11-24T03:48:25.000Z"
-          },
-          {
-            "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
-            "source": "Council, European Union",
-            "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
-            "published_at": "2026-11-25T10:13:36.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "isr-gaza-theater-footprint",
+      "id": "isr-gaza-toxic-waste-footprint",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -14181,32 +14181,32 @@
         ]
       },
       "properties": {
-        "name": "Gaza Strip High-Intensity Military & Humanitarian Theater [S2 · 50km]",
-        "id": "isr-gaza-theater",
+        "name": "Toxic Waste Crisis in Gaza [S3 · 50km]",
+        "id": "isr-gaza-toxic-waste",
         "feature_role": "footprint_polygon",
         "country_iso": "ISR",
         "country_name": "Israel & Palestinian Territories",
         "region_name": "Gaza Strip",
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 2,
-        "scale_label": "Tier 3 · High Intensity",
-        "estimated_impact": "High / 1000+ / Intense",
+        "scale_level": 3,
+        "scale_label": "Tier 3 · Severe",
+        "estimated_impact": "High / 10000+ / Intense",
         "coverage_radius_km": 50,
-        "duration_days": 1112,
-        "duration_category": "entrenched",
-        "verification_status": "BOARD_APPROVED",
+        "duration_days": 1,
+        "duration_category": "flash",
+        "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
         "fill": "#ff2442",
-        "fill-opacity": 0.36000000000000004
+        "fill-opacity": 0.4
       }
     },
     {
       "type": "Feature",
-      "id": "isr-gaza-theater-epicenter",
+      "id": "isr-gaza-toxic-waste-epicenter",
       "geometry": {
         "type": "Point",
         "coordinates": [
@@ -14215,31 +14215,31 @@
         ]
       },
       "properties": {
-        "name": "Gaza Strip High-Intensity Military & Humanitarian Theater (ISR · S2)",
-        "id": "isr-gaza-theater",
+        "name": "Toxic Waste Crisis in Gaza (ISR · S3)",
+        "id": "isr-gaza-toxic-waste",
         "feature_role": "epicenter_point",
         "country_iso": "ISR",
         "country_name": "Israel & Palestinian Territories",
         "region_name": "Gaza Strip",
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 2,
-        "scale_label": "Tier 3 · High Intensity",
-        "estimated_impact": "High / 1000+ / Intense",
+        "scale_level": 3,
+        "scale_label": "Tier 3 · Severe",
+        "estimated_impact": "High / 10000+ / Intense",
         "geographic_coverage_type": "provincial_corridor",
         "coverage_radius_km": 50,
         "coverage_area_km2": 7854,
-        "start_date": "2023-10-07",
-        "duration_days": 1112,
-        "duration_category": "entrenched",
-        "description": "Sustained air and ground operations in northern and central Gaza alongside severe humanitarian supply constraints.",
+        "start_date": "2026-11-29",
+        "duration_days": 1,
+        "duration_category": "flash",
+        "description": "Israel's military assault has turned Gaza into a toxic wasteland, threatening the health and survival of its inhabitants.",
         "key_actors": [
           "Israel Defense Forces (IDF)",
           "Hamas / PIJ Armed Wings"
         ],
-        "verification_status": "BOARD_APPROVED",
+        "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
-        "review_case_id": "case-isr-mx0hibfb",
+        "review_case_id": "case-isr-mx1wxwnf",
         "citations": [
           {
             "title": "Environmental War Crimes: How Israel’s military assault has turned Gaza into a toxic wasteland, threatening human survival (November 2026) - ReliefWeb",
@@ -14248,10 +14248,10 @@
             "published_at": "2026-11-23T01:03:05.000Z"
           },
           {
-            "title": "Israeli air strike kills senior Hamas security official in Gaza - Al Jazeera",
+            "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU0NNLUVXTEdiZkdkb2VjX3RaZzNkdUNVbUlkbEVmOWE2QU5tRmRad0ZyeElhdDRGRjR0a2RBX0tVaFlNZlpGT0k2VExkTmthT000YWY1c2dFQzliVjZiWFJvX2djd1AwZk1BQk1SMjZaMzhGejU0SnF3ZGtXZHpRTVVTcXpaQ3NEbjlGbVgyeXpWT0FFcTlVUVF1Smx5ZEREc2VGNjQ1OVTSAa4BQVVfeXFMTThCTWx1bnk2WXlVeWtzQk56ZUJVVVNlNkFrWkF5cnNUaE9RdW54TzBVZ25JZkc1TXJVRzhBUGo1T081MGdheWdwajh1YlNQZE1mT0NsYUo2SGFpOWhlTnluYmxhRlVDdEE0dlg4MEZaS3V0cWx1aWdYbE1fOG0xX19JTlY1Z1NudW1oYjhnVXBkWGRQTjZ5VmRaVEhMM3BfT1VTSEstaHJ4ZnBnMFZn?oc=5",
-            "published_at": "2026-11-24T18:18:40.000Z"
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
+            "published_at": "2026-11-27T16:23:39.000Z"
           },
           {
             "title": "West Bank: Israeli Authorities Harass, Arrest Activists Protecting Palestinian Farmers - Human Rights Watch",
@@ -20059,7 +20059,7 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
-        "scale_label": "Tier 2 · Moderate",
+        "scale_label": "Tier 2 · Acute",
         "estimated_impact": "Impact / crowd / intensity metric",
         "coverage_radius_km": 100,
         "duration_days": 3,
@@ -20093,7 +20093,7 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
-        "scale_label": "Tier 2 · Moderate",
+        "scale_label": "Tier 2 · Acute",
         "estimated_impact": "Impact / crowd / intensity metric",
         "geographic_coverage_type": "nationwide",
         "coverage_radius_km": 100,
@@ -20111,22 +20111,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Russia’s war dead: the hidden toll of the Ukraine conflict - The Guardian",
-            "source": "The Guardian",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcHEzaFFZSHUwdzN0LS1RbTVLRlF1MFpWblFUV2l1eUtybk9fOHJzNmQzeW8zSi13TEdMWGtYTE9UTFNHbGx4UUZ6Z2UyRlJQUU1kY3hKNmtsV3V1ZkVsWWR3UmxvdDlud0NQa2VRRldnWFQwdV85R0RNZTVKaTJKbko0UV9Qa3FLR0J1S1FNSkZxM01k?oc=5",
-            "published_at": "2026-11-23T16:00:00.000Z"
+            "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+            "published_at": "2026-11-28T10:02:16.000Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, November 23, 2026 - Institute for the Study of War",
+            "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
+            "published_at": "2026-11-28T18:22:24.000Z"
+          },
+          {
+            "title": "Russian Offensive Campaign Assessment, November 24, 2026 - Institute for the Study of War",
             "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRDMwdjdWRXU2aEVmSVRTMmxFWWxWc2JsUDE5d1pDdlNsSWh6YWpJNHpsb2dHSENvd2Y5Q1JRVmx6T1hJSTlhVzFVYkl6MmdwZVZWZHRIdjNPMURyQ0sxZFlhaGJxRzM4a2dIb1hySlFjcmFQRmNUTEtqcGFYNnotT0N3azJTOVpuQks1NkotSlM0S2hmVURBZlNPX1BnbUUtTk85N0NtTW0wNXQ5?oc=5",
-            "published_at": "2026-11-24T03:48:25.000Z"
-          },
-          {
-            "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
-            "source": "Council, European Union",
-            "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
-            "published_at": "2026-11-25T10:13:36.000Z"
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQ2JjMTBsdS1sQUQyU0xPaVNLWjBrSkJOcm12WHBFTU5XMjFXTGF2Rl9tMGgwTnBaZmNLdnRzbThfRDN5Z0JfYml2OG1RdWtxRUUtMXlaWjFfYlJ2R281VVREM0J2b2Z2Unl2aUxUaVRic1VqeHR2OFFGY2gwdW9yZk4ybE9jeDYySERwM0pMa3BJY3B4NzJTamZsSWtYeW1yaThEN0M3c0lVYjha?oc=5",
+            "published_at": "2026-11-25T02:13:30.000Z"
           }
         ],
         "marker-color": "#ff2442",

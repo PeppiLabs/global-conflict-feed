@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Global Unrest — Daily Batch (2026-11-28)</name>
+    <name>Global Unrest — Daily Batch (2026-11-29)</name>
     
     <Style id="style-armed_conflict-outer">
       <LineStyle><color>eb4224ff</color><width>2.2</width></LineStyle>
@@ -1169,6 +1169,41 @@
     </Placemark>
 
     <Placemark>
+      <name>Donbas Armed Conflict [UKR · S3 · 250km]</name>
+      <styleUrl>#style-armed_conflict-outer</styleUrl>
+      <MultiGeometry>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>38.646,48.634,0</coordinates>
+        </Point>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>38.646,50.8823,0 39.203,50.8533,0 39.7443,50.7672,0 40.2548,50.6264,0 40.7207,50.4348,0 41.1296,50.1977,0 41.4715,49.9216,0 41.7385,49.6139,0 41.9248,49.2827,0 42.0276,48.9364,0 42.0458,48.5839,0 41.9808,48.2339,0 41.8359,47.8947,0 41.616,47.5745,0 41.3275,47.2808,0 40.978,47.0201,0 40.5763,46.7985,0 40.1319,46.6209,0 39.6549,46.4912,0 39.156,46.4122,0 38.646,46.3857,0 38.136,46.4122,0 37.6371,46.4912,0 37.1601,46.6209,0 36.7157,46.7985,0 36.314,47.0201,0 35.9645,47.2808,0 35.676,47.5745,0 35.4561,47.8947,0 35.3112,48.2339,0 35.2462,48.5839,0 35.2644,48.9364,0 35.3672,49.2827,0 35.5535,49.6139,0 35.8205,49.9216,0 36.1624,50.1977,0 36.5713,50.4348,0 37.0372,50.6264,0 37.5477,50.7672,0 38.089,50.8533,0 38.646,50.8823,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name>Donbas Armed Conflict (Core)</name>
+      <styleUrl>#style-armed_conflict-core</styleUrl>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>38.646,49.4884,0 38.9025,49.4717,0 39.1486,49.4222,0 39.3745,49.3421,0 39.5712,49.2344,0 39.7311,49.1036,0 39.8481,48.9547,0 39.918,48.7937,0 39.9387,48.6268,0 39.9097,48.4604,0 39.8326,48.3009,0 39.7108,48.1544,0 39.5493,48.0263,0 39.3543,47.9214,0 39.1331,47.8436,0 38.8941,47.7958,0 38.646,47.7796,0 38.3979,47.7958,0 38.1589,47.8436,0 37.9377,47.9214,0 37.7427,48.0263,0 37.5812,48.1544,0 37.4594,48.3009,0 37.3823,48.4604,0 37.3533,48.6268,0 37.374,48.7937,0 37.4439,48.9547,0 37.5609,49.1036,0 37.7208,49.2344,0 37.9175,49.3421,0 38.1434,49.4222,0 38.3895,49.4717,0 38.646,49.4884,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
       <name>Manipur Imphal–Churachandpur Ethnic Buffer Zone Clashes [IND · S3 · 45km]</name>
       <styleUrl>#style-insurgency-outer</styleUrl>
       <MultiGeometry>
@@ -1274,7 +1309,7 @@
     </Placemark>
 
     <Placemark>
-      <name>Tel Aviv Hostage Square &amp; Kaplan Street Civic Rally [ISR · S3 · 16km]</name>
+      <name>Tel Aviv Civic Protests [ISR · S3 · 16km]</name>
       <styleUrl>#style-protest-outer</styleUrl>
       <MultiGeometry>
         <Point>
@@ -1294,7 +1329,7 @@
       </MultiGeometry>
     </Placemark>
     <Placemark>
-      <name>Tel Aviv Hostage Square &amp; Kaplan Street Civic Rally (Core)</name>
+      <name>Tel Aviv Civic Protests (Core)</name>
       <styleUrl>#style-protest-core</styleUrl>
       <Polygon>
         <tessellate>1</tessellate>
@@ -1834,42 +1869,7 @@
     </Placemark>
 
     <Placemark>
-      <name>Donbas Armed Conflict [UKR · S2 · 200km]</name>
-      <styleUrl>#style-armed_conflict-outer</styleUrl>
-      <MultiGeometry>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>38.646,48.634,0</coordinates>
-        </Point>
-        <Polygon>
-          <tessellate>1</tessellate>
-          <altitudeMode>clampToGround</altitudeMode>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>38.646,50.4326,0 39.0874,50.4097,0 39.5168,50.3414,0 39.9224,50.2297,0 40.2934,50.0776,0 40.6201,49.8893,0 40.8946,49.6697,0 41.1102,49.4246,0 41.2623,49.1604,0 41.3481,48.8839,0 41.3665,48.602,0 41.3182,48.3216,0 41.2054,48.0496,0 41.0318,47.7925,0 40.8023,47.5563,0 40.5231,47.3466,0 40.201,47.1682,0 39.8438,47.025,0 39.4597,46.9205,0 39.0574,46.8567,0 38.646,46.8354,0 38.2346,46.8567,0 37.8323,46.9205,0 37.4482,47.025,0 37.091,47.1682,0 36.7689,47.3466,0 36.4897,47.5563,0 36.2602,47.7925,0 36.0866,48.0496,0 35.9738,48.3216,0 35.9255,48.602,0 35.9439,48.8839,0 36.0297,49.1604,0 36.1818,49.4246,0 36.3974,49.6697,0 36.6719,49.8893,0 36.9986,50.0776,0 37.3696,50.2297,0 37.7752,50.3414,0 38.2046,50.4097,0 38.646,50.4326,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </MultiGeometry>
-    </Placemark>
-    <Placemark>
-      <name>Donbas Armed Conflict (Core)</name>
-      <styleUrl>#style-armed_conflict-core</styleUrl>
-      <Polygon>
-        <tessellate>1</tessellate>
-        <altitudeMode>clampToGround</altitudeMode>
-        <outerBoundaryIs>
-          <LinearRing>
-            <tessellate>1</tessellate>
-            <coordinates>38.646,49.3175,0 38.8505,49.3042,0 39.0468,49.2648,0 39.2271,49.2008,0 39.3844,49.115,0 39.5124,49.0105,0 39.6064,48.8916,0 39.663,48.7629,0 39.6802,48.6294,0 39.6576,48.4962,0 39.5965,48.3685,0 39.4995,48.2511,0 39.3704,48.1484,0 39.2142,48.0643,0 39.0369,48.0019,0 38.8451,47.9635,0 38.646,47.9505,0 38.4469,47.9635,0 38.2551,48.0019,0 38.0778,48.0643,0 37.9216,48.1484,0 37.7925,48.2511,0 37.6955,48.3685,0 37.6344,48.4962,0 37.6118,48.6294,0 37.629,48.7629,0 37.6856,48.8916,0 37.7796,49.0105,0 37.9076,49.115,0 38.0649,49.2008,0 38.2452,49.2648,0 38.4415,49.3042,0 38.646,49.3175,0</coordinates>
-          </LinearRing>
-        </outerBoundaryIs>
-      </Polygon>
-    </Placemark>
-
-    <Placemark>
-      <name>Gaza Strip High-Intensity Military &amp; Humanitarian Theater [ISR · S2 · 50km]</name>
+      <name>Toxic Waste Crisis in Gaza [ISR · S3 · 50km]</name>
       <styleUrl>#style-armed_conflict-outer</styleUrl>
       <MultiGeometry>
         <Point>
@@ -1889,7 +1889,7 @@
       </MultiGeometry>
     </Placemark>
     <Placemark>
-      <name>Gaza Strip High-Intensity Military &amp; Humanitarian Theater (Core)</name>
+      <name>Toxic Waste Crisis in Gaza (Core)</name>
       <styleUrl>#style-armed_conflict-core</styleUrl>
       <Polygon>
         <tessellate>1</tessellate>
