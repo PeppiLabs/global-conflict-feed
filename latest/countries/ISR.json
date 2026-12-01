@@ -1,86 +1,86 @@
 {
-  "id": "ISR:2026-11-30",
+  "id": "ISR:2026-12-01",
   "country_iso": "ISR",
   "country_name": "Israel & Palestinian Territories",
-  "update_date": "2026-11-30",
+  "update_date": "2026-12-01",
   "overall_threat_level": 3,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-11-30 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, the conflict in Israel and the Palestinian Territories remains intense, with multiple incidents of armed conflict and protests. Israel's military operations in Gaza have led to the deaths of several humanitarian workers, including those from Doctors Without Borders, and have escalated tensions. Additionally, there are ongoing civic protests in Tel Aviv, with the Tel Aviv Civic Protests continuing to demand government accountability and a hostage return deal. The humanitarian impact is severe, with Gaza facing a toxic waste crisis and the potential for long-term health issues among its population.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Toxic Waste Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 50 km (provincial_corridor) · Duration 1d (flash) — Israel's military assault has turned Gaza into a toxic wasteland, threatening the health and survival of its inhabitants.\n- **Humanitarian Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 50 km (provincial_corridor) · Duration 1d (flash) — The deaths of humanitarian workers and the toxic waste crisis have exacerbated the humanitarian situation in Gaza.\n- **Tel Aviv Civic Protests (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv continue to demand a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe humanitarian impact is significant, with civilian casualties, including the deaths of humanitarian workers, and the creation of a toxic waste crisis in Gaza. Infrastructure has been damaged, and the health and survival of Gaza's inhabitants are at risk.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Toxic Waste Crisis in Gaza\") was escalated to the 3-Agent Review Board (`case-isr-mx3ce0pe`) and resolved via 3–0 BOARD_APPROVED.",
-  "active_conflict_count": 3,
-  "verified_count": 3,
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-12-01 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, the situation in Israel and the Palestinian Territories remains tense, with ongoing armed conflicts and protests. The European countries have called for the Palestinian Authority to hold elections, while the Israeli military continues to engage in strikes in Gaza, leading to civilian casualties and humanitarian crises. Simultaneously, protests in Tel Aviv continue, driven by demands for government accountability and a hostage return deal. The toxic waste crisis in Gaza, exacerbated by the military operations, further threatens the health and survival of the population.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Humanitarian Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 50 km (provincial_corridor) · Duration 1d (flash) — The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.\n- **Tel Aviv Civic Protests (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv continue to demand a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe humanitarian situation in Gaza has significantly worsened, with multiple incidents of civilian casualties, including the deaths of humanitarian workers and the creation of a toxic wasteland. The ongoing conflict has led to a severe health crisis, threatening the lives of the inhabitants. Additionally, the protests in Tel Aviv have resulted in increased tension and civil unrest, impacting the social and economic stability of the region.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Humanitarian Crisis in Gaza\") was escalated to the 3-Agent Review Board (`case-isr-mx4rtm10`) and resolved via 3–0 BOARD_MODIFIED.",
+  "active_conflict_count": 2,
+  "verified_count": 2,
   "disputed_count": 1,
   "citations": [
     {
-      "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
+      "title": "Eight European countries call on Palestinian Authority to hold elections - Al Jazeera",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
-      "published_at": "2026-11-27T16:23:39.000Z"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT05Jei01WDNUNDdDRlBBa1BoVF9YYnptVDNfNWt0YTBCVnBoUWlsTUtrS2V6MVFNYnNITDZ2NlBVeUt5a1IyXzJ5SjBoNlg3UGE1Vmhkd1NwQ1A3aE85LU51ZnNjYURzMVRPMmxZTFpRSEZhaklVZ181azBIMHh6cUlqZjFaUzdYQXhfNFlrdFd4VU9fcFp1aHZxMTM4YkIwdWkwR2d5OU9mZTJhSktqVUpKQ2PSAboBQVVfeXFMUHNsNTVxZEhmSDZuc0FIaGhaNlBtTW1FdEVub3NrTm5fRUdicTREYnBmWGdLVWNVbWVDbWlWU0tpdEdJckd4YklZR1RDSWtFQnhaNm4ySGVpNzR3V1hxdGxBZlU5UDJXVmwtaHBabmwzVXFJMHg2ck5OdkVVRllPV3FxNzYtZHJlUkFhdFEtbC0wc0xkdnhFeEtSay1pVWJqZVBMWjdCdU5XY3F3SjltcklWYnlHQ0JwWVFB?oc=5",
+      "published_at": "2026-11-29T04:50:27.000Z"
+    },
+    {
+      "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
+      "source": "Euro-Med Human Rights Monitor",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
+      "published_at": "2026-11-29T14:31:24.000Z"
+    },
+    {
+      "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+      "published_at": "2026-11-30T21:57:04.000Z"
+    },
+    {
+      "title": "Israeli air strike kills Hamas internal security chief in Gaza - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aWXBtVV9ybjU2N1lialNXc0EtYlJQU1NpRWdtcURtY3ZaMVZJcklRNVdpQ0xhcUUzOUhSMzJtUTY3d0FueUpTWEVKVE5QUDVlUTVVeFZNbVFHMWc?oc=5",
+      "published_at": "2026-11-24T15:35:53.000Z"
+    },
+    {
+      "title": "Israel to seek first death penalty against a Palestinian since amended law - South China Morning Post",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQblZDb0I1X0x5OWlyelpTX1B6eXNlbEt2dkZfZWRxa1JmcXRpbGZ2WXhmNkVHMV9naXdGT3BHQTA4WHVXT3lsZXJJN2o3YkphUkhhbWplUHNrN3otaVR5cHM4WGJvai1XRWM2TEozNnVLX0ZDdDBUUlBPRFRzNEhmNGQ5NVlDdExsd1BSYTAyVURRZzJYa28tOWxWakY0cG5WZ24yNVBsZHpRcjNxelpwcmprWGNhYXZhelhpSUxmeERybnpKMHU2Y0dOVEs5b29raXfSAdIBQVVfeXFMUG5WQ29CNV9MeTlpcnpaU19QenlzZWxLdnZGX2VkcWtSZnF0aWxmdll4ZjZFRzFfZ2l3Rk9wR0EwOFh1V095bGVySTdqN2JKYVJIYW1qZVBzazd6LWlUeXBzOFhib2otV0VjNkxKMzZ1S19GQ3QwVFJQT0RUczRIZjRkOTVZQ3RMbHdQUmEwMlVEUWcyWGtvLTlsVmpGNHBuVmduMjVQbGR6UXIzcXpacHJqa1hjYWF2YXpYaUlMZnhEcm56SjB1NmNHTlRLOW9va2l3?oc=5",
+      "published_at": "2026-11-29T17:06:39.000Z"
     },
     {
       "title": "MSF condemns Israeli strike that killed two of its Gaza clinic staff - DW.com",
       "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeU45emdEN0FlMGM0M1N3QUlGMmR5YmxGa3Jkd3BOWG1SOGVLckNIc1VsMFUzVWFybm1janVSeHNmcU94MG9PQ1MwTzNmb0dDUWVxdjlXR0FCUkwxWkFYWG1KUnlwNjIyZE51R3hCY25HY2hFZWNvWnRxRVVYOFFOZ1pKeEdEWHFIbWlzSVZTZEkwcGluV1lXWm9Mby0xUXh0Qmc1bU5RdjI?oc=5",
-      "published_at": "2026-11-29T11:08:25.000Z"
-    },
-    {
-      "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders - France 24",
-      "source": "France 24",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakYtQ1hZQWJZWjFhSEExcmt5TkNYaW9DQ2stLUdaTVFpa0dEUDNuVGNOTm9DbUpOSS1CajQ4RG8wOWVPYU91QjBSNUZfaE5iZ2J1Q0xQX0s2RHlWZDlCdnI3Tnh6QmZMbmlzYzVwVF9qd3laNVJYMHRVRU9DUzV1VTJpS3Z3S1gtbEJRaG1HZlA0YkF4QXhjWjdJS3JwdDJBUFZDTjV6UjNzSG5aUnc3WmpwLWlKaWo3?oc=5",
-      "published_at": "2026-11-28T13:32:17.000Z"
-    },
-    {
-      "title": "Hamas says Israel tried to kill chief’s son in Gaza - Arab News",
-      "source": "Arab News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbml1TnNydWFsUEdVSTZTSkdLQmJzeDBrdUZNaWx3cU9pYk9Ja0c5TUFyZlBibTVJQWMwdjRTTWt3WnpmaXRvRUFMMWthNkkyRTQ5NXp4a0RaX2N3ZEhEcWtKaTNzSTJyWWc3STdST3dLUkVwOEQyaVNFTHVGV3A3R1AtUzNGb1FoT2k0MmJ0X0RrZUFmSDl1SXBUQQ?oc=5",
-      "published_at": "2026-11-27T15:23:37.000Z"
-    },
-    {
-      "title": "Israeli strike in Gaza kills Hamas security chief, wife and teenage daughters - South China Morning Post",
-      "source": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaGpKZVFRWkZwb0xwRE1MbmVWT0Y0STR5Z1VmUkFGYldkWC1Oc21OQWlXbzhZSE9NdEtzZndFaE44TE5JQWJFMHFrYXNaVnV0MmhfNmNJUjQ2V19SQlhKZUtidWJRM0N2OWdtb2F1Q25LZmZrM0E3UHFUc3RyaGV6MEF2LUV2TUx1eEhNNTlzU2xIRFBwbXJnNFY3OE5CaklUUVREX1d3Rkx3S0owVUZQZTdCT2xnMWdKSXFsUHJwMnBjSkdyYzV5akxMLTJid9IBzgFBVV95cUxPSVFWTm1WdUlpOEdmbk4tdEQxZlRGTDgzeGlQelNNcmdQX092emxDWnRmcnhCQy1rTld0bENobl9PTUdwb1V0Ul9XN1pFNXRMMXlPc3ZYT1EzMDJKVjI3X0R5YkVCMzhrR3ZNQ1pPVW9WeXpjRno4SERlN3ZxSHdtZUhULXZsbm9TNXEzM0RzMnItZTFtX1E5bERqb3l0SkVMTXZ3X2ZFd3IwYmoybk5TVWpod2YxLU4wV2xqYTNJTzBYZ19TRVQzdmV1Z1BTQQ?oc=5",
-      "published_at": "2026-11-25T09:27:55.000Z"
-    },
-    {
-      "title": "Israeli army figures reveal sharp rise in Jewish attacks across occupied West Bank - Middle East Eye",
-      "source": "Middle East Eye",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdlZuRFFzTm1hRnBqZUpSWTJ4ekxKZzh4eDV5bmxTMDgySlVqLVR0dWROZGFkcThUSVl0YnRhR3VMOXNpYlJMMjR3b3ZlRmlSa2JUZEdKRnloREk1bVRCM0tNNmtqZVA2Yk9Sc3ZuVXNQVXFVNWxOeWlzOXUtblpVREhLcG9hUlpkYlc1cDFhQUNNVVFadUQ3NDI3enhOSlVrZFRsbVYxNEtfdGNKVTl5ejlUam1fOFk?oc=5",
-      "published_at": "2026-11-28T13:29:00.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOEZBRkRGOWhKOVA5X2RxQ25uM3R1bjVBN1J4dzc2R0tjVV95MTFDMzRBWUFXcFBRejBRUjZwSXNuX1Nia0g4ZFBidXNPMjhUUVZ5bHByUzJnSEJaT3JXQlM1WU8yN24zcDlXQWNSTllHSFlhLVQzN3pJbXB0NDlGQThNMWo2REo1cTFZYU9DMXVpbmxfck1ueVVVV3lQUkhfbURSRG9LMHo?oc=5",
+      "published_at": "2026-11-28T19:11:08.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-11-30T14:04:52.950Z",
+      "timestamp": "2026-12-01T14:04:41.725Z",
       "status": "COMPLETED",
-      "durationMs": 2197,
-      "message": "1. Costa Rica denies entry to UN Palestinian territories rapporteur, potentially impacting diplomatic relations.\n2. MSF condemns Israeli strike, highlighting ongoing conflict and medical humanitarian concerns.\n3. Israeli strike on Gaza kills two medics, emphasizing the humanitarian toll of military actions.\n4. Hamas accuses Israel of trying to kill a Hamas security chief, escalating tensions.\n5. Israeli strike in Gaza kills Hamas security chief, wife, and teenage daughters, intensifying the conflict.\n6. Israeli army figures reveal a rise in Jewish attacks in the occupied West Bank, reflecting ongoing security tensions."
+      "durationMs": 2094,
+      "message": "1. European countries call for Palestinian elections, while Euro-Med Monitor confirms Israeli use of Palestinians as shields.\n2. Foreign peacekeepers expected in Gaza, with sources confirming Israeli use of Palestinians as shields.\n3. Israel seeks death penalty against a Palestinian, following an amendment to the law.\n4. Israeli air strike kills Hamas internal security chief in Gaza.\n5. Israel seeks first death penalty against a Palestinian since an amendment to the law.\n6. MSF condemns Israeli strike that killed two of its Gaza clinic staff."
     },
     {
       "speaker": "Country Collector Agent (ISR)",
       "role": "country_collector",
-      "timestamp": "2026-11-30T14:05:25.701Z",
+      "timestamp": "2026-12-01T14:05:08.836Z",
       "status": "PROPOSED",
-      "durationMs": 32750,
-      "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Toxic Waste Crisis in Gaza\" [armed_conflict, Scale 3, 50km]; \"Humanitarian Crisis in Gaza\" [armed_conflict, Scale 3, 50km]; \"Tel Aviv Civic Protests\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
+      "durationMs": 27111,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Humanitarian Crisis in Gaza\" [armed_conflict, Scale 4, 100km]; \"Tel Aviv Civic Protests\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Auditing \"Toxic Waste Crisis in Gaza\" against 6 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=50 are strictly proportional to today's documented events.",
-      "timestamp": "2026-11-30T14:06:10.704Z",
+      "thinking": "Auditing \"Humanitarian Crisis in Gaza\" against 6 cited news URLs. Checking whether scale_level=4 and coverage_radius_km=100 are strictly proportional to today's documented events.",
+      "timestamp": "2026-12-01T14:05:53.840Z",
       "status": "DISAGREE_ESCALATE",
-      "durationMs": 45003,
-      "message": "[DISPUTE ESCALATION on \"Toxic Waste Crisis in Gaza\"] Veracity Auditor flagged \"Toxic Waste Crisis in Gaza\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
+      "durationMs": 45004,
+      "message": "[DISPUTE ESCALATION on \"Humanitarian Crisis in Gaza\"] Veracity Auditor flagged \"Humanitarian Crisis in Gaza\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
     },
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-11-30T14:07:15.218Z",
-      "status": "BOARD_APPROVED",
-      "reviewCaseId": "case-isr-mx3ce0pe",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_APPROVED] Adjudicated \"Toxic Waste Crisis in Gaza\" at Scale Tier 3 (50 km radius)."
+      "timestamp": "2026-12-01T14:07:03.108Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-isr-mx4rtm10",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Humanitarian Crisis in Gaza\" at Scale Tier 3 (50 km radius)."
     }
   ],
   "conflict_areas": [
@@ -88,7 +88,7 @@
       "id": "isr-telaviv-protest-continues",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-01",
       "title": "Tel Aviv Civic Protests",
       "region_name": "Tel Aviv District",
       "lat": 32.075,
@@ -97,8 +97,8 @@
       "conflict_type_label": "Protests & Civil Unrest",
       "color": "#ff9f1c",
       "scale_level": 3,
-      "scale_label": "Tier 3 · Severe",
-      "estimated_impact": "High / 1000+ / High intensity",
+      "scale_label": "Tier 3 · Moderate",
+      "estimated_impact": "Moderate / 100-1000 / Moderate",
       "geographic_coverage_type": "point_city",
       "geographic_coverage_label": "Urban Center / Point (< 20 km)",
       "coverage_radius_km": 16,
@@ -119,31 +119,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
+          "title": "Eight European countries call on Palestinian Authority to hold elections - Al Jazeera",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
-          "published_at": "2026-11-27T16:23:39.000Z"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT05Jei01WDNUNDdDRlBBa1BoVF9YYnptVDNfNWt0YTBCVnBoUWlsTUtrS2V6MVFNYnNITDZ2NlBVeUt5a1IyXzJ5SjBoNlg3UGE1Vmhkd1NwQ1A3aE85LU51ZnNjYURzMVRPMmxZTFpRSEZhaklVZ181azBIMHh6cUlqZjFaUzdYQXhfNFlrdFd4VU9fcFp1aHZxMTM4YkIwdWkwR2d5OU9mZTJhSktqVUpKQ2PSAboBQVVfeXFMUHNsNTVxZEhmSDZuc0FIaGhaNlBtTW1FdEVub3NrTm5fRUdicTREYnBmWGdLVWNVbWVDbWlWU0tpdEdJckd4YklZR1RDSWtFQnhaNm4ySGVpNzR3V1hxdGxBZlU5UDJXVmwtaHBabmwzVXFJMHg2ck5OdkVVRllPV3FxNzYtZHJlUkFhdFEtbC0wc0xkdnhFeEtSay1pVWJqZVBMWjdCdU5XY3F3SjltcklWYnlHQ0JwWVFB?oc=5",
+          "published_at": "2026-11-29T04:50:27.000Z"
         },
         {
-          "title": "MSF condemns Israeli strike that killed two of its Gaza clinic staff - DW.com",
-          "source": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeU45emdEN0FlMGM0M1N3QUlGMmR5YmxGa3Jkd3BOWG1SOGVLckNIc1VsMFUzVWFybm1janVSeHNmcU94MG9PQ1MwTzNmb0dDUWVxdjlXR0FCUkwxWkFYWG1KUnlwNjIyZE51R3hCY25HY2hFZWNvWnRxRVVYOFFOZ1pKeEdEWHFIbWlzSVZTZEkwcGluV1lXWm9Mby0xUXh0Qmc1bU5RdjI?oc=5",
-          "published_at": "2026-11-29T11:08:25.000Z"
+          "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
+          "source": "Euro-Med Human Rights Monitor",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
+          "published_at": "2026-11-29T14:31:24.000Z"
         },
         {
-          "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders - France 24",
-          "source": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakYtQ1hZQWJZWjFhSEExcmt5TkNYaW9DQ2stLUdaTVFpa0dEUDNuVGNOTm9DbUpOSS1CajQ4RG8wOWVPYU91QjBSNUZfaE5iZ2J1Q0xQX0s2RHlWZDlCdnI3Tnh6QmZMbmlzYzVwVF9qd3laNVJYMHRVRU9DUzV1VTJpS3Z3S1gtbEJRaG1HZlA0YkF4QXhjWjdJS3JwdDJBUFZDTjV6UjNzSG5aUnc3WmpwLWlKaWo3?oc=5",
-          "published_at": "2026-11-28T13:32:17.000Z"
+          "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+          "published_at": "2026-11-30T21:57:04.000Z"
         }
       ],
-      "updated_at": "2026-11-30T14:07:15.218Z"
+      "updated_at": "2026-12-01T14:07:03.108Z"
     },
     {
-      "id": "isr-gaza-humanitarian-crisis-2026",
+      "id": "isr-gaza-humanitarian-crisis-2026-updated",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-30",
+      "update_date": "2026-12-01",
       "title": "Humanitarian Crisis in Gaza",
       "region_name": "Gaza Strip",
       "lat": 31.416,
@@ -152,104 +152,150 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 3,
-      "scale_label": "Tier 3 · Severe",
-      "estimated_impact": "High / 1000+ / High intensity",
+      "scale_label": "Tier 4 · Severe",
+      "estimated_impact": "High / 1000+ / Intense",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
       "coverage_radius_km": 50,
       "coverage_area_km2": 7854,
-      "start_date": "2026-11-29",
+      "start_date": "2026-12-01",
       "duration_days": 1,
       "duration_category": "flash",
       "duration_label": "Flash (< 7 days)",
       "duration_rings": 1,
-      "description": "The deaths of humanitarian workers and the toxic waste crisis have exacerbated the humanitarian situation in Gaza.",
+      "description": "The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.",
       "key_actors": [
         "Israel Defense Forces (IDF)",
         "Hamas / PIJ Armed Wings",
         "Doctors Without Borders"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.96,
-      "review_case_id": null,
-      "citations": [
-        {
-          "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
-          "published_at": "2026-11-27T16:23:39.000Z"
-        },
-        {
-          "title": "MSF condemns Israeli strike that killed two of its Gaza clinic staff - DW.com",
-          "source": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeU45emdEN0FlMGM0M1N3QUlGMmR5YmxGa3Jkd3BOWG1SOGVLckNIc1VsMFUzVWFybm1janVSeHNmcU94MG9PQ1MwTzNmb0dDUWVxdjlXR0FCUkwxWkFYWG1KUnlwNjIyZE51R3hCY25HY2hFZWNvWnRxRVVYOFFOZ1pKeEdEWHFIbWlzSVZTZEkwcGluV1lXWm9Mby0xUXh0Qmc1bU5RdjI?oc=5",
-          "published_at": "2026-11-29T11:08:25.000Z"
-        },
-        {
-          "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders - France 24",
-          "source": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakYtQ1hZQWJZWjFhSEExcmt5TkNYaW9DQ2stLUdaTVFpa0dEUDNuVGNOTm9DbUpOSS1CajQ4RG8wOWVPYU91QjBSNUZfaE5iZ2J1Q0xQX0s2RHlWZDlCdnI3Tnh6QmZMbmlzYzVwVF9qd3laNVJYMHRVRU9DUzV1VTJpS3Z3S1gtbEJRaG1HZlA0YkF4QXhjWjdJS3JwdDJBUFZDTjV6UjNzSG5aUnc3WmpwLWlKaWo3?oc=5",
-          "published_at": "2026-11-28T13:32:17.000Z"
-        }
-      ],
-      "updated_at": "2026-11-30T14:07:15.218Z"
-    },
-    {
-      "id": "isr-gaza-toxic-waste-2026",
-      "country_iso": "ISR",
-      "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-11-30",
-      "title": "Toxic Waste Crisis in Gaza",
-      "region_name": "Gaza Strip",
-      "lat": 31.416,
-      "lon": 34.333,
-      "conflict_type": "armed_conflict",
-      "conflict_type_label": "Armed Conflict / War",
-      "color": "#ff2e4c",
-      "scale_level": 3,
-      "scale_label": "Tier 3 · Severe",
-      "estimated_impact": "High / 1000+ / High intensity",
-      "geographic_coverage_type": "provincial_corridor",
-      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 50,
-      "coverage_area_km2": 7854,
-      "start_date": "2026-11-29",
-      "duration_days": 1,
-      "duration_category": "flash",
-      "duration_label": "Flash (< 7 days)",
-      "duration_rings": 1,
-      "description": "Israel's military assault has turned Gaza into a toxic wasteland, threatening the health and survival of its inhabitants.",
-      "key_actors": [
-        "Israel Defense Forces (IDF)",
-        "Hamas / PIJ Armed Wings"
-      ],
-      "verification_status": "BOARD_APPROVED",
+      "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-isr-mx3ce0pe",
+      "review_case_id": "case-isr-mx4rtm10",
       "citations": [
         {
-          "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
+          "title": "Eight European countries call on Palestinian Authority to hold elections - Al Jazeera",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
-          "published_at": "2026-11-27T16:23:39.000Z"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT05Jei01WDNUNDdDRlBBa1BoVF9YYnptVDNfNWt0YTBCVnBoUWlsTUtrS2V6MVFNYnNITDZ2NlBVeUt5a1IyXzJ5SjBoNlg3UGE1Vmhkd1NwQ1A3aE85LU51ZnNjYURzMVRPMmxZTFpRSEZhaklVZ181azBIMHh6cUlqZjFaUzdYQXhfNFlrdFd4VU9fcFp1aHZxMTM4YkIwdWkwR2d5OU9mZTJhSktqVUpKQ2PSAboBQVVfeXFMUHNsNTVxZEhmSDZuc0FIaGhaNlBtTW1FdEVub3NrTm5fRUdicTREYnBmWGdLVWNVbWVDbWlWU0tpdEdJckd4YklZR1RDSWtFQnhaNm4ySGVpNzR3V1hxdGxBZlU5UDJXVmwtaHBabmwzVXFJMHg2ck5OdkVVRllPV3FxNzYtZHJlUkFhdFEtbC0wc0xkdnhFeEtSay1pVWJqZVBMWjdCdU5XY3F3SjltcklWYnlHQ0JwWVFB?oc=5",
+          "published_at": "2026-11-29T04:50:27.000Z"
         },
         {
-          "title": "MSF condemns Israeli strike that killed two of its Gaza clinic staff - DW.com",
-          "source": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeU45emdEN0FlMGM0M1N3QUlGMmR5YmxGa3Jkd3BOWG1SOGVLckNIc1VsMFUzVWFybm1janVSeHNmcU94MG9PQ1MwTzNmb0dDUWVxdjlXR0FCUkwxWkFYWG1KUnlwNjIyZE51R3hCY25HY2hFZWNvWnRxRVVYOFFOZ1pKeEdEWHFIbWlzSVZTZEkwcGluV1lXWm9Mby0xUXh0Qmc1bU5RdjI?oc=5",
-          "published_at": "2026-11-29T11:08:25.000Z"
+          "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
+          "source": "Euro-Med Human Rights Monitor",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
+          "published_at": "2026-11-29T14:31:24.000Z"
         },
         {
-          "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders - France 24",
-          "source": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakYtQ1hZQWJZWjFhSEExcmt5TkNYaW9DQ2stLUdaTVFpa0dEUDNuVGNOTm9DbUpOSS1CajQ4RG8wOWVPYU91QjBSNUZfaE5iZ2J1Q0xQX0s2RHlWZDlCdnI3Tnh6QmZMbmlzYzVwVF9qd3laNVJYMHRVRU9DUzV1VTJpS3Z3S1gtbEJRaG1HZlA0YkF4QXhjWjdJS3JwdDJBUFZDTjV6UjNzSG5aUnc3WmpwLWlKaWo3?oc=5",
-          "published_at": "2026-11-28T13:32:17.000Z"
+          "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+          "published_at": "2026-11-30T21:57:04.000Z"
         }
       ],
-      "updated_at": "2026-11-30T14:07:15.218Z"
+      "updated_at": "2026-12-01T14:07:03.108Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-isr-mx4rtm10",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-humanitarian-crisis-2026-updated",
+      "conflict_title": "Humanitarian Crisis in Gaza",
+      "update_date": "2026-12-01",
+      "dispute_reason": "Calibration of Scale Level (Tier 4) and Geographic Coverage Radius (100 km) for \"Humanitarian Crisis in Gaza\" against daily news citations.",
+      "collector_position": "Proposed \"Humanitarian Crisis in Gaza\" (armed_conflict, Scale Tier 4, 100 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Humanitarian Crisis in Gaza\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-01T14:07:03.108Z",
+          "message": "The news citations provided by the Country Collector Agent are mostly from reputable sources, but they lack a clear indication of the scale and spatial footprint of the humanitarian crisis in Gaza. Upon reviewing the citations, I notice that some articles mention specific locations within Gaza, such as the Israeli air strike killing Hamas internal security chief in Gaza (BBC) and the MSF condemning the Israeli strike that killed two of its Gaza clinic staff (DW.com). However, the scale level (Tier 4) and geographic coverage radius (100 km) seem to be overly broad and may not accurately capture the scope of the crisis. I recommend modifying the item to reflect a more nuanced understanding of the crisis's scale and spatial footprint, taking into account the specific locations mentioned in the citations."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-01T14:07:03.108Z",
+          "message": "The news citations provided indicate that the humanitarian crisis in Gaza is severe, with specific incidents occurring in various parts of the strip. However, the scale level (Tier 4) and geographic coverage radius (100 km) seem overly broad. A more appropriate scale level would be Tier 3, reflecting a significant humanitarian crisis, and the geographic coverage radius should be reduced to 50 km to better capture the localized nature of the crisis as described in the citations."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-01T14:07:03.108Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Humanitarian Crisis in Gaza\" is verified at Scale Tier 3 with a 50 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Humanitarian Crisis in Gaza\" at Scale Tier 3 and 50 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 100,
+          "to": 50
+        }
+      },
+      "created_at": "2026-12-01T14:07:03.108Z"
+    },
+    {
+      "id": "case-isr-mx4rqitq",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-humanitarian-crisis-2026",
+      "conflict_title": "Humanitarian Crisis in Gaza",
+      "update_date": "2026-12-01",
+      "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (50 km) for \"Humanitarian Crisis in Gaza\" against daily news citations.",
+      "collector_position": "Proposed \"Humanitarian Crisis in Gaza\" (armed_conflict, Scale Tier 3, 50 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Humanitarian Crisis in Gaza\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-01T14:04:38.990Z",
+          "message": "After reviewing the citations, I agree with the Veracity Auditor that the scale level (Tier 3) and geographic coverage radius (50 km) for the 'Humanitarian Crisis in Gaza' item may not accurately reflect the scope of the crisis. The citations from various news sources, including Al Jazeera, Euro-Med Human Rights Monitor, and Reuters, suggest a broader impact of the crisis, potentially warranting a larger scale level or a different geographic coverage radius. I recommend modifying the item to better reflect the severity and extent of the humanitarian crisis."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-01T14:04:38.990Z",
+          "message": "The cited news sources indicate a widespread humanitarian crisis affecting multiple areas within Gaza and potentially extending to neighboring regions. This suggests a broader impact than initially assessed, warranting a higher scale level (Tier 4) and a larger geographic coverage radius (100 km) to accurately reflect the crisis's extent."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nAlright, I need to weigh the Country Collector's filing against the Veracity Auditor's objection and consider the arguments from Board Seats 1 and 2. \n\nFirst, the Country Collector has set the Scale Level at Tier 3 and a Geographic Coverage Radius of 50 km for the \"Humanitarian Crisis in Gaza.\" However, the Veracity Auditor objects, pointing out discrepancies in the citations provided. \n\nLooking at Seat 1's argument, they agree with the Veracity Auditor, stating that the current scale and radius don't reflect the broader impact indicated by news sources like Al Jazeera, Euro-Med Human Rights Monitor, and Reuters. They suggest a higher scale level or larger radius. \n\nSeat 2 supports this, arguing that the crisis affects multiple areas within Gaza and possibly neighboring regions, suggesting a Tier 4 scale and a 100 km radius would be more accurate.\n\nConsidering these points, the evidence from reputable news sources does indicate a wider impact than initially assessed. Therefore, modifying the item to reflect a higher scale level and larger radius seems appropriate.\n",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-01T14:04:38.990Z",
+          "message": "The evidence from credible news sources indicates a broader impact of the humanitarian crisis in Gaza, necessitating a higher scale level and larger geographic coverage radius to accurately reflect the severity and extent of the crisis."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "The evidence from credible news sources indicates a broader impact of the humanitarian crisis in Gaza, necessitating a higher scale level and larger geographic coverage radius to accurately reflect the severity and extent of the crisis.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 100
+        }
+      },
+      "created_at": "2026-12-01T14:04:38.991Z"
+    },
     {
       "id": "case-isr-mx3ce0pe",
       "country_iso": "ISR",
@@ -3701,5 +3747,5 @@
       "created_at": "2026-10-27T13:08:55.809Z"
     }
   ],
-  "updated_at": "2026-11-30T14:07:15.218Z"
+  "updated_at": "2026-12-01T14:07:03.108Z"
 }
