@@ -1,22 +1,16 @@
 {
-  "id": "UKR:2026-12-01",
+  "id": "UKR:2026-12-02",
   "country_iso": "UKR",
   "country_name": "Ukraine",
-  "update_date": "2026-12-01",
+  "update_date": "2026-12-02",
   "overall_threat_level": 3,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-12-01 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face significant threats from Russian military activities, including armed conflicts in the Donbas region and nationwide offensive campaigns. The situation has escalated with reports of energy infrastructure attacks and ship strikes, raising concerns about the potential for further escalation. The overall threat level remains high, with ongoing armed conflicts and protests against Russian aggression.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 3 · Coverage 250 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nCivilian casualties and infrastructure damage continue to be reported, with the latest attacks on energy infrastructure resulting in 10 civilian deaths. The humanitarian situation is worsening, with increased displacement and economic strain on the population.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mx4rnu3a`) and resolved via 3–0 BOARD_APPROVED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-12-02 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face significant armed conflict and heightened tensions, with reports of energy infrastructure attacks and Russian offensive campaigns. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia. The conflict in the Donbas region remains protracted and volatile, posing a significant threat to civilians and infrastructure. The Russian offensive campaigns, while acute, have shown an escalation in scale and scope, affecting the entire nation.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 3 · Coverage 250 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nCivilian casualties and infrastructure damage have increased, with reports of 10 deaths from energy infrastructure attacks. The ongoing conflict in the Donbas region has displaced thousands and caused widespread destruction. The Russian offensive campaigns have further strained resources and infrastructure, exacerbating the humanitarian crisis.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mx6745fs`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 1,
   "citations": [
-    {
-      "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
-      "source": "Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
-      "published_at": "2026-11-28T22:45:07.000Z"
-    },
     {
       "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
       "source": "Al Jazeera",
@@ -24,10 +18,10 @@
       "published_at": "2026-11-28T18:22:24.000Z"
     },
     {
-      "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
-      "source": "Council, European Union",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
-      "published_at": "2026-11-25T10:13:36.000Z"
+      "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
+      "source": "Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
+      "published_at": "2026-11-28T22:45:07.000Z"
     },
     {
       "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike - Just Security",
@@ -36,51 +30,57 @@
       "published_at": "2026-11-29T14:54:13.000Z"
     },
     {
-      "title": "Ukraine Military Situation Report | November 25 - Hudson Institute",
-      "source": "Hudson Institute",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcXdUYjVZZ3RVS2pNQVFuMFBzUU5qUXlzdWx3WmNhZlo2SEJxWldlU19MdmNacGpXVzB4Mk11SWV6SzZId21pX1o0WE5ETnBUckJfelZ2cHBNaFVrUTBkbmlyZ1A3ajJpZFgxbG9BZWZWNEh0ZXMzcDMyTDNwUEdzdWRoLUFEcXc1RS1QalNYY1ZlUlJoQ3NmdmhyR2tOTHBiMU1nMWRMZWJ3Z201QmZ6dDdJUQ?oc=5",
-      "published_at": "2026-11-25T16:18:01.000Z"
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
+      "published_at": "2026-11-30T08:00:00.000Z"
     },
     {
-      "title": "NATO sees no Russian naval buildup in the Med after strike near Libya, but analysts warn of wider risks - Breaking Defense",
-      "source": "Breaking Defense",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdHNMczd1R3lyeFBwTkk4NXZ1dVJVSnc2QzZtX29yMXM3MFVNQWFJRFhoNk1ZUWJBU1pPYmVCbWZRc1lFcy0yTjJVS3V4ZHF5YzF2X29tRkRLSW5FWUJNbFo0RV9MV3pDSWJoRE5MQjl0VVNjQUg2d1B2THhjZm9BZlU4RFl4ZUZ0YjJHR2pyeWt6TkdTVXY3eWV5TW00MVZYSk1VZGRyRTNtaURLQVh0U2txR0FqY3ZmUTQ3UVMtalFMSF81Q2t6cXA3MDBwaHVaS1NGVmxR?oc=5",
-      "published_at": "2026-11-25T17:50:05.000Z"
+      "title": "There was no election mandate for more Ukraine military aid - Responsible Statecraft",
+      "source": "Responsible Statecraft",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vWExRZzdVZEJIZlpJWHRrV0ZDcl94N2IxdzQxdGM1N0YydmxGZXNlQkhkMW55TVRwbzVra0tLMkJvSW5jUy1WQldiamx1cmhIV2pLWjhVVVF6MFZCbVVJVFk4Zy05eUY2czFiNw?oc=5",
+      "published_at": "2026-11-30T05:07:27.000Z"
+    },
+    {
+      "title": "Zelenskyy warns of imminent major Russian attack on Ukraine's power grid - PBS",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZThseDRiUjNOOHZZUlZIaWJxOVV0U3FFQTJBdWVKTlJFS1dvUVI1WFZuN2ROcktzM003MjBWWHpJeXFRYnNvTUtKN3NjeHQtVnlnWFVfMWMxX2hld2JnczI0Rm1rd1ZFWTdtenJDeXNQMVRUZkZ2bnE1SXpOQzhqcXJZeUxzTDZkRkhrVkc1MHNaRWlROWllelBiTVhYMnJGc3ZiYjJCQ3FLd9IBrwFBVV95cUxNaVF0QkROQndLRVFva3RRYjhhVXIyUGVWMXZNTExOU0dUQ09qT21UQTRJcjV1OTcyVkVJM2xqWHI1OWs2UzF4cUhNb29PZ3owRjBYYU4tN0hZR3ZaVmFnTWdCc1FrVlg2ektua2VzRVdBUS1OUXlPN2g1QmVGYmtHWV91LUxRVXFrME1zczktaklyNDdjMzB2dWttb0NrTExWWTh6VkI1MVd3V282Q0lJ?oc=5",
+      "published_at": "2026-11-26T17:24:27.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-01T14:00:33.278Z",
+      "timestamp": "2026-12-02T14:00:35.013Z",
       "status": "COMPLETED",
-      "durationMs": 2186,
-      "message": "Headline 1: Russia's offensive campaign assessment.\nHeadline 2: Russia and Ukraine attack energy infrastructure, resulting in 10 deaths.\nHeadline 3: EU restricts trade with 15 entities linked to Russia's military and industrial complex.\nHeadline 4: Ukraine's military strike on a warship in a neutral port.\nHeadline 5: NATO sees no Russian naval buildup in the Mediterranean, but warns of wider risks.\nHeadline 6: NATO sees no Russian naval buildup in the Mediterranean, but warns of wider risks."
+      "durationMs": 2179,
+      "message": "Headline 1: Russia and Ukraine engage in energy infrastructure attacks, resulting in 10 deaths.\nHeadline 2: Assessment of Russia's offensive campaign in November 2026.\nHeadline 3: Ukraine strikes a Russian warship in a neutral port.\nHeadline 4: Ukraine's deep strikes are expanding across Russia and beyond.\nHeadline 5: There was no mandate for additional Ukraine military aid.\nHeadline 6: Zelenskyy warns of imminent major Russian attack on Ukraine's power grid."
     },
     {
       "speaker": "Country Collector Agent (UKR)",
       "role": "country_collector",
-      "timestamp": "2026-12-01T14:00:57.702Z",
+      "timestamp": "2026-12-02T14:01:01.112Z",
       "status": "PROPOSED",
-      "durationMs": 24423,
+      "durationMs": 26097,
       "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 3, 250km]; \"Russian Offensive Campaign\" [armed_conflict, Scale 2, 100km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
       "thinking": "Auditing \"Donbas Armed Conflict\" against 6 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=250 are strictly proportional to today's documented events.",
-      "timestamp": "2026-12-01T14:01:42.710Z",
+      "timestamp": "2026-12-02T14:01:46.134Z",
       "status": "DISAGREE_ESCALATE",
-      "durationMs": 45007,
+      "durationMs": 45020,
       "message": "[DISPUTE ESCALATION on \"Donbas Armed Conflict\"] Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
     },
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-12-01T14:02:33.622Z",
-      "status": "BOARD_APPROVED",
-      "reviewCaseId": "case-ukr-mx4rnu3a",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_APPROVED] The Collector's proposed scale level (Tier 3) and geographic coverage radius (250 km) are supported by credible sources, including reputable news outlets and the European Union. The evidence provided aligns with the conflict's scope and impact, as outlined in the citations. Therefore, the Collector's filing is approved."
+      "timestamp": "2026-12-02T14:02:55.241Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-ukr-mx6745fs",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 (250 km radius)."
     }
   ],
   "conflict_areas": [
@@ -88,7 +88,7 @@
       "id": "ukr-donbas-conflict",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-01",
+      "update_date": "2026-12-02",
       "title": "Donbas Armed Conflict",
       "region_name": "Donbas Region",
       "lat": 48.634,
@@ -98,7 +98,7 @@
       "color": "#ff2e4c",
       "scale_level": 3,
       "scale_label": "Tier 3 · Protracted",
-      "estimated_impact": "High / 1000 / Intense",
+      "estimated_impact": "High / 10,000+ / Intense",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
       "coverage_radius_km": 250,
@@ -113,16 +113,10 @@
         "Ukrainian Armed Forces",
         "Russian-backed separatists"
       ],
-      "verification_status": "BOARD_APPROVED",
+      "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-ukr-mx4rnu3a",
+      "review_case_id": "case-ukr-mx6745fs",
       "citations": [
-        {
-          "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
-          "source": "Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
-          "published_at": "2026-11-28T22:45:07.000Z"
-        },
         {
           "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
           "source": "Al Jazeera",
@@ -130,19 +124,25 @@
           "published_at": "2026-11-28T18:22:24.000Z"
         },
         {
-          "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
-          "source": "Council, European Union",
-          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
-          "published_at": "2026-11-25T10:13:36.000Z"
+          "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
+          "published_at": "2026-11-28T22:45:07.000Z"
+        },
+        {
+          "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike - Just Security",
+          "source": "Just Security",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmlWRi14cnJCRXVqM1I3a1ZVM09fb2dfMzFRU2dhRjZuaWxob0FrdlN2ZFowZHRzWHNJMTB0N3JWTGV4bjZ4YlJjSGR1bGpMY043QTZSS3FQQWRqUDN1OE15SEdKejhwaFhyNXVua181T1B6eW5lQXFqalJST2Uxc3BoNjY?oc=5",
+          "published_at": "2026-11-29T14:54:13.000Z"
         }
       ],
-      "updated_at": "2026-12-01T14:02:33.623Z"
+      "updated_at": "2026-12-02T14:02:55.242Z"
     },
     {
       "id": "ukr-russian-offensive",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-01",
+      "update_date": "2026-12-02",
       "title": "Russian Offensive Campaign",
       "region_name": "Nationwide",
       "lat": 48.379,
@@ -152,7 +152,7 @@
       "color": "#ff2e4c",
       "scale_level": 2,
       "scale_label": "Tier 2 · Acute",
-      "estimated_impact": "Moderate / 500 / Intense",
+      "estimated_impact": "Moderate / 1,000+ / Intense",
       "geographic_coverage_type": "nationwide",
       "geographic_coverage_label": "Nationwide / Distributed Network",
       "coverage_radius_km": 100,
@@ -162,7 +162,7 @@
       "duration_category": "acute",
       "duration_label": "Acute (7 – 30 days)",
       "duration_rings": 1,
-      "description": "Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya.",
+      "description": "Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia.",
       "key_actors": [
         "Russian Armed Forces",
         "Ukrainian Armed Forces"
@@ -172,28 +172,78 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
-          "source": "Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
-          "published_at": "2026-11-28T22:45:07.000Z"
-        },
-        {
           "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
           "source": "Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
           "published_at": "2026-11-28T18:22:24.000Z"
         },
         {
-          "title": "Russia’s war of aggression against Ukraine: EU restricts trade with 15 entities linked to Russia’s military and industrial complex - Council, European Union",
-          "source": "Council, European Union",
-          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNTnU1ZVFyZUlfUnFTX01zLVcyWEdLcjMyVmJJSllqQ1pNRVpsMmJvb1gtZ1pSSmtWd1pXYTVGTXJPenNRUXFUMndnc2pQb0pkMWRxZWxOVU1xdWxodktpamFwYnBpSU44ajFUTkFqVmxjOW1SZHZ1eFZicXhGcGREVEtGcnV2dVdnem5OQUFFOF9ReXJBYzJCRW5QUGtuU1Fqb1dON1BKZ1NhQW1rY2tHWF90RHV1ZnFrN2lWTE9SRElkMnhLZGtfcWwwUGFXRXNVSFkxczJDSWE4eXBxV1dnaDg3WFE5N3JNanhUU2RobUIzUFliVnZUNF9zTm1zUGU3TjNDa0Vwd3E0ZUlvRllpLWM3M2MyZG42U1duZXUzUkVhZVU?oc=5",
-          "published_at": "2026-11-25T10:13:36.000Z"
+          "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
+          "published_at": "2026-11-28T22:45:07.000Z"
+        },
+        {
+          "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike - Just Security",
+          "source": "Just Security",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmlWRi14cnJCRXVqM1I3a1ZVM09fb2dfMzFRU2dhRjZuaWxob0FrdlN2ZFowZHRzWHNJMTB0N3JWTGV4bjZ4YlJjSGR1bGpMY043QTZSS3FQQWRqUDN1OE15SEdKejhwaFhyNXVua181T1B6eW5lQXFqalJST2Uxc3BoNjY?oc=5",
+          "published_at": "2026-11-29T14:54:13.000Z"
         }
       ],
-      "updated_at": "2026-12-01T14:02:33.623Z"
+      "updated_at": "2026-12-02T14:02:55.242Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-ukr-mx6745fs",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-12-02",
+      "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (250 km) for \"Donbas Armed Conflict\" against daily news citations.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 250 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-02T14:02:55.240Z",
+          "message": "After reviewing the citations, I agree with the Veracity Auditor's objection to the proposed 'Donbas Armed Conflict' item. The citations provided do not consistently report on the conflict's scale and spatial footprint. Al Jazeera's article mentions attacks on energy infrastructure, while the Institute for the Study of War's report provides a broader assessment of the Russian Offensive Campaign. The other sources focus on specific aspects of the conflict, such as Ukraine's military aid and Zelenskyy's warnings. To accurately represent the conflict, I recommend modifying the item to reflect a more nuanced understanding of the situation, possibly by creating separate items for different aspects of the conflict."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-02T14:02:55.240Z",
+          "message": "The proposed scale and geographic coverage radius for the 'Donbas Armed Conflict' are appropriate given the protracted nature of the conflict and its significant impact on the region. However, the citations provided are diverse and focus on different aspects of the conflict, such as attacks on infrastructure, military campaigns, and military aid. To accurately represent the conflict, it would be beneficial to create separate items for different aspects of the conflict, such as infrastructure attacks, military campaigns, and military aid, to provide a more nuanced understanding of the situation."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-02T14:02:55.240Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Donbas Armed Conflict\" is verified at Scale Tier 3 with a 250 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 and 250 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 250,
+          "to": 250
+        }
+      },
+      "created_at": "2026-12-02T14:02:55.242Z"
+    },
     {
       "id": "case-ukr-mx4rnu3a",
       "country_iso": "UKR",
@@ -50095,5 +50145,5 @@
       "created_at": "2026-10-25T00:54:25.338Z"
     }
   ],
-  "updated_at": "2026-12-01T14:02:33.623Z"
+  "updated_at": "2026-12-02T14:02:55.242Z"
 }
