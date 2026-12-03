@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-12-02T14:07:36.686Z",
-  "batch_date": "2026-12-02",
+  "generated_at": "2026-12-03T14:07:36.198Z",
+  "batch_date": "2026-12-03",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
-    "total_countries": 338,
-    "active_hotspot_countries": 127,
+    "total_countries": 340,
+    "active_hotspot_countries": 129,
     "baseline_peaceful_countries": 211,
-    "total_conflict_areas": 75,
-    "total_review_board_cases": 1080
+    "total_conflict_areas": 77,
+    "total_review_board_cases": 1083
   },
   "taxonomy": {
     "types": {
@@ -1005,6 +1005,34 @@
       "verified_count": 3,
       "disputed_count": 1,
       "updated_at": "2026-11-30T14:07:15.218Z"
+    },
+    {
+      "id": "ISR:2026-12-03",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "update_date": "2026-12-03",
+      "overall_threat_level": 3,
+      "dominant_type": "armed_conflict",
+      "dominant_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "active_conflict_count": 3,
+      "verified_count": 3,
+      "disputed_count": 1,
+      "updated_at": "2026-12-03T14:07:31.641Z"
+    },
+    {
+      "id": "UKR:2026-12-03",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "update_date": "2026-12-03",
+      "overall_threat_level": 3,
+      "dominant_type": "armed_conflict",
+      "dominant_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "active_conflict_count": 3,
+      "verified_count": 3,
+      "disputed_count": 1,
+      "updated_at": "2026-12-03T14:02:58.260Z"
     },
     {
       "id": "BRA:2026-10-23",
@@ -6348,7 +6376,7 @@
       "id": "ukr-donbas-conflict",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-03",
       "title": "Donbas Armed Conflict",
       "region_name": "Donbas Region",
       "lat": 48.634,
@@ -6358,7 +6386,7 @@
       "color": "#ff2e4c",
       "scale_level": 3,
       "scale_label": "Tier 3 · Protracted",
-      "estimated_impact": "High / 10,000+ / Intense",
+      "estimated_impact": "High / sporadic / intense",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
       "coverage_radius_km": 250,
@@ -6373,9 +6401,9 @@
         "Ukrainian Armed Forces",
         "Russian-backed separatists"
       ],
-      "verification_status": "BOARD_MODIFIED",
+      "verification_status": "BOARD_APPROVED",
       "veracity_score": 0.94,
-      "review_case_id": "case-ukr-mx6745fs",
+      "review_case_id": "case-ukr-mx7mk2fo",
       "citations": [
         {
           "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
@@ -6384,19 +6412,19 @@
           "published_at": "2026-11-28T18:22:24.000Z"
         },
         {
-          "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
+          "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
           "source": "Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
-          "published_at": "2026-11-28T22:45:07.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
+          "published_at": "2026-12-02T03:33:13.000Z"
         },
         {
-          "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike - Just Security",
-          "source": "Just Security",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmlWRi14cnJCRXVqM1I3a1ZVM09fb2dfMzFRU2dhRjZuaWxob0FrdlN2ZFowZHRzWHNJMTB0N3JWTGV4bjZ4YlJjSGR1bGpMY043QTZSS3FQQWRqUDN1OE15SEdKejhwaFhyNXVua181T1B6eW5lQXFqalJST2Uxc3BoNjY?oc=5",
-          "published_at": "2026-11-29T14:54:13.000Z"
+          "title": "The conflict in Ukraine - The House of Commons Library",
+          "source": "The House of Commons Library",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
+          "published_at": "2026-12-01T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-12-02T14:02:55.242Z"
+      "updated_at": "2026-12-03T14:02:58.260Z"
     },
     {
       "id": "ind-manipur-imphal-buffer",
@@ -6541,7 +6569,7 @@
       "id": "isr-telaviv-protest-continues",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-03",
       "title": "Tel Aviv Civic Protests",
       "region_name": "Tel Aviv District",
       "lat": 32.075,
@@ -6551,7 +6579,7 @@
       "color": "#ff9f1c",
       "scale_level": 3,
       "scale_label": "Tier 3 · Moderate",
-      "estimated_impact": "Moderate / 1,000+ / Moderate",
+      "estimated_impact": "Impact / crowd / intensity metric: 2000",
       "geographic_coverage_type": "point_city",
       "geographic_coverage_label": "Urban Center / Point (< 20 km)",
       "coverage_radius_km": 16,
@@ -6578,19 +6606,19 @@
           "published_at": "2026-11-27T16:23:39.000Z"
         },
         {
-          "title": "Israel to seek first death penalty against a Palestinian since amended law - South China Morning Post",
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQblZDb0I1X0x5OWlyelpTX1B6eXNlbEt2dkZfZWRxa1JmcXRpbGZ2WXhmNkVHMV9naXdGT3BHQTA4WHVXT3lsZXJJN2o3YkphUkhhbWplUHNrN3otaVR5cHM4WGJvai1XRWM2TEozNnVLX0ZDdDBUUlBPRFRzNEhmNGQ5NVlDdExsd1BSYTAyVURRZzJYa28tOWxWakY0cG5WZ24yNVBsZHpRcjNxelpwcmprWGNhYXZhelhpSUxmeERybnpKMHU2Y0dOVEs5b29raXfSAdIBQVVfeXFMUG5WQ29CNV9MeTlpcnpaU19QenlzZWxLdnZGX2VkcWtSZnF0aWxmdll4ZjZFRzFfZ2l3Rk9wR0EwOFh1V095bGVySTdqN2JKYVJIYW1qZVBzazd6LWlUeXBzOFhib2otV0VjNkxKMzZ1S19GQ3QwVFJQT0RUczRIZjRkOTVZQ3RMbHdQUmEwMlVEUWcyWGtvLTlsVmpGNHBuVmduMjVQbGR6UXIzcXpacHJqa1hjYWF2YXpYaUlMZnhEcm56SjB1NmNHTlRLOW9va2l3?oc=5",
-          "published_at": "2026-11-29T17:06:39.000Z"
-        },
-        {
           "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
           "source": "Euro-Med Human Rights Monitor",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
           "published_at": "2026-11-29T14:31:24.000Z"
+        },
+        {
+          "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
+          "published_at": "2026-12-02T12:40:37.000Z"
         }
       ],
-      "updated_at": "2026-12-02T14:07:31.757Z"
+      "updated_at": "2026-12-03T14:07:31.641Z"
     },
     {
       "id": "irn-sistan-baluchestan",
@@ -7289,10 +7317,10 @@
       "updated_at": "2026-10-24T17:18:23.392Z"
     },
     {
-      "id": "isr-gaza-humanitarian-crisis-2026-updated",
+      "id": "isr-gaza-humanitarian-crisis",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-03",
       "title": "Humanitarian Crisis in Gaza",
       "region_name": "Gaza Strip",
       "lat": 31.416,
@@ -7301,16 +7329,16 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 3,
-      "scale_label": "Tier 4 · Severe",
-      "estimated_impact": "High / 10,000+ / Intense",
+      "scale_label": "Tier 3 · Moderate",
+      "estimated_impact": "Impact / crowd / intensity metric: 500",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
       "coverage_radius_km": 10,
       "coverage_area_km2": 314,
       "start_date": "2026-12-01",
-      "duration_days": 1,
-      "duration_category": "flash",
-      "duration_label": "Flash (< 7 days)",
+      "duration_days": 2,
+      "duration_category": "acute",
+      "duration_label": "Acute (7 – 30 days)",
       "duration_rings": 1,
       "description": "The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.",
       "key_actors": [
@@ -7318,9 +7346,9 @@
         "Hamas / PIJ Armed Wings",
         "Doctors Without Borders"
       ],
-      "verification_status": "BOARD_MODIFIED",
-      "veracity_score": 0.94,
-      "review_case_id": "case-isr-mx67a2st",
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
+      "review_case_id": null,
       "citations": [
         {
           "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
@@ -7329,19 +7357,19 @@
           "published_at": "2026-11-27T16:23:39.000Z"
         },
         {
-          "title": "Israel to seek first death penalty against a Palestinian since amended law - South China Morning Post",
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQblZDb0I1X0x5OWlyelpTX1B6eXNlbEt2dkZfZWRxa1JmcXRpbGZ2WXhmNkVHMV9naXdGT3BHQTA4WHVXT3lsZXJJN2o3YkphUkhhbWplUHNrN3otaVR5cHM4WGJvai1XRWM2TEozNnVLX0ZDdDBUUlBPRFRzNEhmNGQ5NVlDdExsd1BSYTAyVURRZzJYa28tOWxWakY0cG5WZ24yNVBsZHpRcjNxelpwcmprWGNhYXZhelhpSUxmeERybnpKMHU2Y0dOVEs5b29raXfSAdIBQVVfeXFMUG5WQ29CNV9MeTlpcnpaU19QenlzZWxLdnZGX2VkcWtSZnF0aWxmdll4ZjZFRzFfZ2l3Rk9wR0EwOFh1V095bGVySTdqN2JKYVJIYW1qZVBzazd6LWlUeXBzOFhib2otV0VjNkxKMzZ1S19GQ3QwVFJQT0RUczRIZjRkOTVZQ3RMbHdQUmEwMlVEUWcyWGtvLTlsVmpGNHBuVmduMjVQbGR6UXIzcXpacHJqa1hjYWF2YXpYaUlMZnhEcm56SjB1NmNHTlRLOW9va2l3?oc=5",
-          "published_at": "2026-11-29T17:06:39.000Z"
-        },
-        {
           "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
           "source": "Euro-Med Human Rights Monitor",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
           "published_at": "2026-11-29T14:31:24.000Z"
+        },
+        {
+          "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
+          "published_at": "2026-12-02T12:40:37.000Z"
         }
       ],
-      "updated_at": "2026-12-02T14:07:31.757Z"
+      "updated_at": "2026-12-03T14:07:31.641Z"
     },
     {
       "id": "ind-punjab-haryana-farmers",
@@ -8322,7 +8350,7 @@
       "id": "ukr-russian-offensive",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-03",
       "title": "Russian Offensive Campaign",
       "region_name": "Nationwide",
       "lat": 48.379,
@@ -8332,7 +8360,7 @@
       "color": "#ff2e4c",
       "scale_level": 2,
       "scale_label": "Tier 2 · Acute",
-      "estimated_impact": "Moderate / 1,000+ / Intense",
+      "estimated_impact": "Moderate / sporadic / intense",
       "geographic_coverage_type": "nationwide",
       "geographic_coverage_label": "Nationwide / Distributed Network",
       "coverage_radius_km": 100,
@@ -8358,22 +8386,280 @@
           "published_at": "2026-11-28T18:22:24.000Z"
         },
         {
-          "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
+          "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
           "source": "Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
-          "published_at": "2026-11-28T22:45:07.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
+          "published_at": "2026-12-02T03:33:13.000Z"
         },
         {
-          "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike - Just Security",
-          "source": "Just Security",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmlWRi14cnJCRXVqM1I3a1ZVM09fb2dfMzFRU2dhRjZuaWxob0FrdlN2ZFowZHRzWHNJMTB0N3JWTGV4bjZ4YlJjSGR1bGpMY043QTZSS3FQQWRqUDN1OE15SEdKejhwaFhyNXVua181T1B6eW5lQXFqalJST2Uxc3BoNjY?oc=5",
-          "published_at": "2026-11-29T14:54:13.000Z"
+          "title": "The conflict in Ukraine - The House of Commons Library",
+          "source": "The House of Commons Library",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
+          "published_at": "2026-12-01T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-12-02T14:02:55.242Z"
+      "updated_at": "2026-12-03T14:02:58.260Z"
+    },
+    {
+      "id": "isr-west-bank-settler-outposts",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "update_date": "2026-12-03",
+      "title": "Demolition of West Bank Settler Outposts",
+      "region_name": "West Bank",
+      "lat": 31.768,
+      "lon": 35.213,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 2,
+      "scale_label": "Tier 3 · Moderate",
+      "estimated_impact": "Impact / crowd / intensity metric: 1200",
+      "geographic_coverage_type": "provincial_corridor",
+      "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+      "coverage_radius_km": 20,
+      "coverage_area_km2": 1257,
+      "start_date": "2026-12-03",
+      "duration_days": 1,
+      "duration_category": "flash",
+      "duration_label": "Flash (< 7 days)",
+      "duration_rings": 1,
+      "description": "Israeli troops have demolished six settler outposts in the West Bank, leading to tensions and potential further clashes.",
+      "key_actors": [
+        "Israel Defense Forces (IDF)",
+        "Settler Groups"
+      ],
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-isr-mx7mpxdl",
+      "citations": [
+        {
+          "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
+          "published_at": "2026-11-27T16:23:39.000Z"
+        },
+        {
+          "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
+          "source": "Euro-Med Human Rights Monitor",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
+          "published_at": "2026-11-29T14:31:24.000Z"
+        },
+        {
+          "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
+          "published_at": "2026-12-02T12:40:37.000Z"
+        }
+      ],
+      "updated_at": "2026-12-03T14:07:31.641Z"
+    },
+    {
+      "id": "ukr-kyiv-kharkiv-attacks",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "update_date": "2026-12-03",
+      "title": "Kyiv and Kharkiv Attacks",
+      "region_name": "Kyiv and Kharkiv",
+      "lat": 49.838,
+      "lon": 24.029,
+      "conflict_type": "armed_conflict",
+      "conflict_type_label": "Armed Conflict / War",
+      "color": "#ff2e4c",
+      "scale_level": 1,
+      "scale_label": "Tier 1 · Flash",
+      "estimated_impact": "Low / sporadic / moderate",
+      "geographic_coverage_type": "point_city",
+      "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+      "coverage_radius_km": 50,
+      "coverage_area_km2": 7854,
+      "start_date": "2026-12-03",
+      "duration_days": 1,
+      "duration_category": "flash",
+      "duration_label": "Flash (< 7 days)",
+      "duration_rings": 1,
+      "description": "Russian attacks in Kyiv and Kharkiv have killed a total of 14 people, causing widespread concern and disruption in these major cities.",
+      "key_actors": [
+        "Russian Armed Forces",
+        "Ukrainian Armed Forces"
+      ],
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
+      "review_case_id": null,
+      "citations": [
+        {
+          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
+          "published_at": "2026-11-28T18:22:24.000Z"
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
+          "published_at": "2026-12-02T03:33:13.000Z"
+        },
+        {
+          "title": "The conflict in Ukraine - The House of Commons Library",
+          "source": "The House of Commons Library",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
+          "published_at": "2026-12-01T08:00:00.000Z"
+        }
+      ],
+      "updated_at": "2026-12-03T14:02:58.260Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-isr-mx7mpxdl",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-west-bank-settler-outposts",
+      "conflict_title": "Demolition of West Bank Settler Outposts",
+      "update_date": "2026-12-03",
+      "dispute_reason": "The scale_level and conflict_type do not align with the reported event's nature.",
+      "collector_position": "Proposed \"Demolition of West Bank Settler Outposts\" (armed_conflict, Scale Tier 3, 50 km radius).",
+      "verifier_thinking": "\nAlright, I need to audit the Country Collector Agent's proposed conflict area for Israel & Palestinian Territories regarding the demolition of West Bank settler outposts. The proposed area is in the West Bank with coordinates (31.768, 35.213), classified as an armed conflict with a scale level of 3, moderate impact, and a coverage radius of 50 km. The duration is a flash event starting on 2026-12-03 for one day.\n\nFirst, I'll check the news citations provided. The main sources are Al Jazeera, Euro-Med Human Rights Monitor, and Reuters. These all report on the demolition of settler outposts by Israeli troops, leading to tensions. However, looking at the scale level, it's set to 3 (moderate). But considering the flash nature and the specific event, maybe the scale should be lower. \n\nThe geographic coverage is set to provincial corridor with a 50 km radius. But the event is localized, so a smaller radius might be more accurate. Also, the conflict type is armed conflict, but the reports mention demolitions and tensions, which might fit more under protests or political crises rather than active armed conflict.\n\nI should suggest a lower scale level, maybe 2, a reduced coverage radius, and reclassify the conflict type. This aligns better with the nature of the event as a localized protest or political issue rather than a broader armed conflict.\n",
+      "verifier_objection": "The proposed conflict area is classified as 'armed_conflict' with a scale_level of 3, but the news reports indicate a localized event involving settler outposts, which is more akin to a protest or political crisis. The scale_level should be reduced to 2, and the conflict_type should be adjusted to 'protest' or 'political_crisis'.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-03T14:07:31.641Z",
+          "message": "The news citations indicate that the event is a localized action by the Israeli military against settler outposts, which is more akin to a protest or political crisis rather than an armed conflict. The scale_level should be reduced to 2 and the conflict_type should be adjusted to 'protest' or 'political_crisis'."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-03T14:07:31.641Z",
+          "message": "The event described involves the demolition of settler outposts by Israeli troops, which, while potentially tense, does not align with the severity and widespread nature of an armed conflict. The localized nature of the action and the involvement of settler groups suggest a political crisis or protest rather than an armed conflict. A scale level of 2 and a coverage radius of 20 km are more appropriate given the event's characteristics."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nAlright, I'm trying to figure out how to handle this case where the Country Collector has filed an item about the \"Demolition of West Bank Settler Outposts\" in Israel and the Palestinian Territories. The Veracity Auditor has objected, and I need to weigh the arguments from Board Seats 1 and 2 as the Chief Adjudicator and Board Chair.\n\nFirst, I'll look at the Country Collector's filing. They've assigned a scale_level of 3 and a conflict_type of \"armed_conflict.\" They also set a radius of 50 km. But the Veracity Auditor is pointing out that this might not align correctly with the event's nature.\n\nSeat 1, using the llama3.1:8b model, suggests that the event is more localized, involving the Israeli military against settler outposts. They argue it's more like a protest or political crisis rather than an armed conflict. Therefore, they recommend lowering the scale_level to 2 and changing the conflict_type to 'protest' or 'political_crisis.'\n\nSeat 2, with the qwen2.5-coder:14b model, agrees, stating that while the situation is tense, it doesn't match the severity of an armed conflict. They also suggest a scale_level of 2 and a radius of 20 km, considering the localized action and involvement of settler groups.\n\nI need to assess whether the scale_level and conflict_type are appropriate. The event is about demolishing outposts, which is a specific action rather than a widespread conflict. It's more of a political or protest-related incident, not an armed conflict. Therefore, adjusting the scale_level to 2 makes sense. The radius should also be reduced to 20 km to reflect the localized nature.\n\nConsidering the arguments, both Seats 1 and 2 are in agreement, and the Veracity Auditor's objection is valid. So, the final determination should be to modify the item as per their suggestions.\n",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-03T14:07:31.641Z",
+          "message": "The event is a localized political crisis rather than an armed conflict, justifying a scale_level of 2 and a radius of 20 km."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "The event is a localized political crisis rather than an armed conflict, justifying a scale_level of 2 and a radius of 20 km.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 20
+        }
+      },
+      "created_at": "2026-12-03T14:07:31.641Z"
+    },
+    {
+      "id": "case-isr-mx7mn542",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-west-bank-settler-outposts",
+      "conflict_title": "Demolition of West Bank Settler Outposts",
+      "update_date": "2026-12-03",
+      "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (50 km) for \"Demolition of West Bank Settler Outposts\" against daily news citations.",
+      "collector_position": "Proposed \"Demolition of West Bank Settler Outposts\" (armed_conflict, Scale Tier 3, 50 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Demolition of West Bank Settler Outposts\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-12-03T14:05:21.698Z",
+          "message": "The citations provided by the Collector and Verifier are consistent in reporting the demolition of six settler outposts in the West Bank. The scale level (Tier 3) and geographic coverage radius (50 km) appear to be appropriate for this event. The citations from Al Jazeera, Reuters, France 24, BBC, and Euronews.com all report on the same incident, providing a high level of veracity. Therefore, I approve the Collector's classification."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-12-03T14:05:21.698Z",
+          "message": "The scale level of Tier 3 and a geographic coverage radius of 50 km are appropriate for the demolition of six settler outposts in the West Bank, as reported by multiple news sources. The event's impact on 1000+ civilians and its potential for further clashes justify the moderate scale classification."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nAlright, I'm trying to figure out how to handle this situation. So, there's a conflict about the demolition of West Bank settler outposts in Israel and the Palestinian Territories. The Collector has filed some information, and the Veracity Auditor has objected. I need to weigh these along with the arguments from Seats 1 and 2.\n\nFirst, let me understand the details. The Collector is suggesting a Scale Level of Tier 3 and a Geographic Coverage Radius of 50 km. Seats 1 and 2 have approved this, citing multiple news sources like Al Jazeera, Reuters, France 24, BBC, and Euronews. They all report on the same incident, which involved the demolition of six outposts affecting over 1000 civilians. They think the scale and radius are appropriate.\n\nBut the Veracity Auditor is objecting. I wonder why. Maybe they're concerned about the accuracy or the scope of the coverage. Perhaps they think the radius is too broad or that the scale level isn't quite right. I need to consider both sides.\n\nLooking at the arguments, Seats 1 and 2 are confident because of the multiple sources. They see consistency across the reports, which adds credibility. They also mention the impact on civilians and potential for further clashes, justifying the Tier 3 classification. That makes sense because Tier 3 usually indicates a significant event with broader implications.\n\nOn the other hand, the Veracity Auditor might be pointing out something I'm missing. Maybe the geographic radius is too large, or the event doesn't quite meet the criteria for Tier 3. Or perhaps there's some discrepancy in the reports that hasn't been fully considered. I should check the specifics of the event and the sources again.\n\nI think the key here is to ensure that the classification accurately reflects the event's impact and geographic reach. If all the sources are consistent and the event is significant enough to affect a large area and many people, then Tier 3 and a 50 km radius seem appropriate. But if there's any doubt about the veracity or the exact scope, maybe a more cautious approach is needed.\n\nConsidering that Seats 1 and 2 have approved, and the Collector's evidence is supported by multiple reliable sources, I'm leaning towards approving as well. However, I should make sure that the radius isn't overestimated. If the outposts are within a 50 km area, and the impact is concentrated there, then it's justified. If not, maybe a smaller radius would be better.\n\nIn the end, I think the arguments for approval are stronger because of the consensus among the news sources and the event's significance. The Veracity Auditor's objection might be valid in some aspects, but without specific evidence to the contrary, I'll side with the majority.\n",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-12-03T14:05:21.698Z",
+          "message": "The Collector's classification is approved. Multiple reliable news sources corroborate the event, and the scale level and geographic coverage are deemed appropriate."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_APPROVED",
+      "final_determination": "BOARD_APPROVED",
+      "resolution_summary": "The Collector's classification is approved. Multiple reliable news sources corroborate the event, and the scale level and geographic coverage are deemed appropriate.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 50
+        }
+      },
+      "created_at": "2026-12-03T14:05:21.699Z"
+    },
+    {
+      "id": "case-ukr-mx7mk2fo",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-12-03",
+      "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (250 km) for \"Donbas Armed Conflict\" against daily news citations.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 250 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-12-03T14:02:58.260Z",
+          "message": "After reviewing the citations, I find that they all report on the ongoing conflict in Donbas, Ukraine, with varying details on the scale and geographic coverage. However, the scale level (Tier 3) and geographic coverage radius (250 km) proposed by the Collector seem reasonable and consistent with the reported events. The citations from reputable sources such as Al Jazeera, Institute for the Study of War, and The House of Commons Library provide sufficient evidence to support the proposed classification and spatial footprint. Therefore, I approve the Collector's proposal."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-12-03T14:02:58.260Z",
+          "message": "The conflict in Donbas is characterized by sporadic fighting and skirmishes, which aligns with the Tier 3 classification. The geographic coverage radius of 250 km encompasses the main areas of conflict, including the Donetsk and Luhansk regions, as reported in the cited sources. The proposed scale and radius are consistent with the reported events and the spatial extent of the conflict."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (APPROVE_COLLECTOR) and Seat 2 (APPROVE_COLLECTOR) with Veracity Auditor trace.",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-12-03T14:02:58.260Z",
+          "message": "Binding Review Board Determination (BOARD_APPROVED): \"Donbas Armed Conflict\" is verified at Scale Tier 3 with a 250 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_APPROVED",
+      "final_determination": "BOARD_APPROVED",
+      "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 and 250 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 250,
+          "to": 250
+        }
+      },
+      "created_at": "2026-12-03T14:02:58.260Z"
+    },
     {
       "id": "case-isr-mx67a2st",
       "country_iso": "ISR",
@@ -62356,16 +62642,16 @@
   ],
   "dossiers_by_iso": {
     "UKR": {
-      "id": "UKR:2026-12-02",
+      "id": "UKR:2026-12-03",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-03",
       "overall_threat_level": 3,
       "dominant_type": "armed_conflict",
       "dominant_type_label": "Armed Conflict / War",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-12-02 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face significant armed conflict and heightened tensions, with reports of energy infrastructure attacks and Russian offensive campaigns. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia. The conflict in the Donbas region remains protracted and volatile, posing a significant threat to civilians and infrastructure. The Russian offensive campaigns, while acute, have shown an escalation in scale and scope, affecting the entire nation.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 3 · Coverage 250 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nCivilian casualties and infrastructure damage have increased, with reports of 10 deaths from energy infrastructure attacks. The ongoing conflict in the Donbas region has displaced thousands and caused widespread destruction. The Russian offensive campaigns have further strained resources and infrastructure, exacerbating the humanitarian crisis.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mx6745fs`) and resolved via 3–0 BOARD_MODIFIED.",
-      "active_conflict_count": 2,
-      "verified_count": 2,
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-12-03 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face significant challenges from Russian military actions, with reports of energy infrastructure strikes and increased offensive campaigns. The conflict in the Donbas region remains protracted, while nationwide tensions are escalating, particularly in cities like Kyiv and Kharkiv. These developments underscore the ongoing threat to civilian lives and infrastructure, with potential implications for regional stability and international relations.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 3 · Coverage 250 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia.\n- **Kyiv and Kharkiv Attacks (Kyiv and Kharkiv):** `armed_conflict` · Scale Tier 1 · Coverage 50 km (point_city) · Duration 1d (flash) — Russian attacks in Kyiv and Kharkiv have killed a total of 14 people, causing widespread concern and disruption in these major cities.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nCivilian casualties and infrastructure damage have been reported in multiple regions, including Kyiv and Kharkiv. The conflict continues to disrupt daily life, with energy infrastructure strikes causing widespread power outages and impacting essential services. The situation is particularly concerning for vulnerable populations, including those in the Donbas region, who face ongoing risks from sporadic fighting and military activities.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mx7mk2fo`) and resolved via 3–0 BOARD_APPROVED.",
+      "active_conflict_count": 3,
+      "verified_count": 3,
       "disputed_count": 1,
       "citations": [
         {
@@ -62375,69 +62661,69 @@
           "published_at": "2026-11-28T18:22:24.000Z"
         },
         {
-          "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
+          "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
           "source": "Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
-          "published_at": "2026-11-28T22:45:07.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
+          "published_at": "2026-12-02T03:33:13.000Z"
         },
         {
-          "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike - Just Security",
-          "source": "Just Security",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmlWRi14cnJCRXVqM1I3a1ZVM09fb2dfMzFRU2dhRjZuaWxob0FrdlN2ZFowZHRzWHNJMTB0N3JWTGV4bjZ4YlJjSGR1bGpMY043QTZSS3FQQWRqUDN1OE15SEdKejhwaFhyNXVua181T1B6eW5lQXFqalJST2Uxc3BoNjY?oc=5",
-          "published_at": "2026-11-29T14:54:13.000Z"
+          "title": "The conflict in Ukraine - The House of Commons Library",
+          "source": "The House of Commons Library",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
+          "published_at": "2026-12-01T08:00:00.000Z"
         },
         {
-          "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond - The New York Times",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNFZjQ2xkMHo2aUpiZUIwaVp4UlV6U1k3R3gyMGFVS1RRS1VpSUFGNzZzcEVEZXBWRE8tdk9wLU13WWlNaFdRV1IxeTZnbi1UMm1Vb1dMNTIxU2lvWlhyTWU0OWNITEs1anYyRDliUTZqdHFLck42TVNPWXA3eUFYX3V3Nnd3aWVaWUFkRUpiQQ?oc=5",
-          "published_at": "2026-11-30T08:00:00.000Z"
+          "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say - PBS",
+          "source": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRG1WTlhwLW5yVTluSm92TUlyc0taMW9PejZJSllYNXpjOUpoa0JwX09tMWFucUtrZjdIX1ZBQ2xfMGRwT2VSTDFsM1YtQWpWUTlWRE1XOVVVT1VvX2xmR0YxeVM2SnFkZ0dnRGFSZm5zcC1ObGtfRlhJSFJoMzNJdklidjIzRTI1S1l5dkUxWElaUEF0QmVKZlRHZHRjVkhoeE9ORTNlcEZqVHJCcUZ4c3hXTmRlU281dFRfeWxZVUVnM015UmF3SXc0bTR2ZU3SAdQBQVVfeXFMUFJtc0dRcWFkWDBrR0FycnE0SFBadEQxbFZUZ1JuOWhqQ2VVa2V5X3hLblpZTm4yUmFOZ3JIbHRycWdEZzJ0V2NUeWtUcEowWHpkb21CRm14LWRXQ3pZT1lGQ2RTdjNhLUlvWnBuTmc0YjJhR0FTZTBoOGRXQ19vU2xKc25BZF9kLWFBek9KUHRwbFFxek8tbHlzeGw5MmpIWjRMSndGZ0kxakU2M2E2aWlOa25qeVhENEppWkR6cjFadkJTRGVNU01JRzM2QnlBVTlKLVE?oc=5",
+          "published_at": "2026-12-02T17:56:27.000Z"
+        },
+        {
+          "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
+          "source": "Hudson Institute",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
+          "published_at": "2026-12-02T17:30:01.000Z"
         },
         {
           "title": "There was no election mandate for more Ukraine military aid - Responsible Statecraft",
           "source": "Responsible Statecraft",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vWExRZzdVZEJIZlpJWHRrV0ZDcl94N2IxdzQxdGM1N0YydmxGZXNlQkhkMW55TVRwbzVra0tLMkJvSW5jUy1WQldiamx1cmhIV2pLWjhVVVF6MFZCbVVJVFk4Zy05eUY2czFiNw?oc=5",
           "published_at": "2026-11-30T05:07:27.000Z"
-        },
-        {
-          "title": "Zelenskyy warns of imminent major Russian attack on Ukraine's power grid - PBS",
-          "source": "PBS",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZThseDRiUjNOOHZZUlZIaWJxOVV0U3FFQTJBdWVKTlJFS1dvUVI1WFZuN2ROcktzM003MjBWWHpJeXFRYnNvTUtKN3NjeHQtVnlnWFVfMWMxX2hld2JnczI0Rm1rd1ZFWTdtenJDeXNQMVRUZkZ2bnE1SXpOQzhqcXJZeUxzTDZkRkhrVkc1MHNaRWlROWllelBiTVhYMnJGc3ZiYjJCQ3FLd9IBrwFBVV95cUxNaVF0QkROQndLRVFva3RRYjhhVXIyUGVWMXZNTExOU0dUQ09qT21UQTRJcjV1OTcyVkVJM2xqWHI1OWs2UzF4cUhNb29PZ3owRjBYYU4tN0hZR3ZaVmFnTWdCc1FrVlg2ektua2VzRVdBUS1OUXlPN2g1QmVGYmtHWV91LUxRVXFrME1zczktaklyNDdjMzB2dWttb0NrTExWWTh6VkI1MVd3V282Q0lJ?oc=5",
-          "published_at": "2026-11-26T17:24:27.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-02T14:00:35.013Z",
+          "timestamp": "2026-12-03T14:00:33.262Z",
           "status": "COMPLETED",
-          "durationMs": 2179,
-          "message": "Headline 1: Russia and Ukraine engage in energy infrastructure attacks, resulting in 10 deaths.\nHeadline 2: Assessment of Russia's offensive campaign in November 2026.\nHeadline 3: Ukraine strikes a Russian warship in a neutral port.\nHeadline 4: Ukraine's deep strikes are expanding across Russia and beyond.\nHeadline 5: There was no mandate for additional Ukraine military aid.\nHeadline 6: Zelenskyy warns of imminent major Russian attack on Ukraine's power grid."
+          "durationMs": 2007,
+          "message": "Headline 1: Russia and Ukraine attack energy infrastructure, resulting in 10 deaths.\nHeadline 2: Assessment of Russian offensive campaign in Ukraine.\nHeadline 3: Conflict in Ukraine, including attacks in Kyiv and Kharkiv.\nHeadline 4: Russian attacks in Kyiv and Kharkiv kill 14 people.\nHeadline 5: Ukraine's military situation report for December.\nHeadline 6: No election mandate for additional Ukraine military aid."
         },
         {
           "speaker": "Country Collector Agent (UKR)",
           "role": "country_collector",
-          "timestamp": "2026-12-02T14:01:01.112Z",
+          "timestamp": "2026-12-03T14:01:06.247Z",
           "status": "PROPOSED",
-          "durationMs": 26097,
-          "message": "Extracted 2 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 3, 250km]; \"Russian Offensive Campaign\" [armed_conflict, Scale 2, 100km]. Submitting to Veracity-Checking Auditor."
+          "durationMs": 32983,
+          "message": "Extracted 3 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 3, 250km]; \"Russian Offensive Campaign\" [armed_conflict, Scale 2, 100km]; \"Kyiv and Kharkiv Attacks\" [armed_conflict, Scale 1, 50km]. Submitting to Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
           "thinking": "Auditing \"Donbas Armed Conflict\" against 6 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=250 are strictly proportional to today's documented events.",
-          "timestamp": "2026-12-02T14:01:46.134Z",
+          "timestamp": "2026-12-03T14:01:51.253Z",
           "status": "DISAGREE_ESCALATE",
-          "durationMs": 45020,
+          "durationMs": 45005,
           "message": "[DISPUTE ESCALATION on \"Donbas Armed Conflict\"] Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
         },
         {
           "speaker": "3-Agent Review Board",
           "role": "review_board",
-          "timestamp": "2026-12-02T14:02:55.241Z",
-          "status": "BOARD_MODIFIED",
-          "reviewCaseId": "case-ukr-mx6745fs",
-          "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 (250 km radius)."
+          "timestamp": "2026-12-03T14:02:58.260Z",
+          "status": "BOARD_APPROVED",
+          "reviewCaseId": "case-ukr-mx7mk2fo",
+          "message": "[BOARD DETERMINATION 3–0 BOARD_APPROVED] Adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 (250 km radius)."
         }
       ],
       "conflict_areas": [
@@ -62445,7 +62731,7 @@
           "id": "ukr-donbas-conflict",
           "country_iso": "UKR",
           "country_name": "Ukraine",
-          "update_date": "2026-12-02",
+          "update_date": "2026-12-03",
           "title": "Donbas Armed Conflict",
           "region_name": "Donbas Region",
           "lat": 48.634,
@@ -62455,7 +62741,7 @@
           "color": "#ff2e4c",
           "scale_level": 3,
           "scale_label": "Tier 3 · Protracted",
-          "estimated_impact": "High / 10,000+ / Intense",
+          "estimated_impact": "High / sporadic / intense",
           "geographic_coverage_type": "provincial_corridor",
           "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
           "coverage_radius_km": 250,
@@ -62470,9 +62756,9 @@
             "Ukrainian Armed Forces",
             "Russian-backed separatists"
           ],
-          "verification_status": "BOARD_MODIFIED",
+          "verification_status": "BOARD_APPROVED",
           "veracity_score": 0.94,
-          "review_case_id": "case-ukr-mx6745fs",
+          "review_case_id": "case-ukr-mx7mk2fo",
           "citations": [
             {
               "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
@@ -62481,25 +62767,25 @@
               "published_at": "2026-11-28T18:22:24.000Z"
             },
             {
-              "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
+              "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
               "source": "Institute for the Study of War",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
-              "published_at": "2026-11-28T22:45:07.000Z"
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
+              "published_at": "2026-12-02T03:33:13.000Z"
             },
             {
-              "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike - Just Security",
-              "source": "Just Security",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmlWRi14cnJCRXVqM1I3a1ZVM09fb2dfMzFRU2dhRjZuaWxob0FrdlN2ZFowZHRzWHNJMTB0N3JWTGV4bjZ4YlJjSGR1bGpMY043QTZSS3FQQWRqUDN1OE15SEdKejhwaFhyNXVua181T1B6eW5lQXFqalJST2Uxc3BoNjY?oc=5",
-              "published_at": "2026-11-29T14:54:13.000Z"
+              "title": "The conflict in Ukraine - The House of Commons Library",
+              "source": "The House of Commons Library",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
+              "published_at": "2026-12-01T08:00:00.000Z"
             }
           ],
-          "updated_at": "2026-12-02T14:02:55.242Z"
+          "updated_at": "2026-12-03T14:02:58.260Z"
         },
         {
           "id": "ukr-russian-offensive",
           "country_iso": "UKR",
           "country_name": "Ukraine",
-          "update_date": "2026-12-02",
+          "update_date": "2026-12-03",
           "title": "Russian Offensive Campaign",
           "region_name": "Nationwide",
           "lat": 48.379,
@@ -62509,7 +62795,7 @@
           "color": "#ff2e4c",
           "scale_level": 2,
           "scale_label": "Tier 2 · Acute",
-          "estimated_impact": "Moderate / 1,000+ / Intense",
+          "estimated_impact": "Moderate / sporadic / intense",
           "geographic_coverage_type": "nationwide",
           "geographic_coverage_label": "Nationwide / Distributed Network",
           "coverage_radius_km": 100,
@@ -62535,22 +62821,126 @@
               "published_at": "2026-11-28T18:22:24.000Z"
             },
             {
-              "title": "Russian Offensive Campaign Assessment, November 28, 2026 - Institute for the Study of War",
+              "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
               "source": "Institute for the Study of War",
-              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhJTnlObjRDZzJ4NlM5VEV1LURndHFCOTQtOXB5dGtrenNMX2d1T3RIcWtJZUJKNGFMTnJ1WHk3RWRYVlExcXJTajd4ZEZvWXJ5U1VKZXVfeFg0cDVBVmEzVjFYeHBYd05vU3duNURUaFByN0R6emhpeFNZNlRoeS1Xc1BEUnF6dXUzVzh4QUVDTHBlYlNMZUFBVEQ5a0VoUDBLUVl5RVdJOFJ4?oc=5",
-              "published_at": "2026-11-28T22:45:07.000Z"
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
+              "published_at": "2026-12-02T03:33:13.000Z"
             },
             {
-              "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike - Just Security",
-              "source": "Just Security",
-              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmlWRi14cnJCRXVqM1I3a1ZVM09fb2dfMzFRU2dhRjZuaWxob0FrdlN2ZFowZHRzWHNJMTB0N3JWTGV4bjZ4YlJjSGR1bGpMY043QTZSS3FQQWRqUDN1OE15SEdKejhwaFhyNXVua181T1B6eW5lQXFqalJST2Uxc3BoNjY?oc=5",
-              "published_at": "2026-11-29T14:54:13.000Z"
+              "title": "The conflict in Ukraine - The House of Commons Library",
+              "source": "The House of Commons Library",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
+              "published_at": "2026-12-01T08:00:00.000Z"
             }
           ],
-          "updated_at": "2026-12-02T14:02:55.242Z"
+          "updated_at": "2026-12-03T14:02:58.260Z"
+        },
+        {
+          "id": "ukr-kyiv-kharkiv-attacks",
+          "country_iso": "UKR",
+          "country_name": "Ukraine",
+          "update_date": "2026-12-03",
+          "title": "Kyiv and Kharkiv Attacks",
+          "region_name": "Kyiv and Kharkiv",
+          "lat": 49.838,
+          "lon": 24.029,
+          "conflict_type": "armed_conflict",
+          "conflict_type_label": "Armed Conflict / War",
+          "color": "#ff2e4c",
+          "scale_level": 1,
+          "scale_label": "Tier 1 · Flash",
+          "estimated_impact": "Low / sporadic / moderate",
+          "geographic_coverage_type": "point_city",
+          "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+          "coverage_radius_km": 50,
+          "coverage_area_km2": 7854,
+          "start_date": "2026-12-03",
+          "duration_days": 1,
+          "duration_category": "flash",
+          "duration_label": "Flash (< 7 days)",
+          "duration_rings": 1,
+          "description": "Russian attacks in Kyiv and Kharkiv have killed a total of 14 people, causing widespread concern and disruption in these major cities.",
+          "key_actors": [
+            "Russian Armed Forces",
+            "Ukrainian Armed Forces"
+          ],
+          "verification_status": "VERIFIED_DIRECT",
+          "veracity_score": 0.96,
+          "review_case_id": null,
+          "citations": [
+            {
+              "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
+              "source": "Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
+              "published_at": "2026-11-28T18:22:24.000Z"
+            },
+            {
+              "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
+              "source": "Institute for the Study of War",
+              "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
+              "published_at": "2026-12-02T03:33:13.000Z"
+            },
+            {
+              "title": "The conflict in Ukraine - The House of Commons Library",
+              "source": "The House of Commons Library",
+              "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
+              "published_at": "2026-12-01T08:00:00.000Z"
+            }
+          ],
+          "updated_at": "2026-12-03T14:02:58.260Z"
         }
       ],
       "review_board_cases": [
+        {
+          "id": "case-ukr-mx7mk2fo",
+          "country_iso": "UKR",
+          "country_name": "Ukraine",
+          "conflict_area_id": "ukr-donbas-conflict",
+          "conflict_title": "Donbas Armed Conflict",
+          "update_date": "2026-12-03",
+          "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (250 km) for \"Donbas Armed Conflict\" against daily news citations.",
+          "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 250 km radius).",
+          "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+          "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+          "board_deliberation": [
+            {
+              "seat": 1,
+              "agentName": "Board Seat 1 — Source & Citation Auditor",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-12-03T14:02:58.260Z",
+              "message": "After reviewing the citations, I find that they all report on the ongoing conflict in Donbas, Ukraine, with varying details on the scale and geographic coverage. However, the scale level (Tier 3) and geographic coverage radius (250 km) proposed by the Collector seem reasonable and consistent with the reported events. The citations from reputable sources such as Al Jazeera, Institute for the Study of War, and The House of Commons Library provide sufficient evidence to support the proposed classification and spatial footprint. Therefore, I approve the Collector's proposal."
+            },
+            {
+              "seat": 2,
+              "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-12-03T14:02:58.260Z",
+              "message": "The conflict in Donbas is characterized by sporadic fighting and skirmishes, which aligns with the Tier 3 classification. The geographic coverage radius of 250 km encompasses the main areas of conflict, including the Donetsk and Luhansk regions, as reported in the cited sources. The proposed scale and radius are consistent with the reported events and the spatial extent of the conflict."
+            },
+            {
+              "seat": 3,
+              "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+              "thinking": "Synthesizing votes from Seat 1 (APPROVE_COLLECTOR) and Seat 2 (APPROVE_COLLECTOR) with Veracity Auditor trace.",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-12-03T14:02:58.260Z",
+              "message": "Binding Review Board Determination (BOARD_APPROVED): \"Donbas Armed Conflict\" is verified at Scale Tier 3 with a 250 km coverage radius."
+            }
+          ],
+          "final_vote_tally": "3–0 BOARD_APPROVED",
+          "final_determination": "BOARD_APPROVED",
+          "resolution_summary": "Review Board adjudicated \"Donbas Armed Conflict\" at Scale Tier 3 and 250 km coverage radius.",
+          "applied_changes": {
+            "scale_level": {
+              "from": 3,
+              "to": 3
+            },
+            "coverage_radius_km": {
+              "from": 250,
+              "to": 250
+            }
+          },
+          "created_at": "2026-12-03T14:02:58.260Z"
+        },
         {
           "id": "case-ukr-mx6745fs",
           "country_iso": "UKR",
@@ -112502,19 +112892,19 @@
           "created_at": "2026-10-25T00:54:25.338Z"
         }
       ],
-      "updated_at": "2026-12-02T14:02:55.242Z"
+      "updated_at": "2026-12-03T14:02:58.260Z"
     },
     "ISR": {
-      "id": "ISR:2026-12-02",
+      "id": "ISR:2026-12-03",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-12-02",
+      "update_date": "2026-12-03",
       "overall_threat_level": 3,
       "dominant_type": "armed_conflict",
       "dominant_type_label": "Armed Conflict / War",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-12-02 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday's news in Israel and the Palestinian Territories highlights ongoing tensions and humanitarian crises. Reports indicate that Israel is seeking its first death penalty against a Palestinian, raising concerns about human rights and the escalation of violence. Additionally, the humanitarian crisis in Gaza continues to worsen, with the deaths of humanitarian workers and the worsening toxic waste crisis. Simultaneously, civic protests in Tel Aviv continue to demand government accountability and a hostage return deal, reflecting broader societal discontent.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Humanitarian Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 10 km (provincial_corridor) · Duration 1d (flash) — The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.\n- **Tel Aviv Civic Protests (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv continue to demand a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe humanitarian crisis in Gaza remains severe, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants. The situation is compounded by ongoing military operations and border tensions, exacerbating the suffering of civilians.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Humanitarian Crisis in Gaza\") was escalated to the 3-Agent Review Board (`case-isr-mx67a2st`) and resolved via 3–0 BOARD_MODIFIED.",
-      "active_conflict_count": 2,
-      "verified_count": 2,
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-12-03 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, the Israeli-Palestinian conflict continues to escalate, with multiple flashpoints across the region. The Israeli military has demolished six settler outposts in the West Bank, leading to heightened tensions. Additionally, Gaza faces an acute humanitarian crisis, with Israeli strikes killing civilians and exacerbating the situation. Simultaneously, ongoing civic protests in Tel Aviv demand government accountability and a resolution to the hostage situation, highlighting the broader political and social unrest.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Demolition of West Bank Settler Outposts (West Bank):** `armed_conflict` · Scale Tier 2 · Coverage 20 km (provincial_corridor) · Duration 1d (flash) — Israeli troops have demolished six settler outposts in the West Bank, leading to tensions and potential further clashes.\n- **Humanitarian Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 10 km (provincial_corridor) · Duration 2d (acute) — The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.\n- **Tel Aviv Civic Protests (Tel Aviv District):** `protest` · Scale Tier 3 · Coverage 16 km (point_city) · Duration 1105d (entrenched) — Mass civic demonstrations in central Tel Aviv continue to demand a hostage return deal and government accountability.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants. In the West Bank, the demolition of settler outposts has further strained relations, while Tel Aviv protests underscore the need for political and social reforms.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Demolition of West Bank Settler Outposts\") was escalated to the 3-Agent Review Board (`case-isr-mx7mpxdl`) and resolved via 3–0 BOARD_MODIFIED.",
+      "active_conflict_count": 3,
+      "verified_count": 3,
       "disputed_count": 1,
       "citations": [
         {
@@ -112524,69 +112914,69 @@
           "published_at": "2026-11-27T16:23:39.000Z"
         },
         {
-          "title": "Israel to seek first death penalty against a Palestinian since amended law - South China Morning Post",
-          "source": "South China Morning Post",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQblZDb0I1X0x5OWlyelpTX1B6eXNlbEt2dkZfZWRxa1JmcXRpbGZ2WXhmNkVHMV9naXdGT3BHQTA4WHVXT3lsZXJJN2o3YkphUkhhbWplUHNrN3otaVR5cHM4WGJvai1XRWM2TEozNnVLX0ZDdDBUUlBPRFRzNEhmNGQ5NVlDdExsd1BSYTAyVURRZzJYa28tOWxWakY0cG5WZ24yNVBsZHpRcjNxelpwcmprWGNhYXZhelhpSUxmeERybnpKMHU2Y0dOVEs5b29raXfSAdIBQVVfeXFMUG5WQ29CNV9MeTlpcnpaU19QenlzZWxLdnZGX2VkcWtSZnF0aWxmdll4ZjZFRzFfZ2l3Rk9wR0EwOFh1V095bGVySTdqN2JKYVJIYW1qZVBzazd6LWlUeXBzOFhib2otV0VjNkxKMzZ1S19GQ3QwVFJQT0RUczRIZjRkOTVZQ3RMbHdQUmEwMlVEUWcyWGtvLTlsVmpGNHBuVmduMjVQbGR6UXIzcXpacHJqa1hjYWF2YXpYaUlMZnhEcm56SjB1NmNHTlRLOW9va2l3?oc=5",
-          "published_at": "2026-11-29T17:06:39.000Z"
-        },
-        {
           "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
           "source": "Euro-Med Human Rights Monitor",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
           "published_at": "2026-11-29T14:31:24.000Z"
         },
         {
-          "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+          "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
           "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
-          "published_at": "2026-11-30T21:57:04.000Z"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
+          "published_at": "2026-12-02T12:40:37.000Z"
         },
         {
-          "title": "MSF condemns Israeli strike that killed two of its Gaza clinic staff - DW.com",
-          "source": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOEZBRkRGOWhKOVA5X2RxQ25uM3R1bjVBN1J4dzc2R0tjVV95MTFDMzRBWUFXcFBRejBRUjZwSXNuX1Nia0g4ZFBidXNPMjhUUVZ5bHByUzJnSEJaT3JXQlM1WU8yN24zcDlXQWNSTllHSFlhLVQzN3pJbXB0NDlGQThNMWo2REo1cTFZYU9DMXVpbmxfck1ueVVVV3lQUkhfbURSRG9LMHo?oc=5",
-          "published_at": "2026-11-28T19:11:08.000Z"
+          "title": "Israel to seek first death penalty against a Palestinian since amended law - South China Morning Post",
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQblZDb0I1X0x5OWlyelpTX1B6eXNlbEt2dkZfZWRxa1JmcXRpbGZ2WXhmNkVHMV9naXdGT3BHQTA4WHVXT3lsZXJJN2o3YkphUkhhbWplUHNrN3otaVR5cHM4WGJvai1XRWM2TEozNnVLX0ZDdDBUUlBPRFRzNEhmNGQ5NVlDdExsd1BSYTAyVURRZzJYa28tOWxWakY0cG5WZ24yNVBsZHpRcjNxelpwcmprWGNhYXZhelhpSUxmeERybnpKMHU2Y0dOVEs5b29raXfSAdIBQVVfeXFMUG5WQ29CNV9MeTlpcnpaU19QenlzZWxLdnZGX2VkcWtSZnF0aWxmdll4ZjZFRzFfZ2l3Rk9wR0EwOFh1V095bGVySTdqN2JKYVJIYW1qZVBzazd6LWlUeXBzOFhib2otV0VjNkxKMzZ1S19GQ3QwVFJQT0RUczRIZjRkOTVZQ3RMbHdQUmEwMlVEUWcyWGtvLTlsVmpGNHBuVmduMjVQbGR6UXIzcXpacHJqa1hjYWF2YXpYaUlMZnhEcm56SjB1NmNHTlRLOW9va2l3?oc=5",
+          "published_at": "2026-11-29T17:06:39.000Z"
         },
         {
-          "title": "Israeli strike on Gaza kills two medics from Doctors Without Borders - France 24",
+          "title": "Gaza authorities say Israeli strikes kill three including girl - France 24",
           "source": "France 24",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakYtQ1hZQWJZWjFhSEExcmt5TkNYaW9DQ2stLUdaTVFpa0dEUDNuVGNOTm9DbUpOSS1CajQ4RG8wOWVPYU91QjBSNUZfaE5iZ2J1Q0xQX0s2RHlWZDlCdnI3Tnh6QmZMbmlzYzVwVF9qd3laNVJYMHRVRU9DUzV1VTJpS3Z3S1gtbEJRaG1HZlA0YkF4QXhjWjdJS3JwdDJBUFZDTjV6UjNzSG5aUnc3WmpwLWlKaWo3?oc=5",
-          "published_at": "2026-11-28T13:32:17.000Z"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaDVtempsbTQ5UzhTNmFQMWZLTG8yZ2FLYmNINTNMei1WMEEtOEVQVHpvaDBEb21Mc01ybDdFRlNDWDV2V3dMMWhZZ3pxZ0liQkFhczE5Sl95SFJTSDc4SHFxSFc2clVHZXM1Y1VwZVA3YmtxOVdFa3k0RjZjTUtqVGRxanlEdHBCUV9EWEhTRTVQNUh1M1BjLUFQRGpzZ29yNXNkMHExMTB6OVJLRFE?oc=5",
+          "published_at": "2026-11-30T18:31:16.000Z"
+        },
+        {
+          "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks - BBC",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVGlZbURMQkM5SExBZk1KQTFrS1RRY3g3V3lxVHNzUG5XeDMzaGVROEJMTnZzX0JJdWx2NkRYdk45dzNtRG9YRkp4Z1F2dFBQWVBNUnRjQTRxT3M?oc=5",
+          "published_at": "2026-12-01T06:12:20.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-02T14:05:15.390Z",
+          "timestamp": "2026-12-03T14:05:24.587Z",
           "status": "COMPLETED",
-          "durationMs": 2103,
-          "message": "Headline 1: Costa Rica denies entry to UN Palestinian territories rapporteur.\nHeadline 2: Israel seeks first death penalty against a Palestinian since amended law.\nHeadline 3: Mosquito Protocol confirms Israeli army using Palestinians as human shields.\nHeadline 4: Foreign peacekeepers expected to enter Gaza.\nHeadline 5: MSF condemns Israeli strike that killed two of its Gaza clinic staff.\nHeadline 6: Israeli strike on Gaza kills two medics from Doctors Without Borders."
+          "durationMs": 2217,
+          "message": "1. Costa Rica denies entry to UN Palestinian territories rapporteur, potentially impacting diplomatic relations.\n2. Euro-Med Monitor confirms Israeli army using Palestinians as human shields in Gaza, raising human rights concerns.\n3. Israeli troops demolish six settler outposts, highlighting ongoing West Bank crackdowns.\n4. Israel seeks first death penalty against a Palestinian since amended law, reflecting changing legal landscape.\n5. Gaza authorities report Israeli strikes killing three, including a girl, indicating continued violence in the region.\n6. Retired Israeli generals protect Palestinians from West Bank settler attacks, emphasizing the ongoing conflict."
         },
         {
           "speaker": "Country Collector Agent (ISR)",
           "role": "country_collector",
-          "timestamp": "2026-12-02T14:05:41.163Z",
+          "timestamp": "2026-12-03T14:05:57.904Z",
           "status": "PROPOSED",
-          "durationMs": 25773,
-          "message": "Extracted 2 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Humanitarian Crisis in Gaza\" [armed_conflict, Scale 4, 100km]; \"Tel Aviv Civic Protests\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
+          "durationMs": 33316,
+          "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Demolition of West Bank Settler Outposts\" [armed_conflict, Scale 3, 50km]; \"Humanitarian Crisis in Gaza\" [armed_conflict, Scale 3, 10km]; \"Tel Aviv Civic Protests\" [protest, Scale 3, 16km]. Submitting to Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "thinking": "Auditing \"Humanitarian Crisis in Gaza\" against 6 cited news URLs. Checking whether scale_level=4 and coverage_radius_km=100 are strictly proportional to today's documented events.",
-          "timestamp": "2026-12-02T14:06:26.166Z",
+          "thinking": "\nAlright, I need to audit the Country Collector Agent's proposed conflict area for Israel & Palestinian Territories regarding the demolition of West Bank settler outposts. The proposed area is in the West Bank with coordinates (31.768, 35.213), classified as an armed conflict with a scale level of 3, moderate impact, and a coverage radius of 50 km. The duration is a flash event starting on 2026-12-03 for one day.\n\nFirst, I'll check the news citations provided. The main sources are Al Jazeera, Euro-Med Human Rights Monitor, and Reuters. These all report on the demolition of settler outposts by Israeli troops, leading to tensions. However, looking at the scale level, it's set to 3 (moderate). But considering the flash nature and the specific event, maybe the scale should be lower. \n\nThe geographic coverage is set to provincial corridor with a 50 km radius. But the event is localized, so a smaller radius might be more accurate. Also, the conflict type is armed conflict, but the reports mention demolitions and tensions, which might fit more under protests or political crises rather than active armed conflict.\n\nI should suggest a lower scale level, maybe 2, a reduced coverage radius, and reclassify the conflict type. This aligns better with the nature of the event as a localized protest or political issue rather than a broader armed conflict.\n",
+          "timestamp": "2026-12-03T14:06:37.862Z",
           "status": "DISAGREE_ESCALATE",
-          "durationMs": 45003,
-          "message": "[DISPUTE ESCALATION on \"Humanitarian Crisis in Gaza\"] Veracity Auditor flagged \"Humanitarian Crisis in Gaza\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
+          "durationMs": 39956,
+          "message": "[DISPUTE ESCALATION on \"Demolition of West Bank Settler Outposts\"] The proposed conflict area is classified as 'armed_conflict' with a scale_level of 3, but the news reports indicate a localized event involving settler outposts, which is more akin to a protest or political crisis. The scale_level should be reduced to 2, and the conflict_type should be adjusted to 'protest' or 'political_crisis'."
         },
         {
           "speaker": "3-Agent Review Board",
           "role": "review_board",
-          "timestamp": "2026-12-02T14:07:31.757Z",
+          "timestamp": "2026-12-03T14:07:31.641Z",
           "status": "BOARD_MODIFIED",
-          "reviewCaseId": "case-isr-mx67a2st",
-          "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Humanitarian Crisis in Gaza\" at Scale Tier 3 (10 km radius)."
+          "reviewCaseId": "case-isr-mx7mpxdl",
+          "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] The event is a localized political crisis rather than an armed conflict, justifying a scale_level of 2 and a radius of 20 km."
         }
       ],
       "conflict_areas": [
@@ -112594,7 +112984,7 @@
           "id": "isr-telaviv-protest-continues",
           "country_iso": "ISR",
           "country_name": "Israel & Palestinian Territories",
-          "update_date": "2026-12-02",
+          "update_date": "2026-12-03",
           "title": "Tel Aviv Civic Protests",
           "region_name": "Tel Aviv District",
           "lat": 32.075,
@@ -112604,7 +112994,7 @@
           "color": "#ff9f1c",
           "scale_level": 3,
           "scale_label": "Tier 3 · Moderate",
-          "estimated_impact": "Moderate / 1,000+ / Moderate",
+          "estimated_impact": "Impact / crowd / intensity metric: 2000",
           "geographic_coverage_type": "point_city",
           "geographic_coverage_label": "Urban Center / Point (< 20 km)",
           "coverage_radius_km": 16,
@@ -112631,25 +113021,25 @@
               "published_at": "2026-11-27T16:23:39.000Z"
             },
             {
-              "title": "Israel to seek first death penalty against a Palestinian since amended law - South China Morning Post",
-              "source": "South China Morning Post",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQblZDb0I1X0x5OWlyelpTX1B6eXNlbEt2dkZfZWRxa1JmcXRpbGZ2WXhmNkVHMV9naXdGT3BHQTA4WHVXT3lsZXJJN2o3YkphUkhhbWplUHNrN3otaVR5cHM4WGJvai1XRWM2TEozNnVLX0ZDdDBUUlBPRFRzNEhmNGQ5NVlDdExsd1BSYTAyVURRZzJYa28tOWxWakY0cG5WZ24yNVBsZHpRcjNxelpwcmprWGNhYXZhelhpSUxmeERybnpKMHU2Y0dOVEs5b29raXfSAdIBQVVfeXFMUG5WQ29CNV9MeTlpcnpaU19QenlzZWxLdnZGX2VkcWtSZnF0aWxmdll4ZjZFRzFfZ2l3Rk9wR0EwOFh1V095bGVySTdqN2JKYVJIYW1qZVBzazd6LWlUeXBzOFhib2otV0VjNkxKMzZ1S19GQ3QwVFJQT0RUczRIZjRkOTVZQ3RMbHdQUmEwMlVEUWcyWGtvLTlsVmpGNHBuVmduMjVQbGR6UXIzcXpacHJqa1hjYWF2YXpYaUlMZnhEcm56SjB1NmNHTlRLOW9va2l3?oc=5",
-              "published_at": "2026-11-29T17:06:39.000Z"
-            },
-            {
               "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
               "source": "Euro-Med Human Rights Monitor",
               "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
               "published_at": "2026-11-29T14:31:24.000Z"
+            },
+            {
+              "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
+              "published_at": "2026-12-02T12:40:37.000Z"
             }
           ],
-          "updated_at": "2026-12-02T14:07:31.757Z"
+          "updated_at": "2026-12-03T14:07:31.641Z"
         },
         {
-          "id": "isr-gaza-humanitarian-crisis-2026-updated",
+          "id": "isr-gaza-humanitarian-crisis",
           "country_iso": "ISR",
           "country_name": "Israel & Palestinian Territories",
-          "update_date": "2026-12-02",
+          "update_date": "2026-12-03",
           "title": "Humanitarian Crisis in Gaza",
           "region_name": "Gaza Strip",
           "lat": 31.416,
@@ -112658,16 +113048,16 @@
           "conflict_type_label": "Armed Conflict / War",
           "color": "#ff2e4c",
           "scale_level": 3,
-          "scale_label": "Tier 4 · Severe",
-          "estimated_impact": "High / 10,000+ / Intense",
+          "scale_label": "Tier 3 · Moderate",
+          "estimated_impact": "Impact / crowd / intensity metric: 500",
           "geographic_coverage_type": "provincial_corridor",
           "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
           "coverage_radius_km": 10,
           "coverage_area_km2": 314,
           "start_date": "2026-12-01",
-          "duration_days": 1,
-          "duration_category": "flash",
-          "duration_label": "Flash (< 7 days)",
+          "duration_days": 2,
+          "duration_category": "acute",
+          "duration_label": "Acute (7 – 30 days)",
           "duration_rings": 1,
           "description": "The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.",
           "key_actors": [
@@ -112675,9 +113065,9 @@
             "Hamas / PIJ Armed Wings",
             "Doctors Without Borders"
           ],
-          "verification_status": "BOARD_MODIFIED",
-          "veracity_score": 0.94,
-          "review_case_id": "case-isr-mx67a2st",
+          "verification_status": "VERIFIED_DIRECT",
+          "veracity_score": 0.96,
+          "review_case_id": null,
           "citations": [
             {
               "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
@@ -112686,22 +113076,176 @@
               "published_at": "2026-11-27T16:23:39.000Z"
             },
             {
-              "title": "Israel to seek first death penalty against a Palestinian since amended law - South China Morning Post",
-              "source": "South China Morning Post",
-              "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQblZDb0I1X0x5OWlyelpTX1B6eXNlbEt2dkZfZWRxa1JmcXRpbGZ2WXhmNkVHMV9naXdGT3BHQTA4WHVXT3lsZXJJN2o3YkphUkhhbWplUHNrN3otaVR5cHM4WGJvai1XRWM2TEozNnVLX0ZDdDBUUlBPRFRzNEhmNGQ5NVlDdExsd1BSYTAyVURRZzJYa28tOWxWakY0cG5WZ24yNVBsZHpRcjNxelpwcmprWGNhYXZhelhpSUxmeERybnpKMHU2Y0dOVEs5b29raXfSAdIBQVVfeXFMUG5WQ29CNV9MeTlpcnpaU19QenlzZWxLdnZGX2VkcWtSZnF0aWxmdll4ZjZFRzFfZ2l3Rk9wR0EwOFh1V095bGVySTdqN2JKYVJIYW1qZVBzazd6LWlUeXBzOFhib2otV0VjNkxKMzZ1S19GQ3QwVFJQT0RUczRIZjRkOTVZQ3RMbHdQUmEwMlVEUWcyWGtvLTlsVmpGNHBuVmduMjVQbGR6UXIzcXpacHJqa1hjYWF2YXpYaUlMZnhEcm56SjB1NmNHTlRLOW9va2l3?oc=5",
-              "published_at": "2026-11-29T17:06:39.000Z"
+              "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
+              "source": "Euro-Med Human Rights Monitor",
+              "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
+              "published_at": "2026-11-29T14:31:24.000Z"
+            },
+            {
+              "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
+              "published_at": "2026-12-02T12:40:37.000Z"
+            }
+          ],
+          "updated_at": "2026-12-03T14:07:31.641Z"
+        },
+        {
+          "id": "isr-west-bank-settler-outposts",
+          "country_iso": "ISR",
+          "country_name": "Israel & Palestinian Territories",
+          "update_date": "2026-12-03",
+          "title": "Demolition of West Bank Settler Outposts",
+          "region_name": "West Bank",
+          "lat": 31.768,
+          "lon": 35.213,
+          "conflict_type": "armed_conflict",
+          "conflict_type_label": "Armed Conflict / War",
+          "color": "#ff2e4c",
+          "scale_level": 2,
+          "scale_label": "Tier 3 · Moderate",
+          "estimated_impact": "Impact / crowd / intensity metric: 1200",
+          "geographic_coverage_type": "provincial_corridor",
+          "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
+          "coverage_radius_km": 20,
+          "coverage_area_km2": 1257,
+          "start_date": "2026-12-03",
+          "duration_days": 1,
+          "duration_category": "flash",
+          "duration_label": "Flash (< 7 days)",
+          "duration_rings": 1,
+          "description": "Israeli troops have demolished six settler outposts in the West Bank, leading to tensions and potential further clashes.",
+          "key_actors": [
+            "Israel Defense Forces (IDF)",
+            "Settler Groups"
+          ],
+          "verification_status": "BOARD_MODIFIED",
+          "veracity_score": 0.94,
+          "review_case_id": "case-isr-mx7mpxdl",
+          "citations": [
+            {
+              "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
+              "source": "Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
+              "published_at": "2026-11-27T16:23:39.000Z"
             },
             {
               "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
               "source": "Euro-Med Human Rights Monitor",
               "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
               "published_at": "2026-11-29T14:31:24.000Z"
+            },
+            {
+              "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
+              "published_at": "2026-12-02T12:40:37.000Z"
             }
           ],
-          "updated_at": "2026-12-02T14:07:31.757Z"
+          "updated_at": "2026-12-03T14:07:31.641Z"
         }
       ],
       "review_board_cases": [
+        {
+          "id": "case-isr-mx7mpxdl",
+          "country_iso": "ISR",
+          "country_name": "Israel & Palestinian Territories",
+          "conflict_area_id": "isr-west-bank-settler-outposts",
+          "conflict_title": "Demolition of West Bank Settler Outposts",
+          "update_date": "2026-12-03",
+          "dispute_reason": "The scale_level and conflict_type do not align with the reported event's nature.",
+          "collector_position": "Proposed \"Demolition of West Bank Settler Outposts\" (armed_conflict, Scale Tier 3, 50 km radius).",
+          "verifier_thinking": "\nAlright, I need to audit the Country Collector Agent's proposed conflict area for Israel & Palestinian Territories regarding the demolition of West Bank settler outposts. The proposed area is in the West Bank with coordinates (31.768, 35.213), classified as an armed conflict with a scale level of 3, moderate impact, and a coverage radius of 50 km. The duration is a flash event starting on 2026-12-03 for one day.\n\nFirst, I'll check the news citations provided. The main sources are Al Jazeera, Euro-Med Human Rights Monitor, and Reuters. These all report on the demolition of settler outposts by Israeli troops, leading to tensions. However, looking at the scale level, it's set to 3 (moderate). But considering the flash nature and the specific event, maybe the scale should be lower. \n\nThe geographic coverage is set to provincial corridor with a 50 km radius. But the event is localized, so a smaller radius might be more accurate. Also, the conflict type is armed conflict, but the reports mention demolitions and tensions, which might fit more under protests or political crises rather than active armed conflict.\n\nI should suggest a lower scale level, maybe 2, a reduced coverage radius, and reclassify the conflict type. This aligns better with the nature of the event as a localized protest or political issue rather than a broader armed conflict.\n",
+          "verifier_objection": "The proposed conflict area is classified as 'armed_conflict' with a scale_level of 3, but the news reports indicate a localized event involving settler outposts, which is more akin to a protest or political crisis. The scale_level should be reduced to 2, and the conflict_type should be adjusted to 'protest' or 'political_crisis'.",
+          "board_deliberation": [
+            {
+              "seat": 1,
+              "agentName": "Board Seat 1 — Source & Citation Auditor",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-12-03T14:07:31.641Z",
+              "message": "The news citations indicate that the event is a localized action by the Israeli military against settler outposts, which is more akin to a protest or political crisis rather than an armed conflict. The scale_level should be reduced to 2 and the conflict_type should be adjusted to 'protest' or 'political_crisis'."
+            },
+            {
+              "seat": 2,
+              "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-12-03T14:07:31.641Z",
+              "message": "The event described involves the demolition of settler outposts by Israeli troops, which, while potentially tense, does not align with the severity and widespread nature of an armed conflict. The localized nature of the action and the involvement of settler groups suggest a political crisis or protest rather than an armed conflict. A scale level of 2 and a coverage radius of 20 km are more appropriate given the event's characteristics."
+            },
+            {
+              "seat": 3,
+              "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+              "thinking": "\nAlright, I'm trying to figure out how to handle this case where the Country Collector has filed an item about the \"Demolition of West Bank Settler Outposts\" in Israel and the Palestinian Territories. The Veracity Auditor has objected, and I need to weigh the arguments from Board Seats 1 and 2 as the Chief Adjudicator and Board Chair.\n\nFirst, I'll look at the Country Collector's filing. They've assigned a scale_level of 3 and a conflict_type of \"armed_conflict.\" They also set a radius of 50 km. But the Veracity Auditor is pointing out that this might not align correctly with the event's nature.\n\nSeat 1, using the llama3.1:8b model, suggests that the event is more localized, involving the Israeli military against settler outposts. They argue it's more like a protest or political crisis rather than an armed conflict. Therefore, they recommend lowering the scale_level to 2 and changing the conflict_type to 'protest' or 'political_crisis.'\n\nSeat 2, with the qwen2.5-coder:14b model, agrees, stating that while the situation is tense, it doesn't match the severity of an armed conflict. They also suggest a scale_level of 2 and a radius of 20 km, considering the localized action and involvement of settler groups.\n\nI need to assess whether the scale_level and conflict_type are appropriate. The event is about demolishing outposts, which is a specific action rather than a widespread conflict. It's more of a political or protest-related incident, not an armed conflict. Therefore, adjusting the scale_level to 2 makes sense. The radius should also be reduced to 20 km to reflect the localized nature.\n\nConsidering the arguments, both Seats 1 and 2 are in agreement, and the Veracity Auditor's objection is valid. So, the final determination should be to modify the item as per their suggestions.\n",
+              "vote": "MODIFY_ITEM",
+              "timestamp": "2026-12-03T14:07:31.641Z",
+              "message": "The event is a localized political crisis rather than an armed conflict, justifying a scale_level of 2 and a radius of 20 km."
+            }
+          ],
+          "final_vote_tally": "3–0 BOARD_MODIFIED",
+          "final_determination": "BOARD_MODIFIED",
+          "resolution_summary": "The event is a localized political crisis rather than an armed conflict, justifying a scale_level of 2 and a radius of 20 km.",
+          "applied_changes": {
+            "scale_level": {
+              "from": 3,
+              "to": 2
+            },
+            "coverage_radius_km": {
+              "from": 50,
+              "to": 20
+            }
+          },
+          "created_at": "2026-12-03T14:07:31.641Z"
+        },
+        {
+          "id": "case-isr-mx7mn542",
+          "country_iso": "ISR",
+          "country_name": "Israel & Palestinian Territories",
+          "conflict_area_id": "isr-west-bank-settler-outposts",
+          "conflict_title": "Demolition of West Bank Settler Outposts",
+          "update_date": "2026-12-03",
+          "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (50 km) for \"Demolition of West Bank Settler Outposts\" against daily news citations.",
+          "collector_position": "Proposed \"Demolition of West Bank Settler Outposts\" (armed_conflict, Scale Tier 3, 50 km radius).",
+          "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+          "verifier_objection": "Veracity Auditor flagged \"Demolition of West Bank Settler Outposts\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+          "board_deliberation": [
+            {
+              "seat": 1,
+              "agentName": "Board Seat 1 — Source & Citation Auditor",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-12-03T14:05:21.698Z",
+              "message": "The citations provided by the Collector and Verifier are consistent in reporting the demolition of six settler outposts in the West Bank. The scale level (Tier 3) and geographic coverage radius (50 km) appear to be appropriate for this event. The citations from Al Jazeera, Reuters, France 24, BBC, and Euronews.com all report on the same incident, providing a high level of veracity. Therefore, I approve the Collector's classification."
+            },
+            {
+              "seat": 2,
+              "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-12-03T14:05:21.698Z",
+              "message": "The scale level of Tier 3 and a geographic coverage radius of 50 km are appropriate for the demolition of six settler outposts in the West Bank, as reported by multiple news sources. The event's impact on 1000+ civilians and its potential for further clashes justify the moderate scale classification."
+            },
+            {
+              "seat": 3,
+              "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+              "thinking": "\nAlright, I'm trying to figure out how to handle this situation. So, there's a conflict about the demolition of West Bank settler outposts in Israel and the Palestinian Territories. The Collector has filed some information, and the Veracity Auditor has objected. I need to weigh these along with the arguments from Seats 1 and 2.\n\nFirst, let me understand the details. The Collector is suggesting a Scale Level of Tier 3 and a Geographic Coverage Radius of 50 km. Seats 1 and 2 have approved this, citing multiple news sources like Al Jazeera, Reuters, France 24, BBC, and Euronews. They all report on the same incident, which involved the demolition of six outposts affecting over 1000 civilians. They think the scale and radius are appropriate.\n\nBut the Veracity Auditor is objecting. I wonder why. Maybe they're concerned about the accuracy or the scope of the coverage. Perhaps they think the radius is too broad or that the scale level isn't quite right. I need to consider both sides.\n\nLooking at the arguments, Seats 1 and 2 are confident because of the multiple sources. They see consistency across the reports, which adds credibility. They also mention the impact on civilians and potential for further clashes, justifying the Tier 3 classification. That makes sense because Tier 3 usually indicates a significant event with broader implications.\n\nOn the other hand, the Veracity Auditor might be pointing out something I'm missing. Maybe the geographic radius is too large, or the event doesn't quite meet the criteria for Tier 3. Or perhaps there's some discrepancy in the reports that hasn't been fully considered. I should check the specifics of the event and the sources again.\n\nI think the key here is to ensure that the classification accurately reflects the event's impact and geographic reach. If all the sources are consistent and the event is significant enough to affect a large area and many people, then Tier 3 and a 50 km radius seem appropriate. But if there's any doubt about the veracity or the exact scope, maybe a more cautious approach is needed.\n\nConsidering that Seats 1 and 2 have approved, and the Collector's evidence is supported by multiple reliable sources, I'm leaning towards approving as well. However, I should make sure that the radius isn't overestimated. If the outposts are within a 50 km area, and the impact is concentrated there, then it's justified. If not, maybe a smaller radius would be better.\n\nIn the end, I think the arguments for approval are stronger because of the consensus among the news sources and the event's significance. The Veracity Auditor's objection might be valid in some aspects, but without specific evidence to the contrary, I'll side with the majority.\n",
+              "vote": "APPROVE_COLLECTOR",
+              "timestamp": "2026-12-03T14:05:21.698Z",
+              "message": "The Collector's classification is approved. Multiple reliable news sources corroborate the event, and the scale level and geographic coverage are deemed appropriate."
+            }
+          ],
+          "final_vote_tally": "3–0 BOARD_APPROVED",
+          "final_determination": "BOARD_APPROVED",
+          "resolution_summary": "The Collector's classification is approved. Multiple reliable news sources corroborate the event, and the scale level and geographic coverage are deemed appropriate.",
+          "applied_changes": {
+            "scale_level": {
+              "from": 3,
+              "to": 3
+            },
+            "coverage_radius_km": {
+              "from": 50,
+              "to": 50
+            }
+          },
+          "created_at": "2026-12-03T14:05:21.699Z"
+        },
         {
           "id": "case-isr-mx67a2st",
           "country_iso": "ISR",
@@ -116353,7 +116897,7 @@
           "created_at": "2026-10-27T13:08:55.809Z"
         }
       ],
-      "updated_at": "2026-12-02T14:07:31.757Z"
+      "updated_at": "2026-12-03T14:07:31.641Z"
     },
     "MMR": {
       "id": "MMR:2026-10-27",
