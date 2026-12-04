@@ -2,10 +2,10 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-12-03T14:07:36.199Z",
+    "generated_at": "2026-12-04T14:07:29.350Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
-    "total_conflict_areas": 77,
-    "total_features": 154,
+    "total_conflict_areas": 76,
+    "total_features": 152,
     "taxonomy": {
       "types": {
         "armed_conflict": {
@@ -8847,7 +8847,7 @@
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 3,
         "scale_label": "Tier 3 · Protracted",
-        "estimated_impact": "High / sporadic / intense",
+        "estimated_impact": "High / sporadic fighting and skirmishes",
         "coverage_radius_km": 250,
         "duration_days": 1355,
         "duration_category": "protracted",
@@ -8881,7 +8881,7 @@
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 3,
         "scale_label": "Tier 3 · Protracted",
-        "estimated_impact": "High / sporadic / intense",
+        "estimated_impact": "High / sporadic fighting and skirmishes",
         "geographic_coverage_type": "provincial_corridor",
         "coverage_radius_km": 250,
         "coverage_area_km2": 196350,
@@ -8895,8 +8895,14 @@
         ],
         "verification_status": "BOARD_APPROVED",
         "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mx7mk2fo",
+        "review_case_id": "case-ukr-mx91zpst",
         "citations": [
+          {
+            "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
+            "source": "ACLED",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
+            "published_at": "2026-12-03T17:52:58.000Z"
+          },
           {
             "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
             "source": "Al Jazeera",
@@ -8904,16 +8910,10 @@
             "published_at": "2026-11-28T18:22:24.000Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
-            "published_at": "2026-12-02T03:33:13.000Z"
-          },
-          {
-            "title": "The conflict in Ukraine - The House of Commons Library",
-            "source": "The House of Commons Library",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
-            "published_at": "2026-12-01T08:00:00.000Z"
+            "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
+            "source": "Hudson Institute",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
+            "published_at": "2026-12-02T17:30:01.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -9716,281 +9716,6 @@
           }
         ],
         "marker-color": "#ffe600",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "isr-telaviv-protest-continues-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              34.787,
-              32.2189
-            ],
-            [
-              34.8112,
-              32.2174
-            ],
-            [
-              34.8349,
-              32.2131
-            ],
-            [
-              34.8576,
-              32.2059
-            ],
-            [
-              34.8789,
-              32.196
-            ],
-            [
-              34.8983,
-              32.1837
-            ],
-            [
-              34.9155,
-              32.1692
-            ],
-            [
-              34.93,
-              32.1527
-            ],
-            [
-              34.9416,
-              32.1347
-            ],
-            [
-              34.95,
-              32.1154
-            ],
-            [
-              34.9551,
-              32.0954
-            ],
-            [
-              34.9568,
-              32.0749
-            ],
-            [
-              34.955,
-              32.0544
-            ],
-            [
-              34.9499,
-              32.0344
-            ],
-            [
-              34.9414,
-              32.0151
-            ],
-            [
-              34.9297,
-              31.9971
-            ],
-            [
-              34.9152,
-              31.9807
-            ],
-            [
-              34.8981,
-              31.9662
-            ],
-            [
-              34.8787,
-              31.9539
-            ],
-            [
-              34.8574,
-              31.9441
-            ],
-            [
-              34.8348,
-              31.9369
-            ],
-            [
-              34.8111,
-              31.9326
-            ],
-            [
-              34.787,
-              31.9311
-            ],
-            [
-              34.7629,
-              31.9326
-            ],
-            [
-              34.7392,
-              31.9369
-            ],
-            [
-              34.7166,
-              31.9441
-            ],
-            [
-              34.6953,
-              31.9539
-            ],
-            [
-              34.6759,
-              31.9662
-            ],
-            [
-              34.6588,
-              31.9807
-            ],
-            [
-              34.6443,
-              31.9971
-            ],
-            [
-              34.6326,
-              32.0151
-            ],
-            [
-              34.6241,
-              32.0344
-            ],
-            [
-              34.619,
-              32.0544
-            ],
-            [
-              34.6172,
-              32.0749
-            ],
-            [
-              34.6189,
-              32.0954
-            ],
-            [
-              34.624,
-              32.1154
-            ],
-            [
-              34.6324,
-              32.1347
-            ],
-            [
-              34.644,
-              32.1527
-            ],
-            [
-              34.6585,
-              32.1692
-            ],
-            [
-              34.6757,
-              32.1837
-            ],
-            [
-              34.6951,
-              32.196
-            ],
-            [
-              34.7164,
-              32.2059
-            ],
-            [
-              34.7391,
-              32.2131
-            ],
-            [
-              34.7628,
-              32.2174
-            ],
-            [
-              34.787,
-              32.2189
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Tel Aviv Civic Protests [S3 · 16km]",
-        "id": "isr-telaviv-protest-continues",
-        "feature_role": "footprint_polygon",
-        "country_iso": "ISR",
-        "country_name": "Israel & Palestinian Territories",
-        "region_name": "Tel Aviv District",
-        "conflict_type": "protest",
-        "conflict_type_label": "Protests & Civil Unrest",
-        "scale_level": 3,
-        "scale_label": "Tier 3 · Moderate",
-        "estimated_impact": "Impact / crowd / intensity metric: 2000",
-        "coverage_radius_km": 16,
-        "duration_days": 1105,
-        "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
-        "stroke": "#ff9f1c",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff9f1c",
-        "fill-opacity": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "isr-telaviv-protest-continues-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.787,
-          32.075
-        ]
-      },
-      "properties": {
-        "name": "Tel Aviv Civic Protests (ISR · S3)",
-        "id": "isr-telaviv-protest-continues",
-        "feature_role": "epicenter_point",
-        "country_iso": "ISR",
-        "country_name": "Israel & Palestinian Territories",
-        "region_name": "Tel Aviv District",
-        "conflict_type": "protest",
-        "conflict_type_label": "Protests & Civil Unrest",
-        "scale_level": 3,
-        "scale_label": "Tier 3 · Moderate",
-        "estimated_impact": "Impact / crowd / intensity metric: 2000",
-        "geographic_coverage_type": "point_city",
-        "coverage_radius_km": 16,
-        "coverage_area_km2": 804,
-        "start_date": "2023-10-14",
-        "duration_days": 1105,
-        "duration_category": "entrenched",
-        "description": "Mass civic demonstrations in central Tel Aviv continue to demand a hostage return deal and government accountability.",
-        "key_actors": [
-          "Hostages and Missing Families Forum",
-          "Civic Protest Movements",
-          "Israel Police"
-        ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
-        "review_case_id": null,
-        "citations": [
-          {
-            "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
-            "published_at": "2026-11-27T16:23:39.000Z"
-          },
-          {
-            "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-            "source": "Euro-Med Human Rights Monitor",
-            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-            "published_at": "2026-11-29T14:31:24.000Z"
-          },
-          {
-            "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-            "published_at": "2026-12-02T12:40:37.000Z"
-          }
-        ],
-        "marker-color": "#ff9f1c",
         "marker-size": "medium"
       }
     },
@@ -13999,189 +13724,189 @@
           [
             [
               34.333,
-              31.5059
+              31.8657
             ],
             [
-              34.348,
-              31.505
+              34.4083,
+              31.8611
             ],
             [
-              34.3627,
-              31.5023
+              34.4821,
+              31.8474
             ],
             [
-              34.3768,
-              31.4978
+              34.5528,
+              31.8248
             ],
             [
-              34.39,
-              31.4916
+              34.619,
+              31.794
             ],
             [
-              34.4021,
-              31.4839
+              34.6793,
+              31.7554
             ],
             [
-              34.4127,
-              31.4749
+              34.7325,
+              31.7098
             ],
             [
-              34.4217,
-              31.4646
+              34.7774,
+              31.6583
             ],
             [
-              34.4289,
-              31.4533
+              34.8132,
+              31.6019
             ],
             [
-              34.4341,
-              31.4413
+              34.8392,
+              31.5417
             ],
             [
-              34.4373,
-              31.4288
+              34.8549,
+              31.4789
             ],
             [
-              34.4384,
-              31.416
+              34.8599,
+              31.4149
             ],
             [
-              34.4373,
-              31.4032
+              34.8542,
+              31.351
             ],
             [
-              34.4341,
-              31.3906
+              34.8379,
+              31.2883
             ],
             [
-              34.4288,
-              31.3786
+              34.8113,
+              31.2283
             ],
             [
-              34.4216,
-              31.3673
+              34.7751,
+              31.1721
             ],
             [
-              34.4126,
-              31.3571
+              34.73,
+              31.1209
             ],
             [
-              34.402,
-              31.348
+              34.6768,
+              31.0757
             ],
             [
-              34.3899,
-              31.3403
+              34.6167,
+              31.0374
             ],
             [
-              34.3767,
-              31.3342
+              34.5509,
+              31.0068
             ],
             [
-              34.3627,
-              31.3297
+              34.4808,
+              30.9845
             ],
             [
-              34.348,
-              31.327
-            ],
-            [
-              34.333,
-              31.3261
-            ],
-            [
-              34.318,
-              31.327
-            ],
-            [
-              34.3033,
-              31.3297
-            ],
-            [
-              34.2893,
-              31.3342
-            ],
-            [
-              34.2761,
-              31.3403
-            ],
-            [
-              34.264,
-              31.348
-            ],
-            [
-              34.2534,
-              31.3571
-            ],
-            [
-              34.2444,
-              31.3673
-            ],
-            [
-              34.2372,
-              31.3786
-            ],
-            [
-              34.2319,
-              31.3906
-            ],
-            [
-              34.2287,
-              31.4032
-            ],
-            [
-              34.2276,
-              31.416
-            ],
-            [
-              34.2287,
-              31.4288
-            ],
-            [
-              34.2319,
-              31.4413
-            ],
-            [
-              34.2371,
-              31.4533
-            ],
-            [
-              34.2443,
-              31.4646
-            ],
-            [
-              34.2533,
-              31.4749
-            ],
-            [
-              34.2639,
-              31.4839
-            ],
-            [
-              34.276,
-              31.4916
-            ],
-            [
-              34.2892,
-              31.4978
-            ],
-            [
-              34.3033,
-              31.5023
-            ],
-            [
-              34.318,
-              31.505
+              34.4076,
+              30.9709
             ],
             [
               34.333,
-              31.5059
+              30.9663
+            ],
+            [
+              34.2584,
+              30.9709
+            ],
+            [
+              34.1852,
+              30.9845
+            ],
+            [
+              34.1151,
+              31.0068
+            ],
+            [
+              34.0493,
+              31.0374
+            ],
+            [
+              33.9892,
+              31.0757
+            ],
+            [
+              33.936,
+              31.1209
+            ],
+            [
+              33.8909,
+              31.1721
+            ],
+            [
+              33.8547,
+              31.2283
+            ],
+            [
+              33.8281,
+              31.2883
+            ],
+            [
+              33.8118,
+              31.351
+            ],
+            [
+              33.8061,
+              31.4149
+            ],
+            [
+              33.8111,
+              31.4789
+            ],
+            [
+              33.8268,
+              31.5417
+            ],
+            [
+              33.8528,
+              31.6019
+            ],
+            [
+              33.8886,
+              31.6583
+            ],
+            [
+              33.9335,
+              31.7098
+            ],
+            [
+              33.9867,
+              31.7554
+            ],
+            [
+              34.047,
+              31.794
+            ],
+            [
+              34.1132,
+              31.8248
+            ],
+            [
+              34.1839,
+              31.8474
+            ],
+            [
+              34.2577,
+              31.8611
+            ],
+            [
+              34.333,
+              31.8657
             ]
           ]
         ]
       },
       "properties": {
-        "name": "Humanitarian Crisis in Gaza [S3 · 10km]",
+        "name": "Humanitarian Crisis in Gaza [S3 · 50km]",
         "id": "isr-gaza-humanitarian-crisis",
         "feature_role": "footprint_polygon",
         "country_iso": "ISR",
@@ -14190,13 +13915,13 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 3,
-        "scale_label": "Tier 3 · Moderate",
-        "estimated_impact": "Impact / crowd / intensity metric: 500",
-        "coverage_radius_km": 10,
-        "duration_days": 2,
+        "scale_label": "Tier 3 · Severe",
+        "estimated_impact": "High / 1000+ / Intense",
+        "coverage_radius_km": 50,
+        "duration_days": 3,
         "duration_category": "acute",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
+        "verification_status": "BOARD_APPROVED",
+        "veracity_score": 0.94,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -14224,13 +13949,13 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 3,
-        "scale_label": "Tier 3 · Moderate",
-        "estimated_impact": "Impact / crowd / intensity metric: 500",
+        "scale_label": "Tier 3 · Severe",
+        "estimated_impact": "High / 1000+ / Intense",
         "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 10,
-        "coverage_area_km2": 314,
+        "coverage_radius_km": 50,
+        "coverage_area_km2": 7854,
         "start_date": "2026-12-01",
-        "duration_days": 2,
+        "duration_days": 3,
         "duration_category": "acute",
         "description": "The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.",
         "key_actors": [
@@ -14238,21 +13963,21 @@
           "Hamas / PIJ Armed Wings",
           "Doctors Without Borders"
         ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
-        "review_case_id": null,
+        "verification_status": "BOARD_APPROVED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-isr-mx925jbh",
         "citations": [
+          {
+            "title": "Israel-Hamas War (Gaza Conflict) | Explanation, Summary, Ceasefire, Casualties, & Map - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUZSVWt0R3QwOVg1OENhbGZKXzBFbVk4Wi1kVGdvay1zRDN4Z2ZralpEZzVCV1N5Z2JUcUpYWFU1d3hLUThZVUxuN1JoTl9rLXJGMlhmT3o0NmdqR2c?oc=5",
+            "published_at": "2026-12-01T08:00:00.000Z"
+          },
           {
             "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
             "source": "Al Jazeera",
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
             "published_at": "2026-11-27T16:23:39.000Z"
-          },
-          {
-            "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-            "source": "Euro-Med Human Rights Monitor",
-            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-            "published_at": "2026-11-29T14:31:24.000Z"
           },
           {
             "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
@@ -20061,7 +19786,7 @@
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
         "scale_label": "Tier 2 · Acute",
-        "estimated_impact": "Moderate / sporadic / intense",
+        "estimated_impact": "Moderate / military activities across the country",
         "coverage_radius_km": 100,
         "duration_days": 3,
         "duration_category": "acute",
@@ -20095,7 +19820,7 @@
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
         "scale_label": "Tier 2 · Acute",
-        "estimated_impact": "Moderate / sporadic / intense",
+        "estimated_impact": "Moderate / military activities across the country",
         "geographic_coverage_type": "nationwide",
         "coverage_radius_km": 100,
         "coverage_area_km2": 31416,
@@ -20112,22 +19837,22 @@
         "review_case_id": null,
         "citations": [
           {
+            "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
+            "source": "ACLED",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
+            "published_at": "2026-12-03T17:52:58.000Z"
+          },
+          {
             "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
             "source": "Al Jazeera",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
             "published_at": "2026-11-28T18:22:24.000Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
-            "published_at": "2026-12-02T03:33:13.000Z"
-          },
-          {
-            "title": "The conflict in Ukraine - The House of Commons Library",
-            "source": "The House of Commons Library",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
-            "published_at": "2026-12-01T08:00:00.000Z"
+            "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
+            "source": "Hudson Institute",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
+            "published_at": "2026-12-02T17:30:01.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -20334,13 +20059,13 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
-        "scale_label": "Tier 3 · Moderate",
-        "estimated_impact": "Impact / crowd / intensity metric: 1200",
+        "scale_label": "Tier 2 · Moderate",
+        "estimated_impact": "Moderate / 100+ / Moderate",
         "coverage_radius_km": 20,
-        "duration_days": 1,
+        "duration_days": 2,
         "duration_category": "flash",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -20368,34 +20093,34 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
-        "scale_label": "Tier 3 · Moderate",
-        "estimated_impact": "Impact / crowd / intensity metric: 1200",
+        "scale_label": "Tier 2 · Moderate",
+        "estimated_impact": "Moderate / 100+ / Moderate",
         "geographic_coverage_type": "provincial_corridor",
         "coverage_radius_km": 20,
         "coverage_area_km2": 1257,
         "start_date": "2026-12-03",
-        "duration_days": 1,
+        "duration_days": 2,
         "duration_category": "flash",
         "description": "Israeli troops have demolished six settler outposts in the West Bank, leading to tensions and potential further clashes.",
         "key_actors": [
           "Israel Defense Forces (IDF)",
           "Settler Groups"
         ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-isr-mx7mpxdl",
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
+        "review_case_id": null,
         "citations": [
+          {
+            "title": "Israel-Hamas War (Gaza Conflict) | Explanation, Summary, Ceasefire, Casualties, & Map - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlLUZSVWt0R3QwOVg1OENhbGZKXzBFbVk4Wi1kVGdvay1zRDN4Z2ZralpEZzVCV1N5Z2JUcUpYWFU1d3hLUThZVUxuN1JoTl9rLXJGMlhmT3o0NmdqR2c?oc=5",
+            "published_at": "2026-12-01T08:00:00.000Z"
+          },
           {
             "title": "Costa Rica denies entry to UN Palestinian territories rapporteur Albanese - Al Jazeera",
             "source": "Al Jazeera",
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXRtMlhBcE1DRG5OSVFiSXhsV2hYQ19renNXVnQ0M3J1ZU5EbUNoREdVRXFENWQwLUFlUTNUSktNNDY4c0lFd3dXTmNPdFpOTDViQjhKdUgteS1ua3FzRHpoQXNrVUt1aDY2d0RXZkl4dFJrbEFBeVg3N1ZhbkdwYlJrUDdUUWExVVl4ZFY0RFlOT09hakJYNzBtQTVyck1JUXUzWUJNQ0_SAa4BQVVfeXFMTkNlajI4bEhnY0dxbHdBbndzd1d4NURoT2dIanJiOVZzamFwVFExRUhmZ0Z1WWY2d3pYWEhMYVlKeTdqdjlJYmgxYVZ6eFV4UG9WcjBuT3g5VHoySzl3Yk45NnhwUzAzUjl5NmpMNUdWcVhkZ2oyRE5yWS1FZ0xxaTI4ai16SWp1ZUQ2Q0lWQ1ZIQlVIVFFoMEpweDVVNDhsOVhsbFpsTUNBUkJKWldn?oc=5",
             "published_at": "2026-11-27T16:23:39.000Z"
-          },
-          {
-            "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-            "source": "Euro-Med Human Rights Monitor",
-            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-            "published_at": "2026-11-29T14:31:24.000Z"
           },
           {
             "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
@@ -20609,7 +20334,7 @@
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 1,
         "scale_label": "Tier 1 · Flash",
-        "estimated_impact": "Low / sporadic / moderate",
+        "estimated_impact": "Low / attacks in major cities",
         "coverage_radius_km": 50,
         "duration_days": 1,
         "duration_category": "flash",
@@ -20643,7 +20368,7 @@
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 1,
         "scale_label": "Tier 1 · Flash",
-        "estimated_impact": "Low / sporadic / moderate",
+        "estimated_impact": "Low / attacks in major cities",
         "geographic_coverage_type": "point_city",
         "coverage_radius_km": 50,
         "coverage_area_km2": 7854,
@@ -20660,22 +20385,22 @@
         "review_case_id": null,
         "citations": [
           {
+            "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
+            "source": "ACLED",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
+            "published_at": "2026-12-03T17:52:58.000Z"
+          },
+          {
             "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
             "source": "Al Jazeera",
             "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
             "published_at": "2026-11-28T18:22:24.000Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
-            "published_at": "2026-12-02T03:33:13.000Z"
-          },
-          {
-            "title": "The conflict in Ukraine - The House of Commons Library",
-            "source": "The House of Commons Library",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9URTZrSDUxNUNtWmpvbnQtdVMwcjRKSVpDRVRUVThQVUN6MnBDSFdLYUlsZ056UFEwZ1R2b29aTkQtUlphYVhTeHZ6ZEJQX1F6S1ZVS2hLTTZtZ19lbjVTTnVKbEFPUlZ4ZG1XVURR?oc=5",
-            "published_at": "2026-12-01T08:00:00.000Z"
+            "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
+            "source": "Hudson Institute",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
+            "published_at": "2026-12-02T17:30:01.000Z"
           }
         ],
         "marker-color": "#ff2442",
