@@ -1,21 +1,33 @@
 {
-  "id": "UKR:2026-12-04",
+  "id": "UKR:2026-12-05",
   "country_iso": "UKR",
   "country_name": "Ukraine",
-  "update_date": "2026-12-04",
+  "update_date": "2026-12-05",
   "overall_threat_level": 3,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-12-04 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face a heightened level of conflict and tension, with Russian attacks on key cities like Kyiv and Kharkiv, as well as ongoing armed conflict in the Donbas region. The Russian offensive campaigns have intensified, indicating a broader strategic effort by Russia, which includes recent ship attacks in neutral ports. The situation remains volatile and poses a significant threat to civilians and infrastructure, with the potential for further escalation.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 3 · Coverage 250 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia.\n- **Kyiv and Kharkiv Attacks (Kyiv and Kharkiv):** `armed_conflict` · Scale Tier 1 · Coverage 50 km (point_city) · Duration 1d (flash) — Russian attacks in Kyiv and Kharkiv have killed a total of 14 people, causing widespread concern and disruption in these major cities.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe attacks in Kyiv and Kharkiv have resulted in the loss of 14 civilian lives and widespread disruption. The ongoing conflict in the Donbas region continues to impact civilians, with sporadic fighting and skirmishes causing displacement and damage to infrastructure. The recent ship attack off the coast of Libya also highlights the potential for further strategic strikes, increasing the overall humanitarian impact.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mx91zpst`) and resolved via 3–0 BOARD_APPROVED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-12-05 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face significant armed conflict, with Russian offensive campaigns intensifying nationwide. The situation has escalated, particularly with reports of attacks in Kyiv and Kharkiv, which have caused civilian casualties and widespread concern. The conflict in the Donbas region remains protracted and volatile, with sporadic fighting between Ukrainian forces and Russian-backed separatists. The overall threat level remains high, with ongoing military activities and strategic efforts by Russia indicating a broader conflict scenario.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 3 · Coverage 150 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia.\n- **Kyiv and Kharkiv Attacks (Kyiv and Kharkiv):** `armed_conflict` · Scale Tier 1 · Coverage 50 km (point_city) · Duration 1d (flash) — Russian attacks in Kyiv and Kharkiv have killed a total of 14 people, causing widespread concern and disruption in these major cities.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nCivilian casualties have increased, with 14 people killed in recent attacks in Kyiv and Kharkiv. Infrastructure in these cities has been damaged, leading to disruptions in services. The conflict in the Donbas region continues to impact civilians, with ongoing skirmishes and sporadic fighting posing significant risks to the local population.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mxahfm4u`) and resolved via 2–1 BOARD_MODIFIED.",
   "active_conflict_count": 3,
   "verified_count": 3,
   "disputed_count": 1,
   "citations": [
     {
+      "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
+      "published_at": "2026-12-03T20:58:00.000Z"
+    },
+    {
       "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
       "source": "ACLED",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
       "published_at": "2026-12-03T17:52:58.000Z"
+    },
+    {
+      "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
+      "source": "Chicago Council on Global Affairs",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
+      "published_at": "2026-12-03T06:00:00.000Z"
     },
     {
       "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
@@ -34,42 +46,30 @@
       "source": "Institute for the Study of War",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
       "published_at": "2026-12-02T03:33:13.000Z"
-    },
-    {
-      "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say - PBS",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRG1WTlhwLW5yVTluSm92TUlyc0taMW9PejZJSllYNXpjOUpoa0JwX09tMWFucUtrZjdIX1ZBQ2xfMGRwT2VSTDFsM1YtQWpWUTlWRE1XOVVVT1VvX2xmR0YxeVM2SnFkZ0dnRGFSZm5zcC1ObGtfRlhJSFJoMzNJdklidjIzRTI1S1l5dkUxWElaUEF0QmVKZlRHZHRjVkhoeE9ORTNlcEZqVHJCcUZ4c3hXTmRlU281dFRfeWxZVUVnM015UmF3SXc0bTR2ZU3SAdQBQVVfeXFMUFJtc0dRcWFkWDBrR0FycnE0SFBadEQxbFZUZ1JuOWhqQ2VVa2V5X3hLblpZTm4yUmFOZ3JIbHRycWdEZzJ0V2NUeWtUcEowWHpkb21CRm14LWRXQ3pZT1lGQ2RTdjNhLUlvWnBuTmc0YjJhR0FTZTBoOGRXQ19vU2xKc25BZF9kLWFBek9KUHRwbFFxek8tbHlzeGw5MmpIWjRMSndGZ0kxakU2M2E2aWlOa25qeVhENEppWkR6cjFadkJTRGVNU01JRzM2QnlBVTlKLVE?oc=5",
-      "published_at": "2026-12-02T17:56:27.000Z"
-    },
-    {
-      "title": "Sinking a Warship in a Neutral Port: Ukraine’s Benghazi Strike - Just Security",
-      "source": "Just Security",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmlWRi14cnJCRXVqM1I3a1ZVM09fb2dfMzFRU2dhRjZuaWxob0FrdlN2ZFowZHRzWHNJMTB0N3JWTGV4bjZ4YlJjSGR1bGpMY043QTZSS3FQQWRqUDN1OE15SEdKejhwaFhyNXVua181T1B6eW5lQXFqalJST2Uxc3BoNjY?oc=5",
-      "published_at": "2026-11-29T14:54:13.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-04T14:00:35.443Z",
+      "timestamp": "2026-12-05T14:00:32.496Z",
       "status": "COMPLETED",
-      "durationMs": 1963,
-      "message": "1. Ukraine's military operations are being hindered by lack of satellite support.\n2. Russia and Ukraine are targeting energy infrastructure, resulting in civilian casualties.\n3. Ukraine's military situation is deteriorating.\n4. Russia is intensifying its offensive campaign in Ukraine.\n5. Ukraine is experiencing increased casualties in Kyiv and Kharkiv.\n6. Ukraine is conducting a covert operation to sink a Russian warship in a neutral port."
+      "durationMs": 1949,
+      "message": "1. The United States is pressuring NATO to recognize Russia's stance on Ukraine's independence.\n2. Ukraine is considering striking behind Russian lines without American satellite support.\n3. A majority of Americans oppose providing economic and military aid to Ukraine.\n4. Russia and Ukraine have attacked energy infrastructure, resulting in 10 deaths.\n5. The Ukrainian military situation is reported to be deteriorating.\n6. Russia is assessing its offensive campaign in Ukraine for the upcoming year."
     },
     {
       "speaker": "Country Collector Agent (UKR)",
       "role": "country_collector",
-      "timestamp": "2026-12-04T14:01:09.548Z",
+      "timestamp": "2026-12-05T14:01:05.913Z",
       "status": "PROPOSED",
-      "durationMs": 34103,
+      "durationMs": 33415,
       "message": "Extracted 3 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 3, 250km]; \"Russian Offensive Campaign\" [armed_conflict, Scale 2, 100km]; \"Kyiv and Kharkiv Attacks\" [armed_conflict, Scale 1, 50km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
       "thinking": "Auditing \"Donbas Armed Conflict\" against 6 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=250 are strictly proportional to today's documented events.",
-      "timestamp": "2026-12-04T14:01:54.557Z",
+      "timestamp": "2026-12-05T14:01:50.922Z",
       "status": "DISAGREE_ESCALATE",
       "durationMs": 45009,
       "message": "[DISPUTE ESCALATION on \"Donbas Armed Conflict\"] Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
@@ -77,10 +77,10 @@
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-12-04T14:02:48.797Z",
-      "status": "BOARD_APPROVED",
-      "reviewCaseId": "case-ukr-mx91zpst",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_APPROVED] The Donbas Armed Conflict is appropriately calibrated at Scale Level 3 with a 250 km radius, supported by credible news sources. The majority approval from Board Seats 1 and 2, despite the Veracity Auditor's concerns, leads to this determination."
+      "timestamp": "2026-12-05T14:02:50.959Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-ukr-mxahfm4u",
+      "message": "[BOARD DETERMINATION 2–1 BOARD_MODIFIED] The geographic coverage radius is adjusted to 150 km to better focus on the Donbas conflict zone while maintaining the scale level at 3. Citations must specifically target Donbas to ensure accuracy."
     }
   ],
   "conflict_areas": [
@@ -88,7 +88,7 @@
       "id": "ukr-donbas-conflict",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-04",
+      "update_date": "2026-12-05",
       "title": "Donbas Armed Conflict",
       "region_name": "Donbas Region",
       "lat": 48.634,
@@ -97,12 +97,12 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 3,
-      "scale_label": "Tier 3 · Protracted",
-      "estimated_impact": "High / sporadic fighting and skirmishes",
+      "scale_label": "Tier 3 · Volatile",
+      "estimated_impact": "High / sporadic / intense",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 250,
-      "coverage_area_km2": 196350,
+      "coverage_radius_km": 150,
+      "coverage_area_km2": 70686,
       "start_date": "2014-02-21",
       "duration_days": 1355,
       "duration_category": "protracted",
@@ -113,10 +113,16 @@
         "Ukrainian Armed Forces",
         "Russian-backed separatists"
       ],
-      "verification_status": "BOARD_APPROVED",
+      "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-ukr-mx91zpst",
+      "review_case_id": "case-ukr-mxahfm4u",
       "citations": [
+        {
+          "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
+          "published_at": "2026-12-03T20:58:00.000Z"
+        },
         {
           "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
           "source": "ACLED",
@@ -124,25 +130,19 @@
           "published_at": "2026-12-03T17:52:58.000Z"
         },
         {
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
-          "published_at": "2026-11-28T18:22:24.000Z"
-        },
-        {
-          "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
-          "source": "Hudson Institute",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
-          "published_at": "2026-12-02T17:30:01.000Z"
+          "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
+          "source": "Chicago Council on Global Affairs",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
+          "published_at": "2026-12-03T06:00:00.000Z"
         }
       ],
-      "updated_at": "2026-12-04T14:02:48.798Z"
+      "updated_at": "2026-12-05T14:02:50.959Z"
     },
     {
       "id": "ukr-russian-offensive",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-04",
+      "update_date": "2026-12-05",
       "title": "Russian Offensive Campaign",
       "region_name": "Nationwide",
       "lat": 48.379,
@@ -151,8 +151,8 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 2,
-      "scale_label": "Tier 2 · Acute",
-      "estimated_impact": "Moderate / military activities across the country",
+      "scale_label": "Tier 2 · Intermittent",
+      "estimated_impact": "Moderate / sporadic / moderate",
       "geographic_coverage_type": "nationwide",
       "geographic_coverage_label": "Nationwide / Distributed Network",
       "coverage_radius_km": 100,
@@ -172,31 +172,31 @@
       "review_case_id": null,
       "citations": [
         {
+          "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
+          "published_at": "2026-12-03T20:58:00.000Z"
+        },
+        {
           "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
           "source": "ACLED",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
           "published_at": "2026-12-03T17:52:58.000Z"
         },
         {
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
-          "published_at": "2026-11-28T18:22:24.000Z"
-        },
-        {
-          "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
-          "source": "Hudson Institute",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
-          "published_at": "2026-12-02T17:30:01.000Z"
+          "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
+          "source": "Chicago Council on Global Affairs",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
+          "published_at": "2026-12-03T06:00:00.000Z"
         }
       ],
-      "updated_at": "2026-12-04T14:02:48.798Z"
+      "updated_at": "2026-12-05T14:02:50.959Z"
     },
     {
       "id": "ukr-kyiv-kharkiv-attacks",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-04",
+      "update_date": "2026-12-05",
       "title": "Kyiv and Kharkiv Attacks",
       "region_name": "Kyiv and Kharkiv",
       "lat": 49.838,
@@ -206,7 +206,7 @@
       "color": "#ff2e4c",
       "scale_level": 1,
       "scale_label": "Tier 1 · Flash",
-      "estimated_impact": "Low / attacks in major cities",
+      "estimated_impact": "Low / limited / low",
       "geographic_coverage_type": "point_city",
       "geographic_coverage_label": "Urban Center / Point (< 20 km)",
       "coverage_radius_km": 50,
@@ -226,28 +226,78 @@
       "review_case_id": null,
       "citations": [
         {
+          "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
+          "published_at": "2026-12-03T20:58:00.000Z"
+        },
+        {
           "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
           "source": "ACLED",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
           "published_at": "2026-12-03T17:52:58.000Z"
         },
         {
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10 - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMXdUVnEwWnhhTm9SZS03U3JNc1E3cWpWYjJtb21OZTNvT3lmUEFYTWtXa2dPajVla19SdDgzZHdiUlh5Y0RlZjNKeU9jOXRvMXNkTmNMZGRLWDhNcEx1ZzRzY1lVWDhyWTk4LUlPNXExQkVZMlhRNHI1eVkzaVRoeklPeW55SjN5ZF9MbldydzRJbUZENmd6dTJpc1M5OGNTMEVWSElXVFdaLXIw0gGyAUFVX3lxTFBqU3RhR0p5UTQwcFRnM01xRnVsTE9IcmRJdnZjVUxyZU9wWm5BU1RCR3Vad1ZkVFZ5Zk5nVDJqcmZ5RDR4eVpYbTBycjlWb1Y3TW8xUUpnaGdUdUlneGRiSzhYZWgwTzVib1A0dnZVZDFUbl92cmV6NkFWTkNDajhBQ3dJRFJKRWNqQlQtU2NGTVNEUnQ4RndZamJYUHNFTEFpQlRGRnJXd3pxYWxndEFRSUE?oc=5",
-          "published_at": "2026-11-28T18:22:24.000Z"
-        },
-        {
-          "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
-          "source": "Hudson Institute",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
-          "published_at": "2026-12-02T17:30:01.000Z"
+          "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
+          "source": "Chicago Council on Global Affairs",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
+          "published_at": "2026-12-03T06:00:00.000Z"
         }
       ],
-      "updated_at": "2026-12-04T14:02:48.798Z"
+      "updated_at": "2026-12-05T14:02:50.959Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-ukr-mxahfm4u",
+      "country_iso": "UKR",
+      "country_name": "Ukraine",
+      "conflict_area_id": "ukr-donbas-conflict",
+      "conflict_title": "Donbas Armed Conflict",
+      "update_date": "2026-12-05",
+      "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (250 km) for \"Donbas Armed Conflict\" against daily news citations.",
+      "collector_position": "Proposed \"Donbas Armed Conflict\" (armed_conflict, Scale Tier 3, 250 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-12-05T14:02:50.958Z",
+          "message": "After reviewing the citations, I find that they all report on the ongoing Donbas Armed Conflict, with a focus on the military situation, attacks, and international responses. The scale level of 3 and geographic coverage radius of 250 km seem reasonable given the scope of the conflict. The citations provide a good balance of sources, including news articles from reputable outlets such as WSJ, Al Jazeera, and the Institute for the Study of War. I approve the Collector's proposal."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "APPROVE_COLLECTOR",
+          "timestamp": "2026-12-05T14:02:50.958Z",
+          "message": "The citations provided cover various aspects of the Donbas Armed Conflict, including military operations, international responses, and economic impacts. The scale level of 3 and geographic coverage radius of 250 km are appropriate given the conflict's scope and intensity, as reported in the cited sources."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nAlright, I'm trying to figure out how to approach this decision. So, the issue is about the calibration of the Scale Level (Tier 3) and the Geographic Coverage Radius (250 km) for the \"Donbas Armed Conflict\" in Ukraine. The Country Collector has filed a proposal, and the Veracity Auditor has raised an objection. I need to weigh these along with the arguments from Board Seats 1 and 2.\n\nFirst, I'll look at what each party is saying. Seat 1 and Seat 2 both approved the Collector's proposal. They mention that the citations cover various aspects like military operations, international responses, and economic impacts. They find the scale level and radius appropriate. That's two in favor.\n\nNow, the Veracity Auditor is objecting. They're concerned about the geographic radius being too broad. They argue that the Donbas region is specific and shouldn't be conflated with other areas. They suggest a smaller radius, like 100 km, to focus more precisely on the conflict zone. They also point out that some citations might include broader Ukraine-related news, which could dilute the focus.\n\nI need to consider the balance here. On one hand, the Collector's approach includes a variety of reputable sources, which is good for comprehensive coverage. On the other hand, the Auditor's point about geographic specificity is valid. If the radius is too large, it might include areas not directly involved in the Donbas conflict, leading to less precise data.\n\nI should also think about the scale level. Tier 3 is considered high, which makes sense given the intensity and international attention the Donbas conflict receives. However, if the geographic coverage is too broad, it might not accurately reflect the localized nature of the conflict.\n\nMaybe a middle ground would be best. Perhaps adjusting the radius to something like 150 km would still capture the main conflict areas without including too much outside. This way, we maintain a good balance between comprehensive coverage and specificity.\n\nI also need to ensure that the citations are focused specifically on Donbas and not just general Ukraine news. If some sources are too broad, they should be excluded or replaced with more targeted ones. This would make the data more accurate and relevant.\n\nIn the end, I think modifying the radius to 150 km and ensuring the citations are specific to Donbas would be the right approach. This would satisfy both the need for comprehensive coverage and the specificity required by the Veracity Auditor.\n",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-05T14:02:50.958Z",
+          "message": "The geographic coverage radius is adjusted to 150 km to better focus on the Donbas conflict zone while maintaining the scale level at 3. Citations must specifically target Donbas to ensure accuracy."
+        }
+      ],
+      "final_vote_tally": "2–1 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "The geographic coverage radius is adjusted to 150 km to better focus on the Donbas conflict zone while maintaining the scale level at 3. Citations must specifically target Donbas to ensure accuracy.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 250,
+          "to": 150
+        }
+      },
+      "created_at": "2026-12-05T14:02:50.959Z"
+    },
     {
       "id": "case-ukr-mx91zpst",
       "country_iso": "UKR",
@@ -50299,5 +50349,5 @@
       "created_at": "2026-10-25T00:54:25.338Z"
     }
   ],
-  "updated_at": "2026-12-04T14:02:48.798Z"
+  "updated_at": "2026-12-05T14:02:50.959Z"
 }

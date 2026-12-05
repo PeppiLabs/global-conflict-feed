@@ -2,19 +2,19 @@
 
 Maintained by **Peppi Labs** ([`PeppiLabs/global-conflict-feed`](https://github.com/PeppiLabs/global-conflict-feed)) for the **Global Unrest** 3D globe layer in [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view).
 
-This repository contains the daily verified snapshot of global armed conflicts, civil unrest, insurgencies, political crises, and border/maritime standoffs across all **342 countries and territories**, audited by a multi-agent verification pipeline and a **3-Agent Review Board**.
+This repository contains the daily verified snapshot of global armed conflicts, civil unrest, insurgencies, political crises, and border/maritime standoffs across all **344 countries and territories**, audited by a multi-agent verification pipeline and a **3-Agent Review Board**.
 
 ---
 
 ## Latest Daily Batch Snapshot
 
-- **Batch Date**: `2026-12-04`
-- **Generated At**: `2026-12-04T14:07:29.349Z`
-- **Total Countries & Territories Monitored**: **342**
-- **Countries with Active Unrest / Conflict**: **131**
+- **Batch Date**: `2026-12-05`
+- **Generated At**: `2026-12-05T14:07:29.885Z`
+- **Total Countries & Territories Monitored**: **344**
+- **Countries with Active Unrest / Conflict**: **133**
 - **Baseline Peaceful / Stable Countries**: **211**
-- **Active Geocoded Conflict & Unrest Zones**: **76**
-- **3-Agent Review Board Rulings**: **1086**
+- **Active Geocoded Conflict & Unrest Zones**: **77**
+- **3-Agent Review Board Rulings**: **1089**
 
 ---
 
@@ -43,7 +43,7 @@ Each daily batch is produced by a three-tier verification workflow:
 
 ---
 
-## Active Country Dossiers (2026-12-04)
+## Active Country Dossiers (2026-12-05)
 
 | Country | Threat Level | Dominant Unrest Type | Active Zones | Verified / Board-Reviewed | Dossier Files |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -89,6 +89,7 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Israel & Palestinian Territories** (`ISR`) | Tier 4 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 4 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 4 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
+| **Israel & Palestinian Territories** (`ISR`) | Tier 4 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Ethiopia** (`ETH`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/ETH.json) · [1-Page Brief](latest/countries/ETH.md) |
 | **Haiti** (`HTI`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/HTI.json) · [1-Page Brief](latest/countries/HTI.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 4 | Armed Conflict / War | 2 | 2 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
@@ -112,6 +113,7 @@ Each daily batch is produced by a three-tier verification workflow:
 | **India** (`IND`) | Tier 3 | Insurgency / Militia / Terror | 3 | 3 / 0 | [JSON](latest/countries/IND.json) · [1-Page Brief](latest/countries/IND.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
+| **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Brazil** (`BRA`) | Tier 3 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/BRA.json) · [1-Page Brief](latest/countries/BRA.md) |
