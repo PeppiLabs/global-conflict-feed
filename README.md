@@ -2,19 +2,19 @@
 
 Maintained by **Peppi Labs** ([`PeppiLabs/global-conflict-feed`](https://github.com/PeppiLabs/global-conflict-feed)) for the **Global Unrest** 3D globe layer in [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view).
 
-This repository contains the daily verified snapshot of global armed conflicts, civil unrest, insurgencies, political crises, and border/maritime standoffs across all **344 countries and territories**, audited by a multi-agent verification pipeline and a **3-Agent Review Board**.
+This repository contains the daily verified snapshot of global armed conflicts, civil unrest, insurgencies, political crises, and border/maritime standoffs across all **346 countries and territories**, audited by a multi-agent verification pipeline and a **3-Agent Review Board**.
 
 ---
 
 ## Latest Daily Batch Snapshot
 
-- **Batch Date**: `2026-12-05`
-- **Generated At**: `2026-12-05T14:07:29.885Z`
-- **Total Countries & Territories Monitored**: **344**
-- **Countries with Active Unrest / Conflict**: **133**
+- **Batch Date**: `2026-12-06`
+- **Generated At**: `2026-12-06T14:07:51.345Z`
+- **Total Countries & Territories Monitored**: **346**
+- **Countries with Active Unrest / Conflict**: **135**
 - **Baseline Peaceful / Stable Countries**: **211**
 - **Active Geocoded Conflict & Unrest Zones**: **77**
-- **3-Agent Review Board Rulings**: **1089**
+- **3-Agent Review Board Rulings**: **1092**
 
 ---
 
@@ -43,7 +43,7 @@ Each daily batch is produced by a three-tier verification workflow:
 
 ---
 
-## Active Country Dossiers (2026-12-05)
+## Active Country Dossiers (2026-12-06)
 
 | Country | Threat Level | Dominant Unrest Type | Active Zones | Verified / Board-Reviewed | Dossier Files |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -113,6 +113,8 @@ Each daily batch is produced by a three-tier verification workflow:
 | **India** (`IND`) | Tier 3 | Insurgency / Militia / Terror | 3 | 3 / 0 | [JSON](latest/countries/IND.json) · [1-Page Brief](latest/countries/IND.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
 | **Israel & Palestinian Territories** (`ISR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
+| **Israel & Palestinian Territories** (`ISR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/ISR.json) · [1-Page Brief](latest/countries/ISR.md) |
+| **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |
 | **Ukraine** (`UKR`) | Tier 3 | Armed Conflict / War | 3 | 3 / 1 | [JSON](latest/countries/UKR.json) · [1-Page Brief](latest/countries/UKR.md) |

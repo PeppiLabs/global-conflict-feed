@@ -1,12 +1,12 @@
 {
-  "id": "ISR:2026-12-05",
+  "id": "ISR:2026-12-06",
   "country_iso": "ISR",
   "country_name": "Israel & Palestinian Territories",
-  "update_date": "2026-12-05",
-  "overall_threat_level": 4,
+  "update_date": "2026-12-06",
+  "overall_threat_level": 3,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-12-05 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nToday, the conflict in Israel and the Palestinian Territories remains tense, with ongoing armed conflicts and protests. The Israeli Defense Forces (IDF) have carried out operations in the West Bank, demolishing settler outposts, while in Gaza, the humanitarian crisis continues to worsen. Reports indicate that Israeli forces are using Palestinians as human shields, and there are growing concerns over the safety of humanitarian workers. The situation is volatile, with potential for further escalation.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Humanitarian Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 4 · Coverage 100 km (provincial_corridor) · Duration 3d (acute) — The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.\n- **Demolition of West Bank Settler Outposts (West Bank):** `armed_conflict` · Scale Tier 2 · Coverage 20 km (provincial_corridor) · Duration 2d (flash) — Israeli troops have demolished six settler outposts in the West Bank, leading to tensions and potential further clashes.\n- **Israeli Army Using Palestinians as Human Shields in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 50 km (provincial_corridor) · Duration 1d (flash) — The Euro-Med Human Rights Monitor has confirmed reports of Israeli army using Palestinians as human shields in Gaza, raising serious concerns about the safety and rights of civilians.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe humanitarian crisis in Gaza has significantly worsened, with reports of deaths among humanitarian workers and a toxic waste crisis threatening the health and survival of the population. In the West Bank, the demolition of settler outposts has led to increased tensions, and there are concerns about the safety and well-being of civilians in the area.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Humanitarian Crisis in Gaza\") was escalated to the 3-Agent Review Board (`case-isr-mxahlidh`) and resolved via 3–0 BOARD_APPROVED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, the conflict in Israel and the Palestinian Territories remains tense, with ongoing armed conflicts, protests, and humanitarian crises. The Israeli Defense Forces (IDF) continue to engage in operations in Gaza, leading to civilian casualties and infrastructure damage. Simultaneously, tensions are rising in the West Bank due to the demolition of settler outposts, which has sparked protests and clashes between Israeli forces and Palestinian civilians. The humanitarian crisis in Gaza, exacerbated by the toxic waste crisis, continues to threaten the lives of its inhabitants, while the use of Palestinians as human shields by the IDF has raised serious ethical concerns.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Humanitarian Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 200 km (provincial_corridor) · Duration 5d (acute) — The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.\n- **Israeli Army Using Palestinians as Human Shields in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 50 km (provincial_corridor) · Duration 1d (flash) — The Euro-Med Human Rights Monitor has confirmed reports of Israeli army using Palestinians as human shields in Gaza, raising serious concerns about the safety and rights of civilians.\n- **Demolition of West Bank Settler Outposts (West Bank):** `armed_conflict` · Scale Tier 2 · Coverage 20 km (provincial_corridor) · Duration 2d (flash) — Israeli troops have demolished six settler outposts in the West Bank, leading to tensions and potential further clashes.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants. The use of Palestinians as human shields by the IDF has further endangered civilian safety and rights, while the demolition of settler outposts in the West Bank has led to increased tensions and potential further clashes, impacting the lives and livelihoods of both Palestinians and Israelis.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Humanitarian Crisis in Gaza\") was escalated to the 3-Agent Review Board (`case-isr-mxbx1tdl`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 3,
   "verified_count": 3,
   "disputed_count": 1,
@@ -18,69 +18,69 @@
       "published_at": "2026-12-02T03:51:55.000Z"
     },
     {
-      "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-      "source": "Euro-Med Human Rights Monitor",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-      "published_at": "2026-11-29T14:31:24.000Z"
-    },
-    {
-      "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-      "published_at": "2026-12-02T12:40:37.000Z"
-    },
-    {
-      "title": "Gaza authorities say Israeli strikes kill three including girl - France 24",
-      "source": "France 24",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaDVtempsbTQ5UzhTNmFQMWZLTG8yZ2FLYmNINTNMei1WMEEtOEVQVHpvaDBEb21Mc01ybDdFRlNDWDV2V3dMMWhZZ3pxZ0liQkFhczE5Sl95SFJTSDc4SHFxSFc2clVHZXM1Y1VwZVA3YmtxOVdFa3k0RjZjTUtqVGRxanlEdHBCUV9EWEhTRTVQNUh1M1BjLUFQRGpzZ29yNXNkMHExMTB6OVJLRFE?oc=5",
-      "published_at": "2026-11-30T18:31:16.000Z"
-    },
-    {
-      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVGlZbURMQkM5SExBZk1KQTFrS1RRY3g3V3lxVHNzUG5XeDMzaGVROEJMTnZzX0JJdWx2NkRYdk45dzNtRG9YRkp4Z1F2dFBQWVBNUnRjQTRxT3M?oc=5",
-      "published_at": "2026-12-01T06:12:20.000Z"
+      "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
+      "source": ".::. UCLA International Institute",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
+      "published_at": "2026-12-03T23:59:46.000Z"
     },
     {
       "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
       "source": "Haaretz",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
       "published_at": "2026-12-03T19:45:00.000Z"
+    },
+    {
+      "title": "Israel kills Hamas military chief in Gaza - RFI",
+      "source": "RFI",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNWRaOFE4S19GSV9Ya2tTeU5tX2x0WHpPaUxZQzlKWGo0Z2cwbXdlaklLcFNZQnNIbUc5ZGpnWmFCNThRV3VoOEZaY0VIQnBRUF91aVJhQ3RreVNUeFByRF9SamZLQWRHZS15MW5BWUMxRW1kdlhBTEZoTWg4bktKWmYxNGhwNFZIanRGaw?oc=5",
+      "published_at": "2026-12-06T09:45:36.000Z"
+    },
+    {
+      "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+      "published_at": "2026-11-30T21:57:04.000Z"
+    },
+    {
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVGlZbURMQkM5SExBZk1KQTFrS1RRY3g3V3lxVHNzUG5XeDMzaGVROEJMTnZzX0JJdWx2NkRYdk45dzNtRG9YRkp4Z1F2dFBQWVBNUnRjQTRxT3M?oc=5",
+      "published_at": "2026-12-01T06:12:20.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-05T14:05:01.320Z",
+      "timestamp": "2026-12-06T14:05:18.870Z",
       "status": "COMPLETED",
-      "durationMs": 2534,
-      "message": "1. The UN General Assembly urges an end to Israel's \"unlawful presence\" in Palestine, while Euro-Med Monitor confirms Israeli army using Palestinians as human shields in Gaza.\n2. Israeli troops demolish six settler outposts in West Bank, marking a rare crackdown, while Gaza authorities report Israeli strikes killing three, including a girl.\n3. The IDF plans to bar West Bank settlers from military zones, a move that could lead to increased tensions.\n4. The IDF plans to bar West Bank settlers from military zones, a move that could lead to increased tensions.\n5. Retired Israeli generals protect Palestinians from West Bank settler attacks, highlighting ongoing security challenges.\n6. The IDF plans to bar West Bank settlers from military zones, a move that could lead to increased tensions."
+      "durationMs": 2137,
+      "message": "Headline 1: The United Nations General Assembly calls for an end to Israel's illegal presence in the Palestinian territories.\nHeadline 2: Data-driven research explores the Israeli-Palestinian conflict through a platform that uses data to uncover insights.\nHeadline 3: The IDF plans to bar settler groups from entering military zones in the West Bank.\nHeadline 4: Israel kills a Hamas military commander in Gaza.\nHeadline 5: Foreign peacekeepers are expected to enter Gaza in January.\nHeadline 6: Retired Israeli generals are protecting Palestinians from attacks by West Bank settlers."
     },
     {
       "speaker": "Country Collector Agent (ISR)",
       "role": "country_collector",
-      "timestamp": "2026-12-05T14:05:34.593Z",
+      "timestamp": "2026-12-06T14:05:55.001Z",
       "status": "PROPOSED",
-      "durationMs": 33273,
-      "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Humanitarian Crisis in Gaza\" [armed_conflict, Scale 4, 100km]; \"Demolition of West Bank Settler Outposts\" [armed_conflict, Scale 2, 20km]; \"Israeli Army Using Palestinians as Human Shields in Gaza\" [armed_conflict, Scale 3, 50km]. Submitting to Veracity-Checking Auditor."
+      "durationMs": 36130,
+      "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Humanitarian Crisis in Gaza\" [armed_conflict, Scale 4, 100km]; \"Israeli Army Using Palestinians as Human Shields in Gaza\" [armed_conflict, Scale 3, 50km]; \"Demolition of West Bank Settler Outposts\" [armed_conflict, Scale 2, 20km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
       "thinking": "Auditing \"Humanitarian Crisis in Gaza\" against 6 cited news URLs. Checking whether scale_level=4 and coverage_radius_km=100 are strictly proportional to today's documented events.",
-      "timestamp": "2026-12-05T14:06:19.602Z",
+      "timestamp": "2026-12-06T14:06:40.004Z",
       "status": "DISAGREE_ESCALATE",
-      "durationMs": 45009,
+      "durationMs": 45003,
       "message": "[DISPUTE ESCALATION on \"Humanitarian Crisis in Gaza\"] Veracity Auditor flagged \"Humanitarian Crisis in Gaza\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
     },
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-12-05T14:07:26.021Z",
-      "status": "BOARD_APPROVED",
-      "reviewCaseId": "case-isr-mxahlidh",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_APPROVED] Adjudicated \"Humanitarian Crisis in Gaza\" at Scale Tier 4 (100 km radius)."
+      "timestamp": "2026-12-06T14:07:47.193Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-isr-mxbx1tdl",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Humanitarian Crisis in Gaza\" at Scale Tier 3 (200 km radius)."
     }
   ],
   "conflict_areas": [
@@ -88,7 +88,7 @@
       "id": "isr-gaza-humanitarian-crisis",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-12-05",
+      "update_date": "2026-12-06",
       "title": "Humanitarian Crisis in Gaza",
       "region_name": "Gaza Strip",
       "lat": 31.416,
@@ -96,15 +96,15 @@
       "conflict_type": "armed_conflict",
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
-      "scale_level": 4,
+      "scale_level": 3,
       "scale_label": "Tier 4 · Severe",
-      "estimated_impact": "High / 1000+ / High intensity",
+      "estimated_impact": "High / 100,000+ / Intense",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 100,
-      "coverage_area_km2": 31416,
+      "coverage_radius_km": 200,
+      "coverage_area_km2": 125664,
       "start_date": "2026-12-01",
-      "duration_days": 3,
+      "duration_days": 5,
       "duration_category": "acute",
       "duration_label": "Acute (7 – 30 days)",
       "duration_rings": 1,
@@ -114,9 +114,9 @@
         "Hamas / PIJ Armed Wings",
         "Doctors Without Borders"
       ],
-      "verification_status": "BOARD_APPROVED",
+      "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-isr-mxahlidh",
+      "review_case_id": "case-isr-mxbx1tdl",
       "citations": [
         {
           "title": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine - Al Jazeera",
@@ -125,25 +125,25 @@
           "published_at": "2026-12-02T03:51:55.000Z"
         },
         {
-          "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-          "source": "Euro-Med Human Rights Monitor",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-          "published_at": "2026-11-29T14:31:24.000Z"
+          "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
+          "source": ".::. UCLA International Institute",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
+          "published_at": "2026-12-03T23:59:46.000Z"
         },
         {
-          "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-          "published_at": "2026-12-02T12:40:37.000Z"
+          "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
+          "source": "Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
+          "published_at": "2026-12-03T19:45:00.000Z"
         }
       ],
-      "updated_at": "2026-12-05T14:07:26.021Z"
+      "updated_at": "2026-12-06T14:07:47.193Z"
     },
     {
       "id": "isr-human-shields-gaza",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-12-05",
+      "update_date": "2026-12-06",
       "title": "Israeli Army Using Palestinians as Human Shields in Gaza",
       "region_name": "Gaza Strip",
       "lat": 31.416,
@@ -152,8 +152,8 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 3,
-      "scale_label": "Tier 3 · High",
-      "estimated_impact": "High / 500+ / High intensity",
+      "scale_label": "Tier 3 · Moderate",
+      "estimated_impact": "Moderate / 10,000-100,000 / Moderate",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
       "coverage_radius_km": 50,
@@ -179,25 +179,25 @@
           "published_at": "2026-12-02T03:51:55.000Z"
         },
         {
-          "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-          "source": "Euro-Med Human Rights Monitor",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-          "published_at": "2026-11-29T14:31:24.000Z"
+          "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
+          "source": ".::. UCLA International Institute",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
+          "published_at": "2026-12-03T23:59:46.000Z"
         },
         {
-          "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-          "published_at": "2026-12-02T12:40:37.000Z"
+          "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
+          "source": "Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
+          "published_at": "2026-12-03T19:45:00.000Z"
         }
       ],
-      "updated_at": "2026-12-05T14:07:26.021Z"
+      "updated_at": "2026-12-06T14:07:47.193Z"
     },
     {
       "id": "isr-west-bank-settler-outposts",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-12-05",
+      "update_date": "2026-12-06",
       "title": "Demolition of West Bank Settler Outposts",
       "region_name": "West Bank",
       "lat": 31.768,
@@ -206,8 +206,8 @@
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
       "scale_level": 2,
-      "scale_label": "Tier 2 · Moderate",
-      "estimated_impact": "Moderate / 100+ / Moderate intensity",
+      "scale_label": "Tier 2 · Low",
+      "estimated_impact": "Low / 1,000-10,000 / Low",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
       "coverage_radius_km": 20,
@@ -233,22 +233,122 @@
           "published_at": "2026-12-02T03:51:55.000Z"
         },
         {
-          "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-          "source": "Euro-Med Human Rights Monitor",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-          "published_at": "2026-11-29T14:31:24.000Z"
+          "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
+          "source": ".::. UCLA International Institute",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
+          "published_at": "2026-12-03T23:59:46.000Z"
         },
         {
-          "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-          "published_at": "2026-12-02T12:40:37.000Z"
+          "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
+          "source": "Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
+          "published_at": "2026-12-03T19:45:00.000Z"
         }
       ],
-      "updated_at": "2026-12-05T14:07:26.021Z"
+      "updated_at": "2026-12-06T14:07:47.193Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-isr-mxbx1tdl",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-humanitarian-crisis",
+      "conflict_title": "Humanitarian Crisis in Gaza",
+      "update_date": "2026-12-06",
+      "dispute_reason": "Calibration of Scale Level (Tier 4) and Geographic Coverage Radius (100 km) for \"Humanitarian Crisis in Gaza\" against daily news citations.",
+      "collector_position": "Proposed \"Humanitarian Crisis in Gaza\" (armed_conflict, Scale Tier 4, 100 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Humanitarian Crisis in Gaza\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-06T14:07:47.193Z",
+          "message": "After reviewing the citations, I agree with the Veracity Auditor that the scale level and geographic coverage radius for 'Humanitarian Crisis in Gaza' should be adjusted. While the news sources do report on the crisis, the scale level of 4 and radius of 100 km may not accurately capture the scope of the crisis. For instance, the BBC article mentions the protection of Palestinians from West Bank settler attacks, which suggests a broader geographic area of concern. Therefore, I recommend modifying the item to reflect a more comprehensive scale level and radius."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-06T14:07:47.193Z",
+          "message": "The current scale level of 4 and radius of 100 km may not fully capture the extent of the humanitarian crisis in Gaza. The cited sources, including the BBC article, indicate that the crisis has broader implications beyond just the Gaza Strip, encompassing areas like the West Bank. A scale level of 3 and a radius of 200 km would better reflect the comprehensive nature of the crisis and its impact on the surrounding regions."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-06T14:07:47.193Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Humanitarian Crisis in Gaza\" is verified at Scale Tier 3 with a 200 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Humanitarian Crisis in Gaza\" at Scale Tier 3 and 200 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 100,
+          "to": 200
+        }
+      },
+      "created_at": "2026-12-06T14:07:47.193Z"
+    },
+    {
+      "id": "case-isr-mxbwykvt",
+      "country_iso": "ISR",
+      "country_name": "Israel & Palestinian Territories",
+      "conflict_area_id": "isr-gaza-humanitarian-crisis",
+      "conflict_title": "Humanitarian Crisis in Gaza",
+      "update_date": "2026-12-06",
+      "dispute_reason": "The classification of the conflict type and the scale level do not align with the cited news sources.",
+      "collector_position": "Proposed \"Humanitarian Crisis in Gaza\" (armed_conflict, Scale Tier 4, 100 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Israel and the Palestinian Territories is accurate. The proposed area is labeled as a humanitarian crisis in Gaza, categorized as an \"armed_conflict\" with a scale_level of 4, and a coverage_radius_km of 100. The duration is set as acute for 5 days starting from 2026-12-01.\n\nLooking at the news citations provided, I see that the main sources are from Al Jazeera, Reuters, and UCLA. The Al Jazeera article talks about the UN urging an end to Israel's presence, which seems more political than a direct conflict. The Reuters article mentions foreign peacekeepers expected in January, which indicates an ongoing situation but not necessarily an acute crisis starting in December. The UCLA article is about a data-driven platform, which might not directly relate to the current conflict status.\n\nThe scale_level is set to 4, which is \"Tier 4 · Severe.\" However, the news doesn't specify a sudden escalation that would warrant such a high tier. The conflict type is \"armed_conflict,\" but the recent reports don't indicate active warfare; instead, they mention political moves and peacekeeping deployments, which might fall under \"political_crisis\" or \"border_tension.\"\n\nThe coverage_radius_km is 100, which might be too broad for a localized humanitarian crisis in Gaza. Maybe a smaller radius would be more accurate. Also, the duration is set to 5 days as acute, but the situation seems more prolonged, so \"duration_category\" should probably be \"prolonged\" instead of \"acute.\"\n\nI think the main issues are the classification of the conflict type, the scale level, and the duration category. These points need to be calibrated to better reflect the current situation as described in the news.\n",
+      "verifier_objection": "The news citations primarily discuss political tensions and potential peacekeeping missions rather than active armed conflict. The scale_level of 4 (Tier 4 · Severe) may be overstated given the information provided, which suggests a more political or border tension scenario rather than an acute armed conflict.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-06T14:05:16.217Z",
+          "message": "The citations provided primarily discuss political tensions, potential peacekeeping missions, and settler attacks, but do not clearly indicate an active armed conflict. The scale level of 4 (Tier 4 · Severe) may be overstated, and a more accurate classification would be a political or border tension scenario. I recommend modifying the item to reflect this assessment."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-06T14:05:16.217Z",
+          "message": "The news citations primarily discuss political tensions, potential peacekeeping missions, and settler attacks, which suggest a more political or border tension scenario rather than an active armed conflict. The scale level of 4 (Tier 4 · Severe) may be overstated, and a more accurate classification would be a political or border tension scenario."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nAlright, so I'm trying to figure out how to handle this case where the Country Collector has filed something about the \"Humanitarian Crisis in Gaza\" in Israel and the Palestinian Territories. The Veracity Auditor has objected, and now I need to weigh the arguments from Board Seats 1 and 2 to make a decision.\n\nFirst, I'll look at the Country Collector's filing. They've classified the conflict as an active armed conflict with a scale level of 4 (Tier 4 · Severe). They've cited several news sources, including Al Jazeera, BBC, Reuters, and the UN OCHA. These sources do talk about humanitarian crises, blockades, and casualties, which are serious issues. However, the Veracity Auditor points out that the news sources primarily discuss political tensions, potential peacekeeping missions, and settler attacks, rather than active armed conflict.\n\nNow, looking at the arguments from Board Seats 1 and 2. Both have voted to MODIFY_ITEM. Seat 1 mentions that the citations don't clearly indicate an active armed conflict and that the scale level of 4 might be overstated. They suggest it's more of a political or border tension scenario. Seat 2 agrees, stating the same points about the news sources and suggesting a more accurate classification.\n\nI need to consider whether the current classification as an active armed conflict is accurate based on the cited sources. The sources do mention conflict, but they focus more on the political aspects and the humanitarian situation rather than ongoing military operations. There's mention of blockades, casualties, and peacekeeping, but not necessarily active hostilities at the time of the citations.\n\nThe scale level of 4 is labeled as \"Severe,\" which might be appropriate for a humanitarian crisis, but if the conflict isn't currently active, maybe a lower scale level would be more accurate. However, the severity of the humanitarian crisis itself could still warrant a high scale level, even if the active conflict isn't ongoing.\n\nI'm leaning towards modifying the item to reflect that it's a political or border tension scenario with a lower scale level. However, the humanitarian aspect is still severe, so perhaps the scale level should remain high but the conflict type adjusted.\n\nIn the end, I think the best course of action is to modify the item to better reflect the nature of the conflict as more political or border tension rather than active armed conflict, but keep the scale level at 4 due to the severity of the humanitarian crisis.\n",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-06T14:05:16.217Z",
+          "message": "The conflict is reclassified as a political/border tension scenario due to the cited sources focusing on political tensions and humanitarian issues rather than active armed conflict. The scale level remains at 4 to reflect the severity of the humanitarian crisis."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "The conflict is reclassified as a political/border tension scenario due to the cited sources focusing on political tensions and humanitarian issues rather than active armed conflict. The scale level remains at 4 to reflect the severity of the humanitarian crisis.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 100,
+          "to": 100
+        }
+      },
+      "created_at": "2026-12-06T14:05:16.218Z"
+    },
     {
       "id": "case-isr-mxahlidh",
       "country_iso": "ISR",
@@ -4200,5 +4300,5 @@
       "created_at": "2026-10-27T13:08:55.809Z"
     }
   ],
-  "updated_at": "2026-12-05T14:07:26.021Z"
+  "updated_at": "2026-12-06T14:07:47.193Z"
 }

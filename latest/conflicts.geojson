@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-12-05T14:07:29.887Z",
+    "generated_at": "2026-12-06T14:07:51.347Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 77,
     "total_features": 154,
@@ -6510,281 +6510,6 @@
     },
     {
       "type": "Feature",
-      "id": "isr-gaza-humanitarian-crisis-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              34.333,
-              32.3153
-            ],
-            [
-              34.4844,
-              32.3061
-            ],
-            [
-              34.6327,
-              32.2785
-            ],
-            [
-              34.7746,
-              32.2333
-            ],
-            [
-              34.9074,
-              32.1713
-            ],
-            [
-              35.0282,
-              32.0938
-            ],
-            [
-              35.1345,
-              32.0024
-            ],
-            [
-              35.2241,
-              31.8991
-            ],
-            [
-              35.2954,
-              31.786
-            ],
-            [
-              35.3468,
-              31.6654
-            ],
-            [
-              35.3775,
-              31.5398
-            ],
-            [
-              35.3868,
-              31.4117
-            ],
-            [
-              35.3746,
-              31.2838
-            ],
-            [
-              35.3414,
-              31.1587
-            ],
-            [
-              35.2878,
-              31.0389
-            ],
-            [
-              35.2149,
-              30.9268
-            ],
-            [
-              35.1245,
-              30.8246
-            ],
-            [
-              35.0182,
-              30.7345
-            ],
-            [
-              34.8982,
-              30.6582
-            ],
-            [
-              34.767,
-              30.5972
-            ],
-            [
-              34.6272,
-              30.5528
-            ],
-            [
-              34.4816,
-              30.5257
-            ],
-            [
-              34.333,
-              30.5167
-            ],
-            [
-              34.1844,
-              30.5257
-            ],
-            [
-              34.0388,
-              30.5528
-            ],
-            [
-              33.899,
-              30.5972
-            ],
-            [
-              33.7678,
-              30.6582
-            ],
-            [
-              33.6478,
-              30.7345
-            ],
-            [
-              33.5415,
-              30.8246
-            ],
-            [
-              33.4511,
-              30.9268
-            ],
-            [
-              33.3782,
-              31.0389
-            ],
-            [
-              33.3246,
-              31.1587
-            ],
-            [
-              33.2914,
-              31.2838
-            ],
-            [
-              33.2792,
-              31.4117
-            ],
-            [
-              33.2885,
-              31.5398
-            ],
-            [
-              33.3192,
-              31.6654
-            ],
-            [
-              33.3706,
-              31.786
-            ],
-            [
-              33.4419,
-              31.8991
-            ],
-            [
-              33.5315,
-              32.0024
-            ],
-            [
-              33.6378,
-              32.0938
-            ],
-            [
-              33.7586,
-              32.1713
-            ],
-            [
-              33.8914,
-              32.2333
-            ],
-            [
-              34.0333,
-              32.2785
-            ],
-            [
-              34.1816,
-              32.3061
-            ],
-            [
-              34.333,
-              32.3153
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Humanitarian Crisis in Gaza [S4 · 100km]",
-        "id": "isr-gaza-humanitarian-crisis",
-        "feature_role": "footprint_polygon",
-        "country_iso": "ISR",
-        "country_name": "Israel & Palestinian Territories",
-        "region_name": "Gaza Strip",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · Severe",
-        "estimated_impact": "High / 1000+ / High intensity",
-        "coverage_radius_km": 100,
-        "duration_days": 3,
-        "duration_category": "acute",
-        "verification_status": "BOARD_APPROVED",
-        "veracity_score": 0.94,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.44000000000000006
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "isr-gaza-humanitarian-crisis-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.333,
-          31.416
-        ]
-      },
-      "properties": {
-        "name": "Humanitarian Crisis in Gaza (ISR · S4)",
-        "id": "isr-gaza-humanitarian-crisis",
-        "feature_role": "epicenter_point",
-        "country_iso": "ISR",
-        "country_name": "Israel & Palestinian Territories",
-        "region_name": "Gaza Strip",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · Severe",
-        "estimated_impact": "High / 1000+ / High intensity",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 100,
-        "coverage_area_km2": 31416,
-        "start_date": "2026-12-01",
-        "duration_days": 3,
-        "duration_category": "acute",
-        "description": "The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.",
-        "key_actors": [
-          "Israel Defense Forces (IDF)",
-          "Hamas / PIJ Armed Wings",
-          "Doctors Without Borders"
-        ],
-        "verification_status": "BOARD_APPROVED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-isr-mxahlidh",
-        "citations": [
-          {
-            "title": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGdBb1JrUDI5NEctX2VGZlRzVlo2QVBYdDVGYnk2TVVGc0FaVXlUZTluQzFkSnd0R2V5WXVvRjk0R2h6ZHpYanVfQ1lsX2ZDMDN1S0Q1SlJad2x5cThsTWhnZ0hnZEo5V2hZTk9fdGcxbTR2cTlKaWZURGQwVWpIYXVfLUFNWlJWMW1mNzFZYTg5NkpYYkVqNkVfbWc2OVYtRWl2Zy1HNmJiZENVX2VlWE5R0gG3AUFVX3lxTFAwenFOQ1ZHRlEzR3ItVFI2bXU4NmE0N2ZWQ182TUxwTGNXZG5fblFYMGJsWXJibC14LXJfaWhGYml4T0FsNGtTa3o3QmRpaHRZWlRsVlJoN1FqODY2aDB2ZUN3VTRGZzFkeTlYcXFDbDk1cWZ4OXZDZFRwNURrVnA3bTczTF9OSWJsdEZkZVFKN011SnFiX0ZmYm1hMThJNHdZU05ORVVTRk03VFQ3azJkRjNpUTVtWQ?oc=5",
-            "published_at": "2026-12-02T03:51:55.000Z"
-          },
-          {
-            "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-            "source": "Euro-Med Human Rights Monitor",
-            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-            "published_at": "2026-11-29T14:31:24.000Z"
-          },
-          {
-            "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-            "published_at": "2026-12-02T12:40:37.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "yem-marib-taiz-footprint",
       "geometry": {
         "type": "Polygon",
@@ -9121,12 +8846,12 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 3,
-        "scale_label": "Tier 3 · Volatile",
-        "estimated_impact": "High / sporadic / intense",
+        "scale_label": "Tier 3 · Protracted",
+        "estimated_impact": "High / 10,000+ / Intense",
         "coverage_radius_km": 150,
         "duration_days": 1355,
         "duration_category": "protracted",
-        "verification_status": "BOARD_MODIFIED",
+        "verification_status": "BOARD_APPROVED",
         "veracity_score": 0.94,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
@@ -9155,8 +8880,8 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 3,
-        "scale_label": "Tier 3 · Volatile",
-        "estimated_impact": "High / sporadic / intense",
+        "scale_label": "Tier 3 · Protracted",
+        "estimated_impact": "High / 10,000+ / Intense",
         "geographic_coverage_type": "provincial_corridor",
         "coverage_radius_km": 150,
         "coverage_area_km2": 70686,
@@ -9168,15 +8893,15 @@
           "Ukrainian Armed Forces",
           "Russian-backed separatists"
         ],
-        "verification_status": "BOARD_MODIFIED",
+        "verification_status": "BOARD_APPROVED",
         "veracity_score": 0.94,
-        "review_case_id": "case-ukr-mxahfm4u",
+        "review_case_id": "case-ukr-mxbwvkqq",
         "citations": [
           {
-            "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
-            "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
-            "published_at": "2026-12-03T20:58:00.000Z"
+            "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
+            "source": "Chicago Council on Global Affairs",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
+            "published_at": "2026-12-03T06:00:00.000Z"
           },
           {
             "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
@@ -9185,10 +8910,10 @@
             "published_at": "2026-12-03T17:52:58.000Z"
           },
           {
-            "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
-            "source": "Chicago Council on Global Affairs",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
-            "published_at": "2026-12-03T06:00:00.000Z"
+            "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
+            "source": "Hudson Institute",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
+            "published_at": "2026-12-02T17:30:01.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -13192,6 +12917,281 @@
     },
     {
       "type": "Feature",
+      "id": "isr-gaza-humanitarian-crisis-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.333,
+              33.2146
+            ],
+            [
+              34.6388,
+              33.196
+            ],
+            [
+              34.9381,
+              33.1404
+            ],
+            [
+              35.2243,
+              33.049
+            ],
+            [
+              35.4914,
+              32.9239
+            ],
+            [
+              35.7337,
+              32.7677
+            ],
+            [
+              35.9462,
+              32.5838
+            ],
+            [
+              36.1246,
+              32.376
+            ],
+            [
+              36.2654,
+              32.1487
+            ],
+            [
+              36.366,
+              31.9067
+            ],
+            [
+              36.4246,
+              31.655
+            ],
+            [
+              36.4403,
+              31.3988
+            ],
+            [
+              36.4132,
+              31.1432
+            ],
+            [
+              36.3442,
+              30.8936
+            ],
+            [
+              36.2349,
+              30.6548
+            ],
+            [
+              36.0879,
+              30.4316
+            ],
+            [
+              35.9062,
+              30.2285
+            ],
+            [
+              35.6937,
+              30.0495
+            ],
+            [
+              35.4546,
+              29.898
+            ],
+            [
+              35.1937,
+              29.777
+            ],
+            [
+              34.9162,
+              29.6889
+            ],
+            [
+              34.6274,
+              29.6353
+            ],
+            [
+              34.333,
+              29.6174
+            ],
+            [
+              34.0386,
+              29.6353
+            ],
+            [
+              33.7498,
+              29.6889
+            ],
+            [
+              33.4723,
+              29.777
+            ],
+            [
+              33.2114,
+              29.898
+            ],
+            [
+              32.9723,
+              30.0495
+            ],
+            [
+              32.7598,
+              30.2285
+            ],
+            [
+              32.5781,
+              30.4316
+            ],
+            [
+              32.4311,
+              30.6548
+            ],
+            [
+              32.3218,
+              30.8936
+            ],
+            [
+              32.2528,
+              31.1432
+            ],
+            [
+              32.2257,
+              31.3988
+            ],
+            [
+              32.2414,
+              31.655
+            ],
+            [
+              32.3,
+              31.9067
+            ],
+            [
+              32.4006,
+              32.1487
+            ],
+            [
+              32.5414,
+              32.376
+            ],
+            [
+              32.7198,
+              32.5838
+            ],
+            [
+              32.9323,
+              32.7677
+            ],
+            [
+              33.1746,
+              32.9239
+            ],
+            [
+              33.4417,
+              33.049
+            ],
+            [
+              33.7279,
+              33.1404
+            ],
+            [
+              34.0272,
+              33.196
+            ],
+            [
+              34.333,
+              33.2146
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Humanitarian Crisis in Gaza [S3 · 200km]",
+        "id": "isr-gaza-humanitarian-crisis",
+        "feature_role": "footprint_polygon",
+        "country_iso": "ISR",
+        "country_name": "Israel & Palestinian Territories",
+        "region_name": "Gaza Strip",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · Severe",
+        "estimated_impact": "High / 100,000+ / Intense",
+        "coverage_radius_km": 200,
+        "duration_days": 5,
+        "duration_category": "acute",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "isr-gaza-humanitarian-crisis-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.333,
+          31.416
+        ]
+      },
+      "properties": {
+        "name": "Humanitarian Crisis in Gaza (ISR · S3)",
+        "id": "isr-gaza-humanitarian-crisis",
+        "feature_role": "epicenter_point",
+        "country_iso": "ISR",
+        "country_name": "Israel & Palestinian Territories",
+        "region_name": "Gaza Strip",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · Severe",
+        "estimated_impact": "High / 100,000+ / Intense",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 200,
+        "coverage_area_km2": 125664,
+        "start_date": "2026-12-01",
+        "duration_days": 5,
+        "duration_category": "acute",
+        "description": "The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.",
+        "key_actors": [
+          "Israel Defense Forces (IDF)",
+          "Hamas / PIJ Armed Wings",
+          "Doctors Without Borders"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-isr-mxbx1tdl",
+        "citations": [
+          {
+            "title": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGdBb1JrUDI5NEctX2VGZlRzVlo2QVBYdDVGYnk2TVVGc0FaVXlUZTluQzFkSnd0R2V5WXVvRjk0R2h6ZHpYanVfQ1lsX2ZDMDN1S0Q1SlJad2x5cThsTWhnZ0hnZEo5V2hZTk9fdGcxbTR2cTlKaWZURGQwVWpIYXVfLUFNWlJWMW1mNzFZYTg5NkpYYkVqNkVfbWc2OVYtRWl2Zy1HNmJiZENVX2VlWE5R0gG3AUFVX3lxTFAwenFOQ1ZHRlEzR3ItVFI2bXU4NmE0N2ZWQ182TUxwTGNXZG5fblFYMGJsWXJibC14LXJfaWhGYml4T0FsNGtTa3o3QmRpaHRZWlRsVlJoN1FqODY2aDB2ZUN3VTRGZzFkeTlYcXFDbDk1cWZ4OXZDZFRwNURrVnA3bTczTF9OSWJsdEZkZVFKN011SnFiX0ZmYm1hMThJNHdZU05ORVVTRk03VFQ3azJkRjNpUTVtWQ?oc=5",
+            "published_at": "2026-12-02T03:51:55.000Z"
+          },
+          {
+            "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
+            "source": ".::. UCLA International Institute",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
+            "published_at": "2026-12-03T23:59:46.000Z"
+          },
+          {
+            "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
+            "source": "Haaretz",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
+            "published_at": "2026-12-03T19:45:00.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "moz-maputo-election-protest-footprint",
       "geometry": {
         "type": "Polygon",
@@ -14190,8 +14190,8 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 3,
-        "scale_label": "Tier 3 · High",
-        "estimated_impact": "High / 500+ / High intensity",
+        "scale_label": "Tier 3 · Moderate",
+        "estimated_impact": "Moderate / 10,000-100,000 / Moderate",
         "coverage_radius_km": 50,
         "duration_days": 1,
         "duration_category": "flash",
@@ -14224,8 +14224,8 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 3,
-        "scale_label": "Tier 3 · High",
-        "estimated_impact": "High / 500+ / High intensity",
+        "scale_label": "Tier 3 · Moderate",
+        "estimated_impact": "Moderate / 10,000-100,000 / Moderate",
         "geographic_coverage_type": "provincial_corridor",
         "coverage_radius_km": 50,
         "coverage_area_km2": 7854,
@@ -14248,16 +14248,16 @@
             "published_at": "2026-12-02T03:51:55.000Z"
           },
           {
-            "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-            "source": "Euro-Med Human Rights Monitor",
-            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-            "published_at": "2026-11-29T14:31:24.000Z"
+            "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
+            "source": ".::. UCLA International Institute",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
+            "published_at": "2026-12-03T23:59:46.000Z"
           },
           {
-            "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-            "published_at": "2026-12-02T12:40:37.000Z"
+            "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
+            "source": "Haaretz",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
+            "published_at": "2026-12-03T19:45:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -20059,8 +20059,8 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
-        "scale_label": "Tier 2 · Intermittent",
-        "estimated_impact": "Moderate / sporadic / moderate",
+        "scale_label": "Tier 2 · Acute",
+        "estimated_impact": "Moderate / 1,000-10,000 / Moderate",
         "coverage_radius_km": 100,
         "duration_days": 3,
         "duration_category": "acute",
@@ -20093,8 +20093,8 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
-        "scale_label": "Tier 2 · Intermittent",
-        "estimated_impact": "Moderate / sporadic / moderate",
+        "scale_label": "Tier 2 · Acute",
+        "estimated_impact": "Moderate / 1,000-10,000 / Moderate",
         "geographic_coverage_type": "nationwide",
         "coverage_radius_km": 100,
         "coverage_area_km2": 31416,
@@ -20111,10 +20111,10 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
-            "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
-            "published_at": "2026-12-03T20:58:00.000Z"
+            "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
+            "source": "Chicago Council on Global Affairs",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
+            "published_at": "2026-12-03T06:00:00.000Z"
           },
           {
             "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
@@ -20123,10 +20123,10 @@
             "published_at": "2026-12-03T17:52:58.000Z"
           },
           {
-            "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
-            "source": "Chicago Council on Global Affairs",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
-            "published_at": "2026-12-03T06:00:00.000Z"
+            "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
+            "source": "Hudson Institute",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
+            "published_at": "2026-12-02T17:30:01.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -20333,8 +20333,8 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
-        "scale_label": "Tier 2 · Moderate",
-        "estimated_impact": "Moderate / 100+ / Moderate intensity",
+        "scale_label": "Tier 2 · Low",
+        "estimated_impact": "Low / 1,000-10,000 / Low",
         "coverage_radius_km": 20,
         "duration_days": 2,
         "duration_category": "flash",
@@ -20367,8 +20367,8 @@
         "conflict_type": "armed_conflict",
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 2,
-        "scale_label": "Tier 2 · Moderate",
-        "estimated_impact": "Moderate / 100+ / Moderate intensity",
+        "scale_label": "Tier 2 · Low",
+        "estimated_impact": "Low / 1,000-10,000 / Low",
         "geographic_coverage_type": "provincial_corridor",
         "coverage_radius_km": 20,
         "coverage_area_km2": 1257,
@@ -20391,16 +20391,16 @@
             "published_at": "2026-12-02T03:51:55.000Z"
           },
           {
-            "title": "Mosquito Protocol confirms Euro-Med Monitor’s documentation of Israeli army using Palestinians as human shields in Gaza - Euro-Med Human Rights Monitor",
-            "source": "Euro-Med Human Rights Monitor",
-            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMUFNVVM2eExrZ0h2NjFlZHBhcHhMTjVJSHBXclFiQ21vS1BMbUVKUC1NWHJlQkhPSUhYRS1Pc2F4WC10Z3cwdGRQM0xpMEdQc3ZGNnk0QkRnVElzREFyTEdid0tIQlNNT1ZQODloZkFuOHc5c0RTMjZNbGVvTXppUThZS1pqTkJqSjY2cWwyTWFyMWVJRWt3YnhaQ2s4RXMwcFpybU1Hai1FVVVYY3hPZVRDRFdvc0FyX0RLU1NhOFFNZWxVXzJhQmxkeTJfS3JndXVWOWt5QnZPT1pqbmRhcjJ3Q1htZDZSeEpfbWlNMGg2T2tFajR4VTJGWVMxTlE?oc=5",
-            "published_at": "2026-11-29T14:31:24.000Z"
+            "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
+            "source": ".::. UCLA International Institute",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
+            "published_at": "2026-12-03T23:59:46.000Z"
           },
           {
-            "title": "Israeli troops demolish six settler outposts, military says, in rare West Bank crackdown - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmE2RmtqRUJzTUFXZGYtMlExdlJTbUlPYmNJLUhxdGwySnJDc1ZCaHpYVEpfbmI4cm52eVRsTndBaVlLZnp0YXNqU1JaVlNzc240NFJEU0hPb0dkTXh0UlFLNXdLV0gtNWgtYkRsZlozTmszMDRnQkw2em5Sdmx2YVEyUDJCM24zc212RE5mcG5HSGY3Z3hqbzZhN2tvS2tlUmlWUUZEU2ExM0lrSTYzS0x2amJLU3RjeXJ1TWFlVlFzenpvSUE?oc=5",
-            "published_at": "2026-12-02T12:40:37.000Z"
+            "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
+            "source": "Haaretz",
+            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
+            "published_at": "2026-12-03T19:45:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -20608,7 +20608,7 @@
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 1,
         "scale_label": "Tier 1 · Flash",
-        "estimated_impact": "Low / limited / low",
+        "estimated_impact": "Low / 100-1,000 / Low",
         "coverage_radius_km": 50,
         "duration_days": 1,
         "duration_category": "flash",
@@ -20642,7 +20642,7 @@
         "conflict_type_label": "Armed Conflict / War",
         "scale_level": 1,
         "scale_label": "Tier 1 · Flash",
-        "estimated_impact": "Low / limited / low",
+        "estimated_impact": "Low / 100-1,000 / Low",
         "geographic_coverage_type": "point_city",
         "coverage_radius_km": 50,
         "coverage_area_km2": 7854,
@@ -20659,10 +20659,10 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Exclusive | Rubio Told NATO Officials Russia Isn’t Serious About Peace in Ukraine - WSJ",
-            "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWWRpY3RxQ0l6SXV6V1NkaWhhVjBKTEZvUjlzeGZ6dE5MZkFOOEFxck92R0xza0h5dnRxUDFNaDh2M3BXLWFWOHRuTXl5Mld1MVgyMHhJVjVwdjdhQUd6ZC1mVElZMHRCS0N5SWluVjBGai14d25penpjenRURXFUaGlVUkRQanlEUGpRd0EweUxyZUZHbW5veUVFYXo4bGNGX3FkT0tB?oc=5",
-            "published_at": "2026-12-03T20:58:00.000Z"
+            "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
+            "source": "Chicago Council on Global Affairs",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
+            "published_at": "2026-12-03T06:00:00.000Z"
           },
           {
             "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
@@ -20671,10 +20671,10 @@
             "published_at": "2026-12-03T17:52:58.000Z"
           },
           {
-            "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
-            "source": "Chicago Council on Global Affairs",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
-            "published_at": "2026-12-03T06:00:00.000Z"
+            "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
+            "source": "Hudson Institute",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
+            "published_at": "2026-12-02T17:30:01.000Z"
           }
         ],
         "marker-color": "#ff2442",
