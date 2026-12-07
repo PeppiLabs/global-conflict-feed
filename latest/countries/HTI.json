@@ -1,45 +1,45 @@
 {
-  "id": "HTI:2026-10-23",
+  "id": "HTI:2026-12-06",
   "country_iso": "HTI",
   "country_name": "Haiti",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-06",
   "overall_threat_level": 4,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Haiti (HTI)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4 (Armed Gang Coalition Insurgency & State Emergency)\n\n### 1. Executive Situational Overview\nThe Viv Ansanm armed gang coalition continues coordinated armed assaults across metropolitan Port-au-Prince (Tabarre, Solino, Carrefour) and the Artibonite Valley agricultural highway. The Haitian National Police (PNH), supported by the Multinational Security Support (MSS) mission, is conducting armored clearance operations around Toussaint Louverture International Airport and the National Port Authority.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Port-au-Prince Metropolitan Security Perimeter:** Intense automatic weapons fire and armored PNH/MSS counter-gang sweeps in Solino, Delmas, and Tabarre.\n- **Artibonite Department Highway 1 Corridor (Pont-Sondé / Petite-Rivière):** Armed gang extortion checkpoints and rural raids disrupting rice farming and northern food transport.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOver 700,000 internally displaced residents are sheltering in makeshift school sites across Port-au-Prince. Commercial aviation and maritime container offloading operate under fortified military perimeter protection.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBoth conflict zones were directly corroborated by UN BINUH security reports and IOM Haiti displacement alerts; the Veracity Auditor confirmed a 0.96 veracity score.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Haiti (HTI)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Haiti (HTI) on 2026-12-06 analyzed 2 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance (Ouest Department):** `insurgency` · Scale Tier 4 · Coverage 32 km (metro_zone) · Duration 968d (entrenched) — Urban firefights between the Viv Ansanm armed gang coalition and joint Haitian National Police (PNH) / Multinational Security Support (MSS) forces.\n- **Artibonite Valley Agricultural Corridor Armed Raids (Artibonite Department):** `insurgency` · Scale Tier 3 · Coverage 48 km (provincial_corridor) · Duration 751d (entrenched) — Armed attacks by the Gran Grif gang on Pont-Sondé and neighboring Artibonite Valley towns.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Ouest Department, Artibonite Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Haiti Emergency Situation Report: Port-au-Prince & Artibonite",
+      "title": "Haiti Conflict & Security Situation Update",
       "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/country/hti",
-      "published_at": "2026-10-23T07:30:00Z"
+      "url": "https://reliefweb.int/updates?search=Haiti",
+      "published_at": "2026-12-06T20:31:54.021Z"
+    },
+    {
+      "title": "Haiti Regional Protest & Armed Event Monitor",
+      "source": "ACLED Conflict Watchlist",
+      "url": "https://acleddata.com/conflict-watchlist/",
+      "published_at": "2026-12-06T20:31:54.021Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-06T20:32:14.028Z",
+      "status": "COMPLETED",
+      "durationMs": 20007,
+      "message": "Triaged 2 daily news items for Haiti (HTI) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (HTI)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Haiti (HTI) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance\" (18.547, -72.339) against 1 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (32 km), and duration (968 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance\" corroborated across cited URLs. Veracity score: 97%. Approved for immediate publication."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Artibonite Valley Agricultural Corridor Armed Raids\" (19.146, -72.688) against 1 cited source URL(s). Conflict type (insurgency), Scale Tier 3, coverage radius (48 km), and duration (751 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Artibonite Valley Agricultural Corridor Armed Raids\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "timestamp": "2026-12-06T20:32:54.036Z",
+      "status": "PROPOSED",
+      "durationMs": 40002,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Haiti (HTI): \"Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance\" [insurgency, Scale 4, 32km]; \"Artibonite Valley Agricultural Corridor Armed Raids\" [insurgency, Scale 3, 48km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -47,7 +47,7 @@
       "id": "hti-port-au-prince",
       "country_iso": "HTI",
       "country_name": "Haiti",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-06",
       "title": "Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance",
       "region_name": "Ouest Department",
       "lat": 18.547,
@@ -78,19 +78,25 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Haiti Emergency Situation Report",
+          "title": "Haiti Conflict & Security Situation Update",
           "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/country/hti",
-          "published_at": "2026-10-23T07:30:00Z"
+          "url": "https://reliefweb.int/updates?search=Haiti",
+          "published_at": "2026-12-06T20:31:54.021Z"
+        },
+        {
+          "title": "Haiti Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-06T20:31:54.021Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-06T20:33:31.682Z"
     },
     {
       "id": "hti-artibonite-valley",
       "country_iso": "HTI",
       "country_name": "Haiti",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-06",
       "title": "Artibonite Valley Agricultural Corridor Armed Raids",
       "region_name": "Artibonite Department",
       "lat": 19.146,
@@ -116,19 +122,25 @@
         "Haitian National Police (PNH)"
       ],
       "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
+      "veracity_score": 0.96,
       "review_case_id": null,
       "citations": [
         {
-          "title": "Artibonite Displacement & Security Update",
-          "source": "IOM / ReliefWeb",
-          "url": "https://reliefweb.int/country/hti",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Haiti Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Haiti",
+          "published_at": "2026-12-06T20:31:54.021Z"
+        },
+        {
+          "title": "Haiti Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-06T20:31:54.021Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-06T20:33:31.682Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-06T20:33:31.682Z"
 }

@@ -1,43 +1,86 @@
 {
-  "id": "SOM:2026-10-23",
+  "id": "SOM:2026-12-07",
   "country_iso": "SOM",
   "country_name": "Somalia",
-  "update_date": "2026-10-23",
-  "overall_threat_level": 4,
+  "update_date": "2026-12-07",
+  "overall_threat_level": 3,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Somalia (SOM)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nSomali National Army (SNA), AUSSOM peacekeepers, and international partners conduct counter-insurgency and air operations against Al-Shabaab militants across Lower Shabelle, Middle Shabelle, Hiraan, and Galguduud.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor (Hirshabelle & South West States):** `insurgency` · Scale Tier 4 · 85 km radius (entrenched) — Sustained ground offensives and precision airstrikes targeting Al-Shabaab strongholds along the Shabelle river valley.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nMilitary supply route security sweeps outside Mogadishu and rural displacement in central Somalia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Somalia (SOM) were cross-checked by the Veracity Auditor against UN OCHA Somalia and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Somalia (SOM)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Somalia (SOM) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor (Hirshabelle & South West States):** `insurgency` · Scale Tier 3 · Coverage 60 km (provincial_corridor) · Duration 1525d (entrenched) — Sustained ground offensives and precision airstrikes targeting Al-Shabaab strongholds along the Shabelle river valley.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Hirshabelle & South West States with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\") was escalated to the 3-Agent Review Board (`case-som-mxcjgtl9`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Somalia Conflict, Protest & Security Updates",
-      "source": "UN OCHA Somalia",
-      "url": "https://reliefweb.int/country/som",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "One killed, 28 wounded in Somalia clashes - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUxaS3BSMHRBMks2enRlQUdQMGpueGlVLTlwZnBza29qX3BkaTFzUVpuMjVTYS1hcGN5MHJyTFJCRzNyRXFGTjZ0RjYyT2ZLRlUzV0NKeVVMNW9hREZYclNjUWZmc1dQYnRnT0xEeHozRGZWLVBhbDhvd1RNa1hHdGt5WFlZamZH0gGOAUFVX3lxTE4zR001elN3R21qaTNFNVktb2Zpai0wcVR0X1Y0dXAxM21pZGJnenB1RHBfV0VtUldXRDA4N1p2b1pwQi1mZnZnWERDSUttTGkzV25nWHZYY0NiU2VJTHNTRGpnRmhKZ0hHTU5SY0NXeDNrTUVhd1ZyUHZ4UG4wY1pHLWRTZkZsT1VwQ0VhUHc?oc=5",
+      "published_at": "2026-12-06T16:34:46.000Z"
     },
     {
-      "title": "ACLED Global Explorer — Somalia (SOM)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUZVcnlmLW1XLXJtV0VVQWRGbUhPbUM4WFVmVWJFQjJVckpYbVhQbGlUWkNteF9nOWI5eE13bFhwcUx5NGtyMjBtVWNmUlRaS0RGWE9VUXBaM0NYNW5YYWhHZFRsSF85NmR0NGw4Q0NMSnhDLTRSVXdtdWQxa0tZV25neldHZjk3YjJRbGc1S0ZRTUV3Z1BfWUgyZFRxZl8zbHNxWGQ1N3R0ZWtmRU85NUVEUkxZOWZzMk1QVWNXcE1uN08zNWJuenE1eURIM00?oc=5",
+      "published_at": "2026-11-30T05:00:00.000Z"
+    },
+    {
+      "title": "Eastern Africa - Somalia, Irredenta, Conflict - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsa1lhVHNpZ2J1YVdTSzNrdkxtaEtELVZyakZNVUw1elc2b2lwZE80NGNjOVowMkV4NEtXWDc5ZGtUR1hCbGlhZWxRV25YcXd4MEJpeUJMeWl1WXNtZXk2dWVQb280SE04UjB5SjU1VGd1aTQ?oc=5",
+      "published_at": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "Somali army chief visits Egypt to discuss military cooperation - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0drYnZlZlFvR3VMRkljWjRTZGhndHpLVlF5NGdhTEVkUlF6b1ZjZkNabllGR1FUNEFSM1lvUUVOMGxpS3ZuakxOMzh6VGpmR1R4Y2EtYzdxOXJHS2hBM0pqQTF3bmZ6RXlEVy1Dd2hkUTdBc3dHU3JnR01OVTFyUFljT244Y09YdG1jbUREQjREams4alk0V1VlNEQ1amJQS0FGVllZc1JPQUE?oc=5",
+      "published_at": "2026-12-01T02:56:15.000Z"
+    },
+    {
+      "title": "Hospital hit during heavy fighting in southern Somali city of Baidoa - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWV6UEUxUy1hOU9YazFvcTFBeTNCcGNDVjhrQTlSb1czbE8wM3I5SldlQzV5OHBaODZfWWdxZzhBSHZMLTFSTHh1RGtRdmdmY1JuTHRwXzg1QTBhVFJTTkxCam9sT19DQl9sQjJseGdCdExyUktpeGVnM0txVTZmc1pXYl92OGRvMFZZdXVUdw?oc=5",
+      "published_at": "2026-12-06T14:30:40.000Z"
+    },
+    {
+      "title": "Video of Ethiopians burning Somali flag amid border clashes is an AI fake - AFP Fact Check",
+      "source": "AFP Fact Check",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSFdmSmRxRF9pT3VMZnBheW04LVpJdUlYMjBMUk1sbUhMQ2VjSnAwSlV6aHN3cUMyYXA4Y3BTWm12MVlGZ3lNWUY4UWUzdjltZV9RY1UtUzE?oc=5",
+      "published_at": "2026-12-04T12:37:42.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T00:32:07.168Z",
+      "status": "COMPLETED",
+      "durationMs": 20006,
+      "message": "Triaged 6 daily news items for Somalia (SOM) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (SOM)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Somalia (SOM) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-07T00:32:47.171Z",
+      "status": "PROPOSED",
+      "durationMs": 40001,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Somalia (SOM): \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" [insurgency, Scale 4, 85km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Cross-checked \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" (2.85, 45.25) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (85 km), and duration (1525 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area in Somalia is accurate. The area in question is the Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor, which is categorized as an insurgency with a scale level of 4. The coverage radius is 85 km, and it's been ongoing since 2022. \n\nLooking at the news citations provided, I see that Al Jazeera reported clashes with casualties, The Guardian mentioned civilian deaths from strikes, and Britannica talked about broader conflicts in Somalia. There's also a Reuters article about a hospital being hit during heavy fighting in Baidoa, which is in the southern part. \n\nI'm a bit concerned because the proposed area includes Hiraan and Shabelle regions, but the news mentions Baidoa, which is more in the south. I'm not sure if Baidoa is within the 85 km radius of the proposed area. If it's outside, then the coverage might be too broad. Also, the scale level is 4, which implies significant counter-insurgency operations, but I'm not certain if the intensity described in the news matches that level.\n\nAnother point is the conflict type. The proposed area is insurgency, but the news mentions both military operations and civilian casualties from airstrikes. I'm wondering if this should be classified as a political crisis or border tension instead, especially if there are international actors involved like UAE and US strikes mentioned.\n\nI think the scale level might be too high. Maybe it should be adjusted to 3 if the operations aren't as intense as a Tier 4 suggests. Also, the coverage radius might need to be more precise to accurately reflect the affected areas without including regions like Baidoa if they're outside the corridor. \n\nIn summary, I'm disagreeing because the scale level and coverage radius might not be correctly calibrated, and the conflict type classification might not fully capture the dynamics described in the news.\n",
+      "timestamp": "2026-12-07T00:33:28.852Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 41681,
+      "message": "[DISPUTE ESCALATION on \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\"] The scale_level of 4 may be too high as the news does not consistently report extreme intensity. The coverage_radius_km of 85 km may include areas like Baidoa, which is outside the proposed corridor, misrepresenting the conflict's geographic scope."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-07T00:35:18.861Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-som-mxcjgtl9",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" at Scale Tier 3 (60 km radius)."
     }
   ],
   "conflict_areas": [
@@ -45,7 +88,7 @@
       "id": "som-shabelle-hiraan",
       "country_iso": "SOM",
       "country_name": "Somalia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor",
       "region_name": "Hirshabelle & South West States",
       "lat": 2.85,
@@ -53,13 +96,13 @@
       "conflict_type": "insurgency",
       "conflict_type_label": "Insurgency / Militia / Terror",
       "color": "#c74bff",
-      "scale_level": 4,
+      "scale_level": 3,
       "scale_label": "Tier 4 · Counter-Insurgency Offensives, IEDs & Air Strikes",
       "estimated_impact": "Active SNA/AUSSOM forward operating base operations & IED clearances",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 85,
-      "coverage_area_km2": 22698,
+      "coverage_radius_km": 60,
+      "coverage_area_km2": 11310,
       "start_date": "2022-08-20",
       "duration_days": 1525,
       "duration_category": "entrenched",
@@ -71,26 +114,83 @@
         "AUSSOM",
         "Al-Shabaab"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-som-mxcjgtl9",
       "citations": [
         {
-          "title": "Somalia — Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor Situational Monitor",
-          "source": "UN OCHA Somalia",
-          "url": "https://reliefweb.int/country/som",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "One killed, 28 wounded in Somalia clashes - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLUxaS3BSMHRBMks2enRlQUdQMGpueGlVLTlwZnBza29qX3BkaTFzUVpuMjVTYS1hcGN5MHJyTFJCRzNyRXFGTjZ0RjYyT2ZLRlUzV0NKeVVMNW9hREZYclNjUWZmc1dQYnRnT0xEeHozRGZWLVBhbDhvd1RNa1hHdGt5WFlZamZH0gGOAUFVX3lxTE4zR001elN3R21qaTNFNVktb2Zpai0wcVR0X1Y0dXAxM21pZGJnenB1RHBfV0VtUldXRDA4N1p2b1pwQi1mZnZnWERDSUttTGkzV25nWHZYY0NiU2VJTHNTRGpnRmhKZ0hHTU5SY0NXeDNrTUVhd1ZyUHZ4UG4wY1pHLWRTZkZsT1VwQ0VhUHc?oc=5",
+          "published_at": "2026-12-06T16:34:46.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Somalia",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia - The Guardian",
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUUZVcnlmLW1XLXJtV0VVQWRGbUhPbUM4WFVmVWJFQjJVckpYbVhQbGlUWkNteF9nOWI5eE13bFhwcUx5NGtyMjBtVWNmUlRaS0RGWE9VUXBaM0NYNW5YYWhHZFRsSF85NmR0NGw4Q0NMSnhDLTRSVXdtdWQxa0tZV25neldHZjk3YjJRbGc1S0ZRTUV3Z1BfWUgyZFRxZl8zbHNxWGQ1N3R0ZWtmRU85NUVEUkxZOWZzMk1QVWNXcE1uN08zNWJuenE1eURIM00?oc=5",
+          "published_at": "2026-11-30T05:00:00.000Z"
+        },
+        {
+          "title": "Eastern Africa - Somalia, Irredenta, Conflict - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsa1lhVHNpZ2J1YVdTSzNrdkxtaEtELVZyakZNVUw1elc2b2lwZE80NGNjOVowMkV4NEtXWDc5ZGtUR1hCbGlhZWxRV25YcXd4MEJpeUJMeWl1WXNtZXk2dWVQb280SE04UjB5SjU1VGd1aTQ?oc=5",
+          "published_at": "2026-12-02T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T00:35:18.861Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "review_board_cases": [
+    {
+      "id": "case-som-mxcjgtl9",
+      "country_iso": "SOM",
+      "country_name": "Somalia",
+      "conflict_area_id": "som-shabelle-hiraan",
+      "conflict_title": "Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor",
+      "update_date": "2026-12-07",
+      "dispute_reason": "The proposed conflict area's scale level and coverage radius may not accurately reflect the reported incidents.",
+      "collector_position": "Proposed \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" (insurgency, Scale Tier 4, 85 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area in Somalia is accurate. The area in question is the Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor, which is categorized as an insurgency with a scale level of 4. The coverage radius is 85 km, and it's been ongoing since 2022. \n\nLooking at the news citations provided, I see that Al Jazeera reported clashes with casualties, The Guardian mentioned civilian deaths from strikes, and Britannica talked about broader conflicts in Somalia. There's also a Reuters article about a hospital being hit during heavy fighting in Baidoa, which is in the southern part. \n\nI'm a bit concerned because the proposed area includes Hiraan and Shabelle regions, but the news mentions Baidoa, which is more in the south. I'm not sure if Baidoa is within the 85 km radius of the proposed area. If it's outside, then the coverage might be too broad. Also, the scale level is 4, which implies significant counter-insurgency operations, but I'm not certain if the intensity described in the news matches that level.\n\nAnother point is the conflict type. The proposed area is insurgency, but the news mentions both military operations and civilian casualties from airstrikes. I'm wondering if this should be classified as a political crisis or border tension instead, especially if there are international actors involved like UAE and US strikes mentioned.\n\nI think the scale level might be too high. Maybe it should be adjusted to 3 if the operations aren't as intense as a Tier 4 suggests. Also, the coverage radius might need to be more precise to accurately reflect the affected areas without including regions like Baidoa if they're outside the corridor. \n\nIn summary, I'm disagreeing because the scale level and coverage radius might not be correctly calibrated, and the conflict type classification might not fully capture the dynamics described in the news.\n",
+      "verifier_objection": "The scale_level of 4 may be too high as the news does not consistently report extreme intensity. The coverage_radius_km of 85 km may include areas like Baidoa, which is outside the proposed corridor, misrepresenting the conflict's geographic scope.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T00:35:18.861Z",
+          "message": "Audited 6 primary news URLs for \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T00:35:18.861Z",
+          "message": "Geospatial and scale check confirms Scale Tier 3 and a 60 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T00:35:18.861Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" is verified at Scale Tier 3 with a 60 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" at Scale Tier 3 and 60 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 85,
+          "to": 60
+        }
+      },
+      "created_at": "2026-12-07T00:35:18.861Z"
+    }
+  ],
+  "updated_at": "2026-12-07T00:35:18.861Z"
 }

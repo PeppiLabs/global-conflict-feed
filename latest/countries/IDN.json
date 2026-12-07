@@ -1,43 +1,86 @@
 {
-  "id": "IDN:2026-10-23",
+  "id": "IDN:2026-12-07",
   "country_iso": "IDN",
   "country_name": "Indonesia",
-  "update_date": "2026-10-23",
-  "overall_threat_level": 3,
+  "update_date": "2026-12-07",
+  "overall_threat_level": 4,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Indonesia (IDN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nIndonesian security forces (TNI–Polri) conduct security operations against West Papua National Liberation Army (TPNPB-OPM) separatist fighters in Highland Papua (Nduga, Intan Jaya, and Puncak), alongside labor union wage rallies in Jakarta.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict (Central & Highland Papua Provinces):** `insurgency` · Scale Tier 3 · 65 km radius (entrenched) — Armed clashes between Indonesian TNI-Polri task forces and TPNPB-OPM separatist insurgents in the central highlands.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nFlight security restrictions at rural highland airstrips in Papua and peaceful labor rallies in central Jakarta.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Indonesia (IDN) were cross-checked by the Veracity Auditor against Reuters Asia-Pacific and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Indonesia (IDN)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Indonesia (IDN) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict (Central & Highland Papua Provinces):** `insurgency` · Scale Tier 4 · Coverage 100 km (provincial_corridor) · Duration 2882d (entrenched) — Armed clashes between Indonesian TNI-Polri task forces and TPNPB-OPM separatist insurgents in the central highlands.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Central & Highland Papua Provinces with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\") was escalated to the 3-Agent Review Board (`case-idn-mxcygzzw`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Indonesia Conflict, Protest & Security Updates",
-      "source": "Reuters Asia-Pacific",
-      "url": "https://www.reuters.com/world/asia-pacific/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Indonesia: Authorities must urgently act to prevent escalation of deadly clashes in Papua - Amnesty International",
+      "source": "Amnesty International",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNnRtQnRZOUNYQm9KNXoyMnRkZWNJUW9Rb2dLT2xfZWRLODFLdUpmTTZIZ2pwVmk0Vkw3c3E2aHFyV0h4WW5QemxXaUtwVU5xUlFZOXh5X0F6YUhuYTg3MGxOWHlFbWpVQzE4Z3BjUXcxeExjSEtnc1ZuR2txYWJnNWZ2ekF6b3I5b1dHNExCU2xsX0dZSG1JQVNYWm1FUHl6Rl9IZU5HcURiWVA2bDJmSV9Nb3hKOTZ6SUZLM0NoZXpHYl8zY2xDVjUxSGRyX3VLalE?oc=5",
+      "published_at": "2026-12-03T13:15:56.000Z"
     },
     {
-      "title": "ACLED Global Explorer — Indonesia (IDN)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Indonesian police report at least 62 people killed in Papua unrest - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
+      "published_at": "2026-12-04T08:08:17.000Z"
+    },
+    {
+      "title": "Six killed after attack in Indonesia's Papua around independence anniversary - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb1NWSWlpLWlQQXdUdkdBQ25vX2U4MFd0UlM0Q3BxcUx6ZGdORmRlNUhtQ1A5TlFDSGg0cWJiMWxwRDdkbk9hcWwtR3JjZ2dRMkJvY2tZUzVwMHVwSDlSNXM2Q3JOaDV2TzdqeUM0QkFIQzNRRHNETU1lbWZLQlA3QTJwQXFmc2sxaE1YWTdxWUVybWxwVlpqeU5iTHE4Tk5kcXBQekVkeWlha19ydE13aHhLLVE4SmpZdHIwaFZIZlUzNXgzSVE?oc=5",
+      "published_at": "2026-12-02T16:06:34.000Z"
+    },
+    {
+      "title": "Violent clashes in Indonesia's Papua region after independence anniversary protests leave 17 dead - AP News",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEVOWWJfMU1CbU0wdnZmU3NiTnBEeU9mQURLM0g0Q3NLLWNtWGZodS1aOFlHeXZydEc0S19FOTNpOUFzbXBydUtwYjM1aXpVMzNaYmkxMFhhbW9wTUlNalU4T2xtS0duNHJ3Z1N1WVFoM2tJUllPLWVqVkRvLXNUYmZMaExoVGtTYVVsaTMwd1JPTnNxeFhURWtzUVV0ZUJhaUZndDZGNXpFVnZNZTR3ZWk5SQ?oc=5",
+      "published_at": "2026-12-02T13:21:00.000Z"
+    },
+    {
+      "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZk1zbXNaOS1uZE5sUGg5MUplNTFoT1B1RWpGZlZvX25pMk9yRk9xOGF6ZlVpMENYMjE3TFV3b3pvTWlaWTBZQWswZVMxUjFoTTNkVmJ0Y1lhZVUtZnlZdFV1TmJvRkdGc1FRTERCNG9ZV05id1BVVXFnUWNpSGFqZS1uT0tVbjhqdVFLSC1ESFFJMEdCZWJUSkNzUEE1cC05?oc=5",
+      "published_at": "2026-12-03T02:48:00.000Z"
+    },
+    {
+      "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia? - France 24",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzlyMTZTcnhnUnhlZDJ3Y0JlRGcwbUpDdmltUDVORkZJNG01RG5YRDFzR3JuQUZyMTVjdU1BdHRvQ21QWFl2SDBWbVJMSEQ0WnkxSmtRWUMwakp0RFpncEhKd2ZKM0I2ekJhaUkzRzZYbDBER29CUnFKMlNzNWE1N0V0d3ZCLTU4QzF5Smc5ODNBSXJSTUhraG96ZGx4YTBJMllzMlVR?oc=5",
+      "published_at": "2026-12-05T12:59:37.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T07:32:07.293Z",
+      "status": "COMPLETED",
+      "durationMs": 20006,
+      "message": "Triaged 6 daily news items for Indonesia (IDN) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (IDN)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Indonesia (IDN) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-07T07:32:47.297Z",
+      "status": "PROPOSED",
+      "durationMs": 40002,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Indonesia (IDN): \"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\" [insurgency, Scale 3, 65km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Cross-checked \"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\" (-4.05, 137.85) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 3, coverage radius (65 km), and duration (2882 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "thinking": "\nAlright, I need to audit the Country Collector Agent's proposed conflict area in Papua, Indonesia. The proposed area is labeled as an insurgency with a scale level of 3, a coverage radius of 65 km, and it's categorized under the 'provincial corridor' type. The duration is over a year, which is considered 'entrenched.'\n\nLooking at the news citations provided, several reports mention significant violence, including multiple deaths, attacks, and clashes. For instance, Amnesty International, Al Jazeera, and Reuters all highlight deadly clashes and unrest, with death tolls reaching over 60 in some cases. These reports suggest a high level of violence and a sustained conflict, which might indicate a more severe situation than just a 'Tier 3' classification.\n\nThe scale levels in the schema go from 1 to 5, with 5 being the highest. The current scale level is 3, which is labeled as 'Highland Guerrilla Skirmishes & TNI-Polri Patrols.' However, given the reports of multiple deaths and sustained conflict over years, this might be underrepresented. Perhaps it should be scaled up to a higher tier, like 4 or 5, to reflect the intensity and impact described in the news.\n\nAdditionally, the coverage radius is set at 65 km, which falls under the 'provincial corridor' category. However, the conflict appears to span multiple districts and regions, suggesting a broader geographic impact. Maybe the coverage radius should be increased to better capture the affected areas, possibly to 100 km or more.\n\nThe conflict type is classified as 'insurgency,' which fits the description of armed clashes between the TNI-Polri and separatist groups. However, the news mentions not just military actions but also significant civilian casualties and widespread unrest, which might warrant a more specific classification or a refinement of the current category to better capture the political and social dimensions of the conflict.\n\nIn summary, the scale level might need to be increased to reflect the higher intensity, the coverage radius could be expanded to include more affected areas, and the conflict type classification might need refinement to account for the broader impact beyond just military engagements.\n",
+      "timestamp": "2026-12-07T07:33:31.397Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 44100,
+      "message": "[DISPUTE ESCALATION on \"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\"] News reports indicate significant violence with multiple deaths, suggesting a higher scale_level is warranted. The current scale_level of 3 may not adequately capture the severity described in the citations."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-07T07:35:21.404Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-idn-mxcygzzw",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\" at Scale Tier 4 (100 km radius)."
     }
   ],
   "conflict_areas": [
@@ -45,7 +88,7 @@
       "id": "idn-papua-highlands",
       "country_iso": "IDN",
       "country_name": "Indonesia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict",
       "region_name": "Central & Highland Papua Provinces",
       "lat": -4.05,
@@ -53,13 +96,13 @@
       "conflict_type": "insurgency",
       "conflict_type_label": "Insurgency / Militia / Terror",
       "color": "#c74bff",
-      "scale_level": 3,
+      "scale_level": 4,
       "scale_label": "Tier 3 · Highland Guerrilla Skirmishes & TNI-Polri Patrols",
       "estimated_impact": "Rural displacement and armed skirmishes near highland districts",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 65,
-      "coverage_area_km2": 13273,
+      "coverage_radius_km": 100,
+      "coverage_area_km2": 31416,
       "start_date": "2018-12-02",
       "duration_days": 2882,
       "duration_category": "entrenched",
@@ -70,26 +113,83 @@
         "Indonesian National Armed Forces (TNI)",
         "TPNPB-OPM"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-idn-mxcygzzw",
       "citations": [
         {
-          "title": "Indonesia — Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict Situational Monitor",
-          "source": "Reuters Asia-Pacific",
-          "url": "https://www.reuters.com/world/asia-pacific/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Indonesia: Authorities must urgently act to prevent escalation of deadly clashes in Papua - Amnesty International",
+          "source": "Amnesty International",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNnRtQnRZOUNYQm9KNXoyMnRkZWNJUW9Rb2dLT2xfZWRLODFLdUpmTTZIZ2pwVmk0Vkw3c3E2aHFyV0h4WW5QemxXaUtwVU5xUlFZOXh5X0F6YUhuYTg3MGxOWHlFbWpVQzE4Z3BjUXcxeExjSEtnc1ZuR2txYWJnNWZ2ekF6b3I5b1dHNExCU2xsX0dZSG1JQVNYWm1FUHl6Rl9IZU5HcURiWVA2bDJmSV9Nb3hKOTZ6SUZLM0NoZXpHYl8zY2xDVjUxSGRyX3VLalE?oc=5",
+          "published_at": "2026-12-03T13:15:56.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Indonesia",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Indonesian police report at least 62 people killed in Papua unrest - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbFRzNjlsRzZLNmN0enJyYmZKNUxXU1BaQTMxOFNzdXN5ZFJsdmc0TGg3Z1BWVERGUUVHUHVXWHZJZ2Jfb1lQZHFSa1hSWU1INVp2N2RJQlRITC1fNndxaW9YZHRmMGN2SzRZV0V0UVRHazRPUXQzRnZ1Z0w5OW5TQXdwQjJvdmxvTzB1MnIxV1ZjS2JJdndfUmtxNm4zbFRub2VMTnNqUzZiNmfSAbABQVVfeXFMT0k1eXRJM2NZaXhUdGJ1Yy1hZHF2LS1GZHpMdjRoWXJNX3hzT25mS19BNklzaWg0NWd2NkNwUVZibmF0c0VsbjdpbE9sblZkWmxmNzJKekdMSnYtWlFYYzB4N3hjcFU4WVVsam5iYW1EeFJNRlU2d0Rtb3hkX0NlUHVQRllXbFBZTllCd1lfQ0dWOGpDSDQyS2ZXUnMyRF8tUkZXeFAtcHFFbU9PR0I1QWw?oc=5",
+          "published_at": "2026-12-04T08:08:17.000Z"
+        },
+        {
+          "title": "Six killed after attack in Indonesia's Papua around independence anniversary - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb1NWSWlpLWlQQXdUdkdBQ25vX2U4MFd0UlM0Q3BxcUx6ZGdORmRlNUhtQ1A5TlFDSGg0cWJiMWxwRDdkbk9hcWwtR3JjZ2dRMkJvY2tZUzVwMHVwSDlSNXM2Q3JOaDV2TzdqeUM0QkFIQzNRRHNETU1lbWZLQlA3QTJwQXFmc2sxaE1YWTdxWUVybWxwVlpqeU5iTHE4Tk5kcXBQekVkeWlha19ydE13aHhLLVE4SmpZdHIwaFZIZlUzNXgzSVE?oc=5",
+          "published_at": "2026-12-02T16:06:34.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T07:35:21.404Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "review_board_cases": [
+    {
+      "id": "case-idn-mxcygzzw",
+      "country_iso": "IDN",
+      "country_name": "Indonesia",
+      "conflict_area_id": "idn-papua-highlands",
+      "conflict_title": "Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict",
+      "update_date": "2026-12-07",
+      "dispute_reason": "The scale_level is underrepresented given the sustained violence and high death toll.",
+      "collector_position": "Proposed \"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\" (insurgency, Scale Tier 3, 65 km radius).",
+      "verifier_thinking": "\nAlright, I need to audit the Country Collector Agent's proposed conflict area in Papua, Indonesia. The proposed area is labeled as an insurgency with a scale level of 3, a coverage radius of 65 km, and it's categorized under the 'provincial corridor' type. The duration is over a year, which is considered 'entrenched.'\n\nLooking at the news citations provided, several reports mention significant violence, including multiple deaths, attacks, and clashes. For instance, Amnesty International, Al Jazeera, and Reuters all highlight deadly clashes and unrest, with death tolls reaching over 60 in some cases. These reports suggest a high level of violence and a sustained conflict, which might indicate a more severe situation than just a 'Tier 3' classification.\n\nThe scale levels in the schema go from 1 to 5, with 5 being the highest. The current scale level is 3, which is labeled as 'Highland Guerrilla Skirmishes & TNI-Polri Patrols.' However, given the reports of multiple deaths and sustained conflict over years, this might be underrepresented. Perhaps it should be scaled up to a higher tier, like 4 or 5, to reflect the intensity and impact described in the news.\n\nAdditionally, the coverage radius is set at 65 km, which falls under the 'provincial corridor' category. However, the conflict appears to span multiple districts and regions, suggesting a broader geographic impact. Maybe the coverage radius should be increased to better capture the affected areas, possibly to 100 km or more.\n\nThe conflict type is classified as 'insurgency,' which fits the description of armed clashes between the TNI-Polri and separatist groups. However, the news mentions not just military actions but also significant civilian casualties and widespread unrest, which might warrant a more specific classification or a refinement of the current category to better capture the political and social dimensions of the conflict.\n\nIn summary, the scale level might need to be increased to reflect the higher intensity, the coverage radius could be expanded to include more affected areas, and the conflict type classification might need refinement to account for the broader impact beyond just military engagements.\n",
+      "verifier_objection": "News reports indicate significant violence with multiple deaths, suggesting a higher scale_level is warranted. The current scale_level of 3 may not adequately capture the severity described in the citations.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T07:35:21.404Z",
+          "message": "Audited 6 primary news URLs for \"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T07:35:21.404Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 100 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T07:35:21.404Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\" is verified at Scale Tier 4 with a 100 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict\" at Scale Tier 4 and 100 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 65,
+          "to": 100
+        }
+      },
+      "created_at": "2026-12-07T07:35:21.404Z"
+    }
+  ],
+  "updated_at": "2026-12-07T07:35:21.404Z"
 }

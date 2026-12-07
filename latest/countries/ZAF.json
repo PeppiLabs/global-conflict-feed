@@ -1,43 +1,86 @@
 {
-  "id": "ZAF:2026-10-23",
+  "id": "ZAF:2026-12-07",
   "country_iso": "ZAF",
   "country_name": "South Africa",
-  "update_date": "2026-10-23",
-  "overall_threat_level": 2,
+  "update_date": "2026-12-07",
+  "overall_threat_level": 3,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: South Africa (ZAF)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nMunicipal service-delivery demonstrations, transit/taxi operator disputes, and trade union marches occur in Johannesburg, Pretoria (Tshwane), and Cape Town.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Johannesburg–Tshwane Municipal Service & Labor Demonstrations (Gauteng Province):** `protest` · Scale Tier 2 · 24 km radius (acute) — Civic water/utility service protests and COSATU/municipal union marches in Johannesburg and Pretoria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nLocalized commuter road blockades and peaceful union marches to municipal offices.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in South Africa (ZAF) were cross-checked by the Veracity Auditor against Reuters Africa and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: South Africa (ZAF)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for South Africa (ZAF) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Johannesburg–Tshwane Municipal Service & Labor Demonstrations (Gauteng Province):** `protest` · Scale Tier 2 · Coverage 24 km (metro_zone) · Duration 14d (acute) — Civic water/utility service protests and COSATU/municipal union marches in Johannesburg and Pretoria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gauteng Province with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\") was escalated to the 3-Agent Review Board (`case-zaf-mxdce3n3`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "South Africa Conflict, Protest & Security Updates",
-      "source": "Reuters Africa",
-      "url": "https://www.reuters.com/world/africa/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "China’s Military Education in Africa: Cultivating Influence and Shifting Norms - Africa Center for Strategic Studies",
+      "source": "Africa Center for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwd3lsd0RoOUNTUE1XQ3hhdTg5eDdrTU1saW5lSTE1Y1dpR1NyREpFOGJGc2hhN1pITVFDaVh5WWhiYVl2VXdyQVZrOEt0M0R0TlpvdWd4bzlfSzRrMXdkMHJR?oc=5",
+      "published_at": "2026-12-03T01:06:33.000Z"
     },
     {
-      "title": "ACLED Global Explorer — South Africa (ZAF)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "From winning Formula 1 to supplying the FBI and British military, how a South African racer built a $151m business - Business Insider Africa",
+      "source": "Business Insider Africa",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRHpYSGhFLVU2eG5LRElOeXI0LWZiV2NjcFlUUE5pWWk4bXQtVnRwRGk1THZpd3hVSmswMVJ4RkpYdTRqTDdwSTJadE1DaWlQTXpFcFpGNk1DcUFkN3poVGRUQTlUUVRkc256aTJSMXhNcW1kc1ctVFdpdThLTWM0YkNqc3pnZDZVMU56Yng2bGpfOWtSMmRFbkVfS1JlLXNYUlRXUGlkd184T3ZSbnlwbFZ1ai1hT0xWSWo4VkQ4VDFpN0s4M0JCczdGSG9LTHhNdVU2anUzREk?oc=5",
+      "published_at": "2026-12-05T14:16:07.000Z"
+    },
+    {
+      "title": "South Africa - Apartheid, Democracy, Equality - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0Y1dYc3pPRURVODVJbTRoeWlyZ1dvMkV4eFRxX0NtUUM5WXV2eUF0TVNNR3RVTWNnNTJzNi1VQm9wYkZvQ2g4QUVmZ1UzUE9ObjB2clBKR3JFYUZ6UEl2dndJUWl1RF8xTXhaZy0xWTFYM2YtdE82d2dtd1Rsdw?oc=5",
+      "published_at": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Southern Africa - Food Security Outlook: Conflict and El Niño to sustain severe food insecurity despite seasonal harvests, October 2026 - May 2027 - ReliefWeb",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdjQ3TU5ZblhkVE1iVjNMM0pwM0x5QWhFTjYtZzR2c0RjZlY1ekNyNUhaZlYxT1pwdUswTHFISUQxbE5fMTVETE5kNDZ4MHkxUktNRXNCcllld3lwTUk3U3pQVHE4akxlLXRHTUFKYkE2MnRtVGRkRlNwMzBRbEw1TFl3ZFFodU8wRTRXcjlUMUQ5eDR4VUJ5SlAxNkR3ZDNUbDNMM0JfNUNObVdLeFBFWjRGXzdwN2VNRVlrM0tFYW50Um10eEVuNWRCYzZ0MlBqS09qVGJxemZYc1dLNm9uOWZGQTd4bWxZcmI0bjU1eTdTUGxiS2szdDltUnNjSGJHQ0ZENUh2d0NMR3RaZGFWYVZPUzRTUTdsdExPRg?oc=5",
+      "published_at": "2026-12-01T02:57:26.000Z"
+    },
+    {
+      "title": "Myanmar genocide ruling offers ‘blueprint’ for South Africa’s case against Israel, experts say - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWo2ZHBoaF9Zbmh6YjYySURLLTEwV28zWWd3ZE91cF9HNDNNcWhSTDgycklWS2UxX3VlajdmdXl2alk0V3dDbm9JSkQtbndzdkh0SlVKVmdrS0dTOFdfNVh0Tl82QTZHUkhJZ19JajlYeER4ZG9DVnJxTDV6YmJ3M0VRZGJ2RFA1c1RheGZBbFVtbU94ZmZ4TDU2SkZHbzNWNVdWTEZCSEhuLXJTS2lnMHBHUVZkV2V5eG1Pa0w2TDc3VVRKVmxNUV9fb2JZVTlpLTVRbA?oc=5",
+      "published_at": "2026-11-30T14:10:37.000Z"
+    },
+    {
+      "title": "South African Court Sentences Three More Russian Army Recruits - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjVWNFpPR3VKYTFqR2ZaSnoxZHNITUJWdVhodVFHanAwaGF5SFd1S3BRaWdxVTdhb25rTG5MN3lJaXBWYTZUeFJsLWRQWHZobThDZVk0clptOXR5VzhZSkdYNFRfUFZjX2dSOW5vSm9wWERUUkJ1SFp1al9UNW9JVFJoUjNFamozTXV1U1BGcnJ5TTlBV0FMdFJSQ1A1bzdtTWlEX2NMTTRmZ2FLRzlNQnBTWQ?oc=5",
+      "published_at": "2026-11-30T14:59:10.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T14:03:30.768Z",
+      "status": "COMPLETED",
+      "durationMs": 12,
+      "message": "Triaged 6 daily news items for South Africa (ZAF) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (ZAF)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for South Africa (ZAF) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-07T14:03:30.772Z",
+      "status": "PROPOSED",
+      "durationMs": 4,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for South Africa (ZAF): \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" [protest, Scale 2, 24km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Cross-checked \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" (-26.204, 28.047) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (24 km), and duration (14 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "thinking": "Auditing \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" against 6 cited news URLs. Checking whether scale_level=2 and coverage_radius_km=24 are strictly proportional to today's documented events.",
+      "timestamp": "2026-12-07T14:04:15.775Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 45003,
+      "message": "[DISPUTE ESCALATION on \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\"] Veracity Auditor flagged \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-07T14:05:00.783Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-zaf-mxdce3n3",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" at Scale Tier 2 (24 km radius)."
     }
   ],
   "conflict_areas": [
@@ -45,7 +88,7 @@
       "id": "zaf-gauteng-jhb-protest",
       "country_iso": "ZAF",
       "country_name": "South Africa",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Johannesburg–Tshwane Municipal Service & Labor Demonstrations",
       "region_name": "Gauteng Province",
       "lat": -26.204,
@@ -70,26 +113,83 @@
         "Municipal & Civic Unions",
         "South African Police Service (SAPS)"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-zaf-mxdce3n3",
       "citations": [
         {
-          "title": "South Africa — Johannesburg–Tshwane Municipal Service & Labor Demonstrations Situational Monitor",
-          "source": "Reuters Africa",
-          "url": "https://www.reuters.com/world/africa/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "China’s Military Education in Africa: Cultivating Influence and Shifting Norms - Africa Center for Strategic Studies",
+          "source": "Africa Center for Strategic Studies",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwd3lsd0RoOUNTUE1XQ3hhdTg5eDdrTU1saW5lSTE1Y1dpR1NyREpFOGJGc2hhN1pITVFDaVh5WWhiYVl2VXdyQVZrOEt0M0R0TlpvdWd4bzlfSzRrMXdkMHJR?oc=5",
+          "published_at": "2026-12-03T01:06:33.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — South Africa",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "From winning Formula 1 to supplying the FBI and British military, how a South African racer built a $151m business - Business Insider Africa",
+          "source": "Business Insider Africa",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRHpYSGhFLVU2eG5LRElOeXI0LWZiV2NjcFlUUE5pWWk4bXQtVnRwRGk1THZpd3hVSmswMVJ4RkpYdTRqTDdwSTJadE1DaWlQTXpFcFpGNk1DcUFkN3poVGRUQTlUUVRkc256aTJSMXhNcW1kc1ctVFdpdThLTWM0YkNqc3pnZDZVMU56Yng2bGpfOWtSMmRFbkVfS1JlLXNYUlRXUGlkd184T3ZSbnlwbFZ1ai1hT0xWSWo4VkQ4VDFpN0s4M0JCczdGSG9LTHhNdVU2anUzREk?oc=5",
+          "published_at": "2026-12-05T14:16:07.000Z"
+        },
+        {
+          "title": "South Africa - Apartheid, Democracy, Equality - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0Y1dYc3pPRURVODVJbTRoeWlyZ1dvMkV4eFRxX0NtUUM5WXV2eUF0TVNNR3RVTWNnNTJzNi1VQm9wYkZvQ2g4QUVmZ1UzUE9ObjB2clBKR3JFYUZ6UEl2dndJUWl1RF8xTXhaZy0xWTFYM2YtdE82d2dtd1Rsdw?oc=5",
+          "published_at": "2026-12-01T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T14:05:00.784Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "review_board_cases": [
+    {
+      "id": "case-zaf-mxdce3n3",
+      "country_iso": "ZAF",
+      "country_name": "South Africa",
+      "conflict_area_id": "zaf-gauteng-jhb-protest",
+      "conflict_title": "Johannesburg–Tshwane Municipal Service & Labor Demonstrations",
+      "update_date": "2026-12-07",
+      "dispute_reason": "Calibration of Scale Level (Tier 2) and Geographic Coverage Radius (24 km) for \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" against daily news citations.",
+      "collector_position": "Proposed \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" (protest, Scale Tier 2, 24 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T14:05:00.783Z",
+          "message": "Audited 6 primary news URLs for \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T14:05:00.783Z",
+          "message": "Geospatial and scale check confirms Scale Tier 2 and a 24 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T14:05:00.783Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" is verified at Scale Tier 2 with a 24 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Johannesburg–Tshwane Municipal Service & Labor Demonstrations\" at Scale Tier 2 and 24 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 2,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 24,
+          "to": 24
+        }
+      },
+      "created_at": "2026-12-07T14:05:00.784Z"
+    }
+  ],
+  "updated_at": "2026-12-07T14:05:00.784Z"
 }

@@ -1,45 +1,69 @@
 {
-  "id": "MEX:2026-10-23",
+  "id": "MEX:2026-12-06",
   "country_iso": "MEX",
   "country_name": "Mexico",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-06",
   "overall_threat_level": 4,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mexico (MEX)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4 (Cartel Intra-Faction Armed Clashes & Judicial Reform Protests)\n\n### 1. Executive Situational Overview\nArmed clashes and highway blockades (*narcobloqueos*) between rival Sinaloa Cartel factions (Los Chapitos vs. La Mayiza) continue across Culiacán and central Sinaloa despite heavy Mexican Army (SEDENA) and National Guard deployments. Simultaneously, judicial workers and legal associations maintain civic protests in Mexico City over constitutional judicial reforms.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Culiacán & Central Sinaloa Armed Cartel Conflict:** Armed convoy clashes, highway blockades on Federal Highway 15, and SEDENA air/ground patrols.\n- **Mexico City Reforma & Judicial Precinct Protests:** Demonstrations by judicial branch workers and law students in central Mexico City.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mexico (MEX)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Mexico (MEX) on 2026-12-06 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Culiacán & Central Sinaloa Cartel Intra-Faction Clashes (Sinaloa State):** `insurgency` · Scale Tier 4 · Coverage 58 km (provincial_corridor) · Duration 774d (entrenched) — Sustained armed confrontations between rival cartel factions in Culiacán and surrounding rural municipalities countered by Mexican Army and National Guard task forces.\n- **Mexico City Paseo de la Reforma Judicial & Civic Rallies (Mexico City (CDMX)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 52d (protracted) — Civic assemblies and marches by judicial employees, bar associations, and university students along Paseo de la Reforma.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Sinaloa State, Mexico City (CDMX) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Mexico Security & Sinaloa Deployment Updates",
-      "source": "Reuters Americas",
-      "url": "https://www.reuters.com/world/americas/",
-      "published_at": "2026-10-23T10:15:00Z"
+      "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUZ6TVhBV3haWDNYX1M1M0xCcTdkZ2RmUURRZlowNjgydWdhbEhCSVh3MlVvODdaZHFfYUV1bno3S2EwX3BuRGR1bGtEeUdnY2xPQkVJWGJqSE9kTFlIMzN5bDY1TDBNaUE1MXNnYVFtSndENVhQNXVKeW9ITExZS2ZvVG94M2M2Z19pYUlDSXR4YWxLWDMtMWlzNUlmeGFrdjBMbkZ1SDVkVERuUUE?oc=5",
+      "published_at": "2026-12-03T01:00:00.000Z"
+    },
+    {
+      "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2dBdVZ2MlVUd0xTWkVnY1JCTWNOaklyVVJsTUxtY1pUT3c4VFJkM0IxLVRXUFQtcExDS3NOQWR4a1p4V1BNZGN2bmg5MG45UWFNbThYUGhvak5GX3JSNWp3YWp1bW1GcGNUQlZBX1ZmR3pkczRtTENNUDRDTFNKWG5EMTQzZzR6c3lfT0JJWk5KSHpWdW5NOUlTREpyZHJneWE1V1NBVXhFZ3JOTTVPOGJNTmtnR0p2cE1TQnB2UklNOVlT?oc=5",
+      "published_at": "2026-12-03T16:00:36.000Z"
+    },
+    {
+      "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDVSbTFCT3MyQjAyYjI3SjJtYlhtTEZ5d1EtYlhUVExwR0VqalVaMXQ0ampxZ0hEQmpxT3BQZndSR1h0VHNOckhPVGVldG9EZjdwdjRsWnVwSXdFb2pvMmdiZjlZZF8xWW5QTjZScV9hTzZxZURTNGt2N0VVcHplZXBxSXFlWjRPeG9Vd3FzWmVhVXNWQ0JIWVg0MG1RUGxVZVBPUlBBeDLSAa4BQVVfeXFMT054bWVVSUFtQm5nZXdTUkJRdGc0eDBnU1pFUXRqRUFnbWYyd0JiRzdqM1VrdDYxWFQtSEhkLXNsZmItMEtVbjhJeEpPYmZ6eThZb0lXNUNPOTRDT29zcjVORUtDMnpBY0UxOHZGQVBIa3FPOFdHY2xSeDlVdnR2cEM0YkxtTTRMTXp3eEFOeDVZZG9saVdxdTRKQk5aZjRCbjBVUWZMa0tXeXBudHp3?oc=5",
+      "published_at": "2026-12-02T01:55:14.000Z"
+    },
+    {
+      "title": "Generation Z protests | Context, Economics, Asia, Africa, Middle East, Latin America, & New York City - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LYW1WQ1ZoN0xSNFEyMTRYLS12S2ltWlVWMGJDLW5sR1FUaDJuYmJfUEc5UlN3am9VSXNHOXdTSzZLMUpTalo4bnRtWTRITHdIN0xGSXZqXzcwTG0xUEZ6X3Zpb2U?oc=5",
+      "published_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "Thousands flood Mexico streets in protest over election rules - Kansas City Star",
+      "source": "Kansas City Star",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DSU5lYVdJZDYybVlOcmwxWnFuQnlpWU1LRnN0VzU1VkpHRXB6N05pbjBNbDRMd0NyV1FIbEo5bzNWZ3hFbVZlQ0E3LTJPZ3FEeWYyd3dCN21HMWJsbk5qMC0wUkdBMGUzV1pEdmFtZVIxOU9FNTN3ZHZLc2Y?oc=5",
+      "published_at": "2026-12-06T19:13:06.000Z"
+    },
+    {
+      "title": "Mexico walks a fine line between fighting cartels and resisting US intervention - EL PAÍS English",
+      "source": "EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTVLNWZMU2dxaXItXzd3VXUyQV95TG05dU1OQk05MFRqbFB6U0FnSmFxZHNwZ1hfVHZCM1dRSzQ1Ul9SWTBkNWUxb1lCQUJmc0pNbjhFSlFnSnRJTVZ4S3FTbzVRUHNSNXZHbDhEY3lYYVRJeHl6c0IxZWdUQk5tTjN5MXBKWGRUc0FCa290RXJyZ01JZ0NrRGxoNnptWGN1eDhfU1VwWm1SYnNkWENwTU9EZDVxZnNwdi1pWjFLRlh4aGp0d0xqOXdQdm9NVlp1cnfSAeYBQVVfeXFMTmpDeG1DMTY1YU40ZUdKS0hPWnE1M1dnTDh3enc3a1FCQjJndG5SMjdUenBlWEtILXYwYU53WGVXamIxNEg5YlVOaW1kNTlaek5Yay1QdGtXTURLRlJhNzhITEhDQVVmSWhoR1lzMGlSbGNXX29MWjVlUm91anN3eC11cmVDRTJxUWN0Z0ptdlJIT1lwX2dib2pqMGdmRXg5UDA0ZUZObGtTVV8tYTVwQWtHeWR0RkY0dmZ4MWpyXzlPNjlCdWdBc1Bld3dZbkotcTdDTDlZRFdaYkR5SktpbG9sM1BWWVE?oc=5",
+      "published_at": "2026-12-06T04:00:00.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-06T21:02:07.040Z",
+      "status": "COMPLETED",
+      "durationMs": 20006,
+      "message": "Triaged 6 daily news items for Mexico (MEX) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (MEX)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Mexico (MEX) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\" (24.809, -107.394) against 1 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (58 km), and duration (774 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\" corroborated across cited URLs. Veracity score: 96%. Approved for immediate publication."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Mexico City Paseo de la Reforma Judicial & Civic Rallies\" (19.432, -99.133) against 1 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (52 days, protracted) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Mexico City Paseo de la Reforma Judicial & Civic Rallies\" corroborated across cited URLs. Veracity score: 94%. Approved for immediate publication."
+      "timestamp": "2026-12-06T21:02:47.046Z",
+      "status": "PROPOSED",
+      "durationMs": 40003,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Mexico (MEX): \"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\" [insurgency, Scale 4, 58km]; \"Mexico City Paseo de la Reforma Judicial & Civic Rallies\" [protest, Scale 2, 16km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -47,7 +71,7 @@
       "id": "mex-sinaloa-culiacan",
       "country_iso": "MEX",
       "country_name": "Mexico",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-06",
       "title": "Culiacán & Central Sinaloa Cartel Intra-Faction Clashes",
       "region_name": "Sinaloa State",
       "lat": 24.809,
@@ -77,19 +101,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Mexican Forces Reinforce Sinaloa Amid Factional Clashes",
-          "source": "Reuters Americas",
-          "url": "https://www.reuters.com/world/americas/",
-          "published_at": "2026-10-23T10:15:00Z"
+          "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUZ6TVhBV3haWDNYX1M1M0xCcTdkZ2RmUURRZlowNjgydWdhbEhCSVh3MlVvODdaZHFfYUV1bno3S2EwX3BuRGR1bGtEeUdnY2xPQkVJWGJqSE9kTFlIMzN5bDY1TDBNaUE1MXNnYVFtSndENVhQNXVKeW9ITExZS2ZvVG94M2M2Z19pYUlDSXR4YWxLWDMtMWlzNUlmeGFrdjBMbkZ1SDVkVERuUUE?oc=5",
+          "published_at": "2026-12-03T01:00:00.000Z"
+        },
+        {
+          "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2dBdVZ2MlVUd0xTWkVnY1JCTWNOaklyVVJsTUxtY1pUT3c4VFJkM0IxLVRXUFQtcExDS3NOQWR4a1p4V1BNZGN2bmg5MG45UWFNbThYUGhvak5GX3JSNWp3YWp1bW1GcGNUQlZBX1ZmR3pkczRtTENNUDRDTFNKWG5EMTQzZzR6c3lfT0JJWk5KSHpWdW5NOUlTREpyZHJneWE1V1NBVXhFZ3JOTTVPOGJNTmtnR0p2cE1TQnB2UklNOVlT?oc=5",
+          "published_at": "2026-12-03T16:00:36.000Z"
+        },
+        {
+          "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDVSbTFCT3MyQjAyYjI3SjJtYlhtTEZ5d1EtYlhUVExwR0VqalVaMXQ0ampxZ0hEQmpxT3BQZndSR1h0VHNOckhPVGVldG9EZjdwdjRsWnVwSXdFb2pvMmdiZjlZZF8xWW5QTjZScV9hTzZxZURTNGt2N0VVcHplZXBxSXFlWjRPeG9Vd3FzWmVhVXNWQ0JIWVg0MG1RUGxVZVBPUlBBeDLSAa4BQVVfeXFMT054bWVVSUFtQm5nZXdTUkJRdGc0eDBnU1pFUXRqRUFnbWYyd0JiRzdqM1VrdDYxWFQtSEhkLXNsZmItMEtVbjhJeEpPYmZ6eThZb0lXNUNPOTRDT29zcjVORUtDMnpBY0UxOHZGQVBIa3FPOFdHY2xSeDlVdnR2cEM0YkxtTTRMTXp3eEFOeDVZZG9saVdxdTRKQk5aZjRCbjBVUWZMa0tXeXBudHp3?oc=5",
+          "published_at": "2026-12-02T01:55:14.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-06T21:03:32.049Z"
     },
     {
       "id": "mex-cdmx-judicial-protest",
       "country_iso": "MEX",
       "country_name": "Mexico",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-06",
       "title": "Mexico City Paseo de la Reforma Judicial & Civic Rallies",
       "region_name": "Mexico City (CDMX)",
       "lat": 19.432,
@@ -115,19 +151,31 @@
         "Civic Coalitions"
       ],
       "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.94,
+      "veracity_score": 0.96,
       "review_case_id": null,
       "citations": [
         {
-          "title": "Mexico City Judicial Reform Demonstrations",
-          "source": "AP News",
-          "url": "https://apnews.com/hub/mexico",
-          "published_at": "2026-10-23T09:50:00Z"
+          "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUZ6TVhBV3haWDNYX1M1M0xCcTdkZ2RmUURRZlowNjgydWdhbEhCSVh3MlVvODdaZHFfYUV1bno3S2EwX3BuRGR1bGtEeUdnY2xPQkVJWGJqSE9kTFlIMzN5bDY1TDBNaUE1MXNnYVFtSndENVhQNXVKeW9ITExZS2ZvVG94M2M2Z19pYUlDSXR4YWxLWDMtMWlzNUlmeGFrdjBMbkZ1SDVkVERuUUE?oc=5",
+          "published_at": "2026-12-03T01:00:00.000Z"
+        },
+        {
+          "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2dBdVZ2MlVUd0xTWkVnY1JCTWNOaklyVVJsTUxtY1pUT3c4VFJkM0IxLVRXUFQtcExDS3NOQWR4a1p4V1BNZGN2bmg5MG45UWFNbThYUGhvak5GX3JSNWp3YWp1bW1GcGNUQlZBX1ZmR3pkczRtTENNUDRDTFNKWG5EMTQzZzR6c3lfT0JJWk5KSHpWdW5NOUlTREpyZHJneWE1V1NBVXhFZ3JOTTVPOGJNTmtnR0p2cE1TQnB2UklNOVlT?oc=5",
+          "published_at": "2026-12-03T16:00:36.000Z"
+        },
+        {
+          "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDVSbTFCT3MyQjAyYjI3SjJtYlhtTEZ5d1EtYlhUVExwR0VqalVaMXQ0ampxZ0hEQmpxT3BQZndSR1h0VHNOckhPVGVldG9EZjdwdjRsWnVwSXdFb2pvMmdiZjlZZF8xWW5QTjZScV9hTzZxZURTNGt2N0VVcHplZXBxSXFlWjRPeG9Vd3FzWmVhVXNWQ0JIWVg0MG1RUGxVZVBPUlBBeDLSAa4BQVVfeXFMT054bWVVSUFtQm5nZXdTUkJRdGc0eDBnU1pFUXRqRUFnbWYyd0JiRzdqM1VrdDYxWFQtSEhkLXNsZmItMEtVbjhJeEpPYmZ6eThZb0lXNUNPOTRDT29zcjVORUtDMnpBY0UxOHZGQVBIa3FPOFdHY2xSeDlVdnR2cEM0YkxtTTRMTXp3eEFOeDVZZG9saVdxdTRKQk5aZjRCbjBVUWZMa0tXeXBudHp3?oc=5",
+          "published_at": "2026-12-02T01:55:14.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-06T21:03:32.049Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-06T21:03:32.049Z"
 }

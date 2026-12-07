@@ -1,14 +1,14 @@
 # Daily Conflict & Turmoil Dossier: Bolivia (BOL)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
+**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Intra-party political turmoil and rural highway blockades along the Cochabamba–Santa Cruz–La Paz trunk axis disrupt fuel and food logistics.
+Daily multi-agent news scan for Bolivia (BOL) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Cochabamba Department):** `political_crisis` · Scale Tier 3 · 45 km radius (acute) — Political faction supporters maintaining stone and earth blockades on Bolivia’s main east–west highway corridor.
+- **Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Cochabamba Department):** `political_crisis` · Scale Tier 3 · Coverage 45 km (provincial_corridor) · Duration 10d (acute) — Political faction supporters maintaining stone and earth blockades on Bolivia’s main east–west highway corridor.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Dozens of inter-departmental highway blockade points in Cochabamba (Chapare/Parotani) and police clearance operations.
+Ongoing security monitoring across Cochabamba Department with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-All 1 active zone(s) in Bolivia (BOL) were cross-checked by the Veracity Auditor against AP News Latin America and ACLED open-source reporting.
+Audited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.

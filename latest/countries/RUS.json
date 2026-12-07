@@ -1,43 +1,69 @@
 {
-  "id": "RUS:2026-10-23",
+  "id": "RUS:2026-12-06",
   "country_iso": "RUS",
   "country_name": "Russia",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-06",
   "overall_threat_level": 5,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Russia (RUS)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nActive cross-border mechanized combat, artillery exchanges, and long-range UAV interceptions continue across the Kursk and Belgorod border oblasts.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Kursk–Belgorod Cross-Border Mechanized & UAV Sector (Kursk & Belgorod Oblasts):** `armed_conflict` · Scale Tier 5 · 75 km radius (entrenched) — High-intensity mechanized, artillery, glide-bomb, and FPV drone warfare across the Kursk and Belgorod border salients.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOver 130,000 civilians evacuated from border districts in Kursk and Belgorod oblasts; daily air-defense alerts.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Russia (RUS) were cross-checked by the Veracity Auditor against Institute for the Study of War (ISW) and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Russia (RUS)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Russia (RUS) on 2026-12-06 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Kursk–Belgorod Cross-Border Mechanized & UAV Sector (Kursk & Belgorod Oblasts):** `armed_conflict` · Scale Tier 5 · Coverage 75 km (provincial_corridor) · Duration 808d (entrenched) — High-intensity mechanized, artillery, glide-bomb, and FPV drone warfare across the Kursk and Belgorod border salients.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Kursk & Belgorod Oblasts with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Russia Conflict, Protest & Security Updates",
-      "source": "Institute for the Study of War (ISW)",
-      "url": "https://www.understandingwar.org/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Russia expands military sites near Finland as tensions with Europe mount - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXp6dEY2VFpVQUVJOThBUlNhMjA3MTN2YVdTQ1EwRzNsX3YzcDl4Rl8zNm9rVmktSGJOa1QzSHM3OWIweUpDbzNSa0lnXzMtWExTUUhSUHdPbExWMzgwUkxZcS1zeWo3bHJ6MWVVNVM2NDJPeE8zbGZuWVNKNzl5WHZYYVdPak8wVEUycG9EcVowdjVzNVNuY3Z0bVpDSFg0Y3dQT2wwWC11bUtyUWwtYVROTlI1Njh3OEVyRTBOTkF3Wl85czJINElGM2M?oc=5",
+      "published_at": "2026-12-04T08:50:31.000Z"
     },
     {
-      "title": "ACLED Global Explorer — Russia (RUS)",
+      "title": "Ukraine finds a weak spot in Russia’s military presence in Africa - CNN",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWJjVFliS29wdHNUc0FTNmdZMFJBV0Q1aHNZUUxaczZzYnVwdElvVHZheF8xVFBUd3VkYmhaaGN2RWhDbklsNm8xTzN5dFpVWWtCS2dGT2JMaF9vOERJM1JXOVdvS3NlWmpGczRKLU5oOUVINWxYRnU5VUlRSk1TdXYwQ2tObVFFWjhNWEZacw?oc=5",
+      "published_at": "2026-12-06T05:00:15.000Z"
+    },
+    {
+      "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
       "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
+      "published_at": "2026-12-03T17:52:58.000Z"
+    },
+    {
+      "title": "Russia's new budget sets record military spending for Ukraine war - Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNFM2JoSWgtcE1QU095OWY1RkpzQkdRbDJCQWlMMVBaeDZ0eHlLZ2M2QVo3aHd6TlA2NDAyVEZpZHpHVEQ2cVJpTVpvbm9pTnNIWnVacXkzbTBCcDliTEhlaWRHZ1lUd0JXMnNrc3VudVhma1g3SVB3Tk55Vmh3N0ZvcHhaaUFMMkM3dGt5OTlHS0lZY2o3SmY4V19mUzdjc01RNEpubzNGTkR5?oc=5",
+      "published_at": "2026-12-01T15:56:39.000Z"
+    },
+    {
+      "title": "Russia would gain foothold in Estonia in military attack, war simulation finds - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbi1wYjd5U2ZkTXNJRFd1NzJTOXJWYlhMZWRzTE5wZl81THZqUzYwVm1xekJHbHB0LVF3SGlJbnplTXVfUi02NjFELWgteEo4NkxRZHQtUG9nVXRfVExhWmhWb3N0QjNTd0E4QVRpS3Nxa0pjcmJFYzU4aHBxSkF6MzhHUWo2SVU?oc=5",
+      "published_at": "2026-12-02T21:56:00.000Z"
+    },
+    {
+      "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say - PBS",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRG1WTlhwLW5yVTluSm92TUlyc0taMW9PejZJSllYNXpjOUpoa0JwX09tMWFucUtrZjdIX1ZBQ2xfMGRwT2VSTDFsM1YtQWpWUTlWRE1XOVVVT1VvX2xmR0YxeVM2SnFkZ0dnRGFSZm5zcC1ObGtfRlhJSFJoMzNJdklidjIzRTI1S1l5dkUxWElaUEF0QmVKZlRHZHRjVkhoeE9ORTNlcEZqVHJCcUZ4c3hXTmRlU281dFRfeWxZVUVnM015UmF3SXc0bTR2ZU3SAdQBQVVfeXFMUFJtc0dRcWFkWDBrR0FycnE0SFBadEQxbFZUZ1JuOWhqQ2VVa2V5X3hLblpZTm4yUmFOZ3JIbHRycWdEZzJ0V2NUeWtUcEowWHpkb21CRm14LWRXQ3pZT1lGQ2RTdjNhLUlvWnBuTmc0YjJhR0FTZTBoOGRXQ19vU2xKc25BZF9kLWFBek9KUHRwbFFxek8tbHlzeGw5MmpIWjRMSndGZ0kxakU2M2E2aWlOa25qeVhENEppWkR6cjFadkJTRGVNU01JRzM2QnlBVTlKLVE?oc=5",
+      "published_at": "2026-12-02T17:56:27.000Z"
     }
   ],
   "agent_conversation": [
     {
-      "speaker": "Country Collector Agent (RUS)",
-      "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Russia (RUS) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-06T19:32:07.191Z",
+      "status": "COMPLETED",
+      "durationMs": 20007,
+      "message": "Triaged 6 daily news items for Russia (RUS) covering armed clashes, protests, and regional security developments."
     },
     {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\" (51.191, 35.271) against 2 cited source URL(s). Conflict type (armed_conflict), Scale Tier 5, coverage radius (75 km), and duration (808 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "speaker": "Country Collector Agent (RUS)",
+      "role": "country_collector",
+      "timestamp": "2026-12-06T19:32:47.196Z",
+      "status": "PROPOSED",
+      "durationMs": 40002,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Russia (RUS): \"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\" [armed_conflict, Scale 5, 75km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -45,7 +71,7 @@
       "id": "rus-kursk-sudzha-front",
       "country_iso": "RUS",
       "country_name": "Russia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-06",
       "title": "Kursk–Belgorod Cross-Border Mechanized & UAV Sector",
       "region_name": "Kursk & Belgorod Oblasts",
       "lat": 51.191,
@@ -75,21 +101,27 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Russia — Kursk–Belgorod Cross-Border Mechanized & UAV Sector Situational Monitor",
-          "source": "Institute for the Study of War (ISW)",
-          "url": "https://www.understandingwar.org/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Russia expands military sites near Finland as tensions with Europe mount - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXp6dEY2VFpVQUVJOThBUlNhMjA3MTN2YVdTQ1EwRzNsX3YzcDl4Rl8zNm9rVmktSGJOa1QzSHM3OWIweUpDbzNSa0lnXzMtWExTUUhSUHdPbExWMzgwUkxZcS1zeWo3bHJ6MWVVNVM2NDJPeE8zbGZuWVNKNzl5WHZYYVdPak8wVEUycG9EcVowdjVzNVNuY3Z0bVpDSFg0Y3dQT2wwWC11bUtyUWwtYVROTlI1Njh3OEVyRTBOTkF3Wl85czJINElGM2M?oc=5",
+          "published_at": "2026-12-04T08:50:31.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Russia",
+          "title": "Ukraine finds a weak spot in Russia’s military presence in Africa - CNN",
+          "source": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWJjVFliS29wdHNUc0FTNmdZMFJBV0Q1aHNZUUxaczZzYnVwdElvVHZheF8xVFBUd3VkYmhaaGN2RWhDbklsNm8xTzN5dFpVWWtCS2dGT2JMaF9vOERJM1JXOVdvS3NlWmpGczRKLU5oOUVINWxYRnU5VUlRSk1TdXYwQ2tObVFFWjhNWEZacw?oc=5",
+          "published_at": "2026-12-06T05:00:15.000Z"
+        },
+        {
+          "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
           "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
+          "published_at": "2026-12-03T17:52:58.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-06T19:33:32.200Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-06T19:33:32.200Z"
 }

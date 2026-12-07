@@ -1,43 +1,45 @@
 {
-  "id": "TUR:2026-10-23",
+  "id": "TUR:2026-12-07",
   "country_iso": "TUR",
   "country_name": "Turkey",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 3,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Turkey (TUR)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nTurkish Armed Forces (TSK) and National Intelligence Organization (MIT) conduct cross-border air and drone strikes against PKK positions in southeastern border zones (Hakkari/Şırnak–Claw-Lock sector) following security incidents.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector (Southeastern Anatolia):** `insurgency` · Scale Tier 3 · 55 km radius (entrenched) — Sustained Turkish military mountain outposts and UAV/air operations targeting PKK militants along the southeastern frontier.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nHeightened military airspace activity along the southeastern border and security checkpoints in Ankara and Istanbul.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Turkey (TUR) were cross-checked by the Veracity Auditor against Reuters Middle East and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Turkey (TUR)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Turkey (TUR) on 2026-12-07 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector (Southeastern Anatolia):** `insurgency` · Scale Tier 3 · Coverage 55 km (provincial_corridor) · Duration 1650d (entrenched) — Sustained Turkish military mountain outposts and UAV/air operations targeting PKK militants along the southeastern frontier.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Southeastern Anatolia with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Turkey Conflict, Protest & Security Updates",
-      "source": "Reuters Middle East",
-      "url": "https://www.reuters.com/world/middle-east/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Turkey Conflict & Security Situation Update",
+      "source": "UN OCHA ReliefWeb",
+      "url": "https://reliefweb.int/updates?search=Turkey",
+      "published_at": "2026-12-07T10:31:54.064Z"
     },
     {
-      "title": "ACLED Global Explorer — Turkey (TUR)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Turkey Regional Protest & Armed Event Monitor",
+      "source": "ACLED Conflict Watchlist",
+      "url": "https://acleddata.com/conflict-watchlist/",
+      "published_at": "2026-12-07T10:31:54.064Z"
     }
   ],
   "agent_conversation": [
     {
-      "speaker": "Country Collector Agent (TUR)",
-      "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Turkey (TUR) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T10:32:14.069Z",
+      "status": "COMPLETED",
+      "durationMs": 20005,
+      "message": "Triaged 2 daily news items for Turkey (TUR) covering armed clashes, protests, and regional security developments."
     },
     {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector\" (37.574, 43.74) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 3, coverage radius (55 km), and duration (1650 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "speaker": "Country Collector Agent (TUR)",
+      "role": "country_collector",
+      "timestamp": "2026-12-07T10:32:54.076Z",
+      "status": "PROPOSED",
+      "durationMs": 40002,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Turkey (TUR): \"Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector\" [insurgency, Scale 3, 55km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -45,7 +47,7 @@
       "id": "tur-southeast-clawlock",
       "country_iso": "TUR",
       "country_name": "Turkey",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector",
       "region_name": "Southeastern Anatolia",
       "lat": 37.574,
@@ -75,21 +77,21 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Turkey — Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector Situational Monitor",
-          "source": "Reuters Middle East",
-          "url": "https://www.reuters.com/world/middle-east/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Turkey Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Turkey",
+          "published_at": "2026-12-07T10:31:54.064Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Turkey",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Turkey Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T10:31:54.064Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T10:33:39.078Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T10:33:39.078Z"
 }

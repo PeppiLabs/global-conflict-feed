@@ -1,17 +1,17 @@
 # Daily Conflict & Turmoil Dossier: United States (USA)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2 (Metropolitan Civic Protests, Labor Strikes & Border Enforcement Deployments)
+**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Across the United States, daily turmoil consists primarily of peaceful-to-contentious urban civic demonstrations, organized labor picket lines, university campus rallies, and localized law-enforcement crowd-control deployments rather than armed conflict. Active protest clusters and labor actions are concentrated in major metropolitan corridors including New York City, Washington D.C., Los Angeles / Southern California, and the Pacific Northwest (Seattle–Portland), alongside state/federal security deployments along the Texas–Mexico Rio Grande sector.
+Daily multi-agent news scan for United States (USA) on 2026-12-07 analyzed 6 live news sources and verified 4 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **New York City Metro & University Corridor (Manhattan / Brooklyn):** Recurring civic coalitions, foreign-policy marches, and campus demonstrations along Midtown Manhattan, Foley Square, and university precincts with NYPD Strategic Response Group (SRG) cordons.
-- **Washington D.C. Capitol & Federal Mall Precinct:** Permitted and spontaneous national advocacy marches, federal policy protests, and civil disobedience sit-ins around Capitol Hill and Lafayette Square.
-- **Greater Los Angeles & San Pedro Bay Port Corridor:** Service-sector, healthcare, and port logistics labor picket lines alongside downtown civic rallies near LAPD Central Division.
-- **Seattle–Portland Pacific Northwest Labor & Civic Corridor:** Industrial union strikes and urban activist marches in Seattle and downtown Portland.
+- **Pacific Northwest Industrial Strike & Urban Protest Corridor (Puget Sound / Portland Metro (WA/OR)):** `protest` · Scale Tier 2 · Coverage 200 km (metro_zone) · Duration 39d (protracted) — Sustained industrial and healthcare labor picket lines in the Puget Sound corridor alongside recurring activist demonstrations in Seattle and Portland.
+- **Los Angeles Metro Labor Strikes & Civic Rallies (Los Angeles County (CA)):** `protest` · Scale Tier 2 · Coverage 24 km (metro_zone) · Duration 23d (acute) — Coordinated service-sector, university, and logistics worker picket lines paired with downtown civic demonstrations near Los Angeles City Hall.
+- **New York City Midtown & Campus Civic Demonstrations (New York Metropolitan Area (NY)):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 9d (acute) — Coalition street marches, housing/labor rallies, and university campus demonstrations across Manhattan and Brooklyn monitored by NYPD Strategic Response units.
+- **Washington D.C. National Mall & Capitol Hill Demonstrations (District of Columbia (DC)):** `protest` · Scale Tier 2 · Coverage 15 km (point_city) · Duration 5d (flash) — National advocacy rallies, foreign-policy demonstrations, and congressional office sit-ins along Pennsylvania Avenue and the National Mall.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Impacts in US metropolitan zones are localized to temporary street closures, transit rerouting, municipal policing overtime, and sector-specific strike slowdowns in aerospace/manufacturing and healthcare. Constitutional governance and critical infrastructure operate normally.
+Ongoing security monitoring across Puget Sound / Portland Metro (WA/OR), Los Angeles County (CA), New York Metropolitan Area (NY), District of Columbia (DC) with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-The Country Collector initially flagged the Manhattan civic demonstrations at Scale Tier 3; the Veracity Auditor challenged the rating, and the **3-Agent Review Board** (`case-usa-nyc-01`) calibrated the event to **Tier 2 (Localized Urban Protest)** based on ACLED US Crisis Monitor and AP News verification.
+Audited by the Veracity-Checking Auditor. 1 item ("Pacific Northwest Industrial Strike & Urban Protest Corridor") was escalated to the 3-Agent Review Board (`case-usa-mxd71bg8`) and resolved via 3–0 BOARD_MODIFIED.

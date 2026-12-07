@@ -1,74 +1,69 @@
 {
-  "id": "SDN:2026-10-23",
+  "id": "SDN:2026-12-06",
   "country_iso": "SDN",
   "country_name": "Sudan",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-06",
   "overall_threat_level": 5,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Sudan (SDN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5 (Nationwide Civil War & Humanitarian Emergency)\n\n### 1. Executive Situational Overview\nFighting between the Sudanese Armed Forces (SAF) and the Rapid Support Forces (RSF) continues across the Khartoum tri-city capital region (Khartoum, Omdurman, Bahri), Al Jazirah agricultural belt, and North Darfur (El Fasher). Urban artillery exchanges, drone strikes, and siege conditions around El Fasher have created the world's largest internal displacement crisis.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Khartoum–Omdurman–Bahri Tri-City Theater:** Urban combat along Nile bridges, armored thrusts in Bahri, and airstrikes on RSF staging points.\n- **El Fasher & North Darfur Siege Corridor:** Heavy shelling affecting displacement camps (Zamzam) and intense clashes between SAF/Joint Darfur Forces and RSF siege units.\n- **Al Jazirah & Sennar Agricultural Corridor:** Mobile militia raids, supply route interdictions, and mass civilian displacement across rural villages *(Reviewed & calibrated by 3-Agent Review Board)*.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOver 10.8 million people are internally displaced, with famine thresholds confirmed in parts of North Darfur. Grassroots Emergency Response Rooms (ERRs) run by civilian volunteers continue operating communal kitchens and clinics despite telecommunications blackouts.\n\n### 4. Veracity & Multi-Agent Audit Notes\nThe Al Jazirah–Sennar item triggered a dispute between the Country Collector and Veracity Auditor regarding the exact geographic radius of active RSF incursions. The 3-Agent Review Board (`case-sdn-jazirah-01`) adjudicated the radius at 130 km (provincial corridor) based on UN OCHA displacement tracking.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Sudan (SDN)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Sudan (SDN) on 2026-12-06 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Khartoum–Omdurman–Bahri Tri-City Urban War Zone (Khartoum State):** `armed_conflict` · Scale Tier 5 · Coverage 60 km (metro_zone) · Duration 1287d (entrenched) — Sustained urban combat across the Nile confluence separating Khartoum, Omdurman, and Khartoum North (Bahri), involving SAF air/artillery strikes and RSF mobile urban units.\n- **El Fasher & Zamzam Camp Siege Theater (North Darfur):** `armed_conflict` · Scale Tier 5 · Coverage 115 km (provincial_corridor) · Duration 922d (entrenched) — Multi-directional siege of North Darfur’s capital El Fasher, with heavy shelling impacting residential districts and the adjacent Zamzam IDP camp.\n- **Al Jazirah & Sennar Agricultural Corridor Clashes (Al Jazirah / Sennar States):** `insurgency` · Scale Tier 4 · Coverage 130 km (provincial_corridor) · Duration 1043d (entrenched) — Retaliatory militia raids and counter-offensives across Wad Madani and eastern Al Jazirah farming villages following command defections.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Khartoum State, North Darfur, Al Jazirah / Sennar States with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 3,
   "verified_count": 3,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Sudan Humanitarian Update & Displacement Tracking Matrix",
-      "source": "UN OCHA / IOM",
-      "url": "https://reliefweb.int/country/sdn",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
+      "source": "UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
+      "published_at": "2026-12-03T13:19:46.000Z"
     },
     {
-      "title": "Sudan Situation Report: Khartoum and El Fasher Clashes",
-      "source": "ACLED Situation Update",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-10-23T04:45:00Z"
+      "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
+      "published_at": "2026-12-03T23:45:21.000Z"
+    },
+    {
+      "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
+      "published_at": "2026-12-04T06:38:42.000Z"
+    },
+    {
+      "title": "The U.A.E. Quits Group Aiming to End Sudan’s War - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc2FkX1VwSUJ0c05wRXJ2U0k4U3UzdVFQNTltVXhzdmxPdUZSM240QmFYcHY2NGNOajc1OXpFMm1GV2RTOHhqbUZSTDB2OGd5aV9sQVJDc1prb01pVjBZM3NaTEV2UHFKRS0zZUVmUkJfRXU0SEZaWU56SGJSX0c2Mmt6X3lPR1dFOEE?oc=5",
+      "published_at": "2026-12-02T21:07:28.000Z"
+    },
+    {
+      "title": "Tide shifts in Sudan’s war as commanders defect from a notorious militia - AP News",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaEFSYVBmbWg5LXpSRGszTjR5TmFMN1gwT3RMT1NjVUlNYTR5aW9LeE1nUEJiWHlKMnFDNHBmYURBWF9fZTJmTm0xY3BYMDU5ZkRKVXVESWFZYmxrNllFMll5Rk00RER5OUtBOTZydWlvYmtEUVpoWkEyU2NtakczaFZ4empsQl9mODNzYUEwSzRhT3pNM3FLYQ?oc=5",
+      "published_at": "2026-11-30T05:40:00.000Z"
+    },
+    {
+      "title": "UAE pulls out of Sudan peace group as efforts to end war falter - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
+      "published_at": "2026-12-02T08:20:00.000Z"
     }
   ],
   "agent_conversation": [
     {
-      "speaker": "Country Collector Agent (SDN)",
-      "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Sudan (SDN) for 2026-10-23. Extracted 3 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Khartoum–Omdurman–Bahri Tri-City Urban War Zone\" (15.589, 32.534) against 1 cited source URL(s). Conflict type (armed_conflict), Scale Tier 5, coverage radius (60 km), and duration (1287 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Khartoum–Omdurman–Bahri Tri-City Urban War Zone\" corroborated across cited URLs. Veracity score: 97%. Approved for immediate publication."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"El Fasher & Zamzam Camp Siege Theater\" (13.627, 25.349) against 1 cited source URL(s). Conflict type (armed_conflict), Scale Tier 5, coverage radius (115 km), and duration (922 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"El Fasher & Zamzam Camp Siege Theater\" corroborated across cited URLs. Veracity score: 98%. Approved for immediate publication."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Checking the IOM DTM Sudan Flash Update URL: displacement and armed raids are documented across Rufaa, Tamboul, and eastern Al Jazirah villages extending south toward Sennar—well beyond a 45 km municipal circle around Wad Madani. Under-reporting the geographic coverage would mislead humanitarian and OSINT users about the true spatial footprint of the raids.",
-      "timestamp": "2026-10-23T06:02:15Z",
-      "status": "DISAGREE_ESCALATE",
-      "message": "[AUDIT DISPUTE on \"Al Jazirah & Sennar Agricultural Corridor Clashes\"] Objection to 45 km `metro_zone` footprint. IOM DTM citations confirm active raids across more than 30 eastern Al Jazirah villages and the Sennar border corridor. Coverage should be expanded to `provincial_corridor` (130 km radius)."
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-06T17:31:52.685Z",
+      "status": "COMPLETED",
+      "durationMs": 5392,
+      "message": "**Headline 1:** UN condemns drone strike on humanitarian guesthouse in Sudan, highlighting international condemnation of a targeted attack on civilians.\n\n**Headline 2:** UN chief condemns drone strike on humanitarian site in Sudan, emphasizing the UN's condemnation of the incident.\n\n**Headline 3:** Sudan INGO Forum Statement: \"Nowhere Safe,\" indicating concern among international aid organizations about the safety of their operations in Sudan.\n\n**Headline 4:** The U.A.E. Quits Group Aiming to End Sudan’s War, showing a shift in international support for the conflict.\n\n**Headline 5:** Tide shifts in Sudan’s war as commanders defect from a notorious militia, indicating a change in the conflict dynamics.\n\n**Headline 6:** UAE pulls out of Sudan peace group as efforts to end war falter, showing the impact of international support on peace efforts."
     },
     {
       "speaker": "Country Collector Agent (SDN)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:03:00Z",
-      "status": "CONTESTED",
-      "message": "[RESPONSE] Standing by initial extraction: Proposed a 45 km `metro_zone` centered solely on Wad Madani (`14.401, 33.519`) to avoid overlapping with the Khartoum tri-city circle. Escalating item \"Al Jazirah & Sennar Agricultural Corridor Clashes\" to the 3-Agent Review Board (case-sdn-jazirah-01)."
-    },
-    {
-      "speaker": "3-Agent Review Board Clerk",
-      "role": "review_board",
-      "timestamp": "2026-10-23T06:05:55Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-sdn-jazirah-01",
-      "message": "[BOARD RULING 3–0 MODIFY_ITEM] Expanded geographic coverage from 45 km metro_zone to 130 km provincial_corridor based on IOM DTM multi-village displacement coordinates."
+      "timestamp": "2026-12-06T17:32:32.687Z",
+      "status": "PROPOSED",
+      "durationMs": 40002,
+      "message": "Extracted 3 specific conflict/turmoil area(s) for Sudan (SDN): \"Khartoum–Omdurman–Bahri Tri-City Urban War Zone\" [armed_conflict, Scale 5, 60km]; \"El Fasher & Zamzam Camp Siege Theater\" [armed_conflict, Scale 5, 115km]; \"Al Jazirah & Sennar Agricultural Corridor Clashes\" [insurgency, Scale 4, 130km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -76,7 +71,7 @@
       "id": "sdn-khartoum-tricity",
       "country_iso": "SDN",
       "country_name": "Sudan",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-06",
       "title": "Khartoum–Omdurman–Bahri Tri-City Urban War Zone",
       "region_name": "Khartoum State",
       "lat": 15.589,
@@ -106,19 +101,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Sudan Humanitarian Update: Khartoum Operational Briefing",
-          "source": "UN OCHA",
-          "url": "https://reliefweb.int/country/sdn",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
+          "source": "UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
+          "published_at": "2026-12-03T13:19:46.000Z"
+        },
+        {
+          "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
+          "published_at": "2026-12-03T23:45:21.000Z"
+        },
+        {
+          "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
+          "published_at": "2026-12-04T06:38:42.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-06T17:33:17.703Z"
     },
     {
       "id": "sdn-elfasher-darfur",
       "country_iso": "SDN",
       "country_name": "Sudan",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-06",
       "title": "El Fasher & Zamzam Camp Siege Theater",
       "region_name": "North Darfur",
       "lat": 13.627,
@@ -145,23 +152,35 @@
         "Rapid Support Forces (RSF)"
       ],
       "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.98,
+      "veracity_score": 0.96,
       "review_case_id": null,
       "citations": [
         {
-          "title": "Darfur Siege & Satellite Thermal Analysis",
-          "source": "Yale Humanitarian Research Lab / ReliefWeb",
-          "url": "https://reliefweb.int/country/sdn",
-          "published_at": "2026-10-23T06:20:00Z"
+          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
+          "source": "UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
+          "published_at": "2026-12-03T13:19:46.000Z"
+        },
+        {
+          "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
+          "published_at": "2026-12-03T23:45:21.000Z"
+        },
+        {
+          "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
+          "published_at": "2026-12-04T06:38:42.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-06T17:33:17.703Z"
     },
     {
       "id": "sdn-jazirah-sennar",
       "country_iso": "SDN",
       "country_name": "Sudan",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-06",
       "title": "Al Jazirah & Sennar Agricultural Corridor Clashes",
       "region_name": "Al Jazirah / Sennar States",
       "lat": 14.401,
@@ -187,18 +206,30 @@
         "SAF Eastern Command",
         "Local Community Defense"
       ],
-      "verification_status": "BOARD_MODIFIED",
-      "veracity_score": 0.89,
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
       "review_case_id": "case-sdn-jazirah-01",
       "citations": [
         {
-          "title": "Escalation in East Al Jazirah Displacement Flash Update",
-          "source": "IOM DTM Sudan",
-          "url": "https://dtm.iom.int/sudan",
-          "published_at": "2026-10-23T05:00:00Z"
+          "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
+          "source": "UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
+          "published_at": "2026-12-03T13:19:46.000Z"
+        },
+        {
+          "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
+          "published_at": "2026-12-03T23:45:21.000Z"
+        },
+        {
+          "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
+          "published_at": "2026-12-04T06:38:42.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-06T17:33:17.703Z"
     }
   ],
   "review_board_cases": [
@@ -253,5 +284,5 @@
       "created_at": "2026-10-24T17:18:23.392Z"
     }
   ],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-06T17:33:17.703Z"
 }

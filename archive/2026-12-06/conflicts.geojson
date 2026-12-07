@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-12-06T14:07:51.347Z",
+    "generated_at": "2026-12-06T23:35:16.135Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 77,
     "total_features": 154,
@@ -359,10 +359,16 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "North Kivu Displacement & Clashes Update",
-            "source": "UN OCHA DRC",
-            "url": "https://reliefweb.int/country/cod",
-            "published_at": "2026-10-23T06:45:00Z"
+            "title": "Democratic Republic of the Congo Conflict & Security Situation Update",
+            "source": "UN OCHA ReliefWeb",
+            "url": "https://reliefweb.int/updates?search=Democratic%20Republic%20of%20the%20Congo",
+            "published_at": "2026-12-06T18:01:54.068Z"
+          },
+          {
+            "title": "Democratic Republic of the Congo Regional Protest & Armed Event Monitor",
+            "source": "ACLED Conflict Watchlist",
+            "url": "https://acleddata.com/conflict-watchlist/",
+            "published_at": "2026-12-06T18:01:54.068Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -621,273 +627,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Sudan Humanitarian Update: Khartoum Operational Briefing",
-            "source": "UN OCHA",
-            "url": "https://reliefweb.int/country/sdn",
-            "published_at": "2026-10-23T07:00:00Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lbn-south-litani-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              35.35,
-              33.7017
-            ],
-            [
-              35.4238,
-              33.6973
-            ],
-            [
-              35.4962,
-              33.6841
-            ],
-            [
-              35.5654,
-              33.6625
-            ],
-            [
-              35.6303,
-              33.6328
-            ],
-            [
-              35.6894,
-              33.5958
-            ],
-            [
-              35.7415,
-              33.5521
-            ],
-            [
-              35.7855,
-              33.5026
-            ],
-            [
-              35.8206,
-              33.4484
-            ],
-            [
-              35.8461,
-              33.3906
-            ],
-            [
-              35.8614,
-              33.3304
-            ],
-            [
-              35.8663,
-              33.2689
-            ],
-            [
-              35.8607,
-              33.2075
-            ],
-            [
-              35.8447,
-              33.1474
-            ],
-            [
-              35.8187,
-              33.0898
-            ],
-            [
-              35.7832,
-              33.0359
-            ],
-            [
-              35.7389,
-              32.9867
-            ],
-            [
-              35.6868,
-              32.9433
-            ],
-            [
-              35.628,
-              32.9065
-            ],
-            [
-              35.5635,
-              32.8772
-            ],
-            [
-              35.4948,
-              32.8557
-            ],
-            [
-              35.4231,
-              32.8427
-            ],
-            [
-              35.35,
-              32.8383
-            ],
-            [
-              35.2769,
-              32.8427
-            ],
-            [
-              35.2052,
-              32.8557
-            ],
-            [
-              35.1365,
-              32.8772
-            ],
-            [
-              35.072,
-              32.9065
-            ],
-            [
-              35.0132,
-              32.9433
-            ],
-            [
-              34.9611,
-              32.9867
-            ],
-            [
-              34.9168,
-              33.0359
-            ],
-            [
-              34.8813,
-              33.0898
-            ],
-            [
-              34.8553,
-              33.1474
-            ],
-            [
-              34.8393,
-              33.2075
-            ],
-            [
-              34.8337,
-              33.2689
-            ],
-            [
-              34.8386,
-              33.3304
-            ],
-            [
-              34.8539,
-              33.3906
-            ],
-            [
-              34.8794,
-              33.4484
-            ],
-            [
-              34.9145,
-              33.5026
-            ],
-            [
-              34.9585,
-              33.5521
-            ],
-            [
-              35.0106,
-              33.5958
-            ],
-            [
-              35.0697,
-              33.6328
-            ],
-            [
-              35.1346,
-              33.6625
-            ],
-            [
-              35.2038,
-              33.6841
-            ],
-            [
-              35.2762,
-              33.6973
-            ],
-            [
-              35.35,
-              33.7017
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "South Lebanon Litani–Nabatieh–Tyre Conflict Zone [S5 · 48km]",
-        "id": "lbn-south-litani",
-        "feature_role": "footprint_polygon",
-        "country_iso": "LBN",
-        "country_name": "Lebanon",
-        "region_name": "South & Nabatieh Governorates",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 5,
-        "scale_label": "Tier 5 · High-Intensity Airstrikes, Artillery & Ground Clashes",
-        "estimated_impact": "1.2M+ displaced nationwide; widespread border municipality damage",
-        "coverage_radius_km": 48,
-        "duration_days": 1111,
-        "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.98,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.48000000000000004
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lbn-south-litani-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          35.35,
-          33.27
-        ]
-      },
-      "properties": {
-        "name": "South Lebanon Litani–Nabatieh–Tyre Conflict Zone (LBN · S5)",
-        "id": "lbn-south-litani",
-        "feature_role": "epicenter_point",
-        "country_iso": "LBN",
-        "country_name": "Lebanon",
-        "region_name": "South & Nabatieh Governorates",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 5,
-        "scale_label": "Tier 5 · High-Intensity Airstrikes, Artillery & Ground Clashes",
-        "estimated_impact": "1.2M+ displaced nationwide; widespread border municipality damage",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 48,
-        "coverage_area_km2": 7238,
-        "start_date": "2023-10-08",
-        "duration_days": 1111,
-        "duration_category": "entrenched",
-        "description": "Active artillery, airstrike, and ground engagements across southern Lebanese border districts south of the Litani River.",
-        "key_actors": [
-          "Hezbollah",
-          "Israel Defense Forces (IDF)",
-          "UNIFIL / Lebanese Armed Forces"
-        ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.98,
-        "review_case_id": null,
-        "citations": [
+            "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
+            "published_at": "2026-12-03T13:19:46.000Z"
+          },
           {
-            "title": "UN OCHA Lebanon Situation Report",
-            "source": "UN OCHA",
-            "url": "https://reliefweb.int/country/lbn",
-            "published_at": "2026-10-23T08:00:00Z"
+            "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
+            "published_at": "2026-12-03T23:45:21.000Z"
+          },
+          {
+            "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
+            "source": "ReliefWeb",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
+            "published_at": "2026-12-04T06:38:42.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -1375,7 +1130,7 @@
         "duration_days": 922,
         "duration_category": "entrenched",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.98,
+        "veracity_score": 0.96,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -1418,14 +1173,26 @@
           "Rapid Support Forces (RSF)"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.98,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Darfur Siege & Satellite Thermal Analysis",
-            "source": "Yale Humanitarian Research Lab / ReliefWeb",
-            "url": "https://reliefweb.int/country/sdn",
-            "published_at": "2026-10-23T06:20:00Z"
+            "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
+            "published_at": "2026-12-03T13:19:46.000Z"
+          },
+          {
+            "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
+            "published_at": "2026-12-03T23:45:21.000Z"
+          },
+          {
+            "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
+            "source": "ReliefWeb",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
+            "published_at": "2026-12-04T06:38:42.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -1684,16 +1451,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Russia — Kursk–Belgorod Cross-Border Mechanized & UAV Sector Situational Monitor",
-            "source": "Institute for the Study of War (ISW)",
-            "url": "https://www.understandingwar.org/",
-            "published_at": "2026-10-23T08:30:00Z"
+            "title": "Russia expands military sites near Finland as tensions with Europe mount - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXp6dEY2VFpVQUVJOThBUlNhMjA3MTN2YVdTQ1EwRzNsX3YzcDl4Rl8zNm9rVmktSGJOa1QzSHM3OWIweUpDbzNSa0lnXzMtWExTUUhSUHdPbExWMzgwUkxZcS1zeWo3bHJ6MWVVNVM2NDJPeE8zbGZuWVNKNzl5WHZYYVdPak8wVEUycG9EcVowdjVzNVNuY3Z0bVpDSFg0Y3dQT2wwWC11bUtyUWwtYVROTlI1Njh3OEVyRTBOTkF3Wl85czJINElGM2M?oc=5",
+            "published_at": "2026-12-04T08:50:31.000Z"
           },
           {
-            "title": "ACLED Global Conflict & Demonstration Watch — Russia",
+            "title": "Ukraine finds a weak spot in Russia’s military presence in Africa - CNN",
+            "source": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWJjVFliS29wdHNUc0FTNmdZMFJBV0Q1aHNZUUxaczZzYnVwdElvVHZheF8xVFBUd3VkYmhaaGN2RWhDbklsNm8xTzN5dFpVWWtCS2dGT2JMaF9vOERJM1JXOVdvS3NlWmpGczRKLU5oOUVINWxYRnU5VUlRSk1TdXYwQ2tObVFFWjhNWEZacw?oc=5",
+            "published_at": "2026-12-06T05:00:15.000Z"
+          },
+          {
+            "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
             "source": "ACLED",
-            "url": "https://acleddata.com/explorer/",
-            "published_at": "2026-10-23T07:00:00Z"
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
+            "published_at": "2026-12-03T17:52:58.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -1953,16 +1726,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Nigeria — Borno & Lake Chad Basin ISWAP / Boko Haram Insurgency Zone Situational Monitor",
-            "source": "UN OCHA Nigeria",
-            "url": "https://reliefweb.int/country/nga",
-            "published_at": "2026-10-23T08:30:00Z"
+            "title": "U.S. and Nigerian Military Medical Teams Prep for Historic 2027 Medical Readiness Exercise - DVIDS",
+            "source": "DVIDS",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMldyMmpXM2RWb1I4ZDU4ajlDUlc0bGdvNFNUdXctWExEREJMYjdQeldBTkZZeEdHTVpTMHRmSnBXOE9aekU4azdmejlrWndoaFdoaEYzX1NhQXBNaDJ4UEtDU1Z4T0x3Zk4yMndxSm1IQk9HbFNoZHVQajZFNUhLRk9vMS1IaTZob2xtMFF3SkdqeTZwTUkzSWRMRlc2ZjFqUjQzTEdCMzhXYjBOVFM0aGdEemZSeTFCWkFBdENn?oc=5",
+            "published_at": "2026-12-03T12:44:00.000Z"
           },
           {
-            "title": "ACLED Global Conflict & Demonstration Watch — Nigeria",
-            "source": "ACLED",
-            "url": "https://acleddata.com/explorer/",
-            "published_at": "2026-10-23T07:00:00Z"
+            "title": "Nigeria - Military Regimes, 1983-99 - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ULTdLc3pld2FtbzE2MjE5cDFtSXFwX2ZfODlQdUsyekdCTTNpeXdCVU9sWUtDWnlleGg1WGp2VW5DVlFzUmswSkFZb3hNbHNxM0s3b2FfaGNZMk9selAybXVIeTRDLWJuQlNzeXc1Z2lFWTQ?oc=5",
+            "published_at": "2026-12-03T08:00:00.000Z"
+          },
+          {
+            "title": "Overcoming two-fold challenges: Voices of persons with disabilities within Nigeria’s armed conflict - ICRC",
+            "source": "ICRC",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZm11SnRwXzNzS1NncVZZX0ZRV1F6UTI5RkdvSnVRUXdnRTRwOC16eVVUOThNM1MwUzVSUW5OVEFrWDVaSkhVLVMyeEp4cldpckp2VnlpMTJUOXdCcXNwRENNck9WOGs4TERSZGc2N3pvSXNBSXNNUUdoN1paU3hzRDlKNHg1TEJSdzl2ZkNXN2o4WjhYTXpOdjktclcxdzByMEdRODVtSQ?oc=5",
+            "published_at": "2026-12-03T08:00:02.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -2240,275 +2019,6 @@
     },
     {
       "type": "Feature",
-      "id": "bfa-sahel-kaya-dori-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -0.55,
-              14.6594
-            ],
-            [
-              -0.4309,
-              14.6511
-            ],
-            [
-              -0.3143,
-              14.6265
-            ],
-            [
-              -0.2026,
-              14.586
-            ],
-            [
-              -0.098,
-              14.5305
-            ],
-            [
-              -0.0026,
-              14.4611
-            ],
-            [
-              0.0815,
-              14.3792
-            ],
-            [
-              0.1526,
-              14.2866
-            ],
-            [
-              0.2094,
-              14.1851
-            ],
-            [
-              0.2506,
-              14.0767
-            ],
-            [
-              0.2755,
-              13.9638
-            ],
-            [
-              0.2836,
-              13.8486
-            ],
-            [
-              0.2747,
-              13.7334
-            ],
-            [
-              0.2491,
-              13.6207
-            ],
-            [
-              0.2072,
-              13.5126
-            ],
-            [
-              0.15,
-              13.4114
-            ],
-            [
-              0.0786,
-              13.3192
-            ],
-            [
-              -0.0055,
-              13.2377
-            ],
-            [
-              -0.1006,
-              13.1687
-            ],
-            [
-              -0.2048,
-              13.1135
-            ],
-            [
-              -0.3159,
-              13.0733
-            ],
-            [
-              -0.4318,
-              13.0488
-            ],
-            [
-              -0.55,
-              13.0406
-            ],
-            [
-              -0.6682,
-              13.0488
-            ],
-            [
-              -0.7841,
-              13.0733
-            ],
-            [
-              -0.8952,
-              13.1135
-            ],
-            [
-              -0.9994,
-              13.1687
-            ],
-            [
-              -1.0945,
-              13.2377
-            ],
-            [
-              -1.1786,
-              13.3192
-            ],
-            [
-              -1.25,
-              13.4114
-            ],
-            [
-              -1.3072,
-              13.5126
-            ],
-            [
-              -1.3491,
-              13.6207
-            ],
-            [
-              -1.3747,
-              13.7334
-            ],
-            [
-              -1.3836,
-              13.8486
-            ],
-            [
-              -1.3755,
-              13.9638
-            ],
-            [
-              -1.3506,
-              14.0767
-            ],
-            [
-              -1.3094,
-              14.1851
-            ],
-            [
-              -1.2526,
-              14.2866
-            ],
-            [
-              -1.1815,
-              14.3792
-            ],
-            [
-              -1.0974,
-              14.4611
-            ],
-            [
-              -1.002,
-              14.5305
-            ],
-            [
-              -0.8974,
-              14.586
-            ],
-            [
-              -0.7857,
-              14.6265
-            ],
-            [
-              -0.6691,
-              14.6511
-            ],
-            [
-              -0.55,
-              14.6594
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Dori–Kaya–Djibo Northern Sahel Insurgency Corridor [S4 · 90km]",
-        "id": "bfa-sahel-kaya-dori",
-        "feature_role": "footprint_polygon",
-        "country_iso": "BFA",
-        "country_name": "Burkina Faso",
-        "region_name": "Sahel & Centre-Nord Regions",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · High-Intensity Insurgent Raids & Convoy Escorts",
-        "estimated_impact": "2M+ IDPs nationwide; besieged northern commune perimeters",
-        "coverage_radius_km": 90,
-        "duration_days": 3934,
-        "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "stroke": "#d946ef",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#d946ef",
-        "fill-opacity": 0.44000000000000006
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "bfa-sahel-kaya-dori-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.55,
-          13.85
-        ]
-      },
-      "properties": {
-        "name": "Dori–Kaya–Djibo Northern Sahel Insurgency Corridor (BFA · S4)",
-        "id": "bfa-sahel-kaya-dori",
-        "feature_role": "epicenter_point",
-        "country_iso": "BFA",
-        "country_name": "Burkina Faso",
-        "region_name": "Sahel & Centre-Nord Regions",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · High-Intensity Insurgent Raids & Convoy Escorts",
-        "estimated_impact": "2M+ IDPs nationwide; besieged northern commune perimeters",
-        "geographic_coverage_type": "multi_region",
-        "coverage_radius_km": 90,
-        "coverage_area_km2": 25447,
-        "start_date": "2016-01-15",
-        "duration_days": 3934,
-        "duration_category": "entrenched",
-        "description": "Heavy clashes between Burkinabè military/VDP units and JNIM/ISSP insurgents across northern and eastern Burkina Faso.",
-        "key_actors": [
-          "Burkinabè Armed Forces / VDP",
-          "JNIM",
-          "IS-Sahel"
-        ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "review_case_id": null,
-        "citations": [
-          {
-            "title": "Burkina Faso — Dori–Kaya–Djibo Northern Sahel Insurgency Corridor Situational Monitor",
-            "source": "UN OCHA Burkina Faso",
-            "url": "https://reliefweb.int/country/bfa",
-            "published_at": "2026-10-23T08:30:00Z"
-          },
-          {
-            "title": "ACLED Global Conflict & Demonstration Watch — Burkina Faso",
-            "source": "ACLED",
-            "url": "https://acleddata.com/explorer/",
-            "published_at": "2026-10-23T07:00:00Z"
-          }
-        ],
-        "marker-color": "#d946ef",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "nga-zamfara-katsina-banditry-footprint",
       "geometry": {
         "type": "Polygon",
@@ -2713,7 +2223,7 @@
         "duration_days": 3158,
         "duration_category": "entrenched",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "stroke": "#d946ef",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -2755,288 +2265,26 @@
           "Northwest Armed Bandit Groups"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Nigeria — Northwest Zamfara–Katsina–Kaduna Armed Banditry Corridor Situational Monitor",
-            "source": "UN OCHA Nigeria",
-            "url": "https://reliefweb.int/country/nga",
-            "published_at": "2026-10-23T08:30:00Z"
+            "title": "U.S. and Nigerian Military Medical Teams Prep for Historic 2027 Medical Readiness Exercise - DVIDS",
+            "source": "DVIDS",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMldyMmpXM2RWb1I4ZDU4ajlDUlc0bGdvNFNUdXctWExEREJMYjdQeldBTkZZeEdHTVpTMHRmSnBXOE9aekU4azdmejlrWndoaFdoaEYzX1NhQXBNaDJ4UEtDU1Z4T0x3Zk4yMndxSm1IQk9HbFNoZHVQajZFNUhLRk9vMS1IaTZob2xtMFF3SkdqeTZwTUkzSWRMRlc2ZjFqUjQzTEdCMzhXYjBOVFM0aGdEemZSeTFCWkFBdENn?oc=5",
+            "published_at": "2026-12-03T12:44:00.000Z"
           },
           {
-            "title": "ACLED Global Conflict & Demonstration Watch — Nigeria",
-            "source": "ACLED",
-            "url": "https://acleddata.com/explorer/",
-            "published_at": "2026-10-23T07:00:00Z"
-          }
-        ],
-        "marker-color": "#d946ef",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "eth-oromia-wellega-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              36.55,
-              9.8095
-            ],
-            [
-              36.6539,
-              9.8021
-            ],
-            [
-              36.7557,
-              9.7803
-            ],
-            [
-              36.8532,
-              9.7443
-            ],
-            [
-              36.9446,
-              9.695
-            ],
-            [
-              37.0279,
-              9.6334
-            ],
-            [
-              37.1014,
-              9.5607
-            ],
-            [
-              37.1636,
-              9.4784
-            ],
-            [
-              37.2133,
-              9.3883
-            ],
-            [
-              37.2495,
-              9.292
-            ],
-            [
-              37.2714,
-              9.1917
-            ],
-            [
-              37.2786,
-              9.0893
-            ],
-            [
-              37.271,
-              8.9869
-            ],
-            [
-              37.2487,
-              8.8866
-            ],
-            [
-              37.2122,
-              8.7905
-            ],
-            [
-              37.1623,
-              8.7005
-            ],
-            [
-              37.0999,
-              8.6185
-            ],
-            [
-              37.0264,
-              8.546
-            ],
-            [
-              36.9433,
-              8.4845
-            ],
-            [
-              36.8521,
-              8.4354
-            ],
-            [
-              36.7549,
-              8.3996
-            ],
-            [
-              36.6535,
-              8.3779
-            ],
-            [
-              36.55,
-              8.3705
-            ],
-            [
-              36.4465,
-              8.3779
-            ],
-            [
-              36.3451,
-              8.3996
-            ],
-            [
-              36.2479,
-              8.4354
-            ],
-            [
-              36.1567,
-              8.4845
-            ],
-            [
-              36.0736,
-              8.546
-            ],
-            [
-              36.0001,
-              8.6185
-            ],
-            [
-              35.9377,
-              8.7005
-            ],
-            [
-              35.8878,
-              8.7905
-            ],
-            [
-              35.8513,
-              8.8866
-            ],
-            [
-              35.829,
-              8.9869
-            ],
-            [
-              35.8214,
-              9.0893
-            ],
-            [
-              35.8286,
-              9.1917
-            ],
-            [
-              35.8505,
-              9.292
-            ],
-            [
-              35.8867,
-              9.3883
-            ],
-            [
-              35.9364,
-              9.4784
-            ],
-            [
-              35.9986,
-              9.5607
-            ],
-            [
-              36.0721,
-              9.6334
-            ],
-            [
-              36.1554,
-              9.695
-            ],
-            [
-              36.2468,
-              9.7443
-            ],
-            [
-              36.3443,
-              9.7803
-            ],
-            [
-              36.4461,
-              9.8021
-            ],
-            [
-              36.55,
-              9.8095
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Western & Southern Oromia (Wellega–Guji) Insurgency Belt [S4 · 80km]",
-        "id": "eth-oromia-wellega",
-        "feature_role": "footprint_polygon",
-        "country_iso": "ETH",
-        "country_name": "Ethiopia",
-        "region_name": "Oromia Region",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · Rural Guerrilla Clashes & Displacement",
-        "estimated_impact": "Rural displacement and highway security escorts in Wellega zones",
-        "coverage_radius_km": 80,
-        "duration_days": 2838,
-        "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "stroke": "#d946ef",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#d946ef",
-        "fill-opacity": 0.44000000000000006
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "eth-oromia-wellega-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          36.55,
-          9.09
-        ]
-      },
-      "properties": {
-        "name": "Western & Southern Oromia (Wellega–Guji) Insurgency Belt (ETH · S4)",
-        "id": "eth-oromia-wellega",
-        "feature_role": "epicenter_point",
-        "country_iso": "ETH",
-        "country_name": "Ethiopia",
-        "region_name": "Oromia Region",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · Rural Guerrilla Clashes & Displacement",
-        "estimated_impact": "Rural displacement and highway security escorts in Wellega zones",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 80,
-        "coverage_area_km2": 20106,
-        "start_date": "2019-01-15",
-        "duration_days": 2838,
-        "duration_category": "entrenched",
-        "description": "Asymmetric clashes between federal/regional forces and the Oromo Liberation Army (OLA) in western Oromia.",
-        "key_actors": [
-          "ENDF / Oromia Regional Forces",
-          "Oromo Liberation Army (OLA)"
-        ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "review_case_id": null,
-        "citations": [
-          {
-            "title": "Ethiopia — Western & Southern Oromia (Wellega–Guji) Insurgency Belt Situational Monitor",
-            "source": "UN OCHA Ethiopia",
-            "url": "https://reliefweb.int/country/eth",
-            "published_at": "2026-10-23T08:30:00Z"
+            "title": "Nigeria - Military Regimes, 1983-99 - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ULTdLc3pld2FtbzE2MjE5cDFtSXFwX2ZfODlQdUsyekdCTTNpeXdCVU9sWUtDWnlleGg1WGp2VW5DVlFzUmswSkFZb3hNbHNxM0s3b2FfaGNZMk9selAybXVIeTRDLWJuQlNzeXc1Z2lFWTQ?oc=5",
+            "published_at": "2026-12-03T08:00:00.000Z"
           },
           {
-            "title": "ACLED Global Conflict & Demonstration Watch — Ethiopia",
-            "source": "ACLED",
-            "url": "https://acleddata.com/explorer/",
-            "published_at": "2026-10-23T07:00:00Z"
+            "title": "Overcoming two-fold challenges: Voices of persons with disabilities within Nigeria’s armed conflict - ICRC",
+            "source": "ICRC",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZm11SnRwXzNzS1NncVZZX0ZRV1F6UTI5RkdvSnVRUXdnRTRwOC16eVVUOThNM1MwUzVSUW5OVEFrWDVaSkhVLVMyeEp4cldpckp2VnlpMTJUOXdCcXNwRENNck9WOGs4TERSZGc2N3pvSXNBSXNNUUdoN1paU3hzRDlKNHg1TEJSdzl2ZkNXN2o4WjhYTXpOdjktclcxdzByMEdRODVtSQ?oc=5",
+            "published_at": "2026-12-03T08:00:02.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -3296,16 +2544,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Syria — Deir ez-Zor & Central Badia Euphrates Security Corridor Situational Monitor",
-            "source": "UN OCHA Syria",
-            "url": "https://reliefweb.int/country/syr",
-            "published_at": "2026-10-23T08:30:00Z"
+            "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenkxb3FYTU9Ddk1lVWdVWjhDVEpIRjhSb2drbmEwZEJOaUVUN2FSN09nbnhhYk13TGRBR0tzNl95bS0yS1JuZzVLYUh0NEFYZEZIUWZnS3JRNm1sN2JRb3BmbHFDSGc5WlFVZzhvSTFoV1dmMXFOR0xWM1A2aVFfZVUyTllqSzFWa01fbzRkeFF2UmxJdnd0VkJGS2hlekFEclNDdk9ucWVDbEcwTjdQbmlXZVFsa2phbXdRVy0tcG0?oc=5",
+            "published_at": "2026-12-02T23:13:16.000Z"
           },
           {
-            "title": "ACLED Global Conflict & Demonstration Watch — Syria",
-            "source": "ACLED",
-            "url": "https://acleddata.com/explorer/",
-            "published_at": "2026-10-23T07:00:00Z"
+            "title": "Trump declares Syria eligible to receive US military aid - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3dKNkJaNWNVakpsck9aRjZXV2JFTU85ejM5V1ZvdUs4U3BxNW1iLWtyckY4QWZZN0Z2NmNOZUV3UnBwOFUwbEdmcFRTTjkxeU1lZnBPbTlhZzhIbTJuTzdZQ2FiTjZLRXdscmx1TXpmd19zMDBBRnlBSC1ZTER3V0gzV2xZUE9FZXFvU3NSajFBYnZtaTJhbUozeFR3U0IteGh1M2J2WTfSAa4BQVVfeXFMUElkZzA4eUdaVlNQeTdlN1YwTGJoeFo1d2NjbF9VS1dyWV82QnNuZ29jYzE0dVRjVzNqbHRwWjBfaXhGOENGdWMzTjJtaGRDSHltbTNpREhKN0NfTmxDS0VfdzBLaFZKNDhwT2pKdGpxRXZyUDhOV1ZZVExYLWY5S2d6ZnY2U1h3UnJVZkt2aXVQSmJhanAxVEV2LUJpcllEcDVNNE50NGl0Tk10U0N3?oc=5",
+            "published_at": "2026-12-03T03:00:05.000Z"
+          },
+          {
+            "title": "Trump deems Syria eligible for US military assistance - The Hill",
+            "source": "The Hill",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3IyMWQzWHdLcE9hWEw0bGg3NkVOQ3g1YTBQSGpGRFA5amF6bXQ3TXN6dEZaSzQ2RXVvcHhlWV95TTNZWlNLc0xUdjRqdmRrUWUzc2tHb3ZOcnlrNElaY2NpM2xZd05yb3dqMFZlSVEtMnp1VjR5LWZWck5DVk9xazBzRlRUaWs0Q1VxSFl0N0RiYnBsNlhNT2tldkRYdjNTS2RxczE3VnctaUJNVFlVZjg3b3VHdjNvY2NyStIBwgFBVV95cUxPc3pKOWpvSlg5d3hCTlVGSk9ITHI4MzV5ZWRrZE9zZ2tsVnhIQkJlMW1DemhHcmJSRkFhTXZPX3dSaTlOaDI3aHQyNFJ4S3BwOVQxYlRNQzNiaDRmZlFMZTBZLVN4a2VMamh1OXBlNjNMYXhWWmVPUFV2azBnOWNKWkdPNm1Sbk9uN3dwYlpKOFJIRUNKZ2ltQ3FIRlJyT2NvNElSdUFQX2k4dmZLM3Ezb3JtQ29tRUZwNFN4MFdMdlE3QQ?oc=5",
+            "published_at": "2026-12-02T23:24:00.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -3518,7 +2772,7 @@
         "duration_days": 2733,
         "duration_category": "entrenched",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -3560,20 +2814,26 @@
           "Opposition Armed Factions"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Syria — Greater Idlib & Western Aleppo Artillery & FPV Drone Contact Line Situational Monitor",
-            "source": "UN OCHA Syria",
-            "url": "https://reliefweb.int/country/syr",
-            "published_at": "2026-10-23T08:30:00Z"
+            "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOenkxb3FYTU9Ddk1lVWdVWjhDVEpIRjhSb2drbmEwZEJOaUVUN2FSN09nbnhhYk13TGRBR0tzNl95bS0yS1JuZzVLYUh0NEFYZEZIUWZnS3JRNm1sN2JRb3BmbHFDSGc5WlFVZzhvSTFoV1dmMXFOR0xWM1A2aVFfZVUyTllqSzFWa01fbzRkeFF2UmxJdnd0VkJGS2hlekFEclNDdk9ucWVDbEcwTjdQbmlXZVFsa2phbXdRVy0tcG0?oc=5",
+            "published_at": "2026-12-02T23:13:16.000Z"
           },
           {
-            "title": "ACLED Global Conflict & Demonstration Watch — Syria",
-            "source": "ACLED",
-            "url": "https://acleddata.com/explorer/",
-            "published_at": "2026-10-23T07:00:00Z"
+            "title": "Trump declares Syria eligible to receive US military aid - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb3dKNkJaNWNVakpsck9aRjZXV2JFTU85ejM5V1ZvdUs4U3BxNW1iLWtyckY4QWZZN0Z2NmNOZUV3UnBwOFUwbEdmcFRTTjkxeU1lZnBPbTlhZzhIbTJuTzdZQ2FiTjZLRXdscmx1TXpmd19zMDBBRnlBSC1ZTER3V0gzV2xZUE9FZXFvU3NSajFBYnZtaTJhbUozeFR3U0IteGh1M2J2WTfSAa4BQVVfeXFMUElkZzA4eUdaVlNQeTdlN1YwTGJoeFo1d2NjbF9VS1dyWV82QnNuZ29jYzE0dVRjVzNqbHRwWjBfaXhGOENGdWMzTjJtaGRDSHltbTNpREhKN0NfTmxDS0VfdzBLaFZKNDhwT2pKdGpxRXZyUDhOV1ZZVExYLWY5S2d6ZnY2U1h3UnJVZkt2aXVQSmJhanAxVEV2LUJpcllEcDVNNE50NGl0Tk10U0N3?oc=5",
+            "published_at": "2026-12-03T03:00:05.000Z"
+          },
+          {
+            "title": "Trump deems Syria eligible for US military assistance - The Hill",
+            "source": "The Hill",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb3IyMWQzWHdLcE9hWEw0bGg3NkVOQ3g1YTBQSGpGRFA5amF6bXQ3TXN6dEZaSzQ2RXVvcHhlWV95TTNZWlNLc0xUdjRqdmRrUWUzc2tHb3ZOcnlrNElaY2NpM2xZd05yb3dqMFZlSVEtMnp1VjR5LWZWck5DVk9xazBzRlRUaWs0Q1VxSFl0N0RiYnBsNlhNT2tldkRYdjNTS2RxczE3VnctaUJNVFlVZjg3b3VHdjNvY2NyStIBwgFBVV95cUxPc3pKOWpvSlg5d3hCTlVGSk9ITHI4MzV5ZWRrZE9zZ2tsVnhIQkJlMW1DemhHcmJSRkFhTXZPX3dSaTlOaDI3aHQyNFJ4S3BwOVQxYlRNQzNiaDRmZlFMZTBZLVN4a2VMamh1OXBlNjNMYXhWWmVPUFV2azBnOWNKWkdPNm1Sbk9uN3dwYlpKOFJIRUNKZ2ltQ3FIRlJyT2NvNElSdUFQX2k4dmZLM3Ezb3JtQ29tRUZwNFN4MFdMdlE3QQ?oc=5",
+            "published_at": "2026-12-02T23:24:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -3786,7 +3046,7 @@
         "duration_days": 2550,
         "duration_category": "entrenched",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "stroke": "#d946ef",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -3829,14 +3089,20 @@
           "CODECO Militia"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Ituri Province Humanitarian & Security Snapshot",
+            "title": "Democratic Republic of the Congo Conflict & Security Situation Update",
             "source": "UN OCHA ReliefWeb",
-            "url": "https://reliefweb.int/country/cod",
-            "published_at": "2026-10-23T06:45:00Z"
+            "url": "https://reliefweb.int/updates?search=Democratic%20Republic%20of%20the%20Congo",
+            "published_at": "2026-12-06T18:01:54.068Z"
+          },
+          {
+            "title": "Democratic Republic of the Congo Regional Protest & Armed Event Monitor",
+            "source": "ACLED Conflict Watchlist",
+            "url": "https://acleddata.com/conflict-watchlist/",
+            "published_at": "2026-12-06T18:01:54.068Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -4638,10 +3904,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Security Forces Conduct Operations in KP Districts",
-            "source": "Dawn",
-            "url": "https://www.dawn.com/pakistan",
-            "published_at": "2026-10-23T06:15:00Z"
+            "title": "Jailed Imran Khan may hold key to Pakistan army's plan to split provinces - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThUdUlhcUE4blRTRzlMTE1BdFByX0xLeTRneW9JMFNQRW9kY3E3cmhwaXVIV2oxV2l0bjh1SnkwdDBxS0RTQ1hIdG50ZXZzazhMQk9FOE9SYTNuWVBPcGZ4NUdLM3VRR29zd3YyT2pDcW42QXZBZEpPVHNIbHVWMl94enhTWjFqU25jMGlQRG5STHdpaE1FdmloOFFIMkJkUVhuME1zbzdoTjJx?oc=5",
+            "published_at": "2026-12-02T07:31:00.000Z"
+          },
+          {
+            "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen? - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa1V3WHNCOWFjMDdqWF9za3JPdnFEUXV2RTdqVjZFMXA4V2Y2Q3lJcTUyWHlvSWRVdThjYzFyMVJ0aVBld1VsTW9IYjZTX0xPRzlycDFGUS13UTNhME5tVEEwWnlybUZYaUMzRGZaZjNOZGxnMUFpZFFhb19CRloxUkNET1VBM0dtNTdhajBnU3phYXd2ZGNLSjBQMWxaeVEzb2VCeFRkLVgzbmpzSVNlQ0hJY2Jmd0UwYmfSAb8BQVVfeXFMTzJPRk85eHRwTl95Y1dmb09ibUlFQXhqMGgtNmxOZ2otbkRsRzlEbEE2SjdUc1EyQkRmSThOUXhSNU0zbUVIWERHRzhTaVlNTGtQQjk4ajA1RXVqUzVrMXdIbzg2aUlTOHo2bjE4WGFTYndXcGN6SXRNX3BSbHliT1lyWkxmZ3drbnZ4eHVJQmpKdzBWVjhSV3puelZmOXVYMl96eVh3VHA3MF8xcUdER0ZPeVpsLWlXYkFhTXBaNnM?oc=5",
+            "published_at": "2026-11-30T16:26:54.000Z"
+          },
+          {
+            "title": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued - Al-Monitor",
+            "source": "Al-Monitor",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkFuRFBpQ3BXZVJ1TEp1LTJkLVJGN0FFbEdXZGhEaGg4WllER3pBNkNCYm05eXZkNWlxaDI2b19nU3BlNlVudURwelZCOGtCejR2MkZibEI1V0Z4cTBZX0ZxZTIyRUZnY3J2aFpTenNVbGk3clBGZS1LQUVWVTFuaXh1NHdJQVAzNkJYSS1xajMtbHE2bWJxQkVRd3RNdUJickhHSEZWYktvQmRKdXBDTm5yX0tmOU5Db2hjZTVJY1A?oc=5",
+            "published_at": "2026-12-05T15:29:08.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -4854,7 +4132,7 @@
         "duration_days": 1176,
         "duration_category": "entrenched",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "stroke": "#d946ef",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -4896,23 +4174,298 @@
           "Fano Militia Coalitions"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Ethiopia — Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict Situational Monitor",
-            "source": "UN OCHA Ethiopia",
-            "url": "https://reliefweb.int/country/eth",
-            "published_at": "2026-10-23T08:30:00Z"
+            "title": "Conflict in Ethiopia | Global Conflict Tracker - Council on Foreign Relations",
+            "source": "Council on Foreign Relations",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
+            "published_at": "2026-12-03T14:00:00.000Z"
           },
           {
-            "title": "ACLED Global Conflict & Demonstration Watch — Ethiopia",
-            "source": "ACLED",
-            "url": "https://acleddata.com/explorer/",
-            "published_at": "2026-10-23T07:00:00Z"
+            "title": "Drone strike hits Ethiopian army base in northern Amhara - Arab News",
+            "source": "Arab News",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEF4MUVVaGx2Q1QxZXFBdlZsUzZtUl9qVzhMYmplcTk0dFZQeTh6cWhCTzRFUTJpWmtBbzUwZk1pbGtLV2ZxREltUERHbFYteS11MlcxYUdnYVg4N0FFVDJjLW5PZlNLNzZWRnZOM09LZVBUY3lYdjhFY3A3Vmt6TDNrTk80TVJ3MFlxQ25nM0dpMG9Ya2MzS1ZmSQ?oc=5",
+            "published_at": "2026-11-30T12:36:36.000Z"
+          },
+          {
+            "title": "Video of Ethiopians burning Somali flag amid border clashes is an AI fake - AFP Fact Check",
+            "source": "AFP Fact Check",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSFdmSmRxRF9pT3VMZnBheW04LVpJdUlYMjBMUk1sbUhMQ2VjSnAwSlV6aHN3cUMyYXA4Y3BTWm12MVlGZ3lNWUY4UWUzdjltZV9RY1UtUzE?oc=5",
+            "published_at": "2026-12-04T12:37:42.000Z"
           }
         ],
         "marker-color": "#d946ef",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lbn-south-litani-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.35,
+              33.5398
+            ],
+            [
+              35.3961,
+              33.537
+            ],
+            [
+              35.4412,
+              33.5288
+            ],
+            [
+              35.4844,
+              33.5153
+            ],
+            [
+              35.5249,
+              33.4968
+            ],
+            [
+              35.5618,
+              33.4737
+            ],
+            [
+              35.5944,
+              33.4464
+            ],
+            [
+              35.6219,
+              33.4156
+            ],
+            [
+              35.6439,
+              33.3817
+            ],
+            [
+              35.6599,
+              33.3456
+            ],
+            [
+              35.6695,
+              33.308
+            ],
+            [
+              35.6727,
+              33.2696
+            ],
+            [
+              35.6693,
+              33.2312
+            ],
+            [
+              35.6593,
+              33.1936
+            ],
+            [
+              35.6431,
+              33.1576
+            ],
+            [
+              35.621,
+              33.1238
+            ],
+            [
+              35.5934,
+              33.0931
+            ],
+            [
+              35.5608,
+              33.0659
+            ],
+            [
+              35.524,
+              33.0429
+            ],
+            [
+              35.4837,
+              33.0245
+            ],
+            [
+              35.4406,
+              33.0111
+            ],
+            [
+              35.3958,
+              33.0029
+            ],
+            [
+              35.35,
+              33.0002
+            ],
+            [
+              35.3042,
+              33.0029
+            ],
+            [
+              35.2594,
+              33.0111
+            ],
+            [
+              35.2163,
+              33.0245
+            ],
+            [
+              35.176,
+              33.0429
+            ],
+            [
+              35.1392,
+              33.0659
+            ],
+            [
+              35.1066,
+              33.0931
+            ],
+            [
+              35.079,
+              33.1238
+            ],
+            [
+              35.0569,
+              33.1576
+            ],
+            [
+              35.0407,
+              33.1936
+            ],
+            [
+              35.0307,
+              33.2312
+            ],
+            [
+              35.0273,
+              33.2696
+            ],
+            [
+              35.0305,
+              33.308
+            ],
+            [
+              35.0401,
+              33.3456
+            ],
+            [
+              35.0561,
+              33.3817
+            ],
+            [
+              35.0781,
+              33.4156
+            ],
+            [
+              35.1056,
+              33.4464
+            ],
+            [
+              35.1382,
+              33.4737
+            ],
+            [
+              35.1751,
+              33.4968
+            ],
+            [
+              35.2156,
+              33.5153
+            ],
+            [
+              35.2588,
+              33.5288
+            ],
+            [
+              35.3039,
+              33.537
+            ],
+            [
+              35.35,
+              33.5398
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "South Lebanon Litani–Nabatieh–Tyre Conflict Zone [S4 · 30km]",
+        "id": "lbn-south-litani",
+        "feature_role": "footprint_polygon",
+        "country_iso": "LBN",
+        "country_name": "Lebanon",
+        "region_name": "South & Nabatieh Governorates",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 4,
+        "scale_label": "Tier 5 · High-Intensity Airstrikes, Artillery & Ground Clashes",
+        "estimated_impact": "1.2M+ displaced nationwide; widespread border municipality damage",
+        "coverage_radius_km": 30,
+        "duration_days": 1111,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.44000000000000006
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lbn-south-litani-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.35,
+          33.27
+        ]
+      },
+      "properties": {
+        "name": "South Lebanon Litani–Nabatieh–Tyre Conflict Zone (LBN · S4)",
+        "id": "lbn-south-litani",
+        "feature_role": "epicenter_point",
+        "country_iso": "LBN",
+        "country_name": "Lebanon",
+        "region_name": "South & Nabatieh Governorates",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 4,
+        "scale_label": "Tier 5 · High-Intensity Airstrikes, Artillery & Ground Clashes",
+        "estimated_impact": "1.2M+ displaced nationwide; widespread border municipality damage",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 30,
+        "coverage_area_km2": 2827,
+        "start_date": "2023-10-08",
+        "duration_days": 1111,
+        "duration_category": "entrenched",
+        "description": "Active artillery, airstrike, and ground engagements across southern Lebanese border districts south of the Litani River.",
+        "key_actors": [
+          "Hezbollah",
+          "Israel Defense Forces (IDF)",
+          "UNIFIL / Lebanese Armed Forces"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-lbn-mxc7oi9k",
+        "citations": [
+          {
+            "title": "Lebanon Conflict & Security Situation Update",
+            "source": "UN OCHA ReliefWeb",
+            "url": "https://reliefweb.int/updates?search=Lebanon",
+            "published_at": "2026-12-06T19:01:53.889Z"
+          },
+          {
+            "title": "Lebanon Regional Protest & Armed Event Monitor",
+            "source": "ACLED Conflict Watchlist",
+            "url": "https://acleddata.com/conflict-watchlist/",
+            "published_at": "2026-12-06T19:01:53.889Z"
+          }
+        ],
+        "marker-color": "#ff2442",
         "marker-size": "large"
       }
     },
@@ -5199,189 +4752,189 @@
           [
             [
               42.954,
-              16.146
+              15.6963
             ],
             [
-              43.1538,
-              16.1322
+              43.0869,
+              15.6871
             ],
             [
-              43.3495,
-              16.091
+              43.2171,
+              15.6597
             ],
             [
-              43.537,
-              16.0233
+              43.3419,
+              15.6147
             ],
             [
-              43.7124,
-              15.9306
+              43.4587,
+              15.553
             ],
             [
-              43.8721,
-              15.8146
+              43.5651,
+              15.4758
             ],
             [
-              44.0129,
-              15.6779
+              43.6589,
+              15.3848
             ],
             [
-              44.1318,
-              15.5233
+              43.7383,
+              15.2819
             ],
             [
-              44.2265,
-              15.3539
+              43.8016,
+              15.169
             ],
             [
-              44.2951,
-              15.1732
+              43.8475,
+              15.0486
             ],
             [
-              44.3363,
-              14.9848
+              43.8752,
+              14.9232
             ],
             [
-              44.3492,
-              14.7928
+              43.8842,
+              14.7951
             ],
             [
-              44.3338,
-              14.6009
+              43.8742,
+              14.6672
             ],
             [
-              44.2904,
-              14.4131
+              43.8455,
+              14.5419
             ],
             [
-              44.2199,
-              14.2332
+              43.7987,
+              14.4219
             ],
             [
-              44.1239,
-              14.0648
+              43.7348,
+              14.3095
             ],
             [
-              44.0043,
-              13.9113
+              43.6551,
+              14.207
             ],
             [
-              43.8635,
-              13.7758
+              43.5613,
+              14.1166
             ],
             [
-              43.7045,
-              13.661
+              43.4552,
+              14.0399
             ],
             [
-              43.5304,
-              13.5692
+              43.339,
+              13.9786
             ],
             [
-              43.3448,
-              13.5023
+              43.215,
+              13.934
             ],
             [
-              43.1514,
-              13.4617
-            ],
-            [
-              42.954,
-              13.448
-            ],
-            [
-              42.7566,
-              13.4617
-            ],
-            [
-              42.5632,
-              13.5023
-            ],
-            [
-              42.3776,
-              13.5692
-            ],
-            [
-              42.2035,
-              13.661
-            ],
-            [
-              42.0445,
-              13.7758
-            ],
-            [
-              41.9037,
-              13.9113
-            ],
-            [
-              41.7841,
-              14.0648
-            ],
-            [
-              41.6881,
-              14.2332
-            ],
-            [
-              41.6176,
-              14.4131
-            ],
-            [
-              41.5742,
-              14.6009
-            ],
-            [
-              41.5588,
-              14.7928
-            ],
-            [
-              41.5717,
-              14.9848
-            ],
-            [
-              41.6129,
-              15.1732
-            ],
-            [
-              41.6815,
-              15.3539
-            ],
-            [
-              41.7762,
-              15.5233
-            ],
-            [
-              41.8951,
-              15.6779
-            ],
-            [
-              42.0359,
-              15.8146
-            ],
-            [
-              42.1956,
-              15.9306
-            ],
-            [
-              42.371,
-              16.0233
-            ],
-            [
-              42.5585,
-              16.091
-            ],
-            [
-              42.7542,
-              16.1322
+              43.0858,
+              13.9068
             ],
             [
               42.954,
-              16.146
+              13.8977
+            ],
+            [
+              42.8222,
+              13.9068
+            ],
+            [
+              42.693,
+              13.934
+            ],
+            [
+              42.569,
+              13.9786
+            ],
+            [
+              42.4528,
+              14.0399
+            ],
+            [
+              42.3467,
+              14.1166
+            ],
+            [
+              42.2529,
+              14.207
+            ],
+            [
+              42.1732,
+              14.3095
+            ],
+            [
+              42.1093,
+              14.4219
+            ],
+            [
+              42.0625,
+              14.5419
+            ],
+            [
+              42.0338,
+              14.6672
+            ],
+            [
+              42.0238,
+              14.7951
+            ],
+            [
+              42.0328,
+              14.9232
+            ],
+            [
+              42.0605,
+              15.0486
+            ],
+            [
+              42.1064,
+              15.169
+            ],
+            [
+              42.1697,
+              15.2819
+            ],
+            [
+              42.2491,
+              15.3848
+            ],
+            [
+              42.3429,
+              15.4758
+            ],
+            [
+              42.4493,
+              15.553
+            ],
+            [
+              42.5661,
+              15.6147
+            ],
+            [
+              42.6909,
+              15.6597
+            ],
+            [
+              42.8211,
+              15.6871
+            ],
+            [
+              42.954,
+              15.6963
             ]
           ]
         ]
       },
       "properties": {
-        "name": "Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor [S4 · 150km]",
+        "name": "Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor [S4 · 100km]",
         "id": "yem-red-sea-hodeidah",
         "feature_role": "footprint_polygon",
         "country_iso": "YEM",
@@ -5392,11 +4945,11 @@
         "scale_level": 4,
         "scale_label": "Tier 4 · Maritime Chokepoint Interdiction & Airstrikes",
         "estimated_impact": "Global Red Sea shipping rerouting & coastal radar strikes",
-        "coverage_radius_km": 150,
+        "coverage_radius_km": 100,
         "duration_days": 1069,
         "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.97,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
         "stroke": "#ffe600",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -5427,8 +4980,8 @@
         "scale_label": "Tier 4 · Maritime Chokepoint Interdiction & Airstrikes",
         "estimated_impact": "Global Red Sea shipping rerouting & coastal radar strikes",
         "geographic_coverage_type": "multi_region",
-        "coverage_radius_km": 150,
-        "coverage_area_km2": 70685,
+        "coverage_radius_km": 100,
+        "coverage_area_km2": 31416,
         "start_date": "2023-11-19",
         "duration_days": 1069,
         "duration_category": "entrenched",
@@ -5437,15 +4990,27 @@
           "Ansar Allah (Houthis)",
           "US CENTCOM / Operation Prosperity Guardian"
         ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.97,
-        "review_case_id": null,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-yem-mxcf68pv",
         "citations": [
           {
-            "title": "Red Sea Maritime Security & Yemen Update",
-            "source": "UN OCHA ReliefWeb",
-            "url": "https://reliefweb.int/country/yem",
-            "published_at": "2026-10-23T06:30:00Z"
+            "title": "Yemen leader vows to continue military operations ‘until Houthis defeated’ - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUxnQXV1NXEtLVQtWTIwOG1ZM0NJT2hQNWl2cUpJVGZxT095ZHhVaVptUGRfOEJjYVRHUWc4NkJVYWhNMmtkc0E4WWxEQjMwLWx0aEpBX1pOUkNRWUVQUXdaOEwwOU5HcUx0dGZPcnM0M3VWOERlYzgxS3dxcUZTZ1JsYmlFNVVndTRZeXNyYkNHZzdkdUlmQzNBVm8xelhfWE1kSzFwNmtkYmcxUldXZGNB0gG3AUFVX3lxTE5fZ25VMnJGWHlJYm05LW43cGhySVZZYWREdWVrMDA4czhyR2tBN2V5Z2d4X3pMbXFuM1E5dDk1OVllaS1xcW5sRmQ3Yi1EcFc0cHQySlNBLV9OSkVwUU9FMi15ajg3aG4wUFdCRnQtcU5mdDVUcWdHbURwU0kwbXpDRzlCbjVzREdOcmRSVHhTTVZtRk5ORFpid1FKRXVPV1Y1Z3FzMVpsQS13MExNYi1yeDVZNGdJbw?oc=5",
+            "published_at": "2026-11-30T06:12:44.000Z"
+          },
+          {
+            "title": "Yemen’s Trajectory and the Need for a New Strategy - CSIS | Center for Strategic and International Studies",
+            "source": "CSIS | Center for Strategic and International Studies",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTTlLak8xMnhCNTJPdVJhMHBJbFg2TlVKd29xSDcwZ0dRYjhvWFZ4S0NpaTRFOWNpMnQ1NnFpbEtESW5KWG9SVzVLVnpKdVMySV85Vy1VdWo2U0M4TFZJaUl5LXFKLTdsX3JwQU1YU24yampCbzc2Yw?oc=5",
+            "published_at": "2026-12-01T17:49:42.000Z"
+          },
+          {
+            "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWUURiWmFBcUVYVXZBLTBEejNLaWc3UTg0NHE2X0xSUXRud2otWjc3bXVrcmNVajZxTV83YndjUlBidllyXzd3TW1tUHhQVnBta1J1aUVFZw?oc=5",
+            "published_at": "2026-11-30T13:04:39.000Z"
           }
         ],
         "marker-color": "#ffe600",
@@ -5657,8 +5222,8 @@
         "coverage_radius_km": 130,
         "duration_days": 1043,
         "duration_category": "entrenched",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.89,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "stroke": "#d946ef",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -5700,283 +5265,27 @@
           "SAF Eastern Command",
           "Local Community Defense"
         ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.89,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "review_case_id": "case-sdn-jazirah-01",
         "citations": [
           {
-            "title": "Escalation in East Al Jazirah Displacement Flash Update",
-            "source": "IOM DTM Sudan",
-            "url": "https://dtm.iom.int/sudan",
-            "published_at": "2026-10-23T05:00:00Z"
-          }
-        ],
-        "marker-color": "#d946ef",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ecu-guayaquil-duran-conflict-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -79.889,
-              -1.8742
-            ],
-            [
-              -79.8442,
-              -1.8774
-            ],
-            [
-              -79.8003,
-              -1.887
-            ],
-            [
-              -79.7582,
-              -1.9027
-            ],
-            [
-              -79.7187,
-              -1.9242
-            ],
-            [
-              -79.6828,
-              -1.9511
-            ],
-            [
-              -79.651,
-              -1.9829
-            ],
-            [
-              -79.624,
-              -2.0188
-            ],
-            [
-              -79.6025,
-              -2.0582
-            ],
-            [
-              -79.5868,
-              -2.1003
-            ],
-            [
-              -79.5772,
-              -2.1442
-            ],
-            [
-              -79.574,
-              -2.189
-            ],
-            [
-              -79.5772,
-              -2.2338
-            ],
-            [
-              -79.5867,
-              -2.2776
-            ],
-            [
-              -79.6024,
-              -2.3197
-            ],
-            [
-              -79.624,
-              -2.3591
-            ],
-            [
-              -79.6509,
-              -2.3951
-            ],
-            [
-              -79.6827,
-              -2.4269
-            ],
-            [
-              -79.7187,
-              -2.4538
-            ],
-            [
-              -79.7581,
-              -2.4753
-            ],
-            [
-              -79.8002,
-              -2.491
-            ],
-            [
-              -79.8442,
-              -2.5006
-            ],
-            [
-              -79.889,
-              -2.5038
-            ],
-            [
-              -79.9338,
-              -2.5006
-            ],
-            [
-              -79.9778,
-              -2.491
-            ],
-            [
-              -80.0199,
-              -2.4753
-            ],
-            [
-              -80.0593,
-              -2.4538
-            ],
-            [
-              -80.0953,
-              -2.4269
-            ],
-            [
-              -80.1271,
-              -2.3951
-            ],
-            [
-              -80.154,
-              -2.3591
-            ],
-            [
-              -80.1756,
-              -2.3197
-            ],
-            [
-              -80.1913,
-              -2.2776
-            ],
-            [
-              -80.2008,
-              -2.2338
-            ],
-            [
-              -80.204,
-              -2.189
-            ],
-            [
-              -80.2008,
-              -2.1442
-            ],
-            [
-              -80.1912,
-              -2.1003
-            ],
-            [
-              -80.1755,
-              -2.0582
-            ],
-            [
-              -80.154,
-              -2.0188
-            ],
-            [
-              -80.127,
-              -1.9829
-            ],
-            [
-              -80.0952,
-              -1.9511
-            ],
-            [
-              -80.0593,
-              -1.9242
-            ],
-            [
-              -80.0198,
-              -1.9027
-            ],
-            [
-              -79.9777,
-              -1.887
-            ],
-            [
-              -79.9338,
-              -1.8774
-            ],
-            [
-              -79.889,
-              -1.8742
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps [S4 · 35km]",
-        "id": "ecu-guayaquil-duran-conflict",
-        "feature_role": "footprint_polygon",
-        "country_iso": "ECU",
-        "country_name": "Ecuador",
-        "region_name": "Guayas Province",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · State of Emergency Military Counter-Gang Operations",
-        "estimated_impact": "Curfews & armored military checkpoints across Guayaquil and Durán",
-        "coverage_radius_km": 35,
-        "duration_days": 1018,
-        "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "stroke": "#d946ef",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#d946ef",
-        "fill-opacity": 0.44000000000000006
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ecu-guayaquil-duran-conflict-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -79.889,
-          -2.189
-        ]
-      },
-      "properties": {
-        "name": "Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps (ECU · S4)",
-        "id": "ecu-guayaquil-duran-conflict",
-        "feature_role": "epicenter_point",
-        "country_iso": "ECU",
-        "country_name": "Ecuador",
-        "region_name": "Guayas Province",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 4,
-        "scale_label": "Tier 4 · State of Emergency Military Counter-Gang Operations",
-        "estimated_impact": "Curfews & armored military checkpoints across Guayaquil and Durán",
-        "geographic_coverage_type": "metro_zone",
-        "coverage_radius_km": 35,
-        "coverage_area_km2": 3848,
-        "start_date": "2024-01-09",
-        "duration_days": 1018,
-        "duration_category": "entrenched",
-        "description": "Joint military-police counter-terrorism operations targeting armed criminal groups in Guayaquil, Durán, and port terminals.",
-        "key_actors": [
-          "Ecuadorian Armed Forces",
-          "Los Choneros / Los Lobos Armed Groups"
-        ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "review_case_id": null,
-        "citations": [
-          {
-            "title": "Ecuador — Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps Situational Monitor",
-            "source": "Reuters Americas",
-            "url": "https://www.reuters.com/world/americas/",
-            "published_at": "2026-10-23T08:30:00Z"
+            "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
+            "published_at": "2026-12-03T13:19:46.000Z"
           },
           {
-            "title": "ACLED Global Conflict & Demonstration Watch — Ecuador",
-            "source": "ACLED",
-            "url": "https://acleddata.com/explorer/",
-            "published_at": "2026-10-23T07:00:00Z"
+            "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
+            "published_at": "2026-12-03T23:45:21.000Z"
+          },
+          {
+            "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
+            "source": "ReliefWeb",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
+            "published_at": "2026-12-04T06:38:42.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -6236,10 +5545,16 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Haiti Emergency Situation Report",
+            "title": "Haiti Conflict & Security Situation Update",
             "source": "UN OCHA ReliefWeb",
-            "url": "https://reliefweb.int/country/hti",
-            "published_at": "2026-10-23T07:30:00Z"
+            "url": "https://reliefweb.int/updates?search=Haiti",
+            "published_at": "2026-12-06T20:31:54.021Z"
+          },
+          {
+            "title": "Haiti Regional Protest & Armed Event Monitor",
+            "source": "ACLED Conflict Watchlist",
+            "url": "https://acleddata.com/conflict-watchlist/",
+            "published_at": "2026-12-06T20:31:54.021Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -6498,10 +5813,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Mexican Forces Reinforce Sinaloa Amid Factional Clashes",
-            "source": "Reuters Americas",
-            "url": "https://www.reuters.com/world/americas/",
-            "published_at": "2026-10-23T10:15:00Z"
+            "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins - WSJ",
+            "source": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUZ6TVhBV3haWDNYX1M1M0xCcTdkZ2RmUURRZlowNjgydWdhbEhCSVh3MlVvODdaZHFfYUV1bno3S2EwX3BuRGR1bGtEeUdnY2xPQkVJWGJqSE9kTFlIMzN5bDY1TDBNaUE1MXNnYVFtSndENVhQNXVKeW9ITExZS2ZvVG94M2M2Z19pYUlDSXR4YWxLWDMtMWlzNUlmeGFrdjBMbkZ1SDVkVERuUUE?oc=5",
+            "published_at": "2026-12-03T01:00:00.000Z"
+          },
+          {
+            "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2dBdVZ2MlVUd0xTWkVnY1JCTWNOaklyVVJsTUxtY1pUT3c4VFJkM0IxLVRXUFQtcExDS3NOQWR4a1p4V1BNZGN2bmg5MG45UWFNbThYUGhvak5GX3JSNWp3YWp1bW1GcGNUQlZBX1ZmR3pkczRtTENNUDRDTFNKWG5EMTQzZzR6c3lfT0JJWk5KSHpWdW5NOUlTREpyZHJneWE1V1NBVXhFZ3JOTTVPOGJNTmtnR0p2cE1TQnB2UklNOVlT?oc=5",
+            "published_at": "2026-12-03T16:00:36.000Z"
+          },
+          {
+            "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDVSbTFCT3MyQjAyYjI3SjJtYlhtTEZ5d1EtYlhUVExwR0VqalVaMXQ0ampxZ0hEQmpxT3BQZndSR1h0VHNOckhPVGVldG9EZjdwdjRsWnVwSXdFb2pvMmdiZjlZZF8xWW5QTjZScV9hTzZxZURTNGt2N0VVcHplZXBxSXFlWjRPeG9Vd3FzWmVhVXNWQ0JIWVg0MG1RUGxVZVBPUlBBeDLSAa4BQVVfeXFMT054bWVVSUFtQm5nZXdTUkJRdGc0eDBnU1pFUXRqRUFnbWYyd0JiRzdqM1VrdDYxWFQtSEhkLXNsZmItMEtVbjhJeEpPYmZ6eThZb0lXNUNPOTRDT29zcjVORUtDMnpBY0UxOHZGQVBIa3FPOFdHY2xSeDlVdnR2cEM0YkxtTTRMTXp3eEFOeDVZZG9saVdxdTRKQk5aZjRCbjBVUWZMa0tXeXBudHp3?oc=5",
+            "published_at": "2026-12-02T01:55:14.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -6714,7 +6041,7 @@
         "duration_days": 4229,
         "duration_category": "entrenched",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "stroke": "#ff2442",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -6756,17 +6083,304 @@
           "Ansar Allah (Houthis)"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Yemen Internal Frontline & Displacement Report",
-            "source": "UN OCHA",
-            "url": "https://reliefweb.int/country/yem",
-            "published_at": "2026-10-23T06:30:00Z"
+            "title": "Yemen leader vows to continue military operations ‘until Houthis defeated’ - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUxnQXV1NXEtLVQtWTIwOG1ZM0NJT2hQNWl2cUpJVGZxT095ZHhVaVptUGRfOEJjYVRHUWc4NkJVYWhNMmtkc0E4WWxEQjMwLWx0aEpBX1pOUkNRWUVQUXdaOEwwOU5HcUx0dGZPcnM0M3VWOERlYzgxS3dxcUZTZ1JsYmlFNVVndTRZeXNyYkNHZzdkdUlmQzNBVm8xelhfWE1kSzFwNmtkYmcxUldXZGNB0gG3AUFVX3lxTE5fZ25VMnJGWHlJYm05LW43cGhySVZZYWREdWVrMDA4czhyR2tBN2V5Z2d4X3pMbXFuM1E5dDk1OVllaS1xcW5sRmQ3Yi1EcFc0cHQySlNBLV9OSkVwUU9FMi15ajg3aG4wUFdCRnQtcU5mdDVUcWdHbURwU0kwbXpDRzlCbjVzREdOcmRSVHhTTVZtRk5ORFpid1FKRXVPV1Y1Z3FzMVpsQS13MExNYi1yeDVZNGdJbw?oc=5",
+            "published_at": "2026-11-30T06:12:44.000Z"
+          },
+          {
+            "title": "Yemen’s Trajectory and the Need for a New Strategy - CSIS | Center for Strategic and International Studies",
+            "source": "CSIS | Center for Strategic and International Studies",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTTlLak8xMnhCNTJPdVJhMHBJbFg2TlVKd29xSDcwZ0dRYjhvWFZ4S0NpaTRFOWNpMnQ1NnFpbEtESW5KWG9SVzVLVnpKdVMySV85Vy1VdWo2U0M4TFZJaUl5LXFKLTdsX3JwQU1YU24yampCbzc2Yw?oc=5",
+            "published_at": "2026-12-01T17:49:42.000Z"
+          },
+          {
+            "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWUURiWmFBcUVYVXZBLTBEejNLaWc3UTg0NHE2X0xSUXRud2otWjc3bXVrcmNVajZxTV83YndjUlBidllyXzd3TW1tUHhQVnBta1J1aUVFZw?oc=5",
+            "published_at": "2026-11-30T13:04:39.000Z"
           }
         ],
         "marker-color": "#ff2442",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bfa-sahel-kaya-dori-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -0.55,
+              14.2997
+            ],
+            [
+              -0.484,
+              14.2951
+            ],
+            [
+              -0.4193,
+              14.2814
+            ],
+            [
+              -0.3573,
+              14.2589
+            ],
+            [
+              -0.2992,
+              14.2282
+            ],
+            [
+              -0.2463,
+              14.1896
+            ],
+            [
+              -0.1995,
+              14.1442
+            ],
+            [
+              -0.16,
+              14.0928
+            ],
+            [
+              -0.1284,
+              14.0364
+            ],
+            [
+              -0.1054,
+              13.9763
+            ],
+            [
+              -0.0915,
+              13.9136
+            ],
+            [
+              -0.0869,
+              13.8496
+            ],
+            [
+              -0.0917,
+              13.7856
+            ],
+            [
+              -0.1059,
+              13.7229
+            ],
+            [
+              -0.1291,
+              13.6628
+            ],
+            [
+              -0.1608,
+              13.6066
+            ],
+            [
+              -0.2004,
+              13.5553
+            ],
+            [
+              -0.2472,
+              13.51
+            ],
+            [
+              -0.3,
+              13.4716
+            ],
+            [
+              -0.3579,
+              13.4409
+            ],
+            [
+              -0.4198,
+              13.4185
+            ],
+            [
+              -0.4842,
+              13.4049
+            ],
+            [
+              -0.55,
+              13.4003
+            ],
+            [
+              -0.6158,
+              13.4049
+            ],
+            [
+              -0.6802,
+              13.4185
+            ],
+            [
+              -0.7421,
+              13.4409
+            ],
+            [
+              -0.8,
+              13.4716
+            ],
+            [
+              -0.8528,
+              13.51
+            ],
+            [
+              -0.8996,
+              13.5553
+            ],
+            [
+              -0.9392,
+              13.6066
+            ],
+            [
+              -0.9709,
+              13.6628
+            ],
+            [
+              -0.9941,
+              13.7229
+            ],
+            [
+              -1.0083,
+              13.7856
+            ],
+            [
+              -1.0131,
+              13.8496
+            ],
+            [
+              -1.0085,
+              13.9136
+            ],
+            [
+              -0.9946,
+              13.9763
+            ],
+            [
+              -0.9716,
+              14.0364
+            ],
+            [
+              -0.94,
+              14.0928
+            ],
+            [
+              -0.9005,
+              14.1442
+            ],
+            [
+              -0.8537,
+              14.1896
+            ],
+            [
+              -0.8008,
+              14.2282
+            ],
+            [
+              -0.7427,
+              14.2589
+            ],
+            [
+              -0.6807,
+              14.2814
+            ],
+            [
+              -0.616,
+              14.2951
+            ],
+            [
+              -0.55,
+              14.2997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Dori–Kaya–Djibo Northern Sahel Insurgency Corridor [S3 · 50km]",
+        "id": "bfa-sahel-kaya-dori",
+        "feature_role": "footprint_polygon",
+        "country_iso": "BFA",
+        "country_name": "Burkina Faso",
+        "region_name": "Sahel & Centre-Nord Regions",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · High-Intensity Insurgent Raids & Convoy Escorts",
+        "estimated_impact": "2M+ IDPs nationwide; besieged northern commune perimeters",
+        "coverage_radius_km": 50,
+        "duration_days": 3934,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#d946ef",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#d946ef",
+        "fill-opacity": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "bfa-sahel-kaya-dori-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.55,
+          13.85
+        ]
+      },
+      "properties": {
+        "name": "Dori–Kaya–Djibo Northern Sahel Insurgency Corridor (BFA · S3)",
+        "id": "bfa-sahel-kaya-dori",
+        "feature_role": "epicenter_point",
+        "country_iso": "BFA",
+        "country_name": "Burkina Faso",
+        "region_name": "Sahel & Centre-Nord Regions",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · High-Intensity Insurgent Raids & Convoy Escorts",
+        "estimated_impact": "2M+ IDPs nationwide; besieged northern commune perimeters",
+        "geographic_coverage_type": "multi_region",
+        "coverage_radius_km": 50,
+        "coverage_area_km2": 7854,
+        "start_date": "2016-01-15",
+        "duration_days": 3934,
+        "duration_category": "entrenched",
+        "description": "Heavy clashes between Burkinabè military/VDP units and JNIM/ISSP insurgents across northern and eastern Burkina Faso.",
+        "key_actors": [
+          "Burkinabè Armed Forces / VDP",
+          "JNIM",
+          "IS-Sahel"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-bfa-mxcg8xas",
+        "citations": [
+          {
+            "title": "West Africa - Food Security Outlook: Conflict and El Niño production losses limit seasonal improvements across West Africa, October 2026 - May 2027 - ReliefWeb",
+            "source": "ReliefWeb",
+            "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQ2ZNVXpsLVlRRHBxTmNhaWpTU1VZUmM1QkY0U3JicGEyOUh5Ump3UEU1WlZ4TENZbkZINFVnU1Nzd3dmQkk5U1NLdXdpT3JDY3RfSDB2RWpvR2NEbkc2WHdvWFF0XzhvZ0ZPNkY1MjQwNVNJZ3JPX3dNekJOeW5MbW1sU0ZtWTBORVdhSXlnaExoTFBzeXp1dzR6dVE3MjVReVRqYnBxSzRjRDlOUENweWpqbTFVRkNfc2NRVlpBaTNGZm9qZUcwZTFVRm9fV1paVHJhNS1zd3ZncEZNODlnR3ljTGpUNWMyUUVfT0czTURFeENlVXMwTHJlQXhVLWpheFlQNUppb00xdTFLZC1NSA?oc=5",
+            "published_at": "2026-12-01T03:10:08.000Z"
+          },
+          {
+            "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso - BBC",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HZXBxcENZYkcwQmxPNG5uY0xlVkxidEV2U01Bc1dyM1JfeFk3Nm9vc3VlMXZ3TTlTcnlBTDR5eGFNUngyRzlKb3g2UE9TRHJNNlRtZ1c3VmpmYU0?oc=5",
+            "published_at": "2026-12-01T15:17:25.000Z"
+          },
+          {
+            "title": "Mali, Burkina Faso, Niger: How strong are the Sahelian armies? - The Africa Report",
+            "source": "The Africa Report",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmxGc2NLWHFXaWtHOEk2eVU5UTJqZFJqSWdtVFNKYk95aHBQNkVWZWFELVRYbW03a2xiSnRzZDdRZ0ZlaC04SFl6MGd5ZHg5QWwxYXUwS08xbkxtaXJjeDdnZFRBeWJEUTRxVGMwUDBnWV9MOXo1YnV6dmk0eWZ4TmFrZkgySGFseFM5NEdSSzdxNTFwSEVRTXY5V3FFUjg?oc=5",
+            "published_at": "2026-12-03T06:00:00.000Z"
+          }
+        ],
+        "marker-color": "#d946ef",
         "marker-size": "medium"
       }
     },
@@ -7568,6 +7182,280 @@
             "source": "ACLED",
             "url": "https://acleddata.com/explorer/",
             "published_at": "2026-10-23T07:00:00Z"
+          }
+        ],
+        "marker-color": "#d946ef",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eth-oromia-wellega-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.55,
+              9.3598
+            ],
+            [
+              36.5889,
+              9.357
+            ],
+            [
+              36.627,
+              9.3489
+            ],
+            [
+              36.6636,
+              9.3354
+            ],
+            [
+              36.6978,
+              9.3169
+            ],
+            [
+              36.729,
+              9.2939
+            ],
+            [
+              36.7566,
+              9.2666
+            ],
+            [
+              36.7799,
+              9.2358
+            ],
+            [
+              36.7986,
+              9.202
+            ],
+            [
+              36.8122,
+              9.1659
+            ],
+            [
+              36.8205,
+              9.1283
+            ],
+            [
+              36.8232,
+              9.0899
+            ],
+            [
+              36.8204,
+              9.0515
+            ],
+            [
+              36.8121,
+              9.0139
+            ],
+            [
+              36.7985,
+              8.9778
+            ],
+            [
+              36.7798,
+              8.9441
+            ],
+            [
+              36.7564,
+              8.9133
+            ],
+            [
+              36.7288,
+              8.8861
+            ],
+            [
+              36.6976,
+              8.863
+            ],
+            [
+              36.6634,
+              8.8446
+            ],
+            [
+              36.6269,
+              8.8311
+            ],
+            [
+              36.5889,
+              8.8229
+            ],
+            [
+              36.55,
+              8.8202
+            ],
+            [
+              36.5111,
+              8.8229
+            ],
+            [
+              36.4731,
+              8.8311
+            ],
+            [
+              36.4366,
+              8.8446
+            ],
+            [
+              36.4024,
+              8.863
+            ],
+            [
+              36.3712,
+              8.8861
+            ],
+            [
+              36.3436,
+              8.9133
+            ],
+            [
+              36.3202,
+              8.9441
+            ],
+            [
+              36.3015,
+              8.9778
+            ],
+            [
+              36.2879,
+              9.0139
+            ],
+            [
+              36.2796,
+              9.0515
+            ],
+            [
+              36.2768,
+              9.0899
+            ],
+            [
+              36.2795,
+              9.1283
+            ],
+            [
+              36.2878,
+              9.1659
+            ],
+            [
+              36.3014,
+              9.202
+            ],
+            [
+              36.3201,
+              9.2358
+            ],
+            [
+              36.3434,
+              9.2666
+            ],
+            [
+              36.371,
+              9.2939
+            ],
+            [
+              36.4022,
+              9.3169
+            ],
+            [
+              36.4364,
+              9.3354
+            ],
+            [
+              36.473,
+              9.3489
+            ],
+            [
+              36.5111,
+              9.357
+            ],
+            [
+              36.55,
+              9.3598
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Western & Southern Oromia (Wellega–Guji) Insurgency Belt [S3 · 30km]",
+        "id": "eth-oromia-wellega",
+        "feature_role": "footprint_polygon",
+        "country_iso": "ETH",
+        "country_name": "Ethiopia",
+        "region_name": "Oromia Region",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · Rural Guerrilla Clashes & Displacement",
+        "estimated_impact": "Rural displacement and highway security escorts in Wellega zones",
+        "coverage_radius_km": 30,
+        "duration_days": 2838,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#d946ef",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#d946ef",
+        "fill-opacity": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "eth-oromia-wellega-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.55,
+          9.09
+        ]
+      },
+      "properties": {
+        "name": "Western & Southern Oromia (Wellega–Guji) Insurgency Belt (ETH · S3)",
+        "id": "eth-oromia-wellega",
+        "feature_role": "epicenter_point",
+        "country_iso": "ETH",
+        "country_name": "Ethiopia",
+        "region_name": "Oromia Region",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · Rural Guerrilla Clashes & Displacement",
+        "estimated_impact": "Rural displacement and highway security escorts in Wellega zones",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 30,
+        "coverage_area_km2": 2827,
+        "start_date": "2019-01-15",
+        "duration_days": 2838,
+        "duration_category": "entrenched",
+        "description": "Asymmetric clashes between federal/regional forces and the Oromo Liberation Army (OLA) in western Oromia.",
+        "key_actors": [
+          "ENDF / Oromia Regional Forces",
+          "Oromo Liberation Army (OLA)"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-eth-mxc9tl27",
+        "citations": [
+          {
+            "title": "Conflict in Ethiopia | Global Conflict Tracker - Council on Foreign Relations",
+            "source": "Council on Foreign Relations",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
+            "published_at": "2026-12-03T14:00:00.000Z"
+          },
+          {
+            "title": "Drone strike hits Ethiopian army base in northern Amhara - Arab News",
+            "source": "Arab News",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEF4MUVVaGx2Q1QxZXFBdlZsUzZtUl9qVzhMYmplcTk0dFZQeTh6cWhCTzRFUTJpWmtBbzUwZk1pbGtLV2ZxREltUERHbFYteS11MlcxYUdnYVg4N0FFVDJjLW5PZlNLNzZWRnZOM09LZVBUY3lYdjhFY3A3Vmt6TDNrTk80TVJ3MFlxQ25nM0dpMG9Ya2MzS1ZmSQ?oc=5",
+            "published_at": "2026-11-30T12:36:36.000Z"
+          },
+          {
+            "title": "Video of Ethiopians burning Somali flag amid border clashes is an AI fake - AFP Fact Check",
+            "source": "AFP Fact Check",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSFdmSmRxRF9pT3VMZnBheW04LVpJdUlYMjBMUk1sbUhMQ2VjSnAwSlV6aHN3cUMyYXA4Y3BTWm12MVlGZ3lNWUY4UWUzdjltZV9RY1UtUzE?oc=5",
+            "published_at": "2026-12-04T12:37:42.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -9989,6 +9877,280 @@
     },
     {
       "type": "Feature",
+      "id": "ecu-guayaquil-duran-conflict-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -79.889,
+              -2.0091
+            ],
+            [
+              -79.8634,
+              -2.011
+            ],
+            [
+              -79.8383,
+              -2.0164
+            ],
+            [
+              -79.8142,
+              -2.0254
+            ],
+            [
+              -79.7917,
+              -2.0377
+            ],
+            [
+              -79.7711,
+              -2.0531
+            ],
+            [
+              -79.753,
+              -2.0712
+            ],
+            [
+              -79.7376,
+              -2.0918
+            ],
+            [
+              -79.7253,
+              -2.1143
+            ],
+            [
+              -79.7163,
+              -2.1383
+            ],
+            [
+              -79.7108,
+              -2.1634
+            ],
+            [
+              -79.709,
+              -2.189
+            ],
+            [
+              -79.7108,
+              -2.2146
+            ],
+            [
+              -79.7163,
+              -2.2397
+            ],
+            [
+              -79.7253,
+              -2.2637
+            ],
+            [
+              -79.7376,
+              -2.2862
+            ],
+            [
+              -79.753,
+              -2.3068
+            ],
+            [
+              -79.7711,
+              -2.3249
+            ],
+            [
+              -79.7917,
+              -2.3403
+            ],
+            [
+              -79.8142,
+              -2.3526
+            ],
+            [
+              -79.8383,
+              -2.3616
+            ],
+            [
+              -79.8634,
+              -2.367
+            ],
+            [
+              -79.889,
+              -2.3689
+            ],
+            [
+              -79.9146,
+              -2.367
+            ],
+            [
+              -79.9397,
+              -2.3616
+            ],
+            [
+              -79.9638,
+              -2.3526
+            ],
+            [
+              -79.9863,
+              -2.3403
+            ],
+            [
+              -80.0069,
+              -2.3249
+            ],
+            [
+              -80.025,
+              -2.3068
+            ],
+            [
+              -80.0404,
+              -2.2862
+            ],
+            [
+              -80.0527,
+              -2.2637
+            ],
+            [
+              -80.0617,
+              -2.2397
+            ],
+            [
+              -80.0672,
+              -2.2146
+            ],
+            [
+              -80.069,
+              -2.189
+            ],
+            [
+              -80.0672,
+              -2.1634
+            ],
+            [
+              -80.0617,
+              -2.1383
+            ],
+            [
+              -80.0527,
+              -2.1143
+            ],
+            [
+              -80.0404,
+              -2.0918
+            ],
+            [
+              -80.025,
+              -2.0712
+            ],
+            [
+              -80.0069,
+              -2.0531
+            ],
+            [
+              -79.9863,
+              -2.0377
+            ],
+            [
+              -79.9638,
+              -2.0254
+            ],
+            [
+              -79.9397,
+              -2.0164
+            ],
+            [
+              -79.9146,
+              -2.011
+            ],
+            [
+              -79.889,
+              -2.0091
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps [S3 · 20km]",
+        "id": "ecu-guayaquil-duran-conflict",
+        "feature_role": "footprint_polygon",
+        "country_iso": "ECU",
+        "country_name": "Ecuador",
+        "region_name": "Guayas Province",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · State of Emergency Military Counter-Gang Operations",
+        "estimated_impact": "Curfews & armored military checkpoints across Guayaquil and Durán",
+        "coverage_radius_km": 20,
+        "duration_days": 1018,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#d946ef",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#d946ef",
+        "fill-opacity": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ecu-guayaquil-duran-conflict-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.889,
+          -2.189
+        ]
+      },
+      "properties": {
+        "name": "Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps (ECU · S3)",
+        "id": "ecu-guayaquil-duran-conflict",
+        "feature_role": "epicenter_point",
+        "country_iso": "ECU",
+        "country_name": "Ecuador",
+        "region_name": "Guayas Province",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 3,
+        "scale_label": "Tier 4 · State of Emergency Military Counter-Gang Operations",
+        "estimated_impact": "Curfews & armored military checkpoints across Guayaquil and Durán",
+        "geographic_coverage_type": "metro_zone",
+        "coverage_radius_km": 20,
+        "coverage_area_km2": 1257,
+        "start_date": "2024-01-09",
+        "duration_days": 1018,
+        "duration_category": "entrenched",
+        "description": "Joint military-police counter-terrorism operations targeting armed criminal groups in Guayaquil, Durán, and port terminals.",
+        "key_actors": [
+          "Ecuadorian Armed Forces",
+          "Los Choneros / Los Lobos Armed Groups"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-ecu-mxchblj8",
+        "citations": [
+          {
+            "title": "What are the root causes of conflict? - A volunteer’s voice from Ecuador | Nações Unidas - Welcome to the United Nations",
+            "source": "Welcome to the United Nations",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdkdJOGh2WlZGSXVjbmo5emdOUU5PZGNMYzEwN2NUYWNWaTFfcHp1a19NMHBTa29JZ1kxLUg4SmtsTWRqRVRwNzlCaGd1NEU0bWNVY2lUT3VNLUc2dGRoYVEwRTRQb2FqMTR0VWhkZHBrcUo0Z09vWmlmOFh2ZGJJSkZpNU5QQnQ4UUJSeHRGc1g2UVg2UGhTdkN3MHhLSEo1Rm4tNm94c0JkTG8?oc=5",
+            "published_at": "2026-12-04T07:56:13.000Z"
+          },
+          {
+            "title": "U.S. Military Wants to Upgrade Ecuador Air Base Despite Atrocity Allegations - The Intercept",
+            "source": "The Intercept",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWEpZY2g3TkRlek5GNFQ5Zk4wR1BmeTllX1dDX2lVSDEzaEVkMTItOENGT2Faa0NvVDBlNjBvZXhpcVZ0Vm1sZ2xVVERKN0VNc3l0OW11YXNqQUQxRzVrQnM4UUJucmVtVkZjQnVTd1dSRHFCSW9kbUhJeW5udzBfbElR?oc=5",
+            "published_at": "2026-12-02T13:29:38.000Z"
+          },
+          {
+            "title": "What led the U.S. to halt joint military operations in Ecuador? - Dallas News",
+            "source": "Dallas News",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzlISGc2OHZxaTRFZXdFcFRZUi1pTFdqaXpFYjhLbjBoM2hrMFk1RUQwYU1Xd1dnZ2YzU2IzQWw2MHF4MFB1aFNLcTZiMW54bTlNVmhvRVpWNV91UVlCN0tvdFZ1Z2xVTlcybUUtbUV1YzVrVWo4Qjhuc05vb19ieGhwbFN6TnlpeHc5eHk0eHEtdTN4NlFHT1Zzdzc3cHlIYVgtX1VuYlVmSUdHQjZjZA?oc=5",
+            "published_at": "2026-12-06T11:05:18.000Z"
+          }
+        ],
+        "marker-color": "#d946ef",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "arg-buenosaires-congreso-footprint",
       "geometry": {
         "type": "Polygon",
@@ -10994,7 +11156,7 @@
         "duration_days": 751,
         "duration_category": "entrenched",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "stroke": "#d946ef",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -11036,14 +11198,20 @@
           "Haitian National Police (PNH)"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Artibonite Displacement & Security Update",
-            "source": "IOM / ReliefWeb",
-            "url": "https://reliefweb.int/country/hti",
-            "published_at": "2026-10-23T06:00:00Z"
+            "title": "Haiti Conflict & Security Situation Update",
+            "source": "UN OCHA ReliefWeb",
+            "url": "https://reliefweb.int/updates?search=Haiti",
+            "published_at": "2026-12-06T20:31:54.021Z"
+          },
+          {
+            "title": "Haiti Regional Protest & Armed Event Monitor",
+            "source": "ACLED Conflict Watchlist",
+            "url": "https://acleddata.com/conflict-watchlist/",
+            "published_at": "2026-12-06T20:31:54.021Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -12858,7 +13026,7 @@
         "duration_days": 6,
         "duration_category": "flash",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.93,
+        "veracity_score": 0.96,
         "stroke": "#ff9f1c",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -12901,14 +13069,26 @@
           "Islamabad Capital Police"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.93,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Islamabad Traffic Plan & Security Cordons Amid Political Rally Calls",
-            "source": "Dawn",
-            "url": "https://www.dawn.com/pakistan",
-            "published_at": "2026-10-23T06:15:00Z"
+            "title": "Jailed Imran Khan may hold key to Pakistan army's plan to split provinces - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThUdUlhcUE4blRTRzlMTE1BdFByX0xLeTRneW9JMFNQRW9kY3E3cmhwaXVIV2oxV2l0bjh1SnkwdDBxS0RTQ1hIdG50ZXZzazhMQk9FOE9SYTNuWVBPcGZ4NUdLM3VRR29zd3YyT2pDcW42QXZBZEpPVHNIbHVWMl94enhTWjFqU25jMGlQRG5STHdpaE1FdmloOFFIMkJkUVhuME1zbzdoTjJx?oc=5",
+            "published_at": "2026-12-02T07:31:00.000Z"
+          },
+          {
+            "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen? - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa1V3WHNCOWFjMDdqWF9za3JPdnFEUXV2RTdqVjZFMXA4V2Y2Q3lJcTUyWHlvSWRVdThjYzFyMVJ0aVBld1VsTW9IYjZTX0xPRzlycDFGUS13UTNhME5tVEEwWnlybUZYaUMzRGZaZjNOZGxnMUFpZFFhb19CRloxUkNET1VBM0dtNTdhajBnU3phYXd2ZGNLSjBQMWxaeVEzb2VCeFRkLVgzbmpzSVNlQ0hJY2Jmd0UwYmfSAb8BQVVfeXFMTzJPRk85eHRwTl95Y1dmb09ibUlFQXhqMGgtNmxOZ2otbkRsRzlEbEE2SjdUc1EyQkRmSThOUXhSNU0zbUVIWERHRzhTaVlNTGtQQjk4ajA1RXVqUzVrMXdIbzg2aUlTOHo2bjE4WGFTYndXcGN6SXRNX3BSbHliT1lyWkxmZ3drbnZ4eHVJQmpKdzBWVjhSV3puelZmOXVYMl96eVh3VHA3MF8xcUdER0ZPeVpsLWlXYkFhTXBaNnM?oc=5",
+            "published_at": "2026-11-30T16:26:54.000Z"
+          },
+          {
+            "title": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued - Al-Monitor",
+            "source": "Al-Monitor",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkFuRFBpQ3BXZVJ1TEp1LTJkLVJGN0FFbEdXZGhEaGg4WllER3pBNkNCYm05eXZkNWlxaDI2b19nU3BlNlVudURwelZCOGtCejR2MkZibEI1V0Z4cTBZX0ZxZTIyRUZnY3J2aFpTenNVbGk3clBGZS1LQUVWVTFuaXh1NHdJQVAzNkJYSS1xajMtbHE2bWJxQkVRd3RNdUJickhHSEZWYktvQmRKdXBDTm5yX0tmOU5Db2hjZTVJY1A?oc=5",
+            "published_at": "2026-12-05T15:29:08.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -15270,7 +15450,7 @@
         "duration_days": 52,
         "duration_category": "protracted",
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.94,
+        "veracity_score": 0.96,
         "stroke": "#ff9f1c",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -15312,14 +15492,26 @@
           "Civic Coalitions"
         ],
         "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.94,
+        "veracity_score": 0.96,
         "review_case_id": null,
         "citations": [
           {
-            "title": "Mexico City Judicial Reform Demonstrations",
-            "source": "AP News",
-            "url": "https://apnews.com/hub/mexico",
-            "published_at": "2026-10-23T09:50:00Z"
+            "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins - WSJ",
+            "source": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUZ6TVhBV3haWDNYX1M1M0xCcTdkZ2RmUURRZlowNjgydWdhbEhCSVh3MlVvODdaZHFfYUV1bno3S2EwX3BuRGR1bGtEeUdnY2xPQkVJWGJqSE9kTFlIMzN5bDY1TDBNaUE1MXNnYVFtSndENVhQNXVKeW9ITExZS2ZvVG94M2M2Z19pYUlDSXR4YWxLWDMtMWlzNUlmeGFrdjBMbkZ1SDVkVERuUUE?oc=5",
+            "published_at": "2026-12-03T01:00:00.000Z"
+          },
+          {
+            "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2dBdVZ2MlVUd0xTWkVnY1JCTWNOaklyVVJsTUxtY1pUT3c4VFJkM0IxLVRXUFQtcExDS3NOQWR4a1p4V1BNZGN2bmg5MG45UWFNbThYUGhvak5GX3JSNWp3YWp1bW1GcGNUQlZBX1ZmR3pkczRtTENNUDRDTFNKWG5EMTQzZzR6c3lfT0JJWk5KSHpWdW5NOUlTREpyZHJneWE1V1NBVXhFZ3JOTTVPOGJNTmtnR0p2cE1TQnB2UklNOVlT?oc=5",
+            "published_at": "2026-12-03T16:00:36.000Z"
+          },
+          {
+            "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDVSbTFCT3MyQjAyYjI3SjJtYlhtTEZ5d1EtYlhUVExwR0VqalVaMXQ0ampxZ0hEQmpxT3BQZndSR1h0VHNOckhPVGVldG9EZjdwdjRsWnVwSXdFb2pvMmdiZjlZZF8xWW5QTjZScV9hTzZxZURTNGt2N0VVcHplZXBxSXFlWjRPeG9Vd3FzWmVhVXNWQ0JIWVg0MG1RUGxVZVBPUlBBeDLSAa4BQVVfeXFMT054bWVVSUFtQm5nZXdTUkJRdGc0eDBnU1pFUXRqRUFnbWYyd0JiRzdqM1VrdDYxWFQtSEhkLXNsZmItMEtVbjhJeEpPYmZ6eThZb0lXNUNPOTRDT29zcjVORUtDMnpBY0UxOHZGQVBIa3FPOFdHY2xSeDlVdnR2cEM0YkxtTTRMTXp3eEFOeDVZZG9saVdxdTRKQk5aZjRCbjBVUWZMa0tXeXBudHp3?oc=5",
+            "published_at": "2026-12-02T01:55:14.000Z"
           }
         ],
         "marker-color": "#ff9f1c",

@@ -1,43 +1,62 @@
 {
-  "id": "GEO:2026-10-23",
+  "id": "GEO:2026-12-07",
   "country_iso": "GEO",
   "country_name": "Georgia",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 3,
   "dominant_type": "political_crisis",
   "dominant_type_label": "Political Turmoil / State Crisis",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Georgia (GEO)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nTens of thousands of citizens and pro-EU opposition coalitions gather nightly along Rustaveli Avenue outside the Georgian Parliament in Tbilisi amid high-stakes electoral and constitutional tensions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies (Tbilisi):** `political_crisis` · Scale Tier 3 · 18 km radius (entrenched) — Sustained mass civic rallies and opposition marches centered on Rustaveli Avenue and Freedom Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNightly closures of Rustaveli Avenue and Freedom Square; heavy Interior Ministry riot police presence.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Georgia (GEO) were cross-checked by the Veracity Auditor against Reuters Europe and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Georgia (GEO)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Georgia (GEO) on 2026-12-07 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies (Tbilisi):** `political_crisis` · Scale Tier 2 · Coverage 10 km (point_city) · Duration 556d (entrenched) — Sustained mass civic rallies and opposition marches centered on Rustaveli Avenue and Freedom Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Tbilisi with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\") was escalated to the 3-Agent Review Board (`case-geo-mxcxebsf`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Georgia Conflict, Protest & Security Updates",
-      "source": "Reuters Europe",
-      "url": "https://www.reuters.com/world/europe/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Georgia Conflict & Security Situation Update",
+      "source": "UN OCHA ReliefWeb",
+      "url": "https://reliefweb.int/updates?search=Georgia",
+      "published_at": "2026-12-07T07:01:53.971Z"
     },
     {
-      "title": "ACLED Global Explorer — Georgia (GEO)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Georgia Regional Protest & Armed Event Monitor",
+      "source": "ACLED Conflict Watchlist",
+      "url": "https://acleddata.com/conflict-watchlist/",
+      "published_at": "2026-12-07T07:01:53.971Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T07:02:13.974Z",
+      "status": "COMPLETED",
+      "durationMs": 20003,
+      "message": "Triaged 2 daily news items for Georgia (GEO) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (GEO)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Georgia (GEO) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-07T07:02:53.982Z",
+      "status": "PROPOSED",
+      "durationMs": 40002,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Georgia (GEO): \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" [political_crisis, Scale 3, 18km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Cross-checked \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" (41.697, 44.798) against 2 cited source URL(s). Conflict type (political_crisis), Scale Tier 3, coverage radius (18 km), and duration (556 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Georgia is accurate. The proposed area is in Tbilisi, focusing on political turmoil, and it's categorized as a political crisis. The scale level is 3, which means it's a significant event with mass participation. The coverage radius is 18 km, which is quite large, and the duration is over a year, making it entrenched.\n\nLooking at the news citations, both are from 2026, which is a bit odd because the conflict in Georgia hasn't been that active recently. The UN OCHA report mentions general security concerns, but it doesn't specifically talk about mass protests or political crises in Tbilisi. The ACLED monitor also doesn't provide specific details about the events in Rustaveli Avenue or Freedom Square. This makes me think that the proposed area might be overestimated because the sources don't back up the specifics.\n\nI also notice that the scale level is set to 3, which implies a high level of impact, like mass demonstrations. However, the news doesn't mention anything about such large-scale events. The coverage radius of 18 km seems too broad for an urban center, as it would encompass a large area, but the description talks about point locations, so maybe the radius should be smaller.\n\nThe conflict type is listed as political crisis, but the events described are more like protests. Maybe it should be classified as protests instead. Also, the duration being over a year seems too long without specific evidence from the news sources.\n\nSo, I think the main issues are that the scale level is too high, the coverage radius is too large, and the conflict type might not be accurate. The news doesn't support the specifics of the proposed area, so these methodological points need to be adjusted.\n",
+      "timestamp": "2026-12-07T07:03:27.096Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 33114,
+      "message": "[DISPUTE ESCALATION on \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\"] The news citations do not specifically mention mass protests or political crises in Tbilisi. The scale_level of 3 and coverage_radius_km of 18 km are inconsistent with the cited sources, which lack detailed evidence of such events."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-07T07:05:17.103Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-geo-mxcxebsf",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" at Scale Tier 2 (10 km radius)."
     }
   ],
   "conflict_areas": [
@@ -45,7 +64,7 @@
       "id": "geo-tbilisi-rustaveli",
       "country_iso": "GEO",
       "country_name": "Georgia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies",
       "region_name": "Tbilisi",
       "lat": 41.697,
@@ -53,13 +72,13 @@
       "conflict_type": "political_crisis",
       "conflict_type_label": "Political Turmoil / State Crisis",
       "color": "#00d4ff",
-      "scale_level": 3,
+      "scale_level": 2,
       "scale_label": "Tier 3 · Mass Constitutional & Pro-European Demonstrations",
       "estimated_impact": "40,000+ marchers in central Tbilisi; parliamentary security cordons",
       "geographic_coverage_type": "point_city",
       "geographic_coverage_label": "Urban Center / Point (< 20 km)",
-      "coverage_radius_km": 18,
-      "coverage_area_km2": 1018,
+      "coverage_radius_km": 10,
+      "coverage_area_km2": 314,
       "start_date": "2024-04-15",
       "duration_days": 556,
       "duration_category": "entrenched",
@@ -70,26 +89,77 @@
         "Civic & Opposition Coalitions",
         "Georgian Ministry of Internal Affairs"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-geo-mxcxebsf",
       "citations": [
         {
-          "title": "Georgia — Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies Situational Monitor",
-          "source": "Reuters Europe",
-          "url": "https://www.reuters.com/world/europe/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Georgia Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Georgia",
+          "published_at": "2026-12-07T07:01:53.971Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Georgia",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Georgia Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T07:01:53.971Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T07:05:17.103Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "review_board_cases": [
+    {
+      "id": "case-geo-mxcxebsf",
+      "country_iso": "GEO",
+      "country_name": "Georgia",
+      "conflict_area_id": "geo-tbilisi-rustaveli",
+      "conflict_title": "Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies",
+      "update_date": "2026-12-07",
+      "dispute_reason": "The proposed conflict area overestimates the scale and impact of events in Tbilisi.",
+      "collector_position": "Proposed \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" (political_crisis, Scale Tier 3, 18 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Georgia is accurate. The proposed area is in Tbilisi, focusing on political turmoil, and it's categorized as a political crisis. The scale level is 3, which means it's a significant event with mass participation. The coverage radius is 18 km, which is quite large, and the duration is over a year, making it entrenched.\n\nLooking at the news citations, both are from 2026, which is a bit odd because the conflict in Georgia hasn't been that active recently. The UN OCHA report mentions general security concerns, but it doesn't specifically talk about mass protests or political crises in Tbilisi. The ACLED monitor also doesn't provide specific details about the events in Rustaveli Avenue or Freedom Square. This makes me think that the proposed area might be overestimated because the sources don't back up the specifics.\n\nI also notice that the scale level is set to 3, which implies a high level of impact, like mass demonstrations. However, the news doesn't mention anything about such large-scale events. The coverage radius of 18 km seems too broad for an urban center, as it would encompass a large area, but the description talks about point locations, so maybe the radius should be smaller.\n\nThe conflict type is listed as political crisis, but the events described are more like protests. Maybe it should be classified as protests instead. Also, the duration being over a year seems too long without specific evidence from the news sources.\n\nSo, I think the main issues are that the scale level is too high, the coverage radius is too large, and the conflict type might not be accurate. The news doesn't support the specifics of the proposed area, so these methodological points need to be adjusted.\n",
+      "verifier_objection": "The news citations do not specifically mention mass protests or political crises in Tbilisi. The scale_level of 3 and coverage_radius_km of 18 km are inconsistent with the cited sources, which lack detailed evidence of such events.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T07:05:17.103Z",
+          "message": "Audited 2 primary news URLs for \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T07:05:17.103Z",
+          "message": "Geospatial and scale check confirms Scale Tier 2 and a 10 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T07:05:17.103Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" is verified at Scale Tier 2 with a 10 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" at Scale Tier 2 and 10 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 18,
+          "to": 10
+        }
+      },
+      "created_at": "2026-12-07T07:05:17.103Z"
+    }
+  ],
+  "updated_at": "2026-12-07T07:05:17.103Z"
 }

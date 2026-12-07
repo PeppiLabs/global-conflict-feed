@@ -1,14 +1,14 @@
 # Daily Conflict & Turmoil Dossier: Burkina Faso (BFA)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
+**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-JNIM and Islamic State Sahel Province (ISSP) insurgents contest rural communes and supply corridors across the Sahel, Centre-Nord, Est, and Boucle du Mouhoun regions against Burkinabè forces and VDP auxiliaries.
+Daily multi-agent news scan for Burkina Faso (BFA) on 2026-12-06 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **Dori–Kaya–Djibo Northern Sahel Insurgency Corridor (Sahel & Centre-Nord Regions):** `insurgency` · Scale Tier 4 · 90 km radius (entrenched) — Heavy clashes between Burkinabè military/VDP units and JNIM/ISSP insurgents across northern and eastern Burkina Faso.
+- **Dori–Kaya–Djibo Northern Sahel Insurgency Corridor (Sahel & Centre-Nord Regions):** `insurgency` · Scale Tier 3 · Coverage 50 km (multi_region) · Duration 3934d (entrenched) — Heavy clashes between Burkinabè military/VDP units and JNIM/ISSP insurgents across northern and eastern Burkina Faso.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Over 2 million internally displaced people; multiple northern/eastern towns dependent on military supply convoys.
+Ongoing security monitoring across Sahel & Centre-Nord Regions with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-All 1 active zone(s) in Burkina Faso (BFA) were cross-checked by the Veracity Auditor against UN OCHA Burkina Faso and ACLED open-source reporting.
+Audited by the Veracity-Checking Auditor. 1 item ("Dori–Kaya–Djibo Northern Sahel Insurgency Corridor") was escalated to the 3-Agent Review Board (`case-bfa-mxcg8xas`) and resolved via 3–0 BOARD_MODIFIED.

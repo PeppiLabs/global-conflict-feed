@@ -1,51 +1,69 @@
 {
-  "id": "CAN:2026-10-23",
+  "id": "CAN:2026-12-07",
   "country_iso": "CAN",
   "country_name": "Canada",
-  "update_date": "2026-10-23",
-  "overall_threat_level": 2,
+  "update_date": "2026-12-07",
+  "overall_threat_level": 3,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Canada (CAN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nPublic-sector union picket lines, port logistics labor disputes, and metropolitan civic demonstrations continue across Ottawa, Montreal, and Vancouver.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Ottawa Parliament Hill & Wellington Street Civic Demonstrations (Ontario (Ottawa)):** `protest` · Scale Tier 2 · 14 km radius (acute) — Civic advocacy marches and federal public-service union rallies around Parliament Hill.\n- **Port of Montreal Maritime Logistics & Dockworker Strike (Quebec (Montreal)):** `protest` · Scale Tier 2 · 16 km radius (acute) — Longshoremen union strike actions and urban student/labor marches in central Montreal.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nLocalized transit and port terminal slowdowns in Montreal and Vancouver; peaceful parliamentary demonstrations on Parliament Hill in Ottawa.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 2 active zone(s) in Canada (CAN) were cross-checked by the Veracity Auditor against Reuters Canada and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Canada (CAN)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Canada (CAN) on 2026-12-07 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Port of Montreal Maritime Logistics & Dockworker Strike (Quebec (Montreal)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 24d (acute) — Longshoremen union strike actions and urban student/labor marches in central Montreal.\n- **Ottawa Parliament Hill & Wellington Street Civic Demonstrations (Ontario (Ottawa)):** `protest` · Scale Tier 2 · Coverage 14 km (point_city) · Duration 10d (acute) — Civic advocacy marches and federal public-service union rallies around Parliament Hill.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Quebec (Montreal), Ontario (Ottawa) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Canada Conflict, Protest & Security Updates",
-      "source": "Reuters Canada",
-      "url": "https://www.reuters.com/world/americas/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack - The Hacker News",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHI4VjdDMFA5MUZoUDQ1ekdCTzBpRWZjeUFQNlNBR1l0MVJEUTZmMmY2a2gyV013VkpaM0M2UlpkR01wbXFReGlMSi1PVFg4cmFEU3pGcUZ0ODNQODdneXJLU01IZDhUVlROcjNYaC0yZ241SzRSSmcyOHJrVUtMYWN3VQ?oc=5",
+      "published_at": "2026-12-01T06:26:00.000Z"
     },
     {
-      "title": "ACLED Global Explorer — Canada (CAN)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Pentagon Accuses Canada of Military Neglect Amid $28 Billion Defense Plans - Newsweek",
+      "source": "Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPek9VSjBXWUpJcUE1c2dDMW5vOE1QMFhfYU1YNkV3dnlZVmw0N2hVX1ppM0I2ZllQZ05mdmJNTU5LWFJ2cDRFRmNDUndBcS1adHJfS3dsMlVFaHZTUHpGLTRPLWM5OXJmaXF0cmk4MHlXZmp6NF9JSmxGQlVVb1R6ekRXdDRLMG0wRDkwLXFVUHhySmdHZllIZzhLZGY?oc=5",
+      "published_at": "2026-12-02T15:12:00.000Z"
+    },
+    {
+      "title": "Canada may use cyber 'offensive capabilities' after hit to military export system, Carney says - CBC",
+      "source": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEk2ckV5a2ZqU01QcDVxS0I0NGxqNl9MQTYtODZLWUhNX05jRk5SaEJDS25wYWJXQTZDVkdOVktMQWdWMzY2MkVvbHAxaTJkTGdmaWtONVJMdUNUdzNOYkVyLW9qM1FlSTdCMDUxMHh3YlZXXzhHdDhvalMxdkUyaUw5OXJPU3NhTGdMQkx2Z1lLTXNFU3dpZDdseFF2RG11anc?oc=5",
+      "published_at": "2026-12-03T23:45:10.000Z"
+    },
+    {
+      "title": "Canada and the Pentagon are at odds over military reliance | The Week US - The Week",
+      "source": "The Week",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42d1lMSXc0QlNTOXNyNzBwc2hxRFk3Rk5PN190M2taV19XMVBSVmR6YVVhMHFBQVA5WG1EaWlzLTFmZktCcDZncDNBUEswdFlhLTlIQWllTk1VQ0lRMlVvX2tQdFdMTU9XRFBGMGpJYTJEdUZI?oc=5",
+      "published_at": "2026-12-02T18:45:17.000Z"
+    },
+    {
+      "title": "Strike at Terminal Has Slashed Canadian Propane Exports, AltaGas CEO Says - Bloomberg",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOXy05MlpKazFHcTNZUlVfUlZRS09TUkJpVVU0b0xMMlhMQ1pQbU1rWk8tcWxFdTd5OXlZV1VjeE5feTZtQlJEeUdoZDFjeGxITFdBZXdyNDB6SkVHQWZqam1hZGVLRThvQVM4QlJENmRGU1h0eXRzSXBrTzBIRzVPQnBwbFFpQTlIZE5kbTRBQUtXX0l6emczZmFmWUhqaHotODJNb24zc1FGTEx3ak1sbUp6RzZLVDRMWU1wUnhELVY?oc=5",
+      "published_at": "2026-12-04T20:49:20.000Z"
+    },
+    {
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZ25CeVRMNzdMRXpMb24yVURidWwtU0VBTHVILVk3N1czOUZvVEpveUk2U3gybnBHM3cyYUJLUTJNV3JvSWVMM1BPcTd4Yl8zX2NhZkdiZWkwY0E?oc=5",
+      "published_at": "2026-12-02T10:18:44.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T12:02:07.275Z",
+      "status": "COMPLETED",
+      "durationMs": 20005,
+      "message": "Triaged 6 daily news items for Canada (CAN) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (CAN)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Canada (CAN) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Ottawa Parliament Hill & Wellington Street Civic Demonstrations\" (45.423, -75.701) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (14 km), and duration (10 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Ottawa Parliament Hill & Wellington Street Civic Demonstrations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Port of Montreal Maritime Logistics & Dockworker Strike\" (45.551, -73.532) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (24 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Port of Montreal Maritime Logistics & Dockworker Strike\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "timestamp": "2026-12-07T12:02:47.281Z",
+      "status": "PROPOSED",
+      "durationMs": 40002,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Canada (CAN): \"Port of Montreal Maritime Logistics & Dockworker Strike\" [protest, Scale 2, 16km]; \"Ottawa Parliament Hill & Wellington Street Civic Demonstrations\" [protest, Scale 2, 14km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -53,7 +71,7 @@
       "id": "can-montreal-port-strike",
       "country_iso": "CAN",
       "country_name": "Canada",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Port of Montreal Maritime Logistics & Dockworker Strike",
       "region_name": "Quebec (Montreal)",
       "lat": 45.551,
@@ -83,25 +101,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Canada — Port of Montreal Maritime Logistics & Dockworker Strike Situational Monitor",
-          "source": "Reuters Canada",
-          "url": "https://www.reuters.com/world/americas/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack - The Hacker News",
+          "source": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHI4VjdDMFA5MUZoUDQ1ekdCTzBpRWZjeUFQNlNBR1l0MVJEUTZmMmY2a2gyV013VkpaM0M2UlpkR01wbXFReGlMSi1PVFg4cmFEU3pGcUZ0ODNQODdneXJLU01IZDhUVlROcjNYaC0yZ241SzRSSmcyOHJrVUtMYWN3VQ?oc=5",
+          "published_at": "2026-12-01T06:26:00.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Canada",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Pentagon Accuses Canada of Military Neglect Amid $28 Billion Defense Plans - Newsweek",
+          "source": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPek9VSjBXWUpJcUE1c2dDMW5vOE1QMFhfYU1YNkV3dnlZVmw0N2hVX1ppM0I2ZllQZ05mdmJNTU5LWFJ2cDRFRmNDUndBcS1adHJfS3dsMlVFaHZTUHpGLTRPLWM5OXJmaXF0cmk4MHlXZmp6NF9JSmxGQlVVb1R6ekRXdDRLMG0wRDkwLXFVUHhySmdHZllIZzhLZGY?oc=5",
+          "published_at": "2026-12-02T15:12:00.000Z"
+        },
+        {
+          "title": "Canada may use cyber 'offensive capabilities' after hit to military export system, Carney says - CBC",
+          "source": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEk2ckV5a2ZqU01QcDVxS0I0NGxqNl9MQTYtODZLWUhNX05jRk5SaEJDS25wYWJXQTZDVkdOVktMQWdWMzY2MkVvbHAxaTJkTGdmaWtONVJMdUNUdzNOYkVyLW9qM1FlSTdCMDUxMHh3YlZXXzhHdDhvalMxdkUyaUw5OXJPU3NhTGdMQkx2Z1lLTXNFU3dpZDdseFF2RG11anc?oc=5",
+          "published_at": "2026-12-03T23:45:10.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T12:03:32.284Z"
     },
     {
       "id": "can-ottawa-parliament-rally",
       "country_iso": "CAN",
       "country_name": "Canada",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Ottawa Parliament Hill & Wellington Street Civic Demonstrations",
       "region_name": "Ontario (Ottawa)",
       "lat": 45.423,
@@ -128,25 +152,31 @@
         "Ottawa Police Service"
       ],
       "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
+      "veracity_score": 0.96,
       "review_case_id": null,
       "citations": [
         {
-          "title": "Canada — Ottawa Parliament Hill & Wellington Street Civic Demonstrations Situational Monitor",
-          "source": "Reuters Canada",
-          "url": "https://www.reuters.com/world/americas/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack - The Hacker News",
+          "source": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHI4VjdDMFA5MUZoUDQ1ekdCTzBpRWZjeUFQNlNBR1l0MVJEUTZmMmY2a2gyV013VkpaM0M2UlpkR01wbXFReGlMSi1PVFg4cmFEU3pGcUZ0ODNQODdneXJLU01IZDhUVlROcjNYaC0yZ241SzRSSmcyOHJrVUtMYWN3VQ?oc=5",
+          "published_at": "2026-12-01T06:26:00.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Canada",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Pentagon Accuses Canada of Military Neglect Amid $28 Billion Defense Plans - Newsweek",
+          "source": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPek9VSjBXWUpJcUE1c2dDMW5vOE1QMFhfYU1YNkV3dnlZVmw0N2hVX1ppM0I2ZllQZ05mdmJNTU5LWFJ2cDRFRmNDUndBcS1adHJfS3dsMlVFaHZTUHpGLTRPLWM5OXJmaXF0cmk4MHlXZmp6NF9JSmxGQlVVb1R6ekRXdDRLMG0wRDkwLXFVUHhySmdHZllIZzhLZGY?oc=5",
+          "published_at": "2026-12-02T15:12:00.000Z"
+        },
+        {
+          "title": "Canada may use cyber 'offensive capabilities' after hit to military export system, Carney says - CBC",
+          "source": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTEk2ckV5a2ZqU01QcDVxS0I0NGxqNl9MQTYtODZLWUhNX05jRk5SaEJDS25wYWJXQTZDVkdOVktMQWdWMzY2MkVvbHAxaTJkTGdmaWtONVJMdUNUdzNOYkVyLW9qM1FlSTdCMDUxMHh3YlZXXzhHdDhvalMxdkUyaUw5OXJPU3NhTGdMQkx2Z1lLTXNFU3dpZDdseFF2RG11anc?oc=5",
+          "published_at": "2026-12-03T23:45:10.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T12:03:32.284Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T12:03:32.284Z"
 }

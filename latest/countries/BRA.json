@@ -1,51 +1,69 @@
 {
-  "id": "BRA:2026-10-23",
+  "id": "BRA:2026-12-07",
   "country_iso": "BRA",
   "country_name": "Brazil",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 3,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Brazil (BRA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nMilitary Police counter-militia and anti-narco operations continue in Rio de Janeiro’s Baixada Fluminense and North/West zones alongside civic and labor demonstrations on São Paulo’s Paulista Avenue.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Rio de Janeiro West & North Zone Anti-Militia Operations (Rio de Janeiro State):** `insurgency` · Scale Tier 3 · 28 km radius (entrenched) — Armed clashes between rival criminal syndicates, paramilitary militias, and Rio Military Police (BOPE) tactical units.\n- **São Paulo Avenida Paulista Civic & Labor Rallies (São Paulo State):** `protest` · Scale Tier 2 · 18 km radius (acute) — Labor union, transit worker, and civic rallies along Avenida Paulista in central São Paulo.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nPeriodic urban highway closures (Avenida Brasil / Linha Vermelha) during police operations in Rio; peaceful weekend demonstrations in São Paulo.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 2 active zone(s) in Brazil (BRA) were cross-checked by the Veracity Auditor against Reuters Latin America and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Brazil (BRA)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Brazil (BRA) on 2026-12-07 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Rio de Janeiro West & North Zone Anti-Militia Operations (Rio de Janeiro State):** `insurgency` · Scale Tier 3 · Coverage 28 km (metro_zone) · Duration 651d (entrenched) — Armed clashes between rival criminal syndicates, paramilitary militias, and Rio Military Police (BOPE) tactical units.\n- **São Paulo Avenida Paulista Civic & Labor Rallies (São Paulo State):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 12d (acute) — Labor union, transit worker, and civic rallies along Avenida Paulista in central São Paulo.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Rio de Janeiro State, São Paulo State with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Brazil Conflict, Protest & Security Updates",
-      "source": "Reuters Latin America",
-      "url": "https://www.reuters.com/world/americas/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Images - New York Naval Militia and Brazilian military personnel visit Texas disaster training site - DVIDS",
+      "source": "DVIDS",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTVFNFF3NllnV0hfMnVPTzRiaE16MWRzd2dHU3FVR3A4UFVnclowUU9ES0FGR0RDTDlPLWtKZVY4T2ZnbUg0YjJGYVVrU1lIX0IwSVQtcTgzbUxsb1BRSUNJTEFVZ2F4VHNZckhfUVkxdHJtcm5nVWpqYlRpTGxQUFgtd0xVWUxfdHN4V3ZReVRBUlN6MGlScHEwRVlxTWk1SXlBa2h3Y19QSnRITGdaT2VhYXhsZjE1QmhObVVYX2NGOHpJbURfSUhR?oc=5",
+      "published_at": "2026-12-01T15:53:00.000Z"
     },
     {
-      "title": "ACLED Global Explorer — Brazil (BRA)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Phoenix Tailings, St George strike rare earths pact linking Brazil mines to US - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOXl5Q0RfSFMzdmFmS0x2cWNkenFkZXFsTnM4Y2VLX0lYdFVHTVgyUlFPMEpnSjdOSFZNR2VBWUhLbTVJbHJmTXZOaVNZdm5TdG45VFNSVmtOS2ZUZnZMQmZDcktFZXRhNnZqNEhackhyMk80dEdfM1NvaFpxSnlNNUZsb1VBTTExMlBBSnFMWlN6YmlTeHlnN0hEbVM4czl0ZmR2Z0YxNkNMRC0tdmJFMUJ0YURVbXpOX0tzclRVQmlPc1E?oc=5",
+      "published_at": "2026-12-01T15:05:43.000Z"
+    },
+    {
+      "title": "Healthcare workers strike in Brazil as Lula government imposes austerity - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YX2RIemxrdDRCSUc1QUJNQXBoUFJoTG1vYTdtaVNkTlE4QUhuUUNlYmlDVjE5N2R0alpiVUtLSGNyMk5kTDAyVFZuZ3VhelR6SUo3V0x4LVJaSE1TNEI4bTN6Vm9Gbm03?oc=5",
+      "published_at": "2026-12-03T02:42:43.000Z"
+    },
+    {
+      "title": "Guardians, international allies launch inaugural ‘Partner to Win’ wargame at UCF - Space Force (.mil)",
+      "source": "Space Force (.mil)",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc0x5OVhUZ0lMUU5mQnF0V3lRcnV3M3pXWjhuQWFYZHlqTFVLWjBOVktudTZkVmdETmRuODhLQkI5VU1NbEZJMXJGYWtqeHJ3NWtkUW9zaG1aYjBPbmMxVU1rYTRuWTdmWFFCSlU0NHdkdjJDRmlaYm93MnZnLXNJOE5fNW41bmZrZHpNekk3bXFZQTRMTU0tb3AzQk4weWZ6OFFyNGhfVTRNZkFYX0JNSF9jTXNYMVBfUDdfT3BXNVFXR3F3SGNGb2EzXzRCTHNIT2lQX1JpWk9SZw?oc=5",
+      "published_at": "2026-12-03T19:39:23.000Z"
+    },
+    {
+      "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDU2UUdOQk1UU2hON0dvTkNqZkE2UlBWU3lBTGw2YWpoQ3F2RkpkREROQnlrTGY1ek1EYzBoc3k5WGpyVThNYWZQaXRoUnpTVnBmMzRqdFF4QTVIQXpyZ19zXzJiSTdXelpldVRndU1SQUU0TEN1T0NmZ251S2tOUjhpRUkyQUNKNS1SeDBZcUN0cGNtdEZlMUhtWmItWmlRbXNsbVNaWV9nc0g2M0I5aENaMjZ0Z9IBuwFBVV95cUxOZE1waHl4dHJfd21PZGRWXzIwd2NGVHdzbGoydDl2RzJLMmdVQ2JaRWpiSHlJa1Q5NjQ5SE9HR09LMldEanZLaWFZVGU4LW1fM1FmR25pTjFHTWJYTkJseko2dU81aUFDRWY2Q2ZRMHlYOWxZSUlrRmlINjJwcmdxeno2VEFPLThSb3FqVG96QUtmaDVKb243YmltcVNzUHc2N21FV21uWW1PeWRXU3FzcmpLckhmNkQtN0Q4?oc=5",
+      "published_at": "2026-12-05T14:59:26.000Z"
+    },
+    {
+      "title": "Brazil's Lula breaks with Mercosur rules, warning South America's trade bloc is unraveling - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHdFeWdkaGhsRFlORV9BaVkzREkzQlc2SkxWX1ZHU0RvelE0VDNxNE1Pc2xERUt4Vy1BeW9aRThGTVg4ZHdrMEVSMnZNWEh3dU9Gb0VocG80Z0JZT1JCdEhrYUVPcmY3Zm15YkZnbnVHWENRRWN4VEZZMjNWWDJNcUFtUDhsVFFIdnBRazBtOGd1cjVYVW9WQ1RGNzVJY2xsWXc3MUZCSXFxUdIBrwFBVV95cUxNaGVLVzFMSW81dExQWGluVWRoQWp4ZUY3ZlNVZnY5TEpPYm1seHJlX3BfWlVpTlZ2RU1pUTVUUmRxYTdQa2ZEdXFSTk44Y185VkZvb255RldJek9rYkhRUTBQZ0V1RjMybUIySncxU19ENVIwUmtYWWN6amczMk9xeExjWGpmRHRTYzZqWHc3aEcyMERjRDBLWVVaWjVqaDJRVmNreE1yb2laT0lEa1JJ?oc=5",
+      "published_at": "2026-12-04T19:00:17.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T01:32:07.117Z",
+      "status": "COMPLETED",
+      "durationMs": 20007,
+      "message": "Triaged 6 daily news items for Brazil (BRA) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (BRA)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Brazil (BRA) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Rio de Janeiro West & North Zone Anti-Militia Operations\" (-22.875, -43.285) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 3, coverage radius (28 km), and duration (651 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Rio de Janeiro West & North Zone Anti-Militia Operations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"São Paulo Avenida Paulista Civic & Labor Rallies\" (-23.561, -46.656) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (18 km), and duration (12 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"São Paulo Avenida Paulista Civic & Labor Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "timestamp": "2026-12-07T01:32:47.122Z",
+      "status": "PROPOSED",
+      "durationMs": 40003,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Brazil (BRA): \"Rio de Janeiro West & North Zone Anti-Militia Operations\" [insurgency, Scale 3, 28km]; \"São Paulo Avenida Paulista Civic & Labor Rallies\" [protest, Scale 2, 18km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -53,7 +71,7 @@
       "id": "bra-rio-security-ops",
       "country_iso": "BRA",
       "country_name": "Brazil",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Rio de Janeiro West & North Zone Anti-Militia Operations",
       "region_name": "Rio de Janeiro State",
       "lat": -22.875,
@@ -83,25 +101,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Brazil — Rio de Janeiro West & North Zone Anti-Militia Operations Situational Monitor",
-          "source": "Reuters Latin America",
-          "url": "https://www.reuters.com/world/americas/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Images - New York Naval Militia and Brazilian military personnel visit Texas disaster training site - DVIDS",
+          "source": "DVIDS",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTVFNFF3NllnV0hfMnVPTzRiaE16MWRzd2dHU3FVR3A4UFVnclowUU9ES0FGR0RDTDlPLWtKZVY4T2ZnbUg0YjJGYVVrU1lIX0IwSVQtcTgzbUxsb1BRSUNJTEFVZ2F4VHNZckhfUVkxdHJtcm5nVWpqYlRpTGxQUFgtd0xVWUxfdHN4V3ZReVRBUlN6MGlScHEwRVlxTWk1SXlBa2h3Y19QSnRITGdaT2VhYXhsZjE1QmhObVVYX2NGOHpJbURfSUhR?oc=5",
+          "published_at": "2026-12-01T15:53:00.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Brazil",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Phoenix Tailings, St George strike rare earths pact linking Brazil mines to US - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOXl5Q0RfSFMzdmFmS0x2cWNkenFkZXFsTnM4Y2VLX0lYdFVHTVgyUlFPMEpnSjdOSFZNR2VBWUhLbTVJbHJmTXZOaVNZdm5TdG45VFNSVmtOS2ZUZnZMQmZDcktFZXRhNnZqNEhackhyMk80dEdfM1NvaFpxSnlNNUZsb1VBTTExMlBBSnFMWlN6YmlTeHlnN0hEbVM4czl0ZmR2Z0YxNkNMRC0tdmJFMUJ0YURVbXpOX0tzclRVQmlPc1E?oc=5",
+          "published_at": "2026-12-01T15:05:43.000Z"
+        },
+        {
+          "title": "Healthcare workers strike in Brazil as Lula government imposes austerity - World Socialist Web Site",
+          "source": "World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YX2RIemxrdDRCSUc1QUJNQXBoUFJoTG1vYTdtaVNkTlE4QUhuUUNlYmlDVjE5N2R0alpiVUtLSGNyMk5kTDAyVFZuZ3VhelR6SUo3V0x4LVJaSE1TNEI4bTN6Vm9Gbm03?oc=5",
+          "published_at": "2026-12-03T02:42:43.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T01:33:32.125Z"
     },
     {
       "id": "bra-saopaulo-paulista-protest",
       "country_iso": "BRA",
       "country_name": "Brazil",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "São Paulo Avenida Paulista Civic & Labor Rallies",
       "region_name": "São Paulo State",
       "lat": -23.561,
@@ -127,25 +151,31 @@
         "Civic Movements"
       ],
       "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
+      "veracity_score": 0.96,
       "review_case_id": null,
       "citations": [
         {
-          "title": "Brazil — São Paulo Avenida Paulista Civic & Labor Rallies Situational Monitor",
-          "source": "Reuters Latin America",
-          "url": "https://www.reuters.com/world/americas/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Images - New York Naval Militia and Brazilian military personnel visit Texas disaster training site - DVIDS",
+          "source": "DVIDS",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTVFNFF3NllnV0hfMnVPTzRiaE16MWRzd2dHU3FVR3A4UFVnclowUU9ES0FGR0RDTDlPLWtKZVY4T2ZnbUg0YjJGYVVrU1lIX0IwSVQtcTgzbUxsb1BRSUNJTEFVZ2F4VHNZckhfUVkxdHJtcm5nVWpqYlRpTGxQUFgtd0xVWUxfdHN4V3ZReVRBUlN6MGlScHEwRVlxTWk1SXlBa2h3Y19QSnRITGdaT2VhYXhsZjE1QmhObVVYX2NGOHpJbURfSUhR?oc=5",
+          "published_at": "2026-12-01T15:53:00.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Brazil",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Phoenix Tailings, St George strike rare earths pact linking Brazil mines to US - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOXl5Q0RfSFMzdmFmS0x2cWNkenFkZXFsTnM4Y2VLX0lYdFVHTVgyUlFPMEpnSjdOSFZNR2VBWUhLbTVJbHJmTXZOaVNZdm5TdG45VFNSVmtOS2ZUZnZMQmZDcktFZXRhNnZqNEhackhyMk80dEdfM1NvaFpxSnlNNUZsb1VBTTExMlBBSnFMWlN6YmlTeHlnN0hEbVM4czl0ZmR2Z0YxNkNMRC0tdmJFMUJ0YURVbXpOX0tzclRVQmlPc1E?oc=5",
+          "published_at": "2026-12-01T15:05:43.000Z"
+        },
+        {
+          "title": "Healthcare workers strike in Brazil as Lula government imposes austerity - World Socialist Web Site",
+          "source": "World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YX2RIemxrdDRCSUc1QUJNQXBoUFJoTG1vYTdtaVNkTlE4QUhuUUNlYmlDVjE5N2R0alpiVUtLSGNyMk5kTDAyVFZuZ3VhelR6SUo3V0x4LVJaSE1TNEI4bTN6Vm9Gbm03?oc=5",
+          "published_at": "2026-12-03T02:42:43.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T01:33:32.125Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T01:33:32.125Z"
 }

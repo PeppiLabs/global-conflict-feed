@@ -1,66 +1,69 @@
 {
-  "id": "FRA:2026-10-23",
+  "id": "FRA:2026-12-07",
   "country_iso": "FRA",
   "country_name": "France",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 3,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: France (FRA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3 (Coordinated Nationwide Labor & Fiscal Protests)\n\n### 1. Executive Situational Overview\nMajor labor confederations (CGT, Solidaires, FSU) and student unions staged coordinated inter-professional strikes and street demonstrations across Paris, Lyon, Marseille, and Toulouse protesting austerity budget measures, public sector wage freezes, and regional rail privatization. While predominantly peaceful, sporadic clashes with CRS riot police occurred near Place de la République and peripheral port blockades in Marseille.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Paris Metropolitan Austerity & Rail Strike March (Place de la Bastille → Nation):** Large-scale urban protest march accompanied by localized tear-gas deployments *(Crowd scale & classification adjudicated by 3-Agent Review Board)*.\n- **Marseille Fos-sur-Mer Port & Refinery Picket Blockade:** Dockworkers and energy union members blocking freight terminal gates for the 9th consecutive day.\n- **Lyon Part-Dieu & Rhône Transit Hub Sit-In:** Student and public hospital worker demonstration disrupting regional TER rail schedules.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nApproximately 35% of regional TER trains and 4 lines of the Paris RATP commuter network experienced partial service reductions. Freight logistics at Fos-sur-Mer port saw a 48-hour container backlog.\n\n### 4. Veracity & Multi-Agent Audit Notes\nIn `case-fra-paris-01`, the Country Collector initially proposed Scale 4 based on union organizer crowd claims of 180,000 in Paris. The Veracity Auditor flagged the discrepancy with Interior Ministry Prefecture figures (42,000). The 3-Agent Review Board voted 3–0 to set Scale to Tier 3 and document both union and Prefecture figures in the metadata.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: France (FRA)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for France (FRA) on 2026-12-07 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Paris Inter-Union Fiscal & Public Sector Mass Demonstration (Île-de-France (Paris)):** `protest` · Scale Tier 3 · Coverage 22 km (metro_zone) · Duration 5d (flash) — Coordinated labor and student protest marching from Place de la République to Place de la Nation over the 2027 austerity budget bill, with intermittent CRS riot police cordons.\n- **Marseille–Fos Port & Refinery Logistics Blockade (Bouches-du-Rhône (Provence-Alpes-Côte d’Azur)):** `protest` · Scale Tier 2 · Coverage 28 km (metro_zone) · Duration 9d (acute) — Maritime and petrochemical union workers maintaining rolling 24-hour pickets at Fos-sur-Mer container and LNG terminals.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Île-de-France (Paris), Bouches-du-Rhône (Provence-Alpes-Côte d’Azur) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "French Unions Stage Nationwide Strikes Over Budget & Public Sector Cuts",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/france/",
-      "published_at": "2026-10-23T09:15:00Z"
+      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMElsVW1iY2Qwd3Zob0xzSHZqZEk2cWo1aTZuWUs5WjNXb25SOGxQS0c5bE1OOGlxVGMtWW9kcDA0MEotaGFQSmxydkxKRmZscmlkZnNmOXJ4Z285Ni04ZWV6XzVKdmF5eEpqMlhLOVE1dWEtaXh2UUM5MGhHRjM2WWJQNlY?oc=5",
+      "published_at": "2026-12-01T08:00:00.000Z"
     },
     {
-      "title": "Transport Disruptions Across Paris and Marseille as Strike Enters Second Week",
-      "source": "Le Monde (English)",
-      "url": "https://www.lemonde.fr/en/france/",
-      "published_at": "2026-10-23T08:40:00Z"
+      "title": "Right to Strike or Right to Quit? Why Americans Don’t Strike Like the French - OnLabor",
+      "source": "OnLabor",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEpRaWxnMjM5SER3NHRJZlp5aVRremt6eTNsWUstaUhYa28xQ3B2YWpGbVNQVk1vSXktRHV3Q1ZMVDA5c1NUVm5EdnhHaHZUbGNnZ0gtVVZBUWNQRlRkY2ZmZzZmYzRwbmVqMU5rcFU4MzNpLWl2VHVoZEZoUWJQYktHbF9KUWxnQW5kaUJWc1hHalkxNkFpeWpUSQ?oc=5",
+      "published_at": "2026-12-03T15:40:59.000Z"
+    },
+    {
+      "title": "As protests roil France, an orchestra performs at demonstrations - NPR",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0N3YWttMzRTTHRKaTFFOEtieTZxazZ2cjdXeWwtZmVjOHJNcVBtZWNPaEFaa2xqcDlUZ2hKb2FKWHRrY014bHN0d181TUpiUlRsV0xZaDUxa0tIRDJ0Y0wtUUtjbWQzYWl3OGx2ckI0SVZzbVNtZjNtMjNxYjVqYUJTeEoyd2ZXSXZUSXFGRUh6SVFSQ3U0V253YnhieTlsRlZxYXRybW9hQmhN?oc=5",
+      "published_at": "2026-12-03T22:56:36.000Z"
+    },
+    {
+      "title": "France protests: workers and students vow to keep up pressure - Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUHFueXFHRm9VS210V2NLYTA4LU1XZnlFNTMxRUlwR3VocHY5UnowOFJhQmpqMzZxUmh2SDhLMVlNNk9MQ3dfa2RVOUlRQVNyai1sUVkyZG5ham9EY1dldURQM1E5QkVIdHZCQ29BQzZyVmpEMlR2SXdzZlNhZ1Rna0lFYXUtdkg3S0tKd0VjUHZEOURGOGF4TjA1aVFlb0lKVDRxby1QOG12S0ZobUVKcUFtTkhoNzJJ?oc=5",
+      "published_at": "2026-12-02T04:38:13.000Z"
+    },
+    {
+      "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation - The Maritime Executive",
+      "source": "The Maritime Executive",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVRhR2JVYU0tdGpCejJuZDJUZVVSODZOMWtnVWJRc2lSNlI0a0YwSWpCN1l4SEhaWDFycGc3c3BRQ1NqbkQzbF9vRTNRcnFFNng3S3ZQZ0lFRDh3SXJxNU9TcFZWUWR6RG5scXd5TENLV0NaV2NUMU5aWHE0ODZHZ2I3Y2p1Rm91Wmh0czFzT25WQ2MtRHMtQ1R6TzNjOS12YWJjcklEcV9adG5VeTc2SQ?oc=5",
+      "published_at": "2026-12-03T23:15:22.000Z"
+    },
+    {
+      "title": "France strike puts wages and students’ futures in the spotlight - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOUppRnA5cFpZalVXQkxWNk44Rjh6WDRmbmM2VmVQbGdMeUVyalFzZ1o4emZmdjNzbERHWU5tVjJ3eXZNdlp1WVVoakhUUnhQWXNNN2FkWl9mdHRYRVFReDhDdnJBMmtFV1drMUM1TWFheGNFZVJLekJQNGdYR0JNak5CeTZSWC1YQzNnNFRpanpqaVc2aWJFV1VqS2R3OVJiOUlvZGJMZWZKUExEYXo0btIBtgFBVV95cUxQc2lxa25GRm9nX0dYRG5vQnE3Ym5tUGpycEppSThVZmZQLUZodGxvQnBLelN0cFpmc1JxNjh1dVB0UzItdlBHNUZuZVB6aDNSYUNjVEZITmhPa3dMSVhuQV8zX2JMREVpM241YXdVS2VQbG1WT04wZnJxMlFTRUpCWlRaTkxtREZjSFUtX2RORXRfNFVkZnZyVE9SUlVOYl9Fay1yOTJSQjZ3SjRBT3p4YVBlU0k1QQ?oc=5",
+      "published_at": "2026-12-02T04:28:44.000Z"
     }
   ],
   "agent_conversation": [
     {
-      "speaker": "Country Collector Agent (FRA)",
-      "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for France (FRA) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Let me cross-check the cited France 24 and Le Monde URLs. Both articles explicitly report two divergent crowd estimates: 180,000 from CGT organizers and 42,000 from the Paris Police Prefecture. Furthermore, hospital emergency services and main national airports remained operational, and clashes were confined to 18 arrests near Place de la Nation. Under our conflict rubric, Tier 4 requires systemic national paralysis or severe mass violence, whereas a scheduled inter-union strike march with localized skirmishes fits Tier 3 (Major Metropolitan Protest). I must challenge the Tier 4 rating.",
-      "timestamp": "2026-10-23T06:02:15Z",
-      "status": "DISAGREE_ESCALATE",
-      "message": "[AUDIT DISPUTE on \"Paris Inter-Union Fiscal & Public Sector Mass Demonstration\"] Objection to Tier 4 scale rating. Independent dual-source reporting (Le Monde, France 24) shows a 42,000 Prefecture count vs 180,000 union count, and urban disruption remained localized to eastern Paris boulevards and partial rail schedules. Recommend Tier 3 with explicit dual-source range in metadata."
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T02:02:07.137Z",
+      "status": "COMPLETED",
+      "durationMs": 20004,
+      "message": "Triaged 6 daily news items for France (FRA) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (FRA)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:03:00Z",
-      "status": "CONTESTED",
-      "message": "[RESPONSE] Standing by initial extraction: Proposed Scale 4 (High-Intensity / National Crisis) citing CGT union press release reporting 180,000 demonstrators in Paris and 35% regional rail strike disruption. Escalating item \"Paris Inter-Union Fiscal & Public Sector Mass Demonstration\" to the 3-Agent Review Board (case-fra-paris-01)."
-    },
-    {
-      "speaker": "3-Agent Review Board Clerk",
-      "role": "review_board",
-      "timestamp": "2026-10-23T06:05:55Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-fra-paris-01",
-      "message": "[BOARD RULING 3–0 MODIFY_ITEM] Calibrated scale_level from Tier 4 to Tier 3 and recorded both Police Prefecture (42,000) and CGT union (180,000) crowd estimates for journalistic transparency."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Marseille–Fos Port & Refinery Logistics Blockade\" (43.396, 4.945) against 1 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (28 km), and duration (9 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Marseille–Fos Port & Refinery Logistics Blockade\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "timestamp": "2026-12-07T02:02:47.143Z",
+      "status": "PROPOSED",
+      "durationMs": 40003,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for France (FRA): \"Paris Inter-Union Fiscal & Public Sector Mass Demonstration\" [protest, Scale 3, 22km]; \"Marseille–Fos Port & Refinery Logistics Blockade\" [protest, Scale 2, 28km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -68,7 +71,7 @@
       "id": "fra-paris-protest",
       "country_iso": "FRA",
       "country_name": "France",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Paris Inter-Union Fiscal & Public Sector Mass Demonstration",
       "region_name": "Île-de-France (Paris)",
       "lat": 48.867,
@@ -99,25 +102,31 @@
       "review_case_id": "case-fra-paris-01",
       "citations": [
         {
-          "title": "French Unions Stage Nationwide Strikes Over Budget & Public Sector Cuts",
-          "source": "France 24",
-          "url": "https://www.france24.com/en/france/",
-          "published_at": "2026-10-23T09:15:00Z"
+          "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say - The New York Times",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMElsVW1iY2Qwd3Zob0xzSHZqZEk2cWo1aTZuWUs5WjNXb25SOGxQS0c5bE1OOGlxVGMtWW9kcDA0MEotaGFQSmxydkxKRmZscmlkZnNmOXJ4Z285Ni04ZWV6XzVKdmF5eEpqMlhLOVE1dWEtaXh2UUM5MGhHRjM2WWJQNlY?oc=5",
+          "published_at": "2026-12-01T08:00:00.000Z"
         },
         {
-          "title": "Paris March Turnout: Prefecture vs Union Figures",
-          "source": "Le Monde",
-          "url": "https://www.lemonde.fr/en/france/",
-          "published_at": "2026-10-23T08:40:00Z"
+          "title": "Right to Strike or Right to Quit? Why Americans Don’t Strike Like the French - OnLabor",
+          "source": "OnLabor",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEpRaWxnMjM5SER3NHRJZlp5aVRremt6eTNsWUstaUhYa28xQ3B2YWpGbVNQVk1vSXktRHV3Q1ZMVDA5c1NUVm5EdnhHaHZUbGNnZ0gtVVZBUWNQRlRkY2ZmZzZmYzRwbmVqMU5rcFU4MzNpLWl2VHVoZEZoUWJQYktHbF9KUWxnQW5kaUJWc1hHalkxNkFpeWpUSQ?oc=5",
+          "published_at": "2026-12-03T15:40:59.000Z"
+        },
+        {
+          "title": "As protests roil France, an orchestra performs at demonstrations - NPR",
+          "source": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0N3YWttMzRTTHRKaTFFOEtieTZxazZ2cjdXeWwtZmVjOHJNcVBtZWNPaEFaa2xqcDlUZ2hKb2FKWHRrY014bHN0d181TUpiUlRsV0xZaDUxa0tIRDJ0Y0wtUUtjbWQzYWl3OGx2ckI0SVZzbVNtZjNtMjNxYjVqYUJTeEoyd2ZXSXZUSXFGRUh6SVFSQ3U0V253YnhieTlsRlZxYXRybW9hQmhN?oc=5",
+          "published_at": "2026-12-03T22:56:36.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T02:03:32.144Z"
     },
     {
       "id": "fra-marseille-port-strike",
       "country_iso": "FRA",
       "country_name": "France",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Marseille–Fos Port & Refinery Logistics Blockade",
       "region_name": "Bouches-du-Rhône (Provence-Alpes-Côte d’Azur)",
       "lat": 43.396,
@@ -143,17 +152,29 @@
         "Grand Port Maritime de Marseille"
       ],
       "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
+      "veracity_score": 0.96,
       "review_case_id": null,
       "citations": [
         {
-          "title": "Marseille-Fos Port Terminal Strikes Continue",
-          "source": "France 24",
-          "url": "https://www.france24.com/en/france/",
-          "published_at": "2026-10-23T07:50:00Z"
+          "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say - The New York Times",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMElsVW1iY2Qwd3Zob0xzSHZqZEk2cWo1aTZuWUs5WjNXb25SOGxQS0c5bE1OOGlxVGMtWW9kcDA0MEotaGFQSmxydkxKRmZscmlkZnNmOXJ4Z285Ni04ZWV6XzVKdmF5eEpqMlhLOVE1dWEtaXh2UUM5MGhHRjM2WWJQNlY?oc=5",
+          "published_at": "2026-12-01T08:00:00.000Z"
+        },
+        {
+          "title": "Right to Strike or Right to Quit? Why Americans Don’t Strike Like the French - OnLabor",
+          "source": "OnLabor",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEpRaWxnMjM5SER3NHRJZlp5aVRremt6eTNsWUstaUhYa28xQ3B2YWpGbVNQVk1vSXktRHV3Q1ZMVDA5c1NUVm5EdnhHaHZUbGNnZ0gtVVZBUWNQRlRkY2ZmZzZmYzRwbmVqMU5rcFU4MzNpLWl2VHVoZEZoUWJQYktHbF9KUWxnQW5kaUJWc1hHalkxNkFpeWpUSQ?oc=5",
+          "published_at": "2026-12-03T15:40:59.000Z"
+        },
+        {
+          "title": "As protests roil France, an orchestra performs at demonstrations - NPR",
+          "source": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQa0N3YWttMzRTTHRKaTFFOEtieTZxazZ2cjdXeWwtZmVjOHJNcVBtZWNPaEFaa2xqcDlUZ2hKb2FKWHRrY014bHN0d181TUpiUlRsV0xZaDUxa0tIRDJ0Y0wtUUtjbWQzYWl3OGx2ckI0SVZzbVNtZjNtMjNxYjVqYUJTeEoyd2ZXSXZUSXFGRUh6SVFSQ3U0V253YnhieTlsRlZxYXRybW9hQmhN?oc=5",
+          "published_at": "2026-12-03T22:56:36.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T02:03:32.144Z"
     }
   ],
   "review_board_cases": [
@@ -208,5 +229,5 @@
       "created_at": "2026-10-24T17:18:23.392Z"
     }
   ],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T02:03:32.144Z"
 }

@@ -1,15 +1,15 @@
-# Daily Conflict & Turmoil Dossier: DR Congo (COD)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5 (Eastern DRC Armed Conflict & Militia Insurgency)
+# Daily Conflict & Turmoil Dossier: Democratic Republic of the Congo (COD)
+**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5
 
 ### 1. Executive Situational Overview
-Heavy fighting continues in North Kivu and South Kivu provinces between the Congolese Armed Forces (FARDC)/Wazalendo coalition and M23 rebels around Goma's northern and western approaches (Sake, Masisi, Lubero). Further north in Ituri and Beni, Allied Democratic Forces (ADF) and CODECO militias continue asymmetric attacks on civilian villages and gold-mining corridors.
+Daily multi-agent news scan for Democratic Republic of the Congo (COD) on 2026-12-06 analyzed 2 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **North Kivu (Goma–Sake–Masisi Corridor):** Artillery and mechanized clashes between M23 and FARDC/SAMIDRC forces threatening Goma's supply arteries.
-- **Beni–Ituri ADF & CODECO Insurgency Belt:** Asymmetric militia raids on rural agricultural and artisanal mining communities.
+- **Goma–Sake–Masisi M23 Frontline Corridor (North Kivu Province):** `armed_conflict` · Scale Tier 5 · Coverage 95 km (provincial_corridor) · Duration 1670d (entrenched) — Heavy artillery exchanges and hilltop battles around Sake, Masisi, and Lubero between M23 forces and FARDC/Wazalendo units.
+- **Ituri–Beni ADF & CODECO Militia Insurgency Zone (Ituri / Grand Nord Kivu):** `insurgency` · Scale Tier 4 · Coverage 110 km (provincial_corridor) · Duration 2550d (entrenched) — Guerrilla attacks by ADF and CODECO armed groups targeting rural communities and joint FARDC–UPDF Operation Shujaa patrols.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-More than 7.2 million people are internally displaced in eastern DRC, with Lushagala and Bulengo displacement camps on Goma's outskirts facing acute overcrowding and cholera risks.
+Ongoing security monitoring across North Kivu Province, Ituri / Grand Nord Kivu with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-Both conflict zones were verified directly against UN OCHA DRC and MONUSCO daily briefings with a 0.97 veracity score.
+Audited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.

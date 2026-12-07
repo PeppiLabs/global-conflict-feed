@@ -1,14 +1,14 @@
 # Daily Conflict & Turmoil Dossier: Ecuador (ECU)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
+**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Under an ongoing presidential declaration of "internal armed conflict," Ecuadorian Armed Forces and National Police conduct joint counter-insurgency sweeps against transnational narco-gangs in Guayaquil, Durán, Manabí, and Esmeraldas, alongside protests in Quito over rolling hydro-electric power blackouts.
+Daily multi-agent news scan for Ecuador (ECU) on 2026-12-06 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps (Guayas Province):** `insurgency` · Scale Tier 4 · 35 km radius (entrenched) — Joint military-police counter-terrorism operations targeting armed criminal groups in Guayaquil, Durán, and port terminals.
+- **Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps (Guayas Province):** `insurgency` · Scale Tier 3 · Coverage 20 km (metro_zone) · Duration 1018d (entrenched) — Joint military-police counter-terrorism operations targeting armed criminal groups in Guayaquil, Durán, and port terminals.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Militarized port and prison security perimeters in Guayas; civic protests in Quito over 8–12 hour electricity rationing.
+Ongoing security monitoring across Guayas Province with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-All 1 active zone(s) in Ecuador (ECU) were cross-checked by the Veracity Auditor against Reuters Americas and ACLED open-source reporting.
+Audited by the Veracity-Checking Auditor. 1 item ("Guayaquil–Durán Internal Armed Conflict & Joint Military Sweeps") was escalated to the 3-Agent Review Board (`case-ecu-mxchblj8`) and resolved via 3–0 BOARD_MODIFIED.

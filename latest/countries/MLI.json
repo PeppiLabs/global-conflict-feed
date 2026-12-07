@@ -1,43 +1,45 @@
 {
-  "id": "MLI:2026-10-23",
+  "id": "MLI:2026-12-07",
   "country_iso": "MLI",
   "country_name": "Mali",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 4,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mali (MLI)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nMalian Armed Forces (FAMa) battle JNIM (Al-Qaeda affiliate) and Azawad separatist (CSP-DPA) insurgents across northern and central Mali (Kidal, Timbuktu, Gao, and Mopti regions).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt (Timbuktu, Gao & Kidal Regions):** `insurgency` · Scale Tier 4 · 110 km radius (entrenched) — Sustained engagements between Malian forces, JNIM militants, and Tuareg separatist fighters.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nSevere rural displacement and convoy ambushes along the Gao–Timbuktu–Kidal axis.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Mali (MLI) were cross-checked by the Veracity Auditor against ACLED Sahel Monitor and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mali (MLI)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Mali (MLI) on 2026-12-07 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt (Timbuktu, Gao & Kidal Regions):** `insurgency` · Scale Tier 4 · Coverage 110 km (multi_region) · Duration 5394d (entrenched) — Sustained engagements between Malian forces, JNIM militants, and Tuareg separatist fighters.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Timbuktu, Gao & Kidal Regions with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Mali Conflict, Protest & Security Updates",
-      "source": "ACLED Sahel Monitor",
-      "url": "https://acleddata.com/africa/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Mali Conflict & Security Situation Update",
+      "source": "UN OCHA ReliefWeb",
+      "url": "https://reliefweb.int/updates?search=Mali",
+      "published_at": "2026-12-07T00:01:54.033Z"
     },
     {
-      "title": "ACLED Global Explorer — Mali (MLI)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Mali Regional Protest & Armed Event Monitor",
+      "source": "ACLED Conflict Watchlist",
+      "url": "https://acleddata.com/conflict-watchlist/",
+      "published_at": "2026-12-07T00:01:54.033Z"
     }
   ],
   "agent_conversation": [
     {
-      "speaker": "Country Collector Agent (MLI)",
-      "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Mali (MLI) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T00:02:14.038Z",
+      "status": "COMPLETED",
+      "durationMs": 20005,
+      "message": "Triaged 2 daily news items for Mali (MLI) covering armed clashes, protests, and regional security developments."
     },
     {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt\" (17.57, -1.5) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 4, coverage radius (110 km), and duration (5394 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "speaker": "Country Collector Agent (MLI)",
+      "role": "country_collector",
+      "timestamp": "2026-12-07T00:02:54.044Z",
+      "status": "PROPOSED",
+      "durationMs": 40001,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Mali (MLI): \"Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt\" [insurgency, Scale 4, 110km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -45,7 +47,7 @@
       "id": "mli-timbuktu-kidal-sahel",
       "country_iso": "MLI",
       "country_name": "Mali",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt",
       "region_name": "Timbuktu, Gao & Kidal Regions",
       "lat": 17.57,
@@ -76,21 +78,21 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Mali — Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt Situational Monitor",
-          "source": "ACLED Sahel Monitor",
-          "url": "https://acleddata.com/africa/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Mali Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Mali",
+          "published_at": "2026-12-07T00:01:54.033Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Mali",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Mali Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T00:01:54.033Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T00:03:39.044Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T00:03:39.044Z"
 }

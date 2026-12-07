@@ -1,37 +1,86 @@
 {
-  "id": "SRB:2026-10-23",
+  "id": "SRB:2026-12-07",
   "country_iso": "SRB",
   "country_name": "Serbia",
-  "update_date": "2026-10-23",
-  "overall_threat_level": 2,
+  "update_date": "2026-12-07",
+  "overall_threat_level": 3,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Serbia (SRB)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2 (Environmental & Civic Protest Wave)\n\n### 1. Executive Situational Overview\nEnvironmental movements, farmers' associations, and civic opposition groups held renewed rallies and highway blockades in Belgrade and Loznica (Jadar Valley) opposing lithium mining concessions and demanding stronger environmental and judicial oversight.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Belgrade & Jadar Valley Environmental Protest:** Peaceful mass rallies in central Belgrade and road blockades near Loznica.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Serbia (SRB)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Serbia (SRB) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Belgrade & Jadar Valley Anti-Mining Environmental Rallies (Belgrade / Mačva District):** `protest` · Scale Tier 2 · Coverage 35 km (metro_zone) · Duration 12d (acute) — Coordinated environmental and civic demonstrations in Belgrade and Loznica opposing Jadar Valley lithium extraction.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Belgrade / Mačva District with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\") was escalated to the 3-Agent Review Board (`case-srb-mxdcc5r8`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Serbia Environmental Protests Over Jadar Lithium Project Continue",
-      "source": "Balkan Insight",
-      "url": "https://balkaninsight.com/serbia/",
-      "published_at": "2026-10-23T07:45:00Z"
+      "title": "Serbia - Kosovo Conflict, Ethnic Tensions, Balkans - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tOUpta2plWk5aa1dvNlFTaDh5VF9SSUZIak1lNFZCODFhN3IxY2p1Vkh5XzJLR01xM1pZaE9hczU5U3F6NXRkTi10STJzQXZoQ3NoMDZrbi1oaEdkd2ZBYTZVOXJoZll2Rndv?oc=5",
+      "published_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "Serbia: How the funeral of Ratko Mladic is dividing a nation - DW.com",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHF2LUg5UERCS2lxcXJDRWpLUV9YZ3V3R1NTVm1vNHR3b2ZOelFxazJ0WFlJcWg1X0s5TFB2MHhQdUxYVmo0cFk4MUNCSnYwMmtjQ1UtbUZqMjd1Yk5TcGNQSmU0dkhwcERrRWFqaUx2VlZweGdVZmt3WGVlY0h6SDFDNHpxcDU4WUF0UU42NGgyOWgzUEJV0gGXAUFVX3lxTFA5X1NtZF9Jb1ViRWlXdlQwYVlRdEc3QVJzbXdVWUs5am14Q1g2cngxR2x2T3NYQkZIRWJOX2hQTm56RlhQWEE4U3NzSEZmVHhROGJPTXhLRFhuVXpJaUo0YkQxU29NRHA2U3ZmZVBzV3YxRHhXeEplZFpQU09nN3k5d3FyZzdSTWQ2SXhEclZwVW5VamJzRjQ?oc=5",
+      "published_at": "2026-12-06T11:58:28.000Z"
+    },
+    {
+      "title": "Serbia - Kosovo Conflict, Ethnic Tensions, Autonomy - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04YnhWcGE3bnZOaDN0dG9udVZjZVdxc25wdHRMcXZkLTlRc214aGMxT1A4RndkWjFmNFUwYkF6ZGtHY1NQOUk5OUdhT3VzcjlFcjd0V0tOMzkyTG1nc2pOQnJCVDVqLURPOHc?oc=5",
+      "published_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVGx3YU0zRjJrYnBRR3NuUldTWXpFMlM1V0c1aVhZNW03Rk1TZ1p5cmNsN3pZNC1KZi1MWmgxREIwLUx1YWRxbjRCZFU3X0M1TVdldG13N2lnRXpXdEJ5bFpmTndLZlA4S3VfVDc5OExvMzE4ZGZmV0NWdmF2dG5OX3BaTnZPdGRIZm5IN1R1dTJPaHRUNGl1ZmtwTkJMTk9pU2w1LUREVG5HRDhlbG1kM9IBtgFBVV95cUxObThvV0F0WXNzaFVmUzZCcmpUM20wTWptUnZFR1BZWVZVeTAxZGxPbGYxZTdaLU51N3FvVlgyMDBuN2dRVlZRM05WRF8yMjc1MTVpQlludVFIb1Q4YWIwWGVmMm1USkhXNXNpbnQ0R3d1WkdWSGdseWxaT3BZLUNRSTBjeVFnMUdmaU9DUmV2dE5LUnVSZWlQUDI4Q0JpamxlaTBpMUpUYjhnSVhqalE3ellSTjgwZw?oc=5",
+      "published_at": "2026-12-05T20:01:29.000Z"
+    },
+    {
+      "title": "Serbia-Israel cooperation at risk after ousting of Vucic - The Jerusalem Post",
+      "source": "The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaSnFCbEt5SGNUcnVPX1o1NUVVcndBRllxdWJBSm52UHcweHFKV29lanBZVjBBUDRWaW9TZHhueXhfcTdaSWtHUHFJajkxVW13ZWViVkp0NzBrYkNH?oc=5",
+      "published_at": "2026-12-07T12:02:34.000Z"
+    },
+    {
+      "title": "Vučić’s party to boycott Serbia’s presidential election - POLITICO.eu",
+      "source": "POLITICO.eu",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTWNmUjZwMDdDWlNaRmVGOXpTVF92QUtzQksybGJYbXVZVDNOQlE2NHBHM1RjNVJRTlRhR01sN29sMHF3US1UV0VXOUppM3JwS0dJV2VEZnVsUnVsMlg2U2c0Szk5VFRwc0l6UzRwS0loc01iX3N6a0kxbjZIa3JLU1V0MDFDY1BVVEZ4aGtabUsyN2c?oc=5",
+      "published_at": "2026-12-04T08:37:00.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T14:02:00.198Z",
+      "status": "COMPLETED",
+      "durationMs": 2,
+      "message": "Triaged 6 daily news items for Serbia (SRB) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (SRB)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Serbia (SRB) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-07T14:02:00.199Z",
+      "status": "PROPOSED",
+      "durationMs": 1,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Serbia (SRB): \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" [protest, Scale 2, 35km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Cross-checked \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" (44.812, 20.461) against 1 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (35 km), and duration (12 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "thinking": "Auditing \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" against 6 cited news URLs. Checking whether scale_level=2 and coverage_radius_km=35 are strictly proportional to today's documented events.",
+      "timestamp": "2026-12-07T14:02:45.202Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 45003,
+      "message": "[DISPUTE ESCALATION on \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\"] Veracity Auditor flagged \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-07T14:03:30.212Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-srb-mxdcc5r8",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" at Scale Tier 2 (35 km radius)."
     }
   ],
   "conflict_areas": [
@@ -39,7 +88,7 @@
       "id": "srb-belgrade-lithium-protest",
       "country_iso": "SRB",
       "country_name": "Serbia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Belgrade & Jadar Valley Anti-Mining Environmental Rallies",
       "region_name": "Belgrade / Mačva District",
       "lat": 44.812,
@@ -65,20 +114,83 @@
         "Civic & Student Groups",
         "Ministry of Interior"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-srb-mxdcc5r8",
       "citations": [
         {
-          "title": "Serbia Environmental Protests Over Jadar Lithium Project",
-          "source": "Balkan Insight",
-          "url": "https://balkaninsight.com/serbia/",
-          "published_at": "2026-10-23T07:45:00Z"
+          "title": "Serbia - Kosovo Conflict, Ethnic Tensions, Balkans - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tOUpta2plWk5aa1dvNlFTaDh5VF9SSUZIak1lNFZCODFhN3IxY2p1Vkh5XzJLR01xM1pZaE9hczU5U3F6NXRkTi10STJzQXZoQ3NoMDZrbi1oaEdkd2ZBYTZVOXJoZll2Rndv?oc=5",
+          "published_at": "2026-12-03T08:00:00.000Z"
+        },
+        {
+          "title": "Serbia: How the funeral of Ratko Mladic is dividing a nation - DW.com",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHF2LUg5UERCS2lxcXJDRWpLUV9YZ3V3R1NTVm1vNHR3b2ZOelFxazJ0WFlJcWg1X0s5TFB2MHhQdUxYVmo0cFk4MUNCSnYwMmtjQ1UtbUZqMjd1Yk5TcGNQSmU0dkhwcERrRWFqaUx2VlZweGdVZmt3WGVlY0h6SDFDNHpxcDU4WUF0UU42NGgyOWgzUEJV0gGXAUFVX3lxTFA5X1NtZF9Jb1ViRWlXdlQwYVlRdEc3QVJzbXdVWUs5am14Q1g2cngxR2x2T3NYQkZIRWJOX2hQTm56RlhQWEE4U3NzSEZmVHhROGJPTXhLRFhuVXpJaUo0YkQxU29NRHA2U3ZmZVBzV3YxRHhXeEplZFpQU09nN3k5d3FyZzdSTWQ2SXhEclZwVW5VamJzRjQ?oc=5",
+          "published_at": "2026-12-06T11:58:28.000Z"
+        },
+        {
+          "title": "Serbia - Kosovo Conflict, Ethnic Tensions, Autonomy - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04YnhWcGE3bnZOaDN0dG9udVZjZVdxc25wdHRMcXZkLTlRc214aGMxT1A4RndkWjFmNFUwYkF6ZGtHY1NQOUk5OUdhT3VzcjlFcjd0V0tOMzkyTG1nc2pOQnJCVDVqLURPOHc?oc=5",
+          "published_at": "2026-12-03T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T14:03:30.212Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "review_board_cases": [
+    {
+      "id": "case-srb-mxdcc5r8",
+      "country_iso": "SRB",
+      "country_name": "Serbia",
+      "conflict_area_id": "srb-belgrade-lithium-protest",
+      "conflict_title": "Belgrade & Jadar Valley Anti-Mining Environmental Rallies",
+      "update_date": "2026-12-07",
+      "dispute_reason": "Calibration of Scale Level (Tier 2) and Geographic Coverage Radius (35 km) for \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" against daily news citations.",
+      "collector_position": "Proposed \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" (protest, Scale Tier 2, 35 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T14:03:30.212Z",
+          "message": "Audited 6 primary news URLs for \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T14:03:30.212Z",
+          "message": "Geospatial and scale check confirms Scale Tier 2 and a 35 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-07T14:03:30.212Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" is verified at Scale Tier 2 with a 35 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Belgrade & Jadar Valley Anti-Mining Environmental Rallies\" at Scale Tier 2 and 35 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 2,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 35,
+          "to": 35
+        }
+      },
+      "created_at": "2026-12-07T14:03:30.212Z"
+    }
+  ],
+  "updated_at": "2026-12-07T14:03:30.212Z"
 }

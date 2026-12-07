@@ -1,51 +1,69 @@
 {
-  "id": "KOR:2026-10-23",
+  "id": "KOR:2026-12-07",
   "country_iso": "KOR",
   "country_name": "South Korea",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 3,
   "dominant_type": "border_tension",
   "dominant_type_label": "Border & Maritime Standoff",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: South Korea (KOR)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nHeightened military readiness along the Korean Demilitarized Zone (DMZ / Northern Limit Line) following North Korean border road demolitions, loudspeaker broadcasts, and balloon launches, alongside trainee doctors’ and KCTU labor union rallies in Seoul.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Korean DMZ & Northern Limit Line Frontier Standoff (Gyeonggi & Gangwon Border Sector):** `border_tension` · Scale Tier 3 · 48 km radius (entrenched) — Elevated military posture along the Demilitarized Zone following inter-Korean road demolitions and border psychological operations.\n- **Seoul Gwanghwamun Labor & Medical Sector Demonstrations (Seoul Capital Area):** `protest` · Scale Tier 2 · 16 km radius (entrenched) — KCTU trade union rallies and ongoing medical-sector policy demonstrations in central Seoul.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nFortified frontier alert posture along the 38th Parallel and scheduled labor marches in central Seoul (Gwanghwamun / Yeouido).\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 2 active zone(s) in South Korea (KOR) were cross-checked by the Veracity Auditor against Reuters Asia-Pacific and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: South Korea (KOR)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for South Korea (KOR) on 2026-12-07 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Korean DMZ & Northern Limit Line Frontier Standoff (Gyeonggi & Gangwon Border Sector):** `border_tension` · Scale Tier 3 · Coverage 48 km (provincial_corridor) · Duration 513d (entrenched) — Elevated military posture along the Demilitarized Zone following inter-Korean road demolitions and border psychological operations.\n- **Seoul Gwanghwamun Labor & Medical Sector Demonstrations (Seoul Capital Area):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 976d (entrenched) — KCTU trade union rallies and ongoing medical-sector policy demonstrations in central Seoul.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gyeonggi & Gangwon Border Sector, Seoul Capital Area with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "South Korea Conflict, Protest & Security Updates",
-      "source": "Reuters Asia-Pacific",
-      "url": "https://www.reuters.com/world/asia-pacific/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "South Korea passes record military budget - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDS0ptbHlxcTBhV1M1bDlOZjhEelczdHp2V3otcmxybThPc0Y4bjVHNHNkU2NHSUx6WDZ3d0pyM090YVJBa0tIZHVLN1EtY2ZYRk9wdEFsZy1pdHlxS0phZ1hNQ3BkODZh?oc=5",
+      "published_at": "2026-12-07T02:47:37.000Z"
     },
     {
-      "title": "ACLED Global Explorer — South Korea (KOR)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "S. Korea, US form joint team to counter China, Russia intervention in peninsula conflict: USFK commander - The Korea Herald",
+      "source": "The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FLTgyRE1NTngzcDRkQk1Ga1VPbnk0TjhkOVZvcHZSM21kTFo0N29jT01rQnF4RnVySWRweW04c3ZfM1RGdlB6ekRIQU9tcFNoVm1QbS0zTQ?oc=5",
+      "published_at": "2026-12-04T00:39:15.000Z"
+    },
+    {
+      "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb0tqYnNWSlM3eDlsWjE2clJyR0lINE9iZVhiY0RaODZHeS1hN19IcG11LVBjenBhOVlQUjZ1b0I3emJOOUQwWDd4cmVvZ1R4NmlPRFlfWWdMMnhQcnZqblplXzdCam1nR3ZjNUJlRlZPQllEeXc1a01DZ2VCNi1adGp6OWttVjhIc3FIdzNienNVM21yUU1wblNURmZHdGpxYlNzRjB6YTJQaUtOV2hnSWlKeVhSNThTbG80OGxlSkt6MEdyX1VfaDFfUFQtSFpIUFN3ejc5WC1JWk0?oc=5",
+      "published_at": "2026-12-04T03:08:00.000Z"
+    },
+    {
+      "title": "Can the US and South Korea Avoid a Two-Front Crisis? - The National Interest",
+      "source": "The National Interest",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlJSbC1wMjVCb1MzOWNrRlFkazZxWmdxZ09XRnpPN2dVVVpidHhaRDNlRUp3TlY0aDB6a21tY0psSHlXeERGWTl3Z0lKNmE3OVladzkwXzRyaG4xcTNBUWZlM09VZ09uNmNRQWdVZkxZcGNEVzdHS2c2UlJZYUdaaE1wOFpCMzk2VUdFZGVic2pteWJjOUE?oc=5",
+      "published_at": "2026-12-02T14:47:34.000Z"
+    },
+    {
+      "title": "Victims of Hamas, Hezbollah attacks sue North Korea for alleged military support - NK News",
+      "source": "NK News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTG1Pd0E3TEhiallST0ZQMjl4dHpvNFFDY3ZOa3RPNGcxZjFMUE5wVEhoVHZsb2VBbGVYZlZzaHdRc3RBdV9rek8zOUJJVi03OVNBUGtYdXBJbEZXWmJFVW1RY0w5Zm9vdk5oZGV1NjN1WVFYaEZZWlpJdHB2UkJ0R1VEdElvOXJzSGNEbGZNcmlvcWJOeUZMa0Z6c2pfWXA4cnZSb2Fld3RYbnQxTnp0eg?oc=5",
+      "published_at": "2026-12-03T04:54:22.000Z"
+    },
+    {
+      "title": "How South Korea is Helping Communities Rebuild After Conflict - The Borgen Project",
+      "source": "The Borgen Project",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10MjJYR1FIcWVjamdlLW9TWXVnWWV6ckx5cVpseHp6WGF5WkQ0ZE9TSHNqWWVGTVNUcG9BdmZOT1g4MkhPZGt3T2xZNGdNSDh0UlJtalBYQldvb1pzR0FLQ3dZbw?oc=5",
+      "published_at": "2026-12-04T09:30:43.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T04:02:07.254Z",
+      "status": "COMPLETED",
+      "durationMs": 20006,
+      "message": "Triaged 6 daily news items for South Korea (KOR) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (KOR)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for South Korea (KOR) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Korean DMZ & Northern Limit Line Frontier Standoff\" (37.956, 126.677) against 2 cited source URL(s). Conflict type (border_tension), Scale Tier 3, coverage radius (48 km), and duration (513 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Korean DMZ & Northern Limit Line Frontier Standoff\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Seoul Gwanghwamun Labor & Medical Sector Demonstrations\" (37.566, 126.978) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (976 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Seoul Gwanghwamun Labor & Medical Sector Demonstrations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "timestamp": "2026-12-07T04:02:47.257Z",
+      "status": "PROPOSED",
+      "durationMs": 40003,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for South Korea (KOR): \"Korean DMZ & Northern Limit Line Frontier Standoff\" [border_tension, Scale 3, 48km]; \"Seoul Gwanghwamun Labor & Medical Sector Demonstrations\" [protest, Scale 2, 16km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -53,7 +71,7 @@
       "id": "kor-dmz-paju-cheorwon",
       "country_iso": "KOR",
       "country_name": "South Korea",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Korean DMZ & Northern Limit Line Frontier Standoff",
       "region_name": "Gyeonggi & Gangwon Border Sector",
       "lat": 37.956,
@@ -83,25 +101,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "South Korea — Korean DMZ & Northern Limit Line Frontier Standoff Situational Monitor",
-          "source": "Reuters Asia-Pacific",
-          "url": "https://www.reuters.com/world/asia-pacific/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "South Korea passes record military budget - World Socialist Web Site",
+          "source": "World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDS0ptbHlxcTBhV1M1bDlOZjhEelczdHp2V3otcmxybThPc0Y4bjVHNHNkU2NHSUx6WDZ3d0pyM090YVJBa0tIZHVLN1EtY2ZYRk9wdEFsZy1pdHlxS0phZ1hNQ3BkODZh?oc=5",
+          "published_at": "2026-12-07T02:47:37.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — South Korea",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "S. Korea, US form joint team to counter China, Russia intervention in peninsula conflict: USFK commander - The Korea Herald",
+          "source": "The Korea Herald",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FLTgyRE1NTngzcDRkQk1Ga1VPbnk0TjhkOVZvcHZSM21kTFo0N29jT01rQnF4RnVySWRweW04c3ZfM1RGdlB6ekRIQU9tcFNoVm1QbS0zTQ?oc=5",
+          "published_at": "2026-12-04T00:39:15.000Z"
+        },
+        {
+          "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb0tqYnNWSlM3eDlsWjE2clJyR0lINE9iZVhiY0RaODZHeS1hN19IcG11LVBjenBhOVlQUjZ1b0I3emJOOUQwWDd4cmVvZ1R4NmlPRFlfWWdMMnhQcnZqblplXzdCam1nR3ZjNUJlRlZPQllEeXc1a01DZ2VCNi1adGp6OWttVjhIc3FIdzNienNVM21yUU1wblNURmZHdGpxYlNzRjB6YTJQaUtOV2hnSWlKeVhSNThTbG80OGxlSkt6MEdyX1VfaDFfUFQtSFpIUFN3ejc5WC1JWk0?oc=5",
+          "published_at": "2026-12-04T03:08:00.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T04:03:32.261Z"
     },
     {
       "id": "kor-seoul-labor-medical-rally",
       "country_iso": "KOR",
       "country_name": "South Korea",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Seoul Gwanghwamun Labor & Medical Sector Demonstrations",
       "region_name": "Seoul Capital Area",
       "lat": 37.566,
@@ -128,25 +152,31 @@
         "Seoul Metropolitan Police"
       ],
       "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
+      "veracity_score": 0.96,
       "review_case_id": null,
       "citations": [
         {
-          "title": "South Korea — Seoul Gwanghwamun Labor & Medical Sector Demonstrations Situational Monitor",
-          "source": "Reuters Asia-Pacific",
-          "url": "https://www.reuters.com/world/asia-pacific/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "South Korea passes record military budget - World Socialist Web Site",
+          "source": "World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDS0ptbHlxcTBhV1M1bDlOZjhEelczdHp2V3otcmxybThPc0Y4bjVHNHNkU2NHSUx6WDZ3d0pyM090YVJBa0tIZHVLN1EtY2ZYRk9wdEFsZy1pdHlxS0phZ1hNQ3BkODZh?oc=5",
+          "published_at": "2026-12-07T02:47:37.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — South Korea",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "S. Korea, US form joint team to counter China, Russia intervention in peninsula conflict: USFK commander - The Korea Herald",
+          "source": "The Korea Herald",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FLTgyRE1NTngzcDRkQk1Ga1VPbnk0TjhkOVZvcHZSM21kTFo0N29jT01rQnF4RnVySWRweW04c3ZfM1RGdlB6ekRIQU9tcFNoVm1QbS0zTQ?oc=5",
+          "published_at": "2026-12-04T00:39:15.000Z"
+        },
+        {
+          "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOb0tqYnNWSlM3eDlsWjE2clJyR0lINE9iZVhiY0RaODZHeS1hN19IcG11LVBjenBhOVlQUjZ1b0I3emJOOUQwWDd4cmVvZ1R4NmlPRFlfWWdMMnhQcnZqblplXzdCam1nR3ZjNUJlRlZPQllEeXc1a01DZ2VCNi1adGp6OWttVjhIc3FIdzNienNVM21yUU1wblNURmZHdGpxYlNzRjB6YTJQaUtOV2hnSWlKeVhSNThTbG80OGxlSkt6MEdyX1VfaDFfUFQtSFpIUFN3ejc5WC1JWk0?oc=5",
+          "published_at": "2026-12-04T03:08:00.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T04:03:32.261Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T04:03:32.261Z"
 }

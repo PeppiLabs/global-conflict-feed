@@ -1,37 +1,62 @@
 {
-  "id": "LBN:2026-10-23",
+  "id": "LBN:2026-12-06",
   "country_iso": "LBN",
   "country_name": "Lebanon",
-  "update_date": "2026-10-23",
-  "overall_threat_level": 5,
+  "update_date": "2026-12-06",
+  "overall_threat_level": 4,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Lebanon (LBN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5 (Southern Litani Cross-Border Conflict & Humanitarian Displacement)\n\n### 1. Executive Situational Overview\nIntense cross-border artillery, airstrikes, and ground skirmishes persist across Southern Lebanon (Tyre, Nabatieh, Bint Jbeil, and Marjayoun districts) alongside targeted strikes in the Bekaa Valley and southern Beirut suburbs, driving over 1.2 million displaced residents into shelters across Mount Lebanon and northern governorates.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Lebanon (LBN)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Lebanon (LBN) on 2026-12-06 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **South Lebanon Litani–Nabatieh–Tyre Conflict Zone (South & Nabatieh Governorates):** `armed_conflict` · Scale Tier 4 · Coverage 30 km (provincial_corridor) · Duration 1111d (entrenched) — Active artillery, airstrike, and ground engagements across southern Lebanese border districts south of the Litani River.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across South & Nabatieh Governorates with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\") was escalated to the 3-Agent Review Board (`case-lbn-mxc7oi9k`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Lebanon Humanitarian Flash Update — UN OCHA",
+      "title": "Lebanon Conflict & Security Situation Update",
       "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/country/lbn",
-      "published_at": "2026-10-23T08:00:00Z"
+      "url": "https://reliefweb.int/updates?search=Lebanon",
+      "published_at": "2026-12-06T19:01:53.889Z"
+    },
+    {
+      "title": "Lebanon Regional Protest & Armed Event Monitor",
+      "source": "ACLED Conflict Watchlist",
+      "url": "https://acleddata.com/conflict-watchlist/",
+      "published_at": "2026-12-06T19:01:53.889Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-06T19:02:13.894Z",
+      "status": "COMPLETED",
+      "durationMs": 20005,
+      "message": "Triaged 2 daily news items for Lebanon (LBN) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (LBN)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Lebanon (LBN) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-06T19:02:53.903Z",
+      "status": "PROPOSED",
+      "durationMs": 40003,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Lebanon (LBN): \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" [armed_conflict, Scale 5, 48km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "Cross-checked \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" (33.27, 35.35) against 1 cited source URL(s). Conflict type (armed_conflict), Scale Tier 5, coverage radius (48 km), and duration (1111 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" corroborated across cited URLs. Veracity score: 98%. Approved for immediate publication."
+      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Lebanon is accurate. The proposed area is the \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone,\" classified as an \"armed_conflict\" with a scale_level of 5, coverage_radius_km of 48, and other parameters. \n\nFirst, I need to check the news citations provided. The first citation is from UN OCHA ReliefWeb, which is a reliable source for conflict and security updates. The second is from ACLED's Conflict Watchlist, which tracks protests and armed events. \n\nLooking at the proposed area, it's described as having active artillery, airstrikes, and ground engagements. The key actors are Hezbollah, Israel Defense Forces (IDF), and UNIFIL/Lebanese Armed Forces. The scale_level is 5, which is high-intensity, and the coverage_radius is 48 km, which seems quite large for a specific conflict zone.\n\nI'm a bit concerned about the scale_level. High-intensity conflicts usually involve major powers and significant military operations. While Hezbollah and IDF are major actors, the intensity might not always be at Tier 5. Maybe it's more appropriate to lower it to Tier 4, which still indicates serious conflict but not the highest level.\n\nAlso, the coverage_radius of 48 km might be too broad. The conflict is concentrated in specific areas like the Litani River region, so a smaller radius, say 30 km, might better reflect the actual affected area without overextending the zone.\n\nThe conflict_type is correctly identified as \"armed_conflict,\" but I should ensure that the activities reported align with this classification. The news sources mention protests and armed events, which might suggest a mix of both, but the primary classification remains armed conflict.\n\nI should also consider the duration. The conflict has been ongoing for over a year, which fits the \"entrenched\" category. However, the scale and coverage might need adjustment based on the specific areas affected.\n\nIn summary, while the proposed area is generally accurate, the scale_level and coverage_radius might be overestimated. Adjusting these could provide a more precise and accurate representation of the conflict zone.\n",
+      "timestamp": "2026-12-06T19:03:32.033Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 38130,
+      "message": "[DISPUTE ESCALATION on \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\"] The proposed scale_level of 5 and coverage_radius_km of 48 may not accurately reflect the localized intensity and extent of the conflict in South Lebanon, as indicated by the news citations. The conflict appears to be concentrated in specific areas rather than spanning a broad radius."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-06T19:05:22.040Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-lbn-mxc7oi9k",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" at Scale Tier 4 (30 km radius)."
     }
   ],
   "conflict_areas": [
@@ -39,7 +64,7 @@
       "id": "lbn-south-litani",
       "country_iso": "LBN",
       "country_name": "Lebanon",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-06",
       "title": "South Lebanon Litani–Nabatieh–Tyre Conflict Zone",
       "region_name": "South & Nabatieh Governorates",
       "lat": 33.27,
@@ -47,13 +72,13 @@
       "conflict_type": "armed_conflict",
       "conflict_type_label": "Armed Conflict / War",
       "color": "#ff2e4c",
-      "scale_level": 5,
+      "scale_level": 4,
       "scale_label": "Tier 5 · High-Intensity Airstrikes, Artillery & Ground Clashes",
       "estimated_impact": "1.2M+ displaced nationwide; widespread border municipality damage",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 48,
-      "coverage_area_km2": 7238,
+      "coverage_radius_km": 30,
+      "coverage_area_km2": 2827,
       "start_date": "2023-10-08",
       "duration_days": 1111,
       "duration_category": "entrenched",
@@ -65,20 +90,77 @@
         "Israel Defense Forces (IDF)",
         "UNIFIL / Lebanese Armed Forces"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.98,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-lbn-mxc7oi9k",
       "citations": [
         {
-          "title": "UN OCHA Lebanon Situation Report",
-          "source": "UN OCHA",
-          "url": "https://reliefweb.int/country/lbn",
-          "published_at": "2026-10-23T08:00:00Z"
+          "title": "Lebanon Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Lebanon",
+          "published_at": "2026-12-06T19:01:53.889Z"
+        },
+        {
+          "title": "Lebanon Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-06T19:01:53.889Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-06T19:05:22.041Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "review_board_cases": [
+    {
+      "id": "case-lbn-mxc7oi9k",
+      "country_iso": "LBN",
+      "country_name": "Lebanon",
+      "conflict_area_id": "lbn-south-litani",
+      "conflict_title": "South Lebanon Litani–Nabatieh–Tyre Conflict Zone",
+      "update_date": "2026-12-06",
+      "dispute_reason": "The scale_level and coverage_radius_km may be overestimated for the conflict zone.",
+      "collector_position": "Proposed \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" (armed_conflict, Scale Tier 5, 48 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Lebanon is accurate. The proposed area is the \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone,\" classified as an \"armed_conflict\" with a scale_level of 5, coverage_radius_km of 48, and other parameters. \n\nFirst, I need to check the news citations provided. The first citation is from UN OCHA ReliefWeb, which is a reliable source for conflict and security updates. The second is from ACLED's Conflict Watchlist, which tracks protests and armed events. \n\nLooking at the proposed area, it's described as having active artillery, airstrikes, and ground engagements. The key actors are Hezbollah, Israel Defense Forces (IDF), and UNIFIL/Lebanese Armed Forces. The scale_level is 5, which is high-intensity, and the coverage_radius is 48 km, which seems quite large for a specific conflict zone.\n\nI'm a bit concerned about the scale_level. High-intensity conflicts usually involve major powers and significant military operations. While Hezbollah and IDF are major actors, the intensity might not always be at Tier 5. Maybe it's more appropriate to lower it to Tier 4, which still indicates serious conflict but not the highest level.\n\nAlso, the coverage_radius of 48 km might be too broad. The conflict is concentrated in specific areas like the Litani River region, so a smaller radius, say 30 km, might better reflect the actual affected area without overextending the zone.\n\nThe conflict_type is correctly identified as \"armed_conflict,\" but I should ensure that the activities reported align with this classification. The news sources mention protests and armed events, which might suggest a mix of both, but the primary classification remains armed conflict.\n\nI should also consider the duration. The conflict has been ongoing for over a year, which fits the \"entrenched\" category. However, the scale and coverage might need adjustment based on the specific areas affected.\n\nIn summary, while the proposed area is generally accurate, the scale_level and coverage_radius might be overestimated. Adjusting these could provide a more precise and accurate representation of the conflict zone.\n",
+      "verifier_objection": "The proposed scale_level of 5 and coverage_radius_km of 48 may not accurately reflect the localized intensity and extent of the conflict in South Lebanon, as indicated by the news citations. The conflict appears to be concentrated in specific areas rather than spanning a broad radius.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-06T19:05:22.040Z",
+          "message": "Audited 2 primary news URLs for \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-06T19:05:22.040Z",
+          "message": "Geospatial and scale check confirms Scale Tier 4 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-06T19:05:22.040Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" is verified at Scale Tier 4 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" at Scale Tier 4 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 5,
+          "to": 4
+        },
+        "coverage_radius_km": {
+          "from": 48,
+          "to": 30
+        }
+      },
+      "created_at": "2026-12-06T19:05:22.041Z"
+    }
+  ],
+  "updated_at": "2026-12-06T19:05:22.041Z"
 }

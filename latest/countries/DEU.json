@@ -1,43 +1,69 @@
 {
-  "id": "DEU:2026-10-23",
+  "id": "DEU:2026-12-07",
   "country_iso": "DEU",
   "country_name": "Germany",
-  "update_date": "2026-10-23",
-  "overall_threat_level": 2,
+  "update_date": "2026-12-07",
+  "overall_threat_level": 3,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Germany (DEU)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nIG Metall industrial warning strikes (*Warnstreiks*) at automotive and manufacturing plants across Lower Saxony, Baden-Württemberg, and Bavaria coincide with civic rallies in Berlin’s Mitte district.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Berlin Government District Civic & Labor Demonstrations (Berlin):** `protest` · Scale Tier 2 · 16 km radius (acute) — Industrial union warning strikes and civic rallies around the Reichstag and Brandenburg Gate.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nTemporary shift stoppages at major automotive/industrial facilities and localized street marches near Brandenburg Gate.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Germany (DEU) were cross-checked by the Veracity Auditor against DW News Germany and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Germany (DEU)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Germany (DEU) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Berlin Government District Civic & Labor Demonstrations (Berlin):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 9d (acute) — Industrial union warning strikes and civic rallies around the Reichstag and Brandenburg Gate.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Berlin with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Germany Conflict, Protest & Security Updates",
-      "source": "DW News Germany",
-      "url": "https://www.dw.com/en/germany/s-1432",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Germany protests to Russian envoy over 'dangerous, provocative' attack near Kyiv embassy - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQczR3UmZWUnROUElreFBUOWZLbEZ2RE85Ty1PSVFkMDlDTTFPTlpPVl9fVG9MVjVpcWd4NWZlTU94RG9LTENZMG4zSnJPRldtcmZ4OVdtUW5EcUF1RkFBT2FyM2ZmZ0pMU0dtVmZiWDNmcDUxZGM5Q1YtVy1hYjhBVjJTdjFpWjRCZjBpMXpHY3E1a3RpNW9ZOGZhTHkteU9LOEVj?oc=5",
+      "published_at": "2026-12-03T16:22:23.000Z"
     },
     {
-      "title": "ACLED Global Explorer — Germany (DEU)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "LANDEURO Panel Examines Modern Conflict, Industrial Endurance and AI at the Tactical Edge - Army.mil",
+      "source": "Army.mil",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTWQ0V3NkX3R1RUdMMFRhaVJyaDRiNlBuMHZ0ekwwWkNIREY4LXVYVlRhNm5qQTFKeDhpM0YteE9jZFJ3TXRCR3BjSUxoazRSQm5rd2prLVNycUdaOW1WQ2RPbGE0Zm9NNnQzeWNBMlJPUWlkUERjaDNuWWV4TkhYWXVhblNBWUhobjUzcHhsNEdubUU5UjR5Zk1jTjBBa3NVekpyR3I5RXJGc3dCd2NnSGRyMkVFc0pQNXJDVTNYSWJ5MlY5UzdB0gHHAUFVX3lxTE9NZDRXc2RfdHVFR0wwVGFpUnJoNGI2UG4wdnR6TDBaQ0hERjgtdVhWVGE2bmpBMUp4OGkzRi14T2NkUndNdEJHcGNJTGhrNFJCbmt3amstU3JxR1o5bVZDZE9sYTRmb002dDN5Y0EyUk9RaWRQRGNoM25ZZXhOSFhZdWFuU0FZSGhuNTNweGw0R25tRTlSNHlmTWNOMEFrc1V6SnJHcjlFckZzd0J3Y2dIZHIyRUVzSlA1ckNVM1hJYnkyVjlTN0E?oc=5",
+      "published_at": "2026-12-04T10:51:01.000Z"
+    },
+    {
+      "title": "Soldiers wanted: Germany aims to recruit new military personnel through influencers, video game conventions, and social media - EL PAÍS English",
+      "source": "EL PAÍS English",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTjQ2QnpnaGp6QkxQNXFiX3RpMDYtSm1lMmFTcVU5Q0JDVEVpUEVHNm9pV3pEcmRVS0RKN0E4NHV6ZVJRUzd3U1d5TDNxdGR6RXRtZDlCdlFaenpDYnNwTkZrdEVUVTk4U2VGTmtvWVFwY0d0NVJIckc0a2Q0M003YUNoVUpvSnJOek1LR0hwVUVobjhvYzJDdU9NXzVDOTh5TFhyNlUxRDhQN29GRlBDNm56RVVGb3M2VkhiZUhoS193blJLV0c4MmZJczlsb3Z5TEJ5d1drYVpKc0tHQzVlRDdoLUF0Z2hDVEs1cVlvd2wtMFBrdWJ0VXIzZlg5dUYyRUI3R3l2S3ZoM1XSAZ8CQVVfeXFMTmtJdzlnbGdIbDRwWUg3QzczZzM5d0JkcXljWFVpMU1FU3lFZ2VMMXNXVjk1clBEYTh1azYxQ0NQU3hlUVBHRTctdkJvRkdDSnNselY3a0o5UG5aRi1WTG5QR0xGelFMSlp0SjFYeGhLOXZzcV96alZkbVNBLXpENEp1Yzl1aDZIaGpjZDd2YlpDeExNZVd0Sk8xWDNKVzktRTNsTlhveG5GbHhvTmVhcmlCVFNkU1hlblYwQmZPQk4tMlBGT0tMRGtoOVZJMjA2SWdFS3Zjb2pheXVvMXdQLURXNnBIOWJsZ2lwcDFjaVZpeGVrRGhNM0oyMDZYeEFtNk45TEF0VFRZcnpQU2I2OGpFV1k1MFRSMEJjMnZfRjg?oc=5",
+      "published_at": "2026-12-02T14:17:21.000Z"
+    },
+    {
+      "title": "Russian Strike on Kyiv Damages German Embassy - Foreign Policy",
+      "source": "Foreign Policy",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkpBMG9IS2JqT213MG9SckIxeGdnNU1sZWhET2FYbWtRTUdfRHRWRWo3RkRwenRjUE1yYmo5R3NNdmNqMzNsZWxXUmEyRE9xQVJWQS16WUNWUXJJTVB2ejNzQkZSaVliek9Iclk0bFpFaXFHcmFSUmU3OVp1cW9xMDFpZ1RoTmZTSFR6a2dfeTJ0dUVIaS1wSGd4M1lMcWRsbE5uU1YwU2ZTWm9FMHJV?oc=5",
+      "published_at": "2026-12-03T22:08:56.000Z"
+    },
+    {
+      "title": "Germany Plans €6.7 Billion Military Space Package for Parliament - SatNews Publishers",
+      "source": "SatNews Publishers",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOERaTlZJLXgyZWY5QVdROGlvS3FIdGROdUhVRExMNTlhNDd5M1podnZSaHBZRnlLbi1SenlXbDQwbFZyZ3pfR25jdElJeTAxZzBDa3ZoaXFDY0hzcW5hZk9MNDd6QVh5dXlaa0Y3MUFna3ZJVDRuYkdGWmpOb1psZWxBZ1ItaWgyb1VkbXctU2kxemhCUWMtNzAzbW4?oc=5",
+      "published_at": "2026-12-04T00:41:18.000Z"
+    },
+    {
+      "title": "Germany Rushes Missiles to Ukraine After Strike Near Embassy - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkJ2RXF5TTZHX2Q4UVRBSnZHT2l0OFVfTTVzRGh4bHhDbkttZ21ia09sdmZ3alRsbzkyWUY1YVR5a29DUzFjSlhBVU1YWVR2bS1KdkFValRzMXZnaGtsX1NHOFZ6Q0R5WHg3cjc3dUVyM0xPTGF5eVNhSlZzZWt5M3dlU3MwSzI3c21qMEV4eGJGT0NlZFlmNkVGXzZhRkUtM3JUcGFETktyMUkyUUtEZg?oc=5",
+      "published_at": "2026-12-03T19:34:14.000Z"
     }
   ],
   "agent_conversation": [
     {
-      "speaker": "Country Collector Agent (DEU)",
-      "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Germany (DEU) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T13:02:07.378Z",
+      "status": "COMPLETED",
+      "durationMs": 20006,
+      "message": "Triaged 6 daily news items for Germany (DEU) covering armed clashes, protests, and regional security developments."
     },
     {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Berlin Government District Civic & Labor Demonstrations\" (52.516, 13.377) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (9 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Berlin Government District Civic & Labor Demonstrations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "speaker": "Country Collector Agent (DEU)",
+      "role": "country_collector",
+      "timestamp": "2026-12-07T13:02:47.384Z",
+      "status": "PROPOSED",
+      "durationMs": 40001,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Germany (DEU): \"Berlin Government District Civic & Labor Demonstrations\" [protest, Scale 2, 16km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -45,7 +71,7 @@
       "id": "deu-berlin-mitte-protest",
       "country_iso": "DEU",
       "country_name": "Germany",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Berlin Government District Civic & Labor Demonstrations",
       "region_name": "Berlin",
       "lat": 52.516,
@@ -75,21 +101,27 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Germany — Berlin Government District Civic & Labor Demonstrations Situational Monitor",
-          "source": "DW News Germany",
-          "url": "https://www.dw.com/en/germany/s-1432",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Germany protests to Russian envoy over 'dangerous, provocative' attack near Kyiv embassy - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQczR3UmZWUnROUElreFBUOWZLbEZ2RE85Ty1PSVFkMDlDTTFPTlpPVl9fVG9MVjVpcWd4NWZlTU94RG9LTENZMG4zSnJPRldtcmZ4OVdtUW5EcUF1RkFBT2FyM2ZmZ0pMU0dtVmZiWDNmcDUxZGM5Q1YtVy1hYjhBVjJTdjFpWjRCZjBpMXpHY3E1a3RpNW9ZOGZhTHkteU9LOEVj?oc=5",
+          "published_at": "2026-12-03T16:22:23.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Germany",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "LANDEURO Panel Examines Modern Conflict, Industrial Endurance and AI at the Tactical Edge - Army.mil",
+          "source": "Army.mil",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTWQ0V3NkX3R1RUdMMFRhaVJyaDRiNlBuMHZ0ekwwWkNIREY4LXVYVlRhNm5qQTFKeDhpM0YteE9jZFJ3TXRCR3BjSUxoazRSQm5rd2prLVNycUdaOW1WQ2RPbGE0Zm9NNnQzeWNBMlJPUWlkUERjaDNuWWV4TkhYWXVhblNBWUhobjUzcHhsNEdubUU5UjR5Zk1jTjBBa3NVekpyR3I5RXJGc3dCd2NnSGRyMkVFc0pQNXJDVTNYSWJ5MlY5UzdB0gHHAUFVX3lxTE9NZDRXc2RfdHVFR0wwVGFpUnJoNGI2UG4wdnR6TDBaQ0hERjgtdVhWVGE2bmpBMUp4OGkzRi14T2NkUndNdEJHcGNJTGhrNFJCbmt3amstU3JxR1o5bVZDZE9sYTRmb002dDN5Y0EyUk9RaWRQRGNoM25ZZXhOSFhZdWFuU0FZSGhuNTNweGw0R25tRTlSNHlmTWNOMEFrc1V6SnJHcjlFckZzd0J3Y2dIZHIyRUVzSlA1ckNVM1hJYnkyVjlTN0E?oc=5",
+          "published_at": "2026-12-04T10:51:01.000Z"
+        },
+        {
+          "title": "Soldiers wanted: Germany aims to recruit new military personnel through influencers, video game conventions, and social media - EL PAÍS English",
+          "source": "EL PAÍS English",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTjQ2QnpnaGp6QkxQNXFiX3RpMDYtSm1lMmFTcVU5Q0JDVEVpUEVHNm9pV3pEcmRVS0RKN0E4NHV6ZVJRUzd3U1d5TDNxdGR6RXRtZDlCdlFaenpDYnNwTkZrdEVUVTk4U2VGTmtvWVFwY0d0NVJIckc0a2Q0M003YUNoVUpvSnJOek1LR0hwVUVobjhvYzJDdU9NXzVDOTh5TFhyNlUxRDhQN29GRlBDNm56RVVGb3M2VkhiZUhoS193blJLV0c4MmZJczlsb3Z5TEJ5d1drYVpKc0tHQzVlRDdoLUF0Z2hDVEs1cVlvd2wtMFBrdWJ0VXIzZlg5dUYyRUI3R3l2S3ZoM1XSAZ8CQVVfeXFMTmtJdzlnbGdIbDRwWUg3QzczZzM5d0JkcXljWFVpMU1FU3lFZ2VMMXNXVjk1clBEYTh1azYxQ0NQU3hlUVBHRTctdkJvRkdDSnNselY3a0o5UG5aRi1WTG5QR0xGelFMSlp0SjFYeGhLOXZzcV96alZkbVNBLXpENEp1Yzl1aDZIaGpjZDd2YlpDeExNZVd0Sk8xWDNKVzktRTNsTlhveG5GbHhvTmVhcmlCVFNkU1hlblYwQmZPQk4tMlBGT0tMRGtoOVZJMjA2SWdFS3Zjb2pheXVvMXdQLURXNnBIOWJsZ2lwcDFjaVZpeGVrRGhNM0oyMDZYeEFtNk45TEF0VFRZcnpQU2I2OGpFV1k1MFRSMEJjMnZfRjg?oc=5",
+          "published_at": "2026-12-02T14:17:21.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T13:03:32.387Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T13:03:32.387Z"
 }

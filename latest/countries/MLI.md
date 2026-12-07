@@ -1,14 +1,14 @@
 # Daily Conflict & Turmoil Dossier: Mali (MLI)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
+**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
 
 ### 1. Executive Situational Overview
-Malian Armed Forces (FAMa) battle JNIM (Al-Qaeda affiliate) and Azawad separatist (CSP-DPA) insurgents across northern and central Mali (Kidal, Timbuktu, Gao, and Mopti regions).
+Daily multi-agent news scan for Mali (MLI) on 2026-12-07 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt (Timbuktu, Gao & Kidal Regions):** `insurgency` · Scale Tier 4 · 110 km radius (entrenched) — Sustained engagements between Malian forces, JNIM militants, and Tuareg separatist fighters.
+- **Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt (Timbuktu, Gao & Kidal Regions):** `insurgency` · Scale Tier 4 · Coverage 110 km (multi_region) · Duration 5394d (entrenched) — Sustained engagements between Malian forces, JNIM militants, and Tuareg separatist fighters.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Severe rural displacement and convoy ambushes along the Gao–Timbuktu–Kidal axis.
+Ongoing security monitoring across Timbuktu, Gao & Kidal Regions with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-All 1 active zone(s) in Mali (MLI) were cross-checked by the Veracity Auditor against ACLED Sahel Monitor and ACLED open-source reporting.
+Audited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.

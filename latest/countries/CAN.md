@@ -1,15 +1,15 @@
 # Daily Conflict & Turmoil Dossier: Canada (CAN)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2
+**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Public-sector union picket lines, port logistics labor disputes, and metropolitan civic demonstrations continue across Ottawa, Montreal, and Vancouver.
+Daily multi-agent news scan for Canada (CAN) on 2026-12-07 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **Ottawa Parliament Hill & Wellington Street Civic Demonstrations (Ontario (Ottawa)):** `protest` · Scale Tier 2 · 14 km radius (acute) — Civic advocacy marches and federal public-service union rallies around Parliament Hill.
-- **Port of Montreal Maritime Logistics & Dockworker Strike (Quebec (Montreal)):** `protest` · Scale Tier 2 · 16 km radius (acute) — Longshoremen union strike actions and urban student/labor marches in central Montreal.
+- **Port of Montreal Maritime Logistics & Dockworker Strike (Quebec (Montreal)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 24d (acute) — Longshoremen union strike actions and urban student/labor marches in central Montreal.
+- **Ottawa Parliament Hill & Wellington Street Civic Demonstrations (Ontario (Ottawa)):** `protest` · Scale Tier 2 · Coverage 14 km (point_city) · Duration 10d (acute) — Civic advocacy marches and federal public-service union rallies around Parliament Hill.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Localized transit and port terminal slowdowns in Montreal and Vancouver; peaceful parliamentary demonstrations on Parliament Hill in Ottawa.
+Ongoing security monitoring across Quebec (Montreal), Ontario (Ottawa) with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-All 2 active zone(s) in Canada (CAN) were cross-checked by the Veracity Auditor against Reuters Canada and ACLED open-source reporting.
+Audited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.

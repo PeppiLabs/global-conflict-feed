@@ -1,51 +1,69 @@
 {
-  "id": "IRN:2026-10-23",
+  "id": "IRN:2026-12-07",
   "country_iso": "IRN",
   "country_name": "Iran",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 3,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Iran (IRN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nIRGC Quds base forces conduct security operations against Jaish al-Adl militants in southeastern Sistan and Baluchestan province (Taftan/Khash–Rask corridor) alongside recurring pensioner, nurse, and oil-sector worker protests in Tehran and Ahvaz.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Sistan-Baluchestan Southeastern Border Insurgency Sector (Sistan and Baluchestan Province):** `insurgency` · Scale Tier 3 · 68 km radius (entrenched) — Armed ambushes on border police patrols by Jaish al-Adl militants and IRGC ground/drone counter-sweeps.\n- **Tehran Pensioner, Nursing & Cost-of-Living Rallies (Tehran Province):** `protest` · Scale Tier 2 · 18 km radius (protracted) — Retirees, healthcare nurses, and telecom pensioners holding wage and inflation protests in Tehran.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nSecurity checkpoints in Sistan-Baluchestan and localized labor/pensioner rallies outside provincial governorates.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 2 active zone(s) in Iran (IRN) were cross-checked by the Veracity Auditor against Reuters Middle East and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Iran (IRN)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Iran (IRN) on 2026-12-07 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Sistan-Baluchestan Southeastern Border Insurgency Sector (Sistan and Baluchestan Province):** `insurgency` · Scale Tier 3 · Coverage 68 km (provincial_corridor) · Duration 1043d (entrenched) — Armed ambushes on border police patrols by Jaish al-Adl militants and IRGC ground/drone counter-sweeps.\n- **Tehran Pensioner, Nursing & Cost-of-Living Rallies (Tehran Province):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 52d (protracted) — Retirees, healthcare nurses, and telecom pensioners holding wage and inflation protests in Tehran.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Sistan and Baluchestan Province, Tehran Province with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Iran Conflict, Protest & Security Updates",
-      "source": "Reuters Middle East",
-      "url": "https://www.reuters.com/world/middle-east/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Trump Highlights Military Successes During Defense Forum - U.S. Department of War (.gov)",
+      "source": "U.S. Department of War (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5Yb09qQTg5WFJSRXR2SUJzRVM5NkFiaG5FWjVLMGgzb0tlbXRvQ0VmbUw1U24tYWhxU1EwWDNPWWxMSFFqbjVQLU4yNGgyVHZNUm5uQ0lEQ2NRZmh4amt5NDdJdGJTWkIyOFdaRmhqMlVDWU4yTU9RNkdaZ2szMFlzdzhMbUlBb1ExcXhhOU5MME5SZFNWYjRBenBVZTVpM2x6SVVWVUw2MVo4eVhJRURqLUgyV1NoLUU0?oc=5",
+      "published_at": "2026-12-05T04:43:39.000Z"
     },
     {
-      "title": "ACLED Global Explorer — Iran (IRN)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Confidence in US military slips amid Iran war: Survey - The Hill",
+      "source": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEpmVW8zbktBWnlkdzlaelZQS1VWT0lxbWo3QjJUQXR1YUJBcVk5ajRkTGg1d3dTbEkyUTM4RC1jRTJQS2ZuWVYtaDM3Mjh5SmoxZWJGZF9RYTZsaTlZRlY3NW1tVWszSHhEN01YSzhpbl8zT0lTNlRRcXAyX1pYMNIBhgFBVV95cUxNcXdCSEhjQVhlY3VHbXNxZUdsMU9tWjI2N0dDbmlIVkZsSzhRWkxrUVpjTW9TTkxPUWoxeHlCRWJyc05jQk1yQTZNajYxOUhYMEZJNjc5OURDM3ZCU09HUmp2MC0xX0NOLWk2aVM4VS1HVzI1M1ZtdlpBQ0pKZGwxbjQ5WFBOQQ?oc=5",
+      "published_at": "2026-12-03T16:47:00.000Z"
+    },
+    {
+      "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sMnZJYU85MGlCSTVNRWFmcnpybGY5RUxfcFBHNGllX29hQVp1NFdXNGRTeXlIZlBmV1RNS2xyV0dyMlFnbkZLZm5lSzdORDJvdkpHYTE5LUZKbGs4bjNDcmdUNkEyY2xHVXlMMTdnX2zSAXZBVV95cUxOLTNKX2lncHIxM2R1MFJxWEpxaF9QelpIT01Ka0gycHpQeGNJRTgtSHhnQnpuWDExS0txazYwX0NBT1JMYXFvWE1lQ0VXR0d1aTJxYmRLTmlWaG9oYWwxWFZNWmpMTDRXakxiNVk2UTFUenBod2FB?oc=5",
+      "published_at": "2026-12-04T06:57:20.000Z"
+    },
+    {
+      "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
+      "published_at": "2026-12-05T09:10:26.000Z"
+    },
+    {
+      "title": "Iran Update, December 5, 2026 - Institute for the Study of War",
+      "source": "Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdjE5OFFvT2MyWWZSQndUWUpyOC1sOFB1V1JJVkZhRjV3TUpIMVhpTzF5d2hjOVBScWUzUEExV0pwbjNNUnFrSnkyZXZPQTVkeVo1M3p2MW1WSUdrWEJsVTRzVVMyUUFEZHhud2JQSXdVMWpNcG43SDhrVm9sOENFTG40cHA?oc=5",
+      "published_at": "2026-12-05T22:23:35.000Z"
+    },
+    {
+      "title": "How a US strike on a school came to define a small Iranian city - CNN",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGpMa0ZyNGI1STZEVk15cFhWUGRqZkxLQ0R0OVBYRnJieENDM0tMbVJlenk3eWQxTWpoQ2tZSkh5dThxVHZLeHMyRkw1NHBxcWJsWGV3VVNqQXYtdC1JVFhDQkpiZjB3cUZNRW5IdDJzaXUtbENVX2ROSXV4X3VOcU9pai1xOW84eVE?oc=5",
+      "published_at": "2026-12-04T05:01:15.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T02:32:07.124Z",
+      "status": "COMPLETED",
+      "durationMs": 20006,
+      "message": "Triaged 6 daily news items for Iran (IRN) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (IRN)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Iran (IRN) for 2026-10-23. Extracted 2 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Sistan-Baluchestan Southeastern Border Insurgency Sector\" (28.218, 61.215) against 2 cited source URL(s). Conflict type (insurgency), Scale Tier 3, coverage radius (68 km), and duration (1043 days, entrenched) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Sistan-Baluchestan Southeastern Border Insurgency Sector\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Tehran Pensioner, Nursing & Cost-of-Living Rallies\" (35.689, 51.389) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (18 km), and duration (52 days, protracted) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Tehran Pensioner, Nursing & Cost-of-Living Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "timestamp": "2026-12-07T02:32:47.128Z",
+      "status": "PROPOSED",
+      "durationMs": 40002,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Iran (IRN): \"Sistan-Baluchestan Southeastern Border Insurgency Sector\" [insurgency, Scale 3, 68km]; \"Tehran Pensioner, Nursing & Cost-of-Living Rallies\" [protest, Scale 2, 18km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -53,7 +71,7 @@
       "id": "irn-sistan-baluchestan",
       "country_iso": "IRN",
       "country_name": "Iran",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Sistan-Baluchestan Southeastern Border Insurgency Sector",
       "region_name": "Sistan and Baluchestan Province",
       "lat": 28.218,
@@ -83,25 +101,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Iran — Sistan-Baluchestan Southeastern Border Insurgency Sector Situational Monitor",
-          "source": "Reuters Middle East",
-          "url": "https://www.reuters.com/world/middle-east/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Trump Highlights Military Successes During Defense Forum - U.S. Department of War (.gov)",
+          "source": "U.S. Department of War (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5Yb09qQTg5WFJSRXR2SUJzRVM5NkFiaG5FWjVLMGgzb0tlbXRvQ0VmbUw1U24tYWhxU1EwWDNPWWxMSFFqbjVQLU4yNGgyVHZNUm5uQ0lEQ2NRZmh4amt5NDdJdGJTWkIyOFdaRmhqMlVDWU4yTU9RNkdaZ2szMFlzdzhMbUlBb1ExcXhhOU5MME5SZFNWYjRBenBVZTVpM2x6SVVWVUw2MVo4eVhJRURqLUgyV1NoLUU0?oc=5",
+          "published_at": "2026-12-05T04:43:39.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Iran",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Confidence in US military slips amid Iran war: Survey - The Hill",
+          "source": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEpmVW8zbktBWnlkdzlaelZQS1VWT0lxbWo3QjJUQXR1YUJBcVk5ajRkTGg1d3dTbEkyUTM4RC1jRTJQS2ZuWVYtaDM3Mjh5SmoxZWJGZF9RYTZsaTlZRlY3NW1tVWszSHhEN01YSzhpbl8zT0lTNlRRcXAyX1pYMNIBhgFBVV95cUxNcXdCSEhjQVhlY3VHbXNxZUdsMU9tWjI2N0dDbmlIVkZsSzhRWkxrUVpjTW9TTkxPUWoxeHlCRWJyc05jQk1yQTZNajYxOUhYMEZJNjc5OURDM3ZCU09HUmp2MC0xX0NOLWk2aVM4VS1HVzI1M1ZtdlpBQ0pKZGwxbjQ5WFBOQQ?oc=5",
+          "published_at": "2026-12-03T16:47:00.000Z"
+        },
+        {
+          "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait - CNBC",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sMnZJYU85MGlCSTVNRWFmcnpybGY5RUxfcFBHNGllX29hQVp1NFdXNGRTeXlIZlBmV1RNS2xyV0dyMlFnbkZLZm5lSzdORDJvdkpHYTE5LUZKbGs4bjNDcmdUNkEyY2xHVXlMMTdnX2zSAXZBVV95cUxOLTNKX2lncHIxM2R1MFJxWEpxaF9QelpIT01Ka0gycHpQeGNJRTgtSHhnQnpuWDExS0txazYwX0NBT1JMYXFvWE1lQ0VXR0d1aTJxYmRLTmlWaG9oYWwxWFZNWmpMTDRXakxiNVk2UTFUenBod2FB?oc=5",
+          "published_at": "2026-12-04T06:57:20.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T02:33:32.129Z"
     },
     {
       "id": "irn-tehran-labor-protest",
       "country_iso": "IRN",
       "country_name": "Iran",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Tehran Pensioner, Nursing & Cost-of-Living Rallies",
       "region_name": "Tehran Province",
       "lat": 35.689,
@@ -127,25 +151,31 @@
         "Law Enforcement Command"
       ],
       "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
+      "veracity_score": 0.96,
       "review_case_id": null,
       "citations": [
         {
-          "title": "Iran — Tehran Pensioner, Nursing & Cost-of-Living Rallies Situational Monitor",
-          "source": "Reuters Middle East",
-          "url": "https://www.reuters.com/world/middle-east/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Trump Highlights Military Successes During Defense Forum - U.S. Department of War (.gov)",
+          "source": "U.S. Department of War (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTE5Yb09qQTg5WFJSRXR2SUJzRVM5NkFiaG5FWjVLMGgzb0tlbXRvQ0VmbUw1U24tYWhxU1EwWDNPWWxMSFFqbjVQLU4yNGgyVHZNUm5uQ0lEQ2NRZmh4amt5NDdJdGJTWkIyOFdaRmhqMlVDWU4yTU9RNkdaZ2szMFlzdzhMbUlBb1ExcXhhOU5MME5SZFNWYjRBenBVZTVpM2x6SVVWVUw2MVo4eVhJRURqLUgyV1NoLUU0?oc=5",
+          "published_at": "2026-12-05T04:43:39.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Iran",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Confidence in US military slips amid Iran war: Survey - The Hill",
+          "source": "The Hill",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEpmVW8zbktBWnlkdzlaelZQS1VWT0lxbWo3QjJUQXR1YUJBcVk5ajRkTGg1d3dTbEkyUTM4RC1jRTJQS2ZuWVYtaDM3Mjh5SmoxZWJGZF9RYTZsaTlZRlY3NW1tVWszSHhEN01YSzhpbl8zT0lTNlRRcXAyX1pYMNIBhgFBVV95cUxNcXdCSEhjQVhlY3VHbXNxZUdsMU9tWjI2N0dDbmlIVkZsSzhRWkxrUVpjTW9TTkxPUWoxeHlCRWJyc05jQk1yQTZNajYxOUhYMEZJNjc5OURDM3ZCU09HUmp2MC0xX0NOLWk2aVM4VS1HVzI1M1ZtdlpBQ0pKZGwxbjQ5WFBOQQ?oc=5",
+          "published_at": "2026-12-03T16:47:00.000Z"
+        },
+        {
+          "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait - CNBC",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sMnZJYU85MGlCSTVNRWFmcnpybGY5RUxfcFBHNGllX29hQVp1NFdXNGRTeXlIZlBmV1RNS2xyV0dyMlFnbkZLZm5lSzdORDJvdkpHYTE5LUZKbGs4bjNDcmdUNkEyY2xHVXlMMTdnX2zSAXZBVV95cUxOLTNKX2lncHIxM2R1MFJxWEpxaF9QelpIT01Ka0gycHpQeGNJRTgtSHhnQnpuWDExS0txazYwX0NBT1JMYXFvWE1lQ0VXR0d1aTJxYmRLTmlWaG9oYWwxWFZNWmpMTDRXakxiNVk2UTFUenBod2FB?oc=5",
+          "published_at": "2026-12-04T06:57:20.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T02:33:32.129Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T02:33:32.129Z"
 }

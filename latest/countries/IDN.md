@@ -1,14 +1,14 @@
 # Daily Conflict & Turmoil Dossier: Indonesia (IDN)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
+**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
 
 ### 1. Executive Situational Overview
-Indonesian security forces (TNI–Polri) conduct security operations against West Papua National Liberation Army (TPNPB-OPM) separatist fighters in Highland Papua (Nduga, Intan Jaya, and Puncak), alongside labor union wage rallies in Jakarta.
+Daily multi-agent news scan for Indonesia (IDN) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict (Central & Highland Papua Provinces):** `insurgency` · Scale Tier 3 · 65 km radius (entrenched) — Armed clashes between Indonesian TNI-Polri task forces and TPNPB-OPM separatist insurgents in the central highlands.
+- **Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict (Central & Highland Papua Provinces):** `insurgency` · Scale Tier 4 · Coverage 100 km (provincial_corridor) · Duration 2882d (entrenched) — Armed clashes between Indonesian TNI-Polri task forces and TPNPB-OPM separatist insurgents in the central highlands.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Flight security restrictions at rural highland airstrips in Papua and peaceful labor rallies in central Jakarta.
+Ongoing security monitoring across Central & Highland Papua Provinces with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-All 1 active zone(s) in Indonesia (IDN) were cross-checked by the Veracity Auditor against Reuters Asia-Pacific and ACLED open-source reporting.
+Audited by the Veracity-Checking Auditor. 1 item ("Central & Highland Papua (Intan Jaya–Nduga) Separatist Conflict") was escalated to the 3-Agent Review Board (`case-idn-mxcygzzw`) and resolved via 3–0 BOARD_MODIFIED.

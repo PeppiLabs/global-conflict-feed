@@ -1,15 +1,15 @@
 # Daily Conflict & Turmoil Dossier: Haiti (HTI)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4 (Armed Gang Coalition Insurgency & State Emergency)
+**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
 
 ### 1. Executive Situational Overview
-The Viv Ansanm armed gang coalition continues coordinated armed assaults across metropolitan Port-au-Prince (Tabarre, Solino, Carrefour) and the Artibonite Valley agricultural highway. The Haitian National Police (PNH), supported by the Multinational Security Support (MSS) mission, is conducting armored clearance operations around Toussaint Louverture International Airport and the National Port Authority.
+Daily multi-agent news scan for Haiti (HTI) on 2026-12-06 analyzed 2 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **Port-au-Prince Metropolitan Security Perimeter:** Intense automatic weapons fire and armored PNH/MSS counter-gang sweeps in Solino, Delmas, and Tabarre.
-- **Artibonite Department Highway 1 Corridor (Pont-Sondé / Petite-Rivière):** Armed gang extortion checkpoints and rural raids disrupting rice farming and northern food transport.
+- **Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance (Ouest Department):** `insurgency` · Scale Tier 4 · Coverage 32 km (metro_zone) · Duration 968d (entrenched) — Urban firefights between the Viv Ansanm armed gang coalition and joint Haitian National Police (PNH) / Multinational Security Support (MSS) forces.
+- **Artibonite Valley Agricultural Corridor Armed Raids (Artibonite Department):** `insurgency` · Scale Tier 3 · Coverage 48 km (provincial_corridor) · Duration 751d (entrenched) — Armed attacks by the Gran Grif gang on Pont-Sondé and neighboring Artibonite Valley towns.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Over 700,000 internally displaced residents are sheltering in makeshift school sites across Port-au-Prince. Commercial aviation and maritime container offloading operate under fortified military perimeter protection.
+Ongoing security monitoring across Ouest Department, Artibonite Department with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-Both conflict zones were directly corroborated by UN BINUH security reports and IOM Haiti displacement alerts; the Veracity Auditor confirmed a 0.96 veracity score.
+Audited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.

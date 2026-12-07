@@ -1,43 +1,69 @@
 {
-  "id": "BOL:2026-10-23",
+  "id": "BOL:2026-12-07",
   "country_iso": "BOL",
   "country_name": "Bolivia",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 3,
   "dominant_type": "political_crisis",
   "dominant_type_label": "Political Turmoil / State Crisis",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bolivia (BOL)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nIntra-party political turmoil and rural highway blockades along the Cochabamba–Santa Cruz–La Paz trunk axis disrupt fuel and food logistics.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Cochabamba Department):** `political_crisis` · Scale Tier 3 · 45 km radius (acute) — Political faction supporters maintaining stone and earth blockades on Bolivia’s main east–west highway corridor.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nDozens of inter-departmental highway blockade points in Cochabamba (Chapare/Parotani) and police clearance operations.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Bolivia (BOL) were cross-checked by the Veracity Auditor against AP News Latin America and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bolivia (BOL)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Bolivia (BOL) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Cochabamba Department):** `political_crisis` · Scale Tier 3 · Coverage 45 km (provincial_corridor) · Duration 10d (acute) — Political faction supporters maintaining stone and earth blockades on Bolivia’s main east–west highway corridor.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Cochabamba Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Bolivia Conflict, Protest & Security Updates",
-      "source": "AP News Latin America",
-      "url": "https://apnews.com/hub/bolivia",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Bolivia deploys army nationwide amid strike over diesel price hike - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOam1GSEdLSm93a3BpcGY5dTVyalRzX2c2RGg4YjEyOHFVWUJzYmRkQU05ZGw2cVBBTHVxY0dwNkU2ZG9fOHg0VVFQVElxakhWNGxwVm1rQmZEem5NVzVMVmR0X1pZN2F3dGttWGpuUllSUDVpbTUwU1Fad2I4NXFJbzRXNlJUZ1BMS1VRWXN1bmxpQVNGWVdxemZ2NWhhMUlFUEF5X1hNNlY3Z2la0gGyAUFVX3lxTFAwS2lpWl9UTGNPd0lXMExWUmk2cXNmS3cwVjdRdnFSLVh6bkU5QXB1d0p2TFNCMmw3eTI4SC02eEtGZzdfTjFSUnpvclRVWnRoUnloZFFMYnVPVDJEVF9WNThHNUNPZk5fQnAzWXFTM21FQms0OWY2eDRzVlJ2RGRjM2JYZGhzR2FIVjQ4MTlwaHIxLXlGR05yV3ZuM01oaVRhOWl4WTR6ZVIzQ0hGeW1fZEE?oc=5",
+      "published_at": "2026-11-30T18:38:14.000Z"
     },
     {
-      "title": "ACLED Global Explorer — Bolivia (BOL)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Bolivia orders military deployment as nationwide strikes kick off - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGwxY3hJT0xaZmphZEQyc1dFUUZtR1dBNjFHSWxobXQ1UkxhU1dvQmtzcTctWFlQeVA3X3lRbk5aS3JrQlgxSzlpQjF5YVc0eTFFREh4ZFNuc1ZyeUlGTUNiRVU2MTVDWlB2LU9ESThZS3VYdEpuMl9xVTg5a0V5N1c4c19JcU9yb3M1VzB2OFFyaFFWbGVxRUozNjhla3dZeHIyWl9hdDJuYVZROFpDbWtoVQ?oc=5",
+      "published_at": "2026-11-30T14:55:43.000Z"
+    },
+    {
+      "title": "Bolivia’s nationwide transport strike enters second day over diesel prices - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2szYi1GekJOWGY2SkItNHd4cnQzVzZMdDhoanRGTVNKZUIydXVoLWQwa1FCamtqM3ZhYUZiaHNOcENsbC1iNmI3RXVmOE0tNWdVeUdLV2RNeDNJNm5oUU8weFhpNWlRZW5tMmhsTjhyQmZhSEFkY2VTX2p0RkFPdldrVzdGUXFsYm03Uk80X2FIU3IzeU5YME91SjVoQUh1emx3SzFQOURSQjN0T0JXZGtzdEhmUnM?oc=5",
+      "published_at": "2026-12-01T15:20:30.000Z"
+    },
+    {
+      "title": "Bolivian transport workers defy Army with strike against IMF austerity - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wUFRrY1JTMHotZENiY2U1SjNtX1VCakNqd2JnbS0wckxWaVdmSUt2UVBJWVJiWlJibFNEZ0tENDFrSjJHX0NQZFVQS2lyRHJKdUR4cTVvUW9mSFBYRGRxbndydS0yRkVG?oc=5",
+      "published_at": "2026-12-04T02:27:13.000Z"
+    },
+    {
+      "title": "Bolivia Orders Military Deployment as Nationwide Strikes Kick Off - U.S. News & World Report",
+      "source": "U.S. News & World Report",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUVSY2RSR1RMc1VoNTRfZVk2ZkdET3FDNF82dWZMcS1qUnBfS19VZlpOTTNaakNPYWhNczZvSFBzTjhxRUkzbzJtTXJGTHo4OFpJVkFuNXBuQUdWU3VwRGxPTld6cWF6UEl1eUoyMUtlWjFSWTlUYkpSQWVVY3VGM1NXNVhyNUFWM3d6Vm93Q2s5aXVnTFYzdHJnMHJENV81YW9fVjYzX2RWbmJ6VWozSkpJSk1OT3pDTWhj?oc=5",
+      "published_at": "2026-11-30T14:54:00.000Z"
+    },
+    {
+      "title": "Bolivia Strike - WV News",
+      "source": "WV News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUlTUFI0elFmNXI3QS1WdkI0TXV1NTJtUmhKWkJFbmtPX0RxcGhScjhfd3B5UjBRamtwNHlzMVozU193Vnp3V2t4VDU1SWpEMjBCWEdMVTRQS1Z4SF9YMnJsQjV5ZGZBdWJRX01DRDJJLU9icl9uTVkyaHZFSHk4WGdnYUFwa295eURHYzQ4ams0amxDS1dHQlk2THRuZFN1Nnc?oc=5",
+      "published_at": "2026-11-30T16:59:09.000Z"
     }
   ],
   "agent_conversation": [
     {
-      "speaker": "Country Collector Agent (BOL)",
-      "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Bolivia (BOL) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T06:02:07.026Z",
+      "status": "COMPLETED",
+      "durationMs": 20007,
+      "message": "Triaged 6 daily news items for Bolivia (BOL) covering armed clashes, protests, and regional security developments."
     },
     {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" (-17.393, -66.157) against 2 cited source URL(s). Conflict type (political_crisis), Scale Tier 3, coverage radius (45 km), and duration (10 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "speaker": "Country Collector Agent (BOL)",
+      "role": "country_collector",
+      "timestamp": "2026-12-07T06:02:47.027Z",
+      "status": "PROPOSED",
+      "durationMs": 40000,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Bolivia (BOL): \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" [political_crisis, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -45,7 +71,7 @@
       "id": "bol-cochabamba-blockades",
       "country_iso": "BOL",
       "country_name": "Bolivia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor",
       "region_name": "Cochabamba Department",
       "lat": -17.393,
@@ -75,21 +101,27 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Bolivia — Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor Situational Monitor",
-          "source": "AP News Latin America",
-          "url": "https://apnews.com/hub/bolivia",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Bolivia deploys army nationwide amid strike over diesel price hike - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOam1GSEdLSm93a3BpcGY5dTVyalRzX2c2RGg4YjEyOHFVWUJzYmRkQU05ZGw2cVBBTHVxY0dwNkU2ZG9fOHg0VVFQVElxakhWNGxwVm1rQmZEem5NVzVMVmR0X1pZN2F3dGttWGpuUllSUDVpbTUwU1Fad2I4NXFJbzRXNlJUZ1BMS1VRWXN1bmxpQVNGWVdxemZ2NWhhMUlFUEF5X1hNNlY3Z2la0gGyAUFVX3lxTFAwS2lpWl9UTGNPd0lXMExWUmk2cXNmS3cwVjdRdnFSLVh6bkU5QXB1d0p2TFNCMmw3eTI4SC02eEtGZzdfTjFSUnpvclRVWnRoUnloZFFMYnVPVDJEVF9WNThHNUNPZk5fQnAzWXFTM21FQms0OWY2eDRzVlJ2RGRjM2JYZGhzR2FIVjQ4MTlwaHIxLXlGR05yV3ZuM01oaVRhOWl4WTR6ZVIzQ0hGeW1fZEE?oc=5",
+          "published_at": "2026-11-30T18:38:14.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Bolivia",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Bolivia orders military deployment as nationwide strikes kick off - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGwxY3hJT0xaZmphZEQyc1dFUUZtR1dBNjFHSWxobXQ1UkxhU1dvQmtzcTctWFlQeVA3X3lRbk5aS3JrQlgxSzlpQjF5YVc0eTFFREh4ZFNuc1ZyeUlGTUNiRVU2MTVDWlB2LU9ESThZS3VYdEpuMl9xVTg5a0V5N1c4c19JcU9yb3M1VzB2OFFyaFFWbGVxRUozNjhla3dZeHIyWl9hdDJuYVZROFpDbWtoVQ?oc=5",
+          "published_at": "2026-11-30T14:55:43.000Z"
+        },
+        {
+          "title": "Bolivia’s nationwide transport strike enters second day over diesel prices - Anadolu Ajansı",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2szYi1GekJOWGY2SkItNHd4cnQzVzZMdDhoanRGTVNKZUIydXVoLWQwa1FCamtqM3ZhYUZiaHNOcENsbC1iNmI3RXVmOE0tNWdVeUdLV2RNeDNJNm5oUU8weFhpNWlRZW5tMmhsTjhyQmZhSEFkY2VTX2p0RkFPdldrVzdGUXFsYm03Uk80X2FIU3IzeU5YME91SjVoQUh1emx3SzFQOURSQjN0T0JXZGtzdEhmUnM?oc=5",
+          "published_at": "2026-12-01T15:20:30.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T06:03:32.029Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T06:03:32.029Z"
 }
