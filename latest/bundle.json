@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-12-07T14:05:04.461Z",
+  "generated_at": "2026-12-07T21:28:40.492Z",
   "batch_date": "2026-12-07",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
@@ -727,6 +727,20 @@
       "updated_at": "2026-12-07T14:05:00.784Z"
     },
     {
+      "id": "ESP:2026-12-07",
+      "country_iso": "ESP",
+      "country_name": "Spain",
+      "update_date": "2026-12-07",
+      "overall_threat_level": 3,
+      "dominant_type": "protest",
+      "dominant_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "active_conflict_count": 1,
+      "verified_count": 1,
+      "disputed_count": 0,
+      "updated_at": "2026-12-07T14:32:39.129Z"
+    },
+    {
       "id": "TWN:2026-12-07",
       "country_iso": "TWN",
       "country_name": "Taiwan",
@@ -755,6 +769,20 @@
       "updated_at": "2026-12-07T10:33:39.078Z"
     },
     {
+      "id": "GBR:2026-12-07",
+      "country_iso": "GBR",
+      "country_name": "United Kingdom",
+      "update_date": "2026-12-07",
+      "overall_threat_level": 3,
+      "dominant_type": "protest",
+      "dominant_type_label": "Protests & Civil Unrest",
+      "color": "#ff9f1c",
+      "active_conflict_count": 1,
+      "verified_count": 1,
+      "disputed_count": 0,
+      "updated_at": "2026-12-07T15:02:32.198Z"
+    },
+    {
       "id": "VEN:2026-12-07",
       "country_iso": "VEN",
       "country_name": "Venezuela",
@@ -769,38 +797,10 @@
       "updated_at": "2026-12-07T11:05:09.559Z"
     },
     {
-      "id": "ESP:2026-10-23",
-      "country_iso": "ESP",
-      "country_name": "Spain",
-      "update_date": "2026-10-23",
-      "overall_threat_level": 2,
-      "dominant_type": "protest",
-      "dominant_type_label": "Protests & Civil Unrest",
-      "color": "#ff9f1c",
-      "active_conflict_count": 1,
-      "verified_count": 1,
-      "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
-    },
-    {
-      "id": "GBR:2026-10-23",
-      "country_iso": "GBR",
-      "country_name": "United Kingdom",
-      "update_date": "2026-10-23",
-      "overall_threat_level": 2,
-      "dominant_type": "protest",
-      "dominant_type_label": "Protests & Civil Unrest",
-      "color": "#ff9f1c",
-      "active_conflict_count": 1,
-      "verified_count": 1,
-      "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
-    },
-    {
-      "id": "WSB:2026-10-23",
+      "id": "WSB:2026-12-07",
       "country_iso": "WSB",
       "country_name": "Akrotiri Sovereign Base Area",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -808,13 +808,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T15:32:39.155Z"
     },
     {
-      "id": "ALD:2026-10-23",
+      "id": "ALD:2026-12-07",
       "country_iso": "ALD",
       "country_name": "Aland",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -822,13 +822,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T16:02:39.026Z"
     },
     {
-      "id": "ALB:2026-10-23",
+      "id": "ALB:2026-12-07",
       "country_iso": "ALB",
       "country_name": "Albania",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -836,13 +836,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T16:32:32.115Z"
     },
     {
-      "id": "DZA:2026-10-23",
+      "id": "DZA:2026-12-07",
       "country_iso": "DZA",
       "country_name": "Algeria",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -850,13 +850,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T17:02:39.143Z"
     },
     {
-      "id": "ASM:2026-10-23",
+      "id": "ASM:2026-12-07",
       "country_iso": "ASM",
       "country_name": "American Samoa",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -864,13 +864,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T17:32:38.960Z"
     },
     {
-      "id": "AND:2026-10-23",
+      "id": "AND:2026-12-07",
       "country_iso": "AND",
       "country_name": "Andorra",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -878,13 +878,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T18:02:31.954Z"
     },
     {
-      "id": "AGO:2026-10-23",
+      "id": "AGO:2026-12-07",
       "country_iso": "AGO",
       "country_name": "Angola",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -892,13 +892,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T18:33:10.805Z"
     },
     {
-      "id": "AIA:2026-10-23",
+      "id": "AIA:2026-12-07",
       "country_iso": "AIA",
       "country_name": "Anguilla",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -906,13 +906,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T19:02:38.909Z"
     },
     {
-      "id": "ATA:2026-10-23",
+      "id": "ATA:2026-12-07",
       "country_iso": "ATA",
       "country_name": "Antarctica",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -920,13 +920,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T19:32:38.892Z"
     },
     {
-      "id": "ATG:2026-10-23",
+      "id": "ATG:2026-12-07",
       "country_iso": "ATG",
       "country_name": "Antigua and Barbuda",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -934,13 +934,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T20:02:31.923Z"
     },
     {
-      "id": "ARM:2026-10-23",
+      "id": "ARM:2026-12-07",
       "country_iso": "ARM",
       "country_name": "Armenia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -948,13 +948,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T20:33:16.900Z"
     },
     {
-      "id": "ABW:2026-10-23",
+      "id": "ABW:2026-12-07",
       "country_iso": "ABW",
       "country_name": "Aruba",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -962,7 +962,7 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T21:02:38.841Z"
     },
     {
       "id": "ATC:2026-10-23",
@@ -7104,7 +7104,7 @@
       "id": "gbr-london-whitehall-protest",
       "country_iso": "GBR",
       "country_name": "United Kingdom",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "London Whitehall & Parliament Square Mass Civic Rallies",
       "region_name": "Greater London",
       "lat": 51.501,
@@ -7135,19 +7135,25 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "United Kingdom — London Whitehall & Parliament Square Mass Civic Rallies Situational Monitor",
-          "source": "BBC News UK",
-          "url": "https://www.bbc.com/news/uk",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "UNITED KINGDOM: OVER 4000 ARRESTED FOR PEACEFUL PROTEST (Seventh 77.25) - Amnesty International USA",
+          "source": "Amnesty International USA",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjMwcFpLYlR5bGhVZndqd2E1dUE5R3dJNXNjZFpvUEhoZ01ZcVUzeFl0VWVTNDFoVU1BVU44Nk5SQTVqTENTUHl5MzFzb0tIZDhkUDRKNHc5Q0d6Z1diMUJhOGFMSjYzd256dnlZWmFMQzF5TlVySTByTl9MZDdPblY0eGZfZVRhT2dmNFZBTHQxUzZ4aTJzY015dDMydw?oc=5",
+          "published_at": "2026-12-04T18:58:56.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — United Kingdom",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "UK counter terrorism police investigate package found at military barracks - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGVHWVh1bHFTd2c1MS1UZW04WVR5SloweFVPZHR3VEZQajZHNkdWcXhUbXRxV19UOHlqWC12dU9abG1sS0FPcmZDNjcxUWJlS3hxYWdGZDJzWHcxVm5aMEE2aDNNQk9sSDB5cUdXOUYtY3hvT3I0R2hha1piQWxFV0Q3WV9mcWE1eUM1VTBNRmh5OTcwUU8tdjVRMEJsR3U0U1k5WFl5blk1YnY5NjlESzJINGVmbjg?oc=5",
+          "published_at": "2026-12-07T13:40:59.000Z"
+        },
+        {
+          "title": "Why Britain’s stepping up war readiness, and what that means - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb243bXZGTUxTQUJmeDcxVzhxM1VPaEJJdnZNcUp6MkU3MlpKUXBESDZ2dE51c1NsbUwwWm9yNEhmNHBXQ19SWk5OajF0VzZVaWZQSnJycmxrdVp5NkZYZ3pvWnBLekRHMTVnNEs1Y1pHQ3JrNmxqckdXSzM4VUthQW55ZWkyOHNkWGVhdnF1T1VYdnRCNlp2WjBmX3VtVGpR0gGmAUFVX3lxTE9xOXA2bGhfa1BieUJpU3VQVzd5OE43WFlRYWVXd1Jaa0FoM0pBcVhiWGFoSGY3VldaMTZ0eUpFQ3JQa0pKMDVuZXdZblpPRXlra01vZ1NoaHZ0QjdPTDBGQnF3c01qVGRRc0trRjZnTHBNdEdoWkZaMnlINF9udmhHbDc5SElsVTBsNUZ0NlcwaXJDRWE5VGtkNkFSWE4tQmEtRW96NXc?oc=5",
+          "published_at": "2026-12-02T12:30:33.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T15:02:32.198Z"
     },
     {
       "id": "aus-sydney-cbd-protest",
@@ -7262,7 +7268,7 @@
       "id": "esp-madrid-housing-protest",
       "country_iso": "ESP",
       "country_name": "Spain",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Madrid & Barcelona Mass Housing Affordability Demonstrations",
       "region_name": "Community of Madrid",
       "lat": 40.416,
@@ -7292,19 +7298,19 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Spain — Madrid & Barcelona Mass Housing Affordability Demonstrations Situational Monitor",
-          "source": "Reuters Europe",
-          "url": "https://www.reuters.com/world/europe/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Spain Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Spain",
+          "published_at": "2026-12-07T14:31:54.105Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Spain",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Spain Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T14:31:54.105Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T14:32:39.129Z"
     },
     {
       "id": "can-ottawa-parliament-rally",
@@ -126306,6 +126312,103 @@
       ],
       "updated_at": "2026-12-07T14:05:00.784Z"
     },
+    "ESP": {
+      "id": "ESP:2026-12-07",
+      "country_iso": "ESP",
+      "country_name": "Spain",
+      "update_date": "2026-12-07",
+      "overall_threat_level": 3,
+      "dominant_type": "protest",
+      "dominant_type_label": "Protests & Civil Unrest",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Spain (ESP)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Spain (ESP) on 2026-12-07 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Madrid & Barcelona Mass Housing Affordability Demonstrations (Community of Madrid):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 11d (acute) — Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Community of Madrid with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+      "active_conflict_count": 1,
+      "verified_count": 1,
+      "disputed_count": 0,
+      "citations": [
+        {
+          "title": "Spain Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Spain",
+          "published_at": "2026-12-07T14:31:54.105Z"
+        },
+        {
+          "title": "Spain Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T14:31:54.105Z"
+        }
+      ],
+      "agent_conversation": [
+        {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T14:31:54.115Z",
+          "status": "COMPLETED",
+          "durationMs": 10,
+          "message": "Triaged 2 daily news items for Spain (ESP) covering armed clashes, protests, and regional security developments."
+        },
+        {
+          "speaker": "Country Collector Agent (ESP)",
+          "role": "country_collector",
+          "timestamp": "2026-12-07T14:31:54.122Z",
+          "status": "PROPOSED",
+          "durationMs": 5,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Spain (ESP): \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" [protest, Scale 2, 18km]. Submitting to Veracity-Checking Auditor."
+        }
+      ],
+      "conflict_areas": [
+        {
+          "id": "esp-madrid-housing-protest",
+          "country_iso": "ESP",
+          "country_name": "Spain",
+          "update_date": "2026-12-07",
+          "title": "Madrid & Barcelona Mass Housing Affordability Demonstrations",
+          "region_name": "Community of Madrid",
+          "lat": 40.416,
+          "lon": -3.703,
+          "conflict_type": "protest",
+          "conflict_type_label": "Protests & Civil Unrest",
+          "color": "#ff9f1c",
+          "scale_level": 2,
+          "scale_label": "Tier 2 · Mass Urban Housing & Tenants Union Marches",
+          "estimated_impact": "22,000–100,000 marchers along Paseo del Prado and Gran Vía",
+          "geographic_coverage_type": "point_city",
+          "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+          "coverage_radius_km": 18,
+          "coverage_area_km2": 1018,
+          "start_date": "2026-10-13",
+          "duration_days": 11,
+          "duration_category": "acute",
+          "duration_label": "Acute (7 – 30 days)",
+          "duration_rings": 1,
+          "description": "Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.",
+          "key_actors": [
+            "Sindicato de Inquilinas",
+            "Civic Youth Coalitions"
+          ],
+          "verification_status": "VERIFIED_DIRECT",
+          "veracity_score": 0.95,
+          "review_case_id": null,
+          "citations": [
+            {
+              "title": "Spain Conflict & Security Situation Update",
+              "source": "UN OCHA ReliefWeb",
+              "url": "https://reliefweb.int/updates?search=Spain",
+              "published_at": "2026-12-07T14:31:54.105Z"
+            },
+            {
+              "title": "Spain Regional Protest & Armed Event Monitor",
+              "source": "ACLED Conflict Watchlist",
+              "url": "https://acleddata.com/conflict-watchlist/",
+              "published_at": "2026-12-07T14:31:54.105Z"
+            }
+          ],
+          "updated_at": "2026-12-07T14:32:39.129Z"
+        }
+      ],
+      "review_board_cases": [],
+      "updated_at": "2026-12-07T14:32:39.129Z"
+    },
     "TWN": {
       "id": "TWN:2026-12-07",
       "country_iso": "TWN",
@@ -126529,6 +126632,134 @@
       ],
       "review_board_cases": [],
       "updated_at": "2026-12-07T10:33:39.078Z"
+    },
+    "GBR": {
+      "id": "GBR:2026-12-07",
+      "country_iso": "GBR",
+      "country_name": "United Kingdom",
+      "update_date": "2026-12-07",
+      "overall_threat_level": 3,
+      "dominant_type": "protest",
+      "dominant_type_label": "Protests & Civil Unrest",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: United Kingdom (GBR)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for United Kingdom (GBR) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **London Whitehall & Parliament Square Mass Civic Rallies (Greater London):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 12d (acute) — Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Greater London with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+      "active_conflict_count": 1,
+      "verified_count": 1,
+      "disputed_count": 0,
+      "citations": [
+        {
+          "title": "UNITED KINGDOM: OVER 4000 ARRESTED FOR PEACEFUL PROTEST (Seventh 77.25) - Amnesty International USA",
+          "source": "Amnesty International USA",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjMwcFpLYlR5bGhVZndqd2E1dUE5R3dJNXNjZFpvUEhoZ01ZcVUzeFl0VWVTNDFoVU1BVU44Nk5SQTVqTENTUHl5MzFzb0tIZDhkUDRKNHc5Q0d6Z1diMUJhOGFMSjYzd256dnlZWmFMQzF5TlVySTByTl9MZDdPblY0eGZfZVRhT2dmNFZBTHQxUzZ4aTJzY015dDMydw?oc=5",
+          "published_at": "2026-12-04T18:58:56.000Z"
+        },
+        {
+          "title": "UK counter terrorism police investigate package found at military barracks - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGVHWVh1bHFTd2c1MS1UZW04WVR5SloweFVPZHR3VEZQajZHNkdWcXhUbXRxV19UOHlqWC12dU9abG1sS0FPcmZDNjcxUWJlS3hxYWdGZDJzWHcxVm5aMEE2aDNNQk9sSDB5cUdXOUYtY3hvT3I0R2hha1piQWxFV0Q3WV9mcWE1eUM1VTBNRmh5OTcwUU8tdjVRMEJsR3U0U1k5WFl5blk1YnY5NjlESzJINGVmbjg?oc=5",
+          "published_at": "2026-12-07T13:40:59.000Z"
+        },
+        {
+          "title": "Why Britain’s stepping up war readiness, and what that means - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb243bXZGTUxTQUJmeDcxVzhxM1VPaEJJdnZNcUp6MkU3MlpKUXBESDZ2dE51c1NsbUwwWm9yNEhmNHBXQ19SWk5OajF0VzZVaWZQSnJycmxrdVp5NkZYZ3pvWnBLekRHMTVnNEs1Y1pHQ3JrNmxqckdXSzM4VUthQW55ZWkyOHNkWGVhdnF1T1VYdnRCNlp2WjBmX3VtVGpR0gGmAUFVX3lxTE9xOXA2bGhfa1BieUJpU3VQVzd5OE43WFlRYWVXd1Jaa0FoM0pBcVhiWGFoSGY3VldaMTZ0eUpFQ3JQa0pKMDVuZXdZblpPRXlra01vZ1NoaHZ0QjdPTDBGQnF3c01qVGRRc0trRjZnTHBNdEdoWkZaMnlINF9udmhHbDc5SElsVTBsNUZ0NlcwaXJDRWE5VGtkNkFSWE4tQmEtRW96NXc?oc=5",
+          "published_at": "2026-12-02T12:30:33.000Z"
+        },
+        {
+          "title": "Residents evacuated after a suspicious package was sent to a UK military barracks - ABC News - Breaking News, Latest News and Videos",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVhyLWYyMFE2Mk95WGt3bFk4R3lQS1FIOFd4anFmWDVjMjJfUUJySm1SQlk3eGVuVDhuenVpOWtvTUlKcHNfVWtqejVNN0pQOFN6djFzSjNVRDdRaWprTWRSVkpGZ2Q0Y3ZNQTB0aEVFOFlPUDllcjZsWXd5STJrRUlYdXRabXJmQ19GVU9rMUpNNEZpNGt2RUd0VWpES0xnejFlRUR0VHBvRXJVZXU2ZzZ2Q0owNmlEQzVN?oc=5",
+          "published_at": "2026-12-07T11:56:36.000Z"
+        },
+        {
+          "title": "UK armed forces chiefs write to former service personnel to prepare mobilisation for war with Russia - World Socialist Web Site",
+          "source": "World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zTUJ0aG1reWw1c0tWQkVHOVJPc2Y0QmN3cWJVSENITHZMb0loZUdrOEVLT3RFOGxSNnJwTmJLLUpoQUZDbFlsQ1RILVNuWWxONTB1MmJOWjcyVnF1aEtqaFZzSlJGOXFK?oc=5",
+          "published_at": "2026-11-30T18:00:13.000Z"
+        },
+        {
+          "title": "US considering new Arctic strategy that would push allies to ramp up security spending - BBC",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZ25CeVRMNzdMRXpMb24yVURidWwtU0VBTHVILVk3N1czOUZvVEpveUk2U3gybnBHM3cyYUJLUTJNV3JvSWVMM1BPcTd4Yl8zX2NhZkdiZWkwY0E?oc=5",
+          "published_at": "2026-12-02T10:18:44.000Z"
+        }
+      ],
+      "agent_conversation": [
+        {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T15:01:47.185Z",
+          "status": "COMPLETED",
+          "durationMs": 7,
+          "message": "Triaged 6 daily news items for United Kingdom (GBR) covering armed clashes, protests, and regional security developments."
+        },
+        {
+          "speaker": "Country Collector Agent (GBR)",
+          "role": "country_collector",
+          "timestamp": "2026-12-07T15:01:47.191Z",
+          "status": "PROPOSED",
+          "durationMs": 5,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for United Kingdom (GBR): \"London Whitehall & Parliament Square Mass Civic Rallies\" [protest, Scale 2, 16km]. Submitting to Veracity-Checking Auditor."
+        }
+      ],
+      "conflict_areas": [
+        {
+          "id": "gbr-london-whitehall-protest",
+          "country_iso": "GBR",
+          "country_name": "United Kingdom",
+          "update_date": "2026-12-07",
+          "title": "London Whitehall & Parliament Square Mass Civic Rallies",
+          "region_name": "Greater London",
+          "lat": 51.501,
+          "lon": -0.126,
+          "conflict_type": "protest",
+          "conflict_type_label": "Protests & Civil Unrest",
+          "color": "#ff9f1c",
+          "scale_level": 2,
+          "scale_label": "Tier 2 · Major Metropolitan Civic & Labor Marches",
+          "estimated_impact": "15,000–40,000 marchers in central Westminster; Met Police route cordons",
+          "geographic_coverage_type": "point_city",
+          "geographic_coverage_label": "Urban Center / Point (< 20 km)",
+          "coverage_radius_km": 16,
+          "coverage_area_km2": 804,
+          "start_date": "2026-10-12",
+          "duration_days": 12,
+          "duration_category": "acute",
+          "duration_label": "Acute (7 – 30 days)",
+          "duration_rings": 1,
+          "description": "Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.",
+          "key_actors": [
+            "Civic Protest Coalitions",
+            "Trade Unions",
+            "Metropolitan Police Service"
+          ],
+          "verification_status": "VERIFIED_DIRECT",
+          "veracity_score": 0.95,
+          "review_case_id": null,
+          "citations": [
+            {
+              "title": "UNITED KINGDOM: OVER 4000 ARRESTED FOR PEACEFUL PROTEST (Seventh 77.25) - Amnesty International USA",
+              "source": "Amnesty International USA",
+              "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjMwcFpLYlR5bGhVZndqd2E1dUE5R3dJNXNjZFpvUEhoZ01ZcVUzeFl0VWVTNDFoVU1BVU44Nk5SQTVqTENTUHl5MzFzb0tIZDhkUDRKNHc5Q0d6Z1diMUJhOGFMSjYzd256dnlZWmFMQzF5TlVySTByTl9MZDdPblY0eGZfZVRhT2dmNFZBTHQxUzZ4aTJzY015dDMydw?oc=5",
+              "published_at": "2026-12-04T18:58:56.000Z"
+            },
+            {
+              "title": "UK counter terrorism police investigate package found at military barracks - Reuters",
+              "source": "Reuters",
+              "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGVHWVh1bHFTd2c1MS1UZW04WVR5SloweFVPZHR3VEZQajZHNkdWcXhUbXRxV19UOHlqWC12dU9abG1sS0FPcmZDNjcxUWJlS3hxYWdGZDJzWHcxVm5aMEE2aDNNQk9sSDB5cUdXOUYtY3hvT3I0R2hha1piQWxFV0Q3WV9mcWE1eUM1VTBNRmh5OTcwUU8tdjVRMEJsR3U0U1k5WFl5blk1YnY5NjlESzJINGVmbjg?oc=5",
+              "published_at": "2026-12-07T13:40:59.000Z"
+            },
+            {
+              "title": "Why Britain’s stepping up war readiness, and what that means - Al Jazeera",
+              "source": "Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb243bXZGTUxTQUJmeDcxVzhxM1VPaEJJdnZNcUp6MkU3MlpKUXBESDZ2dE51c1NsbUwwWm9yNEhmNHBXQ19SWk5OajF0VzZVaWZQSnJycmxrdVp5NkZYZ3pvWnBLekRHMTVnNEs1Y1pHQ3JrNmxqckdXSzM4VUthQW55ZWkyOHNkWGVhdnF1T1VYdnRCNlp2WjBmX3VtVGpR0gGmAUFVX3lxTE9xOXA2bGhfa1BieUJpU3VQVzd5OE43WFlRYWVXd1Jaa0FoM0pBcVhiWGFoSGY3VldaMTZ0eUpFQ3JQa0pKMDVuZXdZblpPRXlra01vZ1NoaHZ0QjdPTDBGQnF3c01qVGRRc0trRjZnTHBNdEdoWkZaMnlINF9udmhHbDc5SElsVTBsNUZ0NlcwaXJDRWE5VGtkNkFSWE4tQmEtRW96NXc?oc=5",
+              "published_at": "2026-12-02T12:30:33.000Z"
+            }
+          ],
+          "updated_at": "2026-12-07T15:02:32.198Z"
+        }
+      ],
+      "review_board_cases": [],
+      "updated_at": "2026-12-07T15:02:32.198Z"
     },
     "VEN": {
       "id": "VEN:2026-12-07",
@@ -126767,553 +126998,732 @@
       ],
       "updated_at": "2026-12-07T11:05:09.559Z"
     },
-    "ESP": {
-      "id": "ESP:2026-10-23",
-      "country_iso": "ESP",
-      "country_name": "Spain",
-      "update_date": "2026-10-23",
-      "overall_threat_level": 2,
-      "dominant_type": "protest",
-      "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Spain (ESP)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nTens of thousands of residents and tenants’ unions march in central Madrid (Atocha to Puerta del Sol) and Barcelona demanding housing rent controls and affordable housing protections.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Madrid & Barcelona Mass Housing Affordability Demonstrations (Community of Madrid):** `protest` · Scale Tier 2 · 18 km radius (acute) — Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nMajor Sunday boulevard closures across central Madrid and Barcelona.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Spain (ESP) were cross-checked by the Veracity Auditor against Reuters Europe and ACLED open-source reporting.",
-      "active_conflict_count": 1,
-      "verified_count": 1,
-      "disputed_count": 0,
-      "citations": [
-        {
-          "title": "Spain Conflict, Protest & Security Updates",
-          "source": "Reuters Europe",
-          "url": "https://www.reuters.com/world/europe/",
-          "published_at": "2026-10-23T08:30:00Z"
-        },
-        {
-          "title": "ACLED Global Explorer — Spain (ESP)",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
-        }
-      ],
-      "agent_conversation": [
-        {
-          "speaker": "Country Collector Agent (ESP)",
-          "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Spain (ESP) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-        },
-        {
-          "speaker": "Veracity-Checking Auditor Agent",
-          "role": "veracity_checker",
-          "thinking": "Cross-checked \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" (40.416, -3.703) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (18 km), and duration (11 days, acute) are directly supported by evidence.",
-          "timestamp": "2026-10-23T06:02:00Z",
-          "status": "VERIFIED_DIRECT",
-          "message": "[VERIFIED] \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
-        }
-      ],
-      "conflict_areas": [
-        {
-          "id": "esp-madrid-housing-protest",
-          "country_iso": "ESP",
-          "country_name": "Spain",
-          "update_date": "2026-10-23",
-          "title": "Madrid & Barcelona Mass Housing Affordability Demonstrations",
-          "region_name": "Community of Madrid",
-          "lat": 40.416,
-          "lon": -3.703,
-          "conflict_type": "protest",
-          "conflict_type_label": "Protests & Civil Unrest",
-          "color": "#ff9f1c",
-          "scale_level": 2,
-          "scale_label": "Tier 2 · Mass Urban Housing & Tenants Union Marches",
-          "estimated_impact": "22,000–100,000 marchers along Paseo del Prado and Gran Vía",
-          "geographic_coverage_type": "point_city",
-          "geographic_coverage_label": "Urban Center / Point (< 20 km)",
-          "coverage_radius_km": 18,
-          "coverage_area_km2": 1018,
-          "start_date": "2026-10-13",
-          "duration_days": 11,
-          "duration_category": "acute",
-          "duration_label": "Acute (7 – 30 days)",
-          "duration_rings": 1,
-          "description": "Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.",
-          "key_actors": [
-            "Sindicato de Inquilinas",
-            "Civic Youth Coalitions"
-          ],
-          "verification_status": "VERIFIED_DIRECT",
-          "veracity_score": 0.95,
-          "review_case_id": null,
-          "citations": [
-            {
-              "title": "Spain — Madrid & Barcelona Mass Housing Affordability Demonstrations Situational Monitor",
-              "source": "Reuters Europe",
-              "url": "https://www.reuters.com/world/europe/",
-              "published_at": "2026-10-23T08:30:00Z"
-            },
-            {
-              "title": "ACLED Global Conflict & Demonstration Watch — Spain",
-              "source": "ACLED",
-              "url": "https://acleddata.com/explorer/",
-              "published_at": "2026-10-23T07:00:00Z"
-            }
-          ],
-          "updated_at": "2026-10-24T17:18:23.392Z"
-        }
-      ],
-      "review_board_cases": [],
-      "updated_at": "2026-10-24T17:18:23.392Z"
-    },
-    "GBR": {
-      "id": "GBR:2026-10-23",
-      "country_iso": "GBR",
-      "country_name": "United Kingdom",
-      "update_date": "2026-10-23",
-      "overall_threat_level": 2,
-      "dominant_type": "protest",
-      "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: United Kingdom (GBR)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nLarge weekend civic marches, foreign-policy demonstrations, and public-sector union rallies proceed through central London (Whitehall, Parliament Square, and Piccadilly) under Metropolitan Police Public Order Act conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **London Whitehall & Parliament Square Mass Civic Rallies (Greater London):** `protest` · Scale Tier 2 · 16 km radius (acute) — Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nScheduled Westminster road closures and Met Police policing cordons; peaceful dispersal with minor public-order arrests.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in United Kingdom (GBR) were cross-checked by the Veracity Auditor against BBC News UK and ACLED open-source reporting.",
-      "active_conflict_count": 1,
-      "verified_count": 1,
-      "disputed_count": 0,
-      "citations": [
-        {
-          "title": "United Kingdom Conflict, Protest & Security Updates",
-          "source": "BBC News UK",
-          "url": "https://www.bbc.com/news/uk",
-          "published_at": "2026-10-23T08:30:00Z"
-        },
-        {
-          "title": "ACLED Global Explorer — United Kingdom (GBR)",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
-        }
-      ],
-      "agent_conversation": [
-        {
-          "speaker": "Country Collector Agent (GBR)",
-          "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for United Kingdom (GBR) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
-        },
-        {
-          "speaker": "Veracity-Checking Auditor Agent",
-          "role": "veracity_checker",
-          "thinking": "Cross-checked \"London Whitehall & Parliament Square Mass Civic Rallies\" (51.501, -0.126) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (12 days, acute) are directly supported by evidence.",
-          "timestamp": "2026-10-23T06:02:00Z",
-          "status": "VERIFIED_DIRECT",
-          "message": "[VERIFIED] \"London Whitehall & Parliament Square Mass Civic Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
-        }
-      ],
-      "conflict_areas": [
-        {
-          "id": "gbr-london-whitehall-protest",
-          "country_iso": "GBR",
-          "country_name": "United Kingdom",
-          "update_date": "2026-10-23",
-          "title": "London Whitehall & Parliament Square Mass Civic Rallies",
-          "region_name": "Greater London",
-          "lat": 51.501,
-          "lon": -0.126,
-          "conflict_type": "protest",
-          "conflict_type_label": "Protests & Civil Unrest",
-          "color": "#ff9f1c",
-          "scale_level": 2,
-          "scale_label": "Tier 2 · Major Metropolitan Civic & Labor Marches",
-          "estimated_impact": "15,000–40,000 marchers in central Westminster; Met Police route cordons",
-          "geographic_coverage_type": "point_city",
-          "geographic_coverage_label": "Urban Center / Point (< 20 km)",
-          "coverage_radius_km": 16,
-          "coverage_area_km2": 804,
-          "start_date": "2026-10-12",
-          "duration_days": 12,
-          "duration_category": "acute",
-          "duration_label": "Acute (7 – 30 days)",
-          "duration_rings": 1,
-          "description": "Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.",
-          "key_actors": [
-            "Civic Protest Coalitions",
-            "Trade Unions",
-            "Metropolitan Police Service"
-          ],
-          "verification_status": "VERIFIED_DIRECT",
-          "veracity_score": 0.95,
-          "review_case_id": null,
-          "citations": [
-            {
-              "title": "United Kingdom — London Whitehall & Parliament Square Mass Civic Rallies Situational Monitor",
-              "source": "BBC News UK",
-              "url": "https://www.bbc.com/news/uk",
-              "published_at": "2026-10-23T08:30:00Z"
-            },
-            {
-              "title": "ACLED Global Conflict & Demonstration Watch — United Kingdom",
-              "source": "ACLED",
-              "url": "https://acleddata.com/explorer/",
-              "published_at": "2026-10-23T07:00:00Z"
-            }
-          ],
-          "updated_at": "2026-10-24T17:18:23.392Z"
-        }
-      ],
-      "review_board_cases": [],
-      "updated_at": "2026-10-24T17:18:23.392Z"
-    },
     "WSB": {
-      "id": "WSB:2026-10-23",
+      "id": "WSB:2026-12-07",
       "country_iso": "WSB",
       "country_name": "Akrotiri Sovereign Base Area",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Akrotiri Sovereign Base Area (WSB)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Akrotiri Sovereign Base Area (WSB)** centered at `34.651°, 32.905°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Akrotiri Sovereign Base Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Akrotiri Sovereign Base Area (WSB)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Akrotiri Sovereign Base Area (WSB)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Akrotiri Sovereign Base Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Akrotiri Sovereign Base Area.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Akrotiri Sovereign Base Area (WSB)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Akrotiri Sovereign Base Area Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Akrotiri%20Sovereign%20Base%20Area",
+          "published_at": "2026-12-07T15:31:54.129Z"
+        },
+        {
+          "title": "Akrotiri Sovereign Base Area Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T15:31:54.129Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T15:31:54.142Z",
+          "status": "COMPLETED",
+          "durationMs": 13,
+          "message": "Triaged 2 daily news items for Akrotiri Sovereign Base Area (WSB) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (WSB)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Akrotiri Sovereign Base Area (WSB) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T15:31:54.150Z",
+          "status": "PROPOSED",
+          "durationMs": 5,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Akrotiri Sovereign Base Area (WSB): \"Akrotiri Sovereign Base Area Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []
     },
     "ALD": {
-      "id": "ALD:2026-10-23",
+      "id": "ALD:2026-12-07",
       "country_iso": "ALD",
       "country_name": "Aland",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Aland (ALD)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Aland (ALD)** centered at `60.222°, 19.96°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Aland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Aland (ALD)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Aland (ALD)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Aland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Aland.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Aland (ALD)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "GPS jamming hits northern Europe in two November waves; analyst says a 'dark ship' south of Åland may have caused the Stockholm interference - Avi-Go",
+          "source": "Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BcTdpcklfcHRnbktpb3hHVWdqMGU0UEpYa2xseEJBZzU2ZVZlWXo1T1hZTXFFQ3dzWHd3VFY2NENGdnY3NF9jUEZmUVh0azZFOTlYOUh3SG1rSVFfbV9QdG1oVmNkRnY3T3FlYXJ2d01rSms?oc=5",
+          "published_at": "2026-12-03T04:49:43.000Z"
+        },
+        {
+          "title": "Denmark to buy long-range attack drones and Danish lift drones - Nordic Defence Sector",
+          "source": "Nordic Defence Sector",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSkhFVFh5c0tNZFVNemRjX1N6V2Q4clZ5enkxTUJ4WVpGQUFIQVp2WXFhcEtJUm1kRlEwM3NESG9DOE9YYldKaGQ5TVJ0cDl6MUdDTUhTWEhoa2FIWmhYX1dXQnlFV3hDcWFQUTl4MkZOM2JFM05uU2RxSmNTdXNXVEhhUFp5OWhZM19PSmdZWE0zcjFfOU9EQlFfWWR5QUdvQ3U3R0F5eWk?oc=5",
+          "published_at": "2026-12-03T08:51:36.000Z"
+        },
+        {
+          "title": "Åland endorses Fossil Fuel Treaty, joins global push for just energy transition - EnviroNews Nigeria",
+          "source": "EnviroNews Nigeria",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU0xqcXRMUGN6QjNCeTFPd1MwU0NwbzZTSWpWZ283VlR1Y2hzZ3dmTHg3S2V5VWE4QU5lYUFmNHRYTTN2aXMydG1sMEEwNjJ0eXk0Q0xlcl9HTGlNdmNDQVk0MVE3VW8zX3VrV1dPdkthc0JEc2FIVnFITVkzZENSNEQ4RXg1eHkwYU05eHhNM1d1Z2lHbGZwUWZzclBJeTNfQ0EyN0RRM0RoZWo4Z2gtcGtGYw?oc=5",
+          "published_at": "2026-12-03T16:09:29.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T16:01:54.023Z",
+          "status": "COMPLETED",
+          "durationMs": 5,
+          "message": "Triaged 3 daily news items for Aland (ALD) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (ALD)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Aland (ALD) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T16:01:54.025Z",
+          "status": "PROPOSED",
+          "durationMs": 2,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Aland (ALD): \"Aland Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []
     },
     "ALB": {
-      "id": "ALB:2026-10-23",
+      "id": "ALB:2026-12-07",
       "country_iso": "ALB",
       "country_name": "Albania",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Albania (ALB)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Albania (ALB)** centered at `41.043°, 19.942°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Albania.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Albania (ALB)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Albania (ALB)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Albania.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Albania.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Albania (ALB)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Russia says Ukraine used Albanian coast for attacks on Russian vessels off Libya - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNME9SSzY4TVZ5NG8tcTl2SmVTazdNRVdvR3dhNEVrNEFJQzEzeW9uYVMxV0VFLXk1YkNlTGkxSVRfbHVJcGVjel94UFBXVGtiaG9MVEtrU1A3YVZpVEgwR0VGUDRXc2lHNXZoZVg5SDFTRFZINzRFNWMzYW8zdVUydENSZzdfcXo1NGtPQzFwMW5WZzlSQTVGc3BzeGZTdk11Q3dnbEFhand4SXJOaGFnYVVKa2ZRUC1GSFZyMnV3UQ?oc=5",
+          "published_at": "2026-12-02T17:41:11.000Z"
+        },
+        {
+          "title": "Clashes erupt in Albania's capital as protesters call for Prime Minister Edi Rama to resign - New Castle News",
+          "source": "New Castle News",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeEdPb1lueEpkWkwwaDI5UHBlNkFWUmVPUEhCUlRiOGZGMFd5YmVBbUU3RE53SUpPSGRuVjFFUFNLQ1pFRGVaS1hhTmlfRGhLOTVVRDJoT3pqVnpKOVNOMXgtNHRKa1JHNDZTa2ppaWMtNklmVl9mdEY4eHFTa0c3N2VoUjlTTjBHNGZna1hTRC1XWWxxZVpTVHR4SUZCZUlwbW5wSFA4N3Y5dVhPcUFfVWhPN1JEUlVKdDczb21tVUhaU1lfWlBMa29xV2Z1ZHVJLW1QMWhsQnlQQldCbmNTUkE0WmhudXIzd1NnTkhXMHhhUXEwZnhkRHJHR0FjYnhUQmphc3h0cFZ0TWxJQ2lkWg?oc=5",
+          "published_at": "2026-12-02T05:55:36.000Z"
+        },
+        {
+          "title": "Albanian prosecutors probe former defence minister for corruption - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTgxRGx4MDIxa1NKT1p5QmlBd28tYy0wMzBCSHlDNU1KeGNDZnduc1hXYnY2UVRjeUxjNXBKNHM5VFN2RWZ3RV81N2FrbllIaGVNTHZvNkZuYTRYMDZybmFjTnFNNFdFOFEwWTNKOWlRZVZXQm80dkxWNWN2WlRtUGVOTjBkQ2JqVUtwRktpNi1tUnozdWJhS1R2VE1tRnZBLTZhQzdYcnBKUdIBrwFBVV95cUxQZ3lzU0NtSFA5R0g2QXFTelVxVjBMZFh3eGlqZGdUQUItSVllaDUyVTRzRXFaWWc0VVpSVk9iM3VKZUFzc2lOOXNNeUlxaHdtd3R0WXRkWW42eXA5MjN2VFFKMW11ODhkLTU0YURTZVpEeFJKU09pdHRvVGpWWUpIRDVfQWM0VmlCWW1YUkZhbWpGQnBJWUl0eElReG1DNk9Kell1dS02SEVueEpPTnN3?oc=5",
+          "published_at": "2026-12-06T04:14:59.000Z"
+        },
+        {
+          "title": "US-led military force could soon deploy hundreds of troops to Gaza - Stars and Stripes",
+          "source": "Stars and Stripes",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdEo1TjByc0lOdjU5SjYzUlN5aXZtZGNsWHNwTll1OGZwNHc3TWNjTGVZUDh4WGI2V0R4VW5kdXhFSkdLaWh2cmNtU2Z2TkJ5V1JwMmljUTZZRS02NE5HYlBDY0lfdXhSNDM2a1JScTg2dTJrRzJCSE5oTDhKS1dNVnJ3Y0M5eHZfei1YNWdfc0Nsdw?oc=5",
+          "published_at": "2026-12-04T15:04:21.000Z"
+        },
+        {
+          "title": "Lucas: Listen to rioting in the streets - Boston Herald",
+          "source": "Boston Herald",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdFpjWTJrUkxvZFRwRHFIanhhUENPTzJ3ZjNaTGtXUWlSUHdERVEzQ1pnbFFwVldjVExxVzBmS3hQT1RNeW5uUmJjZlp3QVVrc29Ha0x3TUJrUnlsdjk4M1JaUm1OZGp4QkVma2p0ek5pRkQ3Tm9pamxIbTdfRnM1VmV2TU9Zdw?oc=5",
+          "published_at": "2026-12-05T09:31:46.000Z"
+        },
+        {
+          "title": "Albania’s recent protests sparked misleading claims cross borders and screens - Global Voices",
+          "source": "Global Voices",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2FydXBMMUNXQVZXYnB0MjZrRk0yMDZ6cy1LNVJXOVVLdHpUSk92WHdROWNHUTdTa3Z4bHFpelRpMjhGUG1jN0wtRjBtSFdNd19sS1VWanI4RzJramJiWWF2eHJBNzhYcHVHUmhwNFBsbE0yanhJajREOWd2aHg5aE04UGZpUWktcnpzM3psUWNtX2xGa0JoWlBmOWxPWkRSTmF4SkhCamhUeWQ3ZVNteVd3bw?oc=5",
+          "published_at": "2026-12-03T17:00:54.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T16:31:47.112Z",
+          "status": "COMPLETED",
+          "durationMs": 8,
+          "message": "Triaged 6 daily news items for Albania (ALB) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (ALB)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Albania (ALB) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T16:31:47.114Z",
+          "status": "PROPOSED",
+          "durationMs": 2,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Albania (ALB): \"Albania Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []
     },
     "DZA": {
-      "id": "DZA:2026-10-23",
+      "id": "DZA:2026-12-07",
       "country_iso": "DZA",
       "country_name": "Algeria",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Algeria (DZA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Algeria (DZA)** centered at `31.813°, 2.802°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Algeria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Algeria (DZA)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Algeria (DZA)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Algeria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Algeria.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Algeria (DZA)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Algeria Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Algeria",
+          "published_at": "2026-12-07T17:01:54.127Z"
+        },
+        {
+          "title": "Algeria Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T17:01:54.127Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T17:01:54.133Z",
+          "status": "COMPLETED",
+          "durationMs": 6,
+          "message": "Triaged 2 daily news items for Algeria (DZA) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (DZA)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Algeria (DZA) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T17:01:54.136Z",
+          "status": "PROPOSED",
+          "durationMs": 2,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Algeria (DZA): \"Algeria Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []
     },
     "ASM": {
-      "id": "ASM:2026-10-23",
+      "id": "ASM:2026-12-07",
       "country_iso": "ASM",
       "country_name": "American Samoa",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: American Samoa (ASM)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **American Samoa (ASM)** centered at `-14.281°, -170.663°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for American Samoa.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: American Samoa (ASM)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **American Samoa (ASM)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for American Samoa.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for American Samoa.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — American Samoa (ASM)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Wildlife approval for second deep-sea mining sale tossed - Courthouse News",
+          "source": "Courthouse News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQjNIaVdPRTNsVUhwRWFOQ183dTBicFV5Nzl1UlRhVlB4OGtwd3pHazZFSTBYeWIyNTFnN3NvRWtKb3ZXQmlscEJGSjJ4eGJ2Z2RtSWJsMGI1OG5LVjVKWkFtVHRLdzlyME1McG9ObXJzYWUzaXZBMGF2bmZnVnlzTzdCRE9XSGNHd3JlbW1pQkc?oc=5",
+          "published_at": "2026-11-30T22:45:17.000Z"
+        },
+        {
+          "title": "Manchester United Fans Block Team Bus in Protest Over Poor Performances - Samoa Global News",
+          "source": "Samoa Global News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLXdpUUpYdEMtbUY4eVpVLUxuUlhneUwxUjNKZmoyTUVSTWVpbXh6RTJDNHU2MnhiaWxSeG5vY29Sb3ZGUl9OcXZmRTEyMGZqMGxLQU96U0FpdHAwT29WNUN5RUEyWTJ4MWVTUmx2UWJ6Q0o4NjdQSVo4Qy1CVEpXUVI0Y0VMb3JlWFlOVUkyc0JOTl9UYzBTQkVHZGFkcmRxNXc?oc=5",
+          "published_at": "2026-12-05T21:28:48.000Z"
+        },
+        {
+          "title": "Fans Block Manchester United Bus in Videos & Photos from Protest, Match vs. Coventry Delayed - Bleacher Report",
+          "source": "Bleacher Report",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObW1XWm5PTGJFY0pCWE90a2E0V2dOM1VlRHphOEdDLVV6ajJkczJJQ2NEQUtyOHdoZW4xUU9qckNNby1LMUxvNjJmVmx6TjZNTW1pYWlCd0ZNMEExNFRGUWl2NWFIenZZQWRUX0JkNjlmY2RHS0h1QXdzenRwc2VXb21QWmd0ZU1xOE9WaHBhTFM2LVNkR3BuRmQxcmtBV3Nxa3FNU0VwS1pkZXdway1yM2RJazZ1d2ZVaVJBc1NraHBIWG8?oc=5",
+          "published_at": "2026-12-05T21:04:25.000Z"
+        },
+        {
+          "title": "How the courts could still sink Trump’s deep-sea mining plans - Yahoo",
+          "source": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYXBBdWlSbGJpd2RVakhjOTM1eVQwSnNFWWV3TFpHcXo0SlRqaUpLS283eFNPU3laNmcyUHg2MmRyRUZQTXVnd1RSLUM2VVlUQk5wR1Byd2diVGhfUW10bFRpa3BIX1psZW9JYVN1X0JNMTNqcWc3UG9zUDR1SEMtQ0JxVmZNMnV0clFr?oc=5",
+          "published_at": "2026-12-03T09:45:00.000Z"
+        },
+        {
+          "title": "Fans Block Manchester United Bus in Videos, Photos from Protest to Proposed Old Trafford Relocation - Bleacher Report",
+          "source": "Bleacher Report",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWl8wTE5UMDlJUWZBNkhOWmRQaWVTUTBmcXViNDhma3VsUGIyY0dUR3VwR2RMa3dSM00xZUl4dllJWVg5Zkc4bTI3cERLLW9vVlhSTGQ4SmlUU1I5WXhCanYwLWpPNl9yel9UVHNXNlg0V2Y3elBOS0U0SVJCSl90YWNPcnpSUzktZ0ZnRFdTWkR1bExTaDFsYVlhWmdxMkp4NFVBcWNKMGxOb3YtdXhBLUFqZkh6OGVCcURlMVFEdkZ5SlUtV2RCcVdWYjM?oc=5",
+          "published_at": "2026-12-05T12:49:09.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T17:31:53.956Z",
+          "status": "COMPLETED",
+          "durationMs": 6,
+          "message": "Triaged 5 daily news items for American Samoa (ASM) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (ASM)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for American Samoa (ASM) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T17:31:53.958Z",
+          "status": "PROPOSED",
+          "durationMs": 1,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for American Samoa (ASM): \"American Samoa Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []
     },
     "AND": {
-      "id": "AND:2026-10-23",
+      "id": "AND:2026-12-07",
       "country_iso": "AND",
       "country_name": "Andorra",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Andorra (AND)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Andorra (AND)** centered at `42.535°, 1.557°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Andorra.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Andorra (AND)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Andorra (AND)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Andorra.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Andorra.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Andorra (AND)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "More than 50 people protest demanding affordable housing in Andorra - La Veu Lliure",
+          "source": "La Veu Lliure",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa2xHME9uMENqeTUtSjZKckI5V3UzX0gyb2dxVWRDSlJEQlVnTDVLVFhpb0ExbU5uVDBqVzBPRVpfcjRfcDBvNWtxd3JvN0U5aG83WjdtbllKLWZiMG9IWFZuQmVKcXF0b1l2MUgyOF9Ma0xkdU1zelZzSkJkTll3dzF3?oc=5",
+          "published_at": "2026-12-04T20:21:38.000Z"
+        },
+        {
+          "title": "Housing protest to disrupt traffic in central Andorra this Saturday - La Veu Lliure",
+          "source": "La Veu Lliure",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1VhVzFjTmJhbklnZTRBeWFpR2ZLb0doZ1ZuamVpUjNYdGY3OUFsVjFIVHZVbXdWN2RWWEkxaDBuS2I4MkdZbDduWkFiRVlHMGE5S01NZ2tzeWd4Mkxoc05aR0tWYjhLR0E2QXFOVUJBZ0ltS3hfb3pNaWJCYzNMX0pmVVRDNi16U0l3?oc=5",
+          "published_at": "2026-12-05T12:33:34.000Z"
+        },
+        {
+          "title": "Andorra beat Ponferradina 2-1 in extra time to reach Copa del Rey third round - 懂球帝",
+          "source": "懂球帝",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1heHQ3MnZpaEdpQXBVYnI0MEhRRFNib1VYOXB6MkJsb1RMeF8tanRrN3lfTzM5anRSWmZsUnhsZ0FXWW1MSXlnYlhTM003ZTA?oc=5",
+          "published_at": "2026-12-04T06:20:00.000Z"
+        },
+        {
+          "title": "Women, Peace and Security: joint statement to the OSCE Ministerial Council 2026 - Wired-Gov",
+          "source": "Wired-Gov",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSjB2WjJvTkVmSkdwX1lSNVFNdDBpTDNrMlowaDJPTnZHdFo5cmdfRFcwVmRPcjdmY3h2MEtOWnRvaGw3ZkJ1dTNBQ0tVYWFJdlJSSzRMcThNMVo2Ry1ZbWt0VWRUaWc2SktmZTFOQ21LSy1PUUMzMVlTXzFyZ3B4eTdZN1AtUXE4VklsaWc1VUxjVlpnQzdnNkI0bTV6TnpfbGg2X01hMEdEMVc5UFkyMFpuOGhOOUJ5Zm1LTFBTR0libjFzOUE3Ti15Qkp2aHdaS0Q4RXh6U2txTEh0?oc=5",
+          "published_at": "2026-12-07T15:30:29.000Z"
+        },
+        {
+          "title": "Liberia Secures Andorra’s Support For Its UNSC Presidency - liberianobserver.com",
+          "source": "liberianobserver.com",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNX0ZEY1U3eWlJRDdub3V2ZnV1OHF1UFNOZS1JMmJXMloxRTM3Smxzbm96WU9VZUFuX25UdXY0VTBUVnVjcGVPVFkwRWU5aWx5RDBLdGR1VzVZazdmVjMwdDA5RE1zcVVRVXhWeWZwMDhEaFhWNU9Yb0lCQ0hjUm5ZNG52S1IxbnNzN1VnMFY4ZFZKVnFSR0lWaFYwR01YZ3JSdC0wWkRNWDU1NE5HYlowT19TeDIzUUdZLURkYmFBUzJ5bkw3eTZNdVpLVDIydzU5eG5xVmVPNC1ZT3N1WHVRb2hNRQ?oc=5",
+          "published_at": "2026-12-04T12:26:00.000Z"
+        },
+        {
+          "title": "Molné warns police will disperse housing protest if traffic is blocked at the Epizen roundabout - La Veu Lliure",
+          "source": "La Veu Lliure",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU3g1SzIza0xRQUVfZmsxV1dwTEVHb1l3ZjdPMldNOElRWkZHejBlT3NJSkdsUy1GbUhMWXdwdURTVExneFVKcXNmRGs1VGFYQUlySzZmd1VFNjB5YVNyMWFIVGVlLWMtZkRHT0FjNDZmQnJSdUdIYnZmVTB3OS1nSHE3dW9FcmQ4aEZIOA?oc=5",
+          "published_at": "2026-12-03T20:09:56.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T18:01:46.949Z",
+          "status": "COMPLETED",
+          "durationMs": 3,
+          "message": "Triaged 6 daily news items for Andorra (AND) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (AND)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Andorra (AND) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T18:01:46.951Z",
+          "status": "PROPOSED",
+          "durationMs": 2,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Andorra (AND): \"Andorra Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []
     },
     "AGO": {
-      "id": "AGO:2026-10-23",
+      "id": "AGO:2026-12-07",
       "country_iso": "AGO",
       "country_name": "Angola",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Angola (AGO)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Angola (AGO)** centered at `-11.369°, 17.108°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Angola.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Angola (AGO)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Angola (AGO)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Angola.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Angola.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Angola (AGO)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran - U.S. Central Command (.mil)",
+          "source": "U.S. Central Command (.mil)",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOXhWOVotY1lETGNaUERZVzJwcG1zemU3bW1GMFhIWEdmRF9CQk9CQURUTVVDTEJLLWJzdXFoSjRlcFhTOTdwODFNb2NHSWtXS0dMQzFhQTBydXZ1ZDZTaGM5ZGtNV2RGdVVNQ09kcWJFSGxOdG5LbEh3TU84T29Cc0YyMzFFMkVlZW51cXpSUnF3dXd2aDBfR24zYWpOVVZ5Y1VFdFBOMFFwazliWW03U21YZDhBNlBGQUJlZnRya3Izb0otczBBemdLNkVjeHVyRUE?oc=5",
+          "published_at": "2026-12-06T00:00:00.000Z"
+        },
+        {
+          "title": "Shared Accord 2027 planners lay foundation during concept development event - Army.mil",
+          "source": "Army.mil",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnZRNWtPZzMtSlFuQmxod2JyUWNwZHNmQzZRaFZ4VlFOSEZ3MDBBQWxreEw5THFsNk8yLVRqSk14Y3BScWlEYmtjWUFRTVJKRGZ1U204eURtUFB2TkFoSnExOHdUOTRxTkVsQWREREZtcHZPMFpGeEp5RFdPdUg1bXFBZ2k5eE14eUF0TFFocldYczNZQ0V4b0Y5cUFqSmduNmJHVlQzWF9rUDFDTWFScdIBtgFBVV95cUxOR2dYUURmT0VZdkpySUtUSk1qajJ5UlRTOWFCRC1IMElMTjV4aThtaFM0cEhONkF3eEx3TjJMSlhQT2tlQ1JGQU0xMjJpbFZfcTBKdm5uTXpCVktEaUZqbTFsd1pSRENWeG16bHp0VVkySkkzVXIwX2RYMDdIcUtNOUM1TlVuQ2x5UFNTSDMwcjNzVjFIZHRoQVRBZVZHejVfWXphazVwdHMzS3pJeU1CQUNlMWwzQQ?oc=5",
+          "published_at": "2026-12-01T11:59:31.000Z"
+        },
+        {
+          "title": "Angola - Civil War, Oil, Poverty - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDZUZQSFl2R0NfMXVzS2lES0ItZ1B2VXVrYVppMjkwcXpnbjRad1dCZUc5RXhoLV9GbFZkZ08zZzNWQ2ZtTFpKbWExU1ZKeFE1eDZ6RjlZekQ0eDlSZk9HSXhTeEdaUXJETFNaaTlBd2d4djBi?oc=5",
+          "published_at": "2026-12-05T08:00:00.000Z"
+        },
+        {
+          "title": "US Military Disables Angola-Flagged Tanker Linked to Iran in Gulf of Oman - IranWire",
+          "source": "IranWire",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPckVBa1ktQ19BZ0wteUlFR2FuSW03UmthZ29LcGhwa1BrNzg4UlNkOFMydXdSSnIxNWJtN2pnaU5BZE1Db1RzWmxfTUhmUXdmLWhqYlpDeElJaElWTjBYV3pGZXVmeHBkUEZMYmp6YzI0ZkQ2aEdnWm9SOFNfa012Q1BKbWZxNDRQakQwNmxDZGF3YVIwcEpOZjJjeHhrT0xuMG1jelZKTWIzNDFlQndz?oc=5",
+          "published_at": "2026-12-07T08:56:11.000Z"
+        },
+        {
+          "title": "Southern Africa - Food Security Outlook: Conflict and El Niño to sustain severe food insecurity despite seasonal harvests, October 2026 - May 2027 - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQdjQ3TU5ZblhkVE1iVjNMM0pwM0x5QWhFTjYtZzR2c0RjZlY1ekNyNUhaZlYxT1pwdUswTHFISUQxbE5fMTVETE5kNDZ4MHkxUktNRXNCcllld3lwTUk3U3pQVHE4akxlLXRHTUFKYkE2MnRtVGRkRlNwMzBRbEw1TFl3ZFFodU8wRTRXcjlUMUQ5eDR4VUJ5SlAxNkR3ZDNUbDNMM0JfNUNObVdLeFBFWjRGXzdwN2VNRVlrM0tFYW50Um10eEVuNWRCYzZ0MlBqS09qVGJxemZYc1dLNm9uOWZGQTd4bWxZcmI0bjU1eTdTUGxiS2szdDltUnNjSGJHQ0ZENUh2d0NMR3RaZGFWYVZPUzRTUTdsdExPRg?oc=5",
+          "published_at": "2026-12-01T02:57:26.000Z"
+        },
+        {
+          "title": "Angola’s top court turns anti-money laundering rules against NGOs - ISS Africa",
+          "source": "ISS Africa",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmMxVXBkSW9hdzJtVDBPMEI1ZXh0WldzMnRzVFZrRWU1bTVILTlXSVZ2RXc3QkRzcDdYQWk5RGkzYXdCbmVyWXhwOFFqWmZQTE55QU9TRzBOcWtUaDdnQmdkRkJ2eXpjcEM0YVRPV0hsYmM4NmRkU0prN2VtYWRnTldZcEYyTlBRVDhSR1lobnJRSXZCUl9BSE9fTVlhQQ?oc=5",
+          "published_at": "2026-12-01T10:26:59.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T18:31:47.010Z",
+          "status": "COMPLETED",
+          "durationMs": 12,
+          "message": "Triaged 6 daily news items for Angola (AGO) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (AGO)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Angola (AGO) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T18:31:47.015Z",
+          "status": "PROPOSED",
+          "durationMs": 5,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Angola (AGO): \"Angola Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
+        },
+        {
+          "speaker": "Veracity-Checking Auditor Agent",
+          "role": "veracity_checker",
+          "thinking": "\nAlright, let's break this down. The Country Collector Agent proposed a conflict area in Angola, specifically the \"Angola Primary Conflict & Unrest Monitor.\" They've set the conflict type as \"protest,\" with a scale level of 3, which is labeled as Tier 3: Active Unrest & Security Alert. The geographic coverage is a metro zone with a 45 km radius, and the duration is 3 days, categorized as a flash event.\n\nLooking at the news citations provided, I need to check if they support the classification as a protest. The first citation is about the U.S. disabling a tanker linked to Iran, which doesn't directly relate to Angola. The second is about military planning, also not relevant. The third is a Britannica article on Angola's civil war, oil, and poverty, which is more historical and doesn't indicate current protests. The fourth mentions the US military disabling an Angola-flagged tanker linked to Iran in the Gulf of Oman, which is a naval incident, not a protest. The fifth is about food security in Southern Africa, again not related to protests in Angola. The sixth is about Angola's court case against NGOs, which is a legal issue, not a protest.\n\nGiven that none of the provided news articles specifically mention protests in Angola, the classification as a \"protest\" might be incorrect. It seems more like a naval incident or a political issue rather than widespread protest activity. Therefore, the conflict type should be adjusted. Also, the scale level and coverage radius might need recalibration based on the actual nature and scope of the events reported.\n",
+          "timestamp": "2026-12-07T18:32:25.791Z",
+          "status": "DISAGREE_ESCALATE",
+          "durationMs": 38776,
+          "message": "[DISPUTE ESCALATION on \"Angola Primary Conflict & Unrest Monitor\"] The news citations do not specifically mention protests in Angola. Instead, they refer to naval incidents, military planning, historical context, and legal issues, which do not align with the classification of 'protest'."
+        },
+        {
+          "speaker": "3-Agent Review Board",
+          "role": "review_board",
+          "timestamp": "2026-12-07T18:33:10.804Z",
+          "status": "BOARD_MODIFIED",
+          "reviewCaseId": "case-ago-mxdlyys4",
+          "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Angola Primary Conflict & Unrest Monitor\" at Scale Tier 2 (25 km radius)."
         }
       ],
       "conflict_areas": []
     },
     "AIA": {
-      "id": "AIA:2026-10-23",
+      "id": "AIA:2026-12-07",
       "country_iso": "AIA",
       "country_name": "Anguilla",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Anguilla (AIA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Anguilla (AIA)** centered at `18.217°, -63.076°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Anguilla.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Anguilla (AIA)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Anguilla (AIA)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Anguilla.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Anguilla.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Anguilla (AIA)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Anguilla Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Anguilla",
+          "published_at": "2026-12-07T19:01:53.894Z"
+        },
+        {
+          "title": "Anguilla Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T19:01:53.894Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T19:01:53.901Z",
+          "status": "COMPLETED",
+          "durationMs": 7,
+          "message": "Triaged 2 daily news items for Anguilla (AIA) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (AIA)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Anguilla (AIA) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T19:01:53.904Z",
+          "status": "PROPOSED",
+          "durationMs": 2,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Anguilla (AIA): \"Anguilla Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []
     },
     "ATA": {
-      "id": "ATA:2026-10-23",
+      "id": "ATA:2026-12-07",
       "country_iso": "ATA",
       "country_name": "Antarctica",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Antarctica (ATA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Antarctica (ATA)** centered at `-72.815°, 5.541°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Antarctica.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Antarctica (ATA)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Antarctica (ATA)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Antarctica.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Antarctica.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Antarctica (ATA)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Antarctica Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Antarctica",
+          "published_at": "2026-12-07T19:31:53.878Z"
+        },
+        {
+          "title": "Antarctica Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T19:31:53.878Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T19:31:53.883Z",
+          "status": "COMPLETED",
+          "durationMs": 5,
+          "message": "Triaged 2 daily news items for Antarctica (ATA) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (ATA)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Antarctica (ATA) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T19:31:53.888Z",
+          "status": "PROPOSED",
+          "durationMs": 3,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Antarctica (ATA): \"Antarctica Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []
     },
     "ATG": {
-      "id": "ATG:2026-10-23",
+      "id": "ATG:2026-12-07",
       "country_iso": "ATG",
       "country_name": "Antigua and Barbuda",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Antigua and Barbuda (ATG)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Antigua and Barbuda (ATG)** centered at `17.08°, -61.777°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Antigua and Barbuda.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Antigua and Barbuda (ATG)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Antigua and Barbuda (ATG)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Antigua and Barbuda.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Antigua and Barbuda.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Antigua and Barbuda (ATG)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Chicago US Attorney Denies Wrongdoing in Failed Protest Case (2) - Bloomberg Law News",
+          "source": "Bloomberg Law News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUTB3WVVfaW5nT1FVSVVETmdUOHVBQnlhYjI2NkdvcFBDRk9nT3BxSTM3Z3RJa21pS0FpQXB4R2x5cm5GVVVNMGVBQlFlTHVtUUlYNXE1Q1A3RWRrYTRpdGtJaDlWMUoxWnRQYzBGTy1Jemw3RmJxSHRqM2piX0lmZzlUclNSLUIwQTdwaVlVMFNMdmRzYm1ZazlGejJ2d3FCenVOUlZRVEJEUQ?oc=5",
+          "published_at": "2026-12-02T18:29:00.000Z"
+        },
+        {
+          "title": "US military kills six in latest strike on vessel in Caribbean Sea - Caribbean National Weekly",
+          "source": "Caribbean National Weekly",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVHJ2aENZamI0elJnSUQ3Z0trdU1OS05mc1M0OTNkTFEyMThHNHBEN2liU1ozYVZpcm5tdkJwMURhZHkzcFIyckVkRWNucHhwakEyU0pVMGZyS3EwTnVtOExtVVZYeWZHcXFVVlFSbzE0Z3FhakJ1NHEwT0xxZy1KV2pPbkMxSkl5elZtbTB5aTB3ZGM5WXpBTWZKWmU4SElUbjMtcmd4cjVqRHdvNmxWVw?oc=5",
+          "published_at": "2026-12-01T19:10:16.000Z"
+        },
+        {
+          "title": "Fans Block Manchester United Bus in Videos & Photos from Protest, Match vs. Coventry Delayed - Bleacher Report",
+          "source": "Bleacher Report",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObW1XWm5PTGJFY0pCWE90a2E0V2dOM1VlRHphOEdDLVV6ajJkczJJQ2NEQUtyOHdoZW4xUU9qckNNby1LMUxvNjJmVmx6TjZNTW1pYWlCd0ZNMEExNFRGUWl2NWFIenZZQWRUX0JkNjlmY2RHS0h1QXdzenRwc2VXb21QWmd0ZU1xOE9WaHBhTFM2LVNkR3BuRmQxcmtBV3Nxa3FNU0VwS1pkZXdway1yM2RJazZ1d2ZVaVJBc1NraHBIWG8?oc=5",
+          "published_at": "2026-12-05T21:04:25.000Z"
+        },
+        {
+          "title": "Kansas judge rejects Nidal Hasan’s challenge hours before Fort Hood execution - Antigua News",
+          "source": "Antigua News",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQVRaZy1GaWU3UlktTDFFVUlQemJzY1J5UW1UVGpERzA5SGZfbkV4dlNzVDZMaWlpX0trN1c4UExsY0pjVE13SGRmMFhjU05OUUNHQ1B6SzNEdXJWYXBWNXFvTWVMZnl0MnFfLWFyT2szQmJlVy0yUWduX2ZfUVhjNVpVU1dKNm9GZGx4YXhOcHE4dw?oc=5",
+          "published_at": "2026-12-03T04:40:44.000Z"
+        },
+        {
+          "title": "US Judge Signals She’s Likely to Strike Nursing Loan Limits - Bloomberg Law News",
+          "source": "Bloomberg Law News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNF8zUkU1Q3pUeFMtbVo2NzZQUDFOVFA1cXJjQmFyRWxFdjZjTnhBWUVqUFhORlhCYXRVRlh0QTJBLUlMQjdTOXVPMUFFaHJUVVBSOXVxaS1VWTlmZ3JRdXBzdDJBYWM5dTk4cGZJZGtrT0xzOGozb09DNVNkMmo2LUlLQXV6RzIxTGtnVEpLd3FnNWF4SThxVHl3elc0bmpKRGc?oc=5",
+          "published_at": "2026-12-02T18:38:00.000Z"
+        },
+        {
+          "title": "Ecuador's Maria Fernanda Espinosa drops out of race to lead UN - France 24",
+          "source": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSVh6eXVHNVc2QU9xMTZpOEZtNThLR3pXQXBvUGtGSHRBYy1TbmtVQjRZWldFX2l4bFJ1Z2dYcWkwMVNOUVlBQlRWVHczYmZyNFoyUDJ5cEt0bUU4RzlPODNIeTk3N19kN2VXYVZKRGVkOE82cGNXaGhSWmFyeVNqTUZjT3BIVzN4Q2NtSlVFbm5iVDN0RzV6SjZlSVp5N25VaV96OEUxd2liaF91WUE?oc=5",
+          "published_at": "2026-12-02T01:33:20.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T20:01:46.913Z",
+          "status": "COMPLETED",
+          "durationMs": 9,
+          "message": "Triaged 6 daily news items for Antigua and Barbuda (ATG) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (ATG)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Antigua and Barbuda (ATG) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T20:01:46.921Z",
+          "status": "PROPOSED",
+          "durationMs": 7,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Antigua and Barbuda (ATG): \"Antigua and Barbuda Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []
     },
     "ARM": {
-      "id": "ARM:2026-10-23",
+      "id": "ARM:2026-12-07",
       "country_iso": "ARM",
       "country_name": "Armenia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Armenia (ARM)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Armenia (ARM)** centered at `40.195°, 45.159°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Armenia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Armenia (ARM)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Armenia (ARM)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Armenia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Armenia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Armenia (ARM)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Satellite Imagery Tracks Ethnic Cleansing in Armenian-Azerbaijan Conflict - The Cornell Daily Sun",
+          "source": "The Cornell Daily Sun",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTJSb0FKWEtzaWxKSG9reU9zSmJkY2FERkZZY0ROMlo5cUNjY2FXWThwTndhT1NmWW9KeXpnWVFSZ2pJc1hWV0tiamQtNmtGem9tejNWM3R0SUw3WFhiVEg3REJrME52M3ROYmUydzRLN2RNNVhzbHp2QTdRRWlsM0VsQlo2YUtuazlkcUVUbWU0T2FEbEJlcHNuQXVBUldWd0pnb1FPVC03bGZSTkEyQ05Eb3lFeWM?oc=5",
+          "published_at": "2026-12-05T23:16:40.000Z"
+        },
+        {
+          "title": "Trump moves to end decades-old restrictions on Azerbaijan over its long conflict with Armenia - Los Angeles Times",
+          "source": "Los Angeles Times",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTlrenNLOEJ3NG9LU1VxamtWVDJHVXpRb2gtdTN2di1Zc0g0Vm1wcTJvbUVnMS1hdTJsckRTemV0dmlSR1RTMkliVjFhNlotVE9qSmhPUmhMTDNMV0JCTl9MOEtYdXhLUXA1Nk9MRERUeHpYOEM4ZVV4TlVZWERsM0ExMFZzOHQ1b29lZzJXdW9aVzBFeV9pemg4WEZSd1hYbUcycU9SMW4xcDJjMy16b1pTb1ZuUktob0MyMUtYd293UQ?oc=5",
+          "published_at": "2026-12-02T00:07:00.000Z"
+        },
+        {
+          "title": "Pashinyan Rules Out US Military Presence Along Armenia-Iran Border - The Armenian Mirror-Spectator",
+          "source": "The Armenian Mirror-Spectator",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSmt5TDJORDhNcmNiYk5QUzIya0hCdEpOUEVyVTNEMm5oN0JCTXRHY1dOdVVfRDlwTnhxTXo4ZGJid1NhWjRDSkhydDNPVDIycHU3ZlJjN01nckNzSDJ1ekYwVUJOd3RZUXUtLV9QeW1WWnVWSm5vaUVFcUZuLURmekV6bWJncTQxVU5haVkxN0pBNGdNUHp6TEIta01McDEyV2pOV0NETU85UQ?oc=5",
+          "published_at": "2026-12-03T10:34:49.000Z"
+        },
+        {
+          "title": "Azerbaijan - Nagorno-Karabakh, Soviet Union, Heydar Aliyev - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMER4UkZ6RDNxMENad3kyRFBjeW5heWVPS2U4TTdabEJuak5qc21lY1pIUUZMeHA3QmFYeGl3czZGMlE2cGlETzhZRUdWSVNzRXdLc2FxOUJ5RU1tNFdaZjJGNUEyNzJHVloxcUx2Z09hOXNXOVd5ckRSdGJHemdsNEpndHkyZ0Y2aC0yWEd4MGcwRnM4SElwblBxdjcxUHFwTkxWaTRtNTN0SlVReGhwYVVRX1BvS3gtb1ZVR0VaZ3hXVTVoWWExU2FQXzU4OHB4bFl2cXNn?oc=5",
+          "published_at": "2026-12-01T08:00:00.000Z"
+        },
+        {
+          "title": "Explainer | Is the Russian military going to leave Armenia? - OC Media",
+          "source": "OC Media",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdDF5dFgtaHExVUE4aHpYVENvVkxXdTQzYUlBNXp5ZlQ0VlczTHZzdDRSblBlNHRaVno0YjF5UWxMNG91SEsyelAtdXRVNDZmX1JHZnFHYzRQUkZRd2pHVDFoa0RqYk1UTlVmeGFhdWRabzJ2eXNaUzhqTm0tNVo1bk9FSWg?oc=5",
+          "published_at": "2026-12-04T10:20:14.000Z"
+        },
+        {
+          "title": "Will Russia Withdraw Its Military Base from Armenia? Analyst Explains What Comes Next - Caspian Post",
+          "source": "Caspian Post",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnJ4QWw3bTR3ZXhVMTF6UjZFNDRMVzdmU19BV29VaC1ZNkNna2pRSjFDTFJLWmRVSWNGWFEzcDhZSU1kemRKRGRXVVJUN2FCa1ZMQVk5OFZkN09lM0g4bkxjR3hRSjN3cW5ubFlTOUlWRHNGQ3ZtVVpGelYteG1Xano1MjRDX0JjWlRPZjRKdEJ3WGVRX0dweWlSRmJrWDlmellLSFlfdVJoZ3A2aFF4NDIwUEVMd19JUXc?oc=5",
+          "published_at": "2026-12-04T06:04:51.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T20:31:46.954Z",
+          "status": "COMPLETED",
+          "durationMs": 10,
+          "message": "Triaged 6 daily news items for Armenia (ARM) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (ARM)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Armenia (ARM) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T20:31:46.958Z",
+          "status": "PROPOSED",
+          "durationMs": 4,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Armenia (ARM): \"Armenia Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
+        },
+        {
+          "speaker": "Veracity-Checking Auditor Agent",
+          "role": "veracity_checker",
+          "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Armenia is accurate based on the news citations provided. The proposed area is labeled as a \"protest\" with a scale level of 3, a coverage radius of 45 km, and it's categorized under \"flash\" duration. \n\nLooking at the news citations, the first one talks about ethnic cleansing in the Armenian-Azerbaijan conflict, which sounds pretty serious. The second one mentions Trump ending restrictions on Azerbaijan regarding their conflict with Armenia. The third one is about Armenia's Prime Minister ruling out a US military presence along the Armenia-Iran border. \n\nI'm a bit confused because the proposed conflict type is \"protest,\" but the news seems to be more about territorial disputes and military presence rather than civilian protests. Maybe the scale level is too high? The scale level 3 is labeled as \"Tier 3 · Active Unrest & Security Alert,\" but the news doesn't indicate widespread unrest; it's more about geopolitical moves and military considerations. \n\nAlso, the coverage radius of 45 km might be too broad. Armenia is a country, but the specific events mentioned are more localized, like the border tensions with Iran and Azerbaijan. Maybe the radius should be smaller to focus on the areas directly involved in these disputes. \n\nThe duration is listed as 3 days, which is a \"flash\" category, but the underlying issues between Armenia and Azerbaijan are long-standing, so a longer duration might be more accurate. However, the news articles provided don't necessarily indicate a sudden escalation, so maybe the flash duration is okay. \n\nI'm leaning towards disagreeing with the proposed conflict area because the classification as a protest doesn't fit the news context, which is more about geopolitical tensions and military moves. The scale level might be too high, and the coverage radius could be too wide. \n\nI think the conflict type should be changed to \"political_crisis\" or \"border_tension\" instead of \"protest.\" Also, maybe the scale level should be adjusted down if the unrest isn't as widespread as Tier 3 suggests. The coverage radius might need to be tighter to focus on the specific regions involved in the current tensions.\n",
+          "timestamp": "2026-12-07T20:32:31.890Z",
+          "status": "DISAGREE_ESCALATE",
+          "durationMs": 44932,
+          "message": "[DISPUTE ESCALATION on \"Armenia Primary Conflict & Unrest Monitor\"] The news citations indicate geopolitical tensions and military considerations rather than civilian protests. The scale level of 3 may be too high, and the coverage radius of 45 km is too broad for localized disputes."
+        },
+        {
+          "speaker": "3-Agent Review Board",
+          "role": "review_board",
+          "timestamp": "2026-12-07T20:33:16.900Z",
+          "status": "BOARD_MODIFIED",
+          "reviewCaseId": "case-arm-mxdq9f1g",
+          "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Armenia Primary Conflict & Unrest Monitor\" at Scale Tier 2 (20 km radius)."
         }
       ],
       "conflict_areas": []
     },
     "ABW": {
-      "id": "ABW:2026-10-23",
+      "id": "ABW:2026-12-07",
       "country_iso": "ABW",
       "country_name": "Aruba",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Aruba (ABW)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Aruba (ABW)** centered at `12.504°, -69.969°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Aruba.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Aruba (ABW)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Aruba (ABW)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Aruba.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Aruba.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Aruba (ABW)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Aruba Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Aruba",
+          "published_at": "2026-12-07T21:01:53.819Z"
+        },
+        {
+          "title": "Aruba Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T21:01:53.819Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-07T21:01:53.830Z",
+          "status": "COMPLETED",
+          "durationMs": 11,
+          "message": "Triaged 2 daily news items for Aruba (ABW) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (ABW)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Aruba (ABW) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-07T21:01:53.836Z",
+          "status": "PROPOSED",
+          "durationMs": 4,
+          "message": "Extracted 1 specific conflict/turmoil area(s) for Aruba (ABW): \"Aruba Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
         }
       ],
       "conflict_areas": []

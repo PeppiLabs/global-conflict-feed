@@ -1,14 +1,14 @@
 # Daily Conflict & Turmoil Dossier: United Kingdom (GBR)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2
+**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Large weekend civic marches, foreign-policy demonstrations, and public-sector union rallies proceed through central London (Whitehall, Parliament Square, and Piccadilly) under Metropolitan Police Public Order Act conditions.
+Daily multi-agent news scan for United Kingdom (GBR) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **London Whitehall & Parliament Square Mass Civic Rallies (Greater London):** `protest` · Scale Tier 2 · 16 km radius (acute) — Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.
+- **London Whitehall & Parliament Square Mass Civic Rallies (Greater London):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 12d (acute) — Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-Scheduled Westminster road closures and Met Police policing cordons; peaceful dispersal with minor public-order arrests.
+Ongoing security monitoring across Greater London with multi-agent veracity verification and citation tracking.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-All 1 active zone(s) in United Kingdom (GBR) were cross-checked by the Veracity Auditor against BBC News UK and ACLED open-source reporting.
+Audited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.

@@ -1,43 +1,69 @@
 {
-  "id": "GBR:2026-10-23",
+  "id": "GBR:2026-12-07",
   "country_iso": "GBR",
   "country_name": "United Kingdom",
-  "update_date": "2026-10-23",
-  "overall_threat_level": 2,
+  "update_date": "2026-12-07",
+  "overall_threat_level": 3,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: United Kingdom (GBR)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nLarge weekend civic marches, foreign-policy demonstrations, and public-sector union rallies proceed through central London (Whitehall, Parliament Square, and Piccadilly) under Metropolitan Police Public Order Act conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **London Whitehall & Parliament Square Mass Civic Rallies (Greater London):** `protest` · Scale Tier 2 · 16 km radius (acute) — Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nScheduled Westminster road closures and Met Police policing cordons; peaceful dispersal with minor public-order arrests.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in United Kingdom (GBR) were cross-checked by the Veracity Auditor against BBC News UK and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: United Kingdom (GBR)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for United Kingdom (GBR) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **London Whitehall & Parliament Square Mass Civic Rallies (Greater London):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 12d (acute) — Permitted national marches and counter-demonstrations along Whitehall and Parliament Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Greater London with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "United Kingdom Conflict, Protest & Security Updates",
-      "source": "BBC News UK",
-      "url": "https://www.bbc.com/news/uk",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "UNITED KINGDOM: OVER 4000 ARRESTED FOR PEACEFUL PROTEST (Seventh 77.25) - Amnesty International USA",
+      "source": "Amnesty International USA",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjMwcFpLYlR5bGhVZndqd2E1dUE5R3dJNXNjZFpvUEhoZ01ZcVUzeFl0VWVTNDFoVU1BVU44Nk5SQTVqTENTUHl5MzFzb0tIZDhkUDRKNHc5Q0d6Z1diMUJhOGFMSjYzd256dnlZWmFMQzF5TlVySTByTl9MZDdPblY0eGZfZVRhT2dmNFZBTHQxUzZ4aTJzY015dDMydw?oc=5",
+      "published_at": "2026-12-04T18:58:56.000Z"
     },
     {
-      "title": "ACLED Global Explorer — United Kingdom (GBR)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "UK counter terrorism police investigate package found at military barracks - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGVHWVh1bHFTd2c1MS1UZW04WVR5SloweFVPZHR3VEZQajZHNkdWcXhUbXRxV19UOHlqWC12dU9abG1sS0FPcmZDNjcxUWJlS3hxYWdGZDJzWHcxVm5aMEE2aDNNQk9sSDB5cUdXOUYtY3hvT3I0R2hha1piQWxFV0Q3WV9mcWE1eUM1VTBNRmh5OTcwUU8tdjVRMEJsR3U0U1k5WFl5blk1YnY5NjlESzJINGVmbjg?oc=5",
+      "published_at": "2026-12-07T13:40:59.000Z"
+    },
+    {
+      "title": "Why Britain’s stepping up war readiness, and what that means - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb243bXZGTUxTQUJmeDcxVzhxM1VPaEJJdnZNcUp6MkU3MlpKUXBESDZ2dE51c1NsbUwwWm9yNEhmNHBXQ19SWk5OajF0VzZVaWZQSnJycmxrdVp5NkZYZ3pvWnBLekRHMTVnNEs1Y1pHQ3JrNmxqckdXSzM4VUthQW55ZWkyOHNkWGVhdnF1T1VYdnRCNlp2WjBmX3VtVGpR0gGmAUFVX3lxTE9xOXA2bGhfa1BieUJpU3VQVzd5OE43WFlRYWVXd1Jaa0FoM0pBcVhiWGFoSGY3VldaMTZ0eUpFQ3JQa0pKMDVuZXdZblpPRXlra01vZ1NoaHZ0QjdPTDBGQnF3c01qVGRRc0trRjZnTHBNdEdoWkZaMnlINF9udmhHbDc5SElsVTBsNUZ0NlcwaXJDRWE5VGtkNkFSWE4tQmEtRW96NXc?oc=5",
+      "published_at": "2026-12-02T12:30:33.000Z"
+    },
+    {
+      "title": "Residents evacuated after a suspicious package was sent to a UK military barracks - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTVhyLWYyMFE2Mk95WGt3bFk4R3lQS1FIOFd4anFmWDVjMjJfUUJySm1SQlk3eGVuVDhuenVpOWtvTUlKcHNfVWtqejVNN0pQOFN6djFzSjNVRDdRaWprTWRSVkpGZ2Q0Y3ZNQTB0aEVFOFlPUDllcjZsWXd5STJrRUlYdXRabXJmQ19GVU9rMUpNNEZpNGt2RUd0VWpES0xnejFlRUR0VHBvRXJVZXU2ZzZ2Q0owNmlEQzVN?oc=5",
+      "published_at": "2026-12-07T11:56:36.000Z"
+    },
+    {
+      "title": "UK armed forces chiefs write to former service personnel to prepare mobilisation for war with Russia - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zTUJ0aG1reWw1c0tWQkVHOVJPc2Y0QmN3cWJVSENITHZMb0loZUdrOEVLT3RFOGxSNnJwTmJLLUpoQUZDbFlsQ1RILVNuWWxONTB1MmJOWjcyVnF1aEtqaFZzSlJGOXFK?oc=5",
+      "published_at": "2026-11-30T18:00:13.000Z"
+    },
+    {
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pZ25CeVRMNzdMRXpMb24yVURidWwtU0VBTHVILVk3N1czOUZvVEpveUk2U3gybnBHM3cyYUJLUTJNV3JvSWVMM1BPcTd4Yl8zX2NhZkdiZWkwY0E?oc=5",
+      "published_at": "2026-12-02T10:18:44.000Z"
     }
   ],
   "agent_conversation": [
     {
-      "speaker": "Country Collector Agent (GBR)",
-      "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for United Kingdom (GBR) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T15:01:47.185Z",
+      "status": "COMPLETED",
+      "durationMs": 7,
+      "message": "Triaged 6 daily news items for United Kingdom (GBR) covering armed clashes, protests, and regional security developments."
     },
     {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"London Whitehall & Parliament Square Mass Civic Rallies\" (51.501, -0.126) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (16 km), and duration (12 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"London Whitehall & Parliament Square Mass Civic Rallies\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "speaker": "Country Collector Agent (GBR)",
+      "role": "country_collector",
+      "timestamp": "2026-12-07T15:01:47.191Z",
+      "status": "PROPOSED",
+      "durationMs": 5,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for United Kingdom (GBR): \"London Whitehall & Parliament Square Mass Civic Rallies\" [protest, Scale 2, 16km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -45,7 +71,7 @@
       "id": "gbr-london-whitehall-protest",
       "country_iso": "GBR",
       "country_name": "United Kingdom",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "London Whitehall & Parliament Square Mass Civic Rallies",
       "region_name": "Greater London",
       "lat": 51.501,
@@ -76,21 +102,27 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "United Kingdom — London Whitehall & Parliament Square Mass Civic Rallies Situational Monitor",
-          "source": "BBC News UK",
-          "url": "https://www.bbc.com/news/uk",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "UNITED KINGDOM: OVER 4000 ARRESTED FOR PEACEFUL PROTEST (Seventh 77.25) - Amnesty International USA",
+          "source": "Amnesty International USA",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjMwcFpLYlR5bGhVZndqd2E1dUE5R3dJNXNjZFpvUEhoZ01ZcVUzeFl0VWVTNDFoVU1BVU44Nk5SQTVqTENTUHl5MzFzb0tIZDhkUDRKNHc5Q0d6Z1diMUJhOGFMSjYzd256dnlZWmFMQzF5TlVySTByTl9MZDdPblY0eGZfZVRhT2dmNFZBTHQxUzZ4aTJzY015dDMydw?oc=5",
+          "published_at": "2026-12-04T18:58:56.000Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — United Kingdom",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "UK counter terrorism police investigate package found at military barracks - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeGVHWVh1bHFTd2c1MS1UZW04WVR5SloweFVPZHR3VEZQajZHNkdWcXhUbXRxV19UOHlqWC12dU9abG1sS0FPcmZDNjcxUWJlS3hxYWdGZDJzWHcxVm5aMEE2aDNNQk9sSDB5cUdXOUYtY3hvT3I0R2hha1piQWxFV0Q3WV9mcWE1eUM1VTBNRmh5OTcwUU8tdjVRMEJsR3U0U1k5WFl5blk1YnY5NjlESzJINGVmbjg?oc=5",
+          "published_at": "2026-12-07T13:40:59.000Z"
+        },
+        {
+          "title": "Why Britain’s stepping up war readiness, and what that means - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb243bXZGTUxTQUJmeDcxVzhxM1VPaEJJdnZNcUp6MkU3MlpKUXBESDZ2dE51c1NsbUwwWm9yNEhmNHBXQ19SWk5OajF0VzZVaWZQSnJycmxrdVp5NkZYZ3pvWnBLekRHMTVnNEs1Y1pHQ3JrNmxqckdXSzM4VUthQW55ZWkyOHNkWGVhdnF1T1VYdnRCNlp2WjBmX3VtVGpR0gGmAUFVX3lxTE9xOXA2bGhfa1BieUJpU3VQVzd5OE43WFlRYWVXd1Jaa0FoM0pBcVhiWGFoSGY3VldaMTZ0eUpFQ3JQa0pKMDVuZXdZblpPRXlra01vZ1NoaHZ0QjdPTDBGQnF3c01qVGRRc0trRjZnTHBNdEdoWkZaMnlINF9udmhHbDc5SElsVTBsNUZ0NlcwaXJDRWE5VGtkNkFSWE4tQmEtRW96NXc?oc=5",
+          "published_at": "2026-12-02T12:30:33.000Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T15:02:32.198Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T15:02:32.198Z"
 }

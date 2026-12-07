@@ -1,29 +1,86 @@
 {
-  "id": "ARM:2026-10-23",
+  "id": "ARM:2026-12-07",
   "country_iso": "ARM",
   "country_name": "Armenia",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Armenia (ARM)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Armenia (ARM)** centered at `40.195°, 45.159°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Armenia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Armenia (ARM)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for **Armenia (ARM)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Armenia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Armenia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Armenia (ARM)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Satellite Imagery Tracks Ethnic Cleansing in Armenian-Azerbaijan Conflict - The Cornell Daily Sun",
+      "source": "The Cornell Daily Sun",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTJSb0FKWEtzaWxKSG9reU9zSmJkY2FERkZZY0ROMlo5cUNjY2FXWThwTndhT1NmWW9KeXpnWVFSZ2pJc1hWV0tiamQtNmtGem9tejNWM3R0SUw3WFhiVEg3REJrME52M3ROYmUydzRLN2RNNVhzbHp2QTdRRWlsM0VsQlo2YUtuazlkcUVUbWU0T2FEbEJlcHNuQXVBUldWd0pnb1FPVC03bGZSTkEyQ05Eb3lFeWM?oc=5",
+      "published_at": "2026-12-05T23:16:40.000Z"
+    },
+    {
+      "title": "Trump moves to end decades-old restrictions on Azerbaijan over its long conflict with Armenia - Los Angeles Times",
+      "source": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWTlrenNLOEJ3NG9LU1VxamtWVDJHVXpRb2gtdTN2di1Zc0g0Vm1wcTJvbUVnMS1hdTJsckRTemV0dmlSR1RTMkliVjFhNlotVE9qSmhPUmhMTDNMV0JCTl9MOEtYdXhLUXA1Nk9MRERUeHpYOEM4ZVV4TlVZWERsM0ExMFZzOHQ1b29lZzJXdW9aVzBFeV9pemg4WEZSd1hYbUcycU9SMW4xcDJjMy16b1pTb1ZuUktob0MyMUtYd293UQ?oc=5",
+      "published_at": "2026-12-02T00:07:00.000Z"
+    },
+    {
+      "title": "Pashinyan Rules Out US Military Presence Along Armenia-Iran Border - The Armenian Mirror-Spectator",
+      "source": "The Armenian Mirror-Spectator",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSmt5TDJORDhNcmNiYk5QUzIya0hCdEpOUEVyVTNEMm5oN0JCTXRHY1dOdVVfRDlwTnhxTXo4ZGJid1NhWjRDSkhydDNPVDIycHU3ZlJjN01nckNzSDJ1ekYwVUJOd3RZUXUtLV9QeW1WWnVWSm5vaUVFcUZuLURmekV6bWJncTQxVU5haVkxN0pBNGdNUHp6TEIta01McDEyV2pOV0NETU85UQ?oc=5",
+      "published_at": "2026-12-03T10:34:49.000Z"
+    },
+    {
+      "title": "Azerbaijan - Nagorno-Karabakh, Soviet Union, Heydar Aliyev - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMER4UkZ6RDNxMENad3kyRFBjeW5heWVPS2U4TTdabEJuak5qc21lY1pIUUZMeHA3QmFYeGl3czZGMlE2cGlETzhZRUdWSVNzRXdLc2FxOUJ5RU1tNFdaZjJGNUEyNzJHVloxcUx2Z09hOXNXOVd5ckRSdGJHemdsNEpndHkyZ0Y2aC0yWEd4MGcwRnM4SElwblBxdjcxUHFwTkxWaTRtNTN0SlVReGhwYVVRX1BvS3gtb1ZVR0VaZ3hXVTVoWWExU2FQXzU4OHB4bFl2cXNn?oc=5",
+      "published_at": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Explainer | Is the Russian military going to leave Armenia? - OC Media",
+      "source": "OC Media",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdDF5dFgtaHExVUE4aHpYVENvVkxXdTQzYUlBNXp5ZlQ0VlczTHZzdDRSblBlNHRaVno0YjF5UWxMNG91SEsyelAtdXRVNDZmX1JHZnFHYzRQUkZRd2pHVDFoa0RqYk1UTlVmeGFhdWRabzJ2eXNaUzhqTm0tNVo1bk9FSWg?oc=5",
+      "published_at": "2026-12-04T10:20:14.000Z"
+    },
+    {
+      "title": "Will Russia Withdraw Its Military Base from Armenia? Analyst Explains What Comes Next - Caspian Post",
+      "source": "Caspian Post",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnJ4QWw3bTR3ZXhVMTF6UjZFNDRMVzdmU19BV29VaC1ZNkNna2pRSjFDTFJLWmRVSWNGWFEzcDhZSU1kemRKRGRXVVJUN2FCa1ZMQVk5OFZkN09lM0g4bkxjR3hRSjN3cW5ubFlTOUlWRHNGQ3ZtVVpGelYteG1Xano1MjRDX0JjWlRPZjRKdEJ3WGVRX0dweWlSRmJrWDlmellLSFlfdVJoZ3A2aFF4NDIwUEVMd19JUXc?oc=5",
+      "published_at": "2026-12-04T06:04:51.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T20:31:46.954Z",
+      "status": "COMPLETED",
+      "durationMs": 10,
+      "message": "Triaged 6 daily news items for Armenia (ARM) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (ARM)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Armenia (ARM) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-07T20:31:46.958Z",
+      "status": "PROPOSED",
+      "durationMs": 4,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Armenia (ARM): \"Armenia Primary Conflict & Unrest Monitor\" [protest, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Armenia is accurate based on the news citations provided. The proposed area is labeled as a \"protest\" with a scale level of 3, a coverage radius of 45 km, and it's categorized under \"flash\" duration. \n\nLooking at the news citations, the first one talks about ethnic cleansing in the Armenian-Azerbaijan conflict, which sounds pretty serious. The second one mentions Trump ending restrictions on Azerbaijan regarding their conflict with Armenia. The third one is about Armenia's Prime Minister ruling out a US military presence along the Armenia-Iran border. \n\nI'm a bit confused because the proposed conflict type is \"protest,\" but the news seems to be more about territorial disputes and military presence rather than civilian protests. Maybe the scale level is too high? The scale level 3 is labeled as \"Tier 3 · Active Unrest & Security Alert,\" but the news doesn't indicate widespread unrest; it's more about geopolitical moves and military considerations. \n\nAlso, the coverage radius of 45 km might be too broad. Armenia is a country, but the specific events mentioned are more localized, like the border tensions with Iran and Azerbaijan. Maybe the radius should be smaller to focus on the areas directly involved in these disputes. \n\nThe duration is listed as 3 days, which is a \"flash\" category, but the underlying issues between Armenia and Azerbaijan are long-standing, so a longer duration might be more accurate. However, the news articles provided don't necessarily indicate a sudden escalation, so maybe the flash duration is okay. \n\nI'm leaning towards disagreeing with the proposed conflict area because the classification as a protest doesn't fit the news context, which is more about geopolitical tensions and military moves. The scale level might be too high, and the coverage radius could be too wide. \n\nI think the conflict type should be changed to \"political_crisis\" or \"border_tension\" instead of \"protest.\" Also, maybe the scale level should be adjusted down if the unrest isn't as widespread as Tier 3 suggests. The coverage radius might need to be tighter to focus on the specific regions involved in the current tensions.\n",
+      "timestamp": "2026-12-07T20:32:31.890Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 44932,
+      "message": "[DISPUTE ESCALATION on \"Armenia Primary Conflict & Unrest Monitor\"] The news citations indicate geopolitical tensions and military considerations rather than civilian protests. The scale level of 3 may be too high, and the coverage radius of 45 km is too broad for localized disputes."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-07T20:33:16.900Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-arm-mxdq9f1g",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Armenia Primary Conflict & Unrest Monitor\" at Scale Tier 2 (20 km radius)."
     }
   ],
   "conflict_areas": []

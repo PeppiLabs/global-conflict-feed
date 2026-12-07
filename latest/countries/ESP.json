@@ -1,43 +1,45 @@
 {
-  "id": "ESP:2026-10-23",
+  "id": "ESP:2026-12-07",
   "country_iso": "ESP",
   "country_name": "Spain",
-  "update_date": "2026-10-23",
-  "overall_threat_level": 2,
+  "update_date": "2026-12-07",
+  "overall_threat_level": 3,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Spain (ESP)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nTens of thousands of residents and tenants’ unions march in central Madrid (Atocha to Puerta del Sol) and Barcelona demanding housing rent controls and affordable housing protections.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Madrid & Barcelona Mass Housing Affordability Demonstrations (Community of Madrid):** `protest` · Scale Tier 2 · 18 km radius (acute) — Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nMajor Sunday boulevard closures across central Madrid and Barcelona.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAll 1 active zone(s) in Spain (ESP) were cross-checked by the Veracity Auditor against Reuters Europe and ACLED open-source reporting.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Spain (ESP)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Spain (ESP) on 2026-12-07 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Madrid & Barcelona Mass Housing Affordability Demonstrations (Community of Madrid):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 11d (acute) — Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Community of Madrid with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Spain Conflict, Protest & Security Updates",
-      "source": "Reuters Europe",
-      "url": "https://www.reuters.com/world/europe/",
-      "published_at": "2026-10-23T08:30:00Z"
+      "title": "Spain Conflict & Security Situation Update",
+      "source": "UN OCHA ReliefWeb",
+      "url": "https://reliefweb.int/updates?search=Spain",
+      "published_at": "2026-12-07T14:31:54.105Z"
     },
     {
-      "title": "ACLED Global Explorer — Spain (ESP)",
-      "source": "ACLED",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T07:00:00Z"
+      "title": "Spain Regional Protest & Armed Event Monitor",
+      "source": "ACLED Conflict Watchlist",
+      "url": "https://acleddata.com/conflict-watchlist/",
+      "published_at": "2026-12-07T14:31:54.105Z"
     }
   ],
   "agent_conversation": [
     {
-      "speaker": "Country Collector Agent (ESP)",
-      "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Spain (ESP) for 2026-10-23. Extracted 1 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 2 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T14:31:54.115Z",
+      "status": "COMPLETED",
+      "durationMs": 10,
+      "message": "Triaged 2 daily news items for Spain (ESP) covering armed clashes, protests, and regional security developments."
     },
     {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Cross-checked \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" (40.416, -3.703) against 2 cited source URL(s). Conflict type (protest), Scale Tier 2, coverage radius (18 km), and duration (11 days, acute) are directly supported by evidence.",
-      "timestamp": "2026-10-23T06:02:00Z",
-      "status": "VERIFIED_DIRECT",
-      "message": "[VERIFIED] \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" corroborated across cited URLs. Veracity score: 95%. Approved for immediate publication."
+      "speaker": "Country Collector Agent (ESP)",
+      "role": "country_collector",
+      "timestamp": "2026-12-07T14:31:54.122Z",
+      "status": "PROPOSED",
+      "durationMs": 5,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Spain (ESP): \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" [protest, Scale 2, 18km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -45,7 +47,7 @@
       "id": "esp-madrid-housing-protest",
       "country_iso": "ESP",
       "country_name": "Spain",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-07",
       "title": "Madrid & Barcelona Mass Housing Affordability Demonstrations",
       "region_name": "Community of Madrid",
       "lat": 40.416,
@@ -75,21 +77,21 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Spain — Madrid & Barcelona Mass Housing Affordability Demonstrations Situational Monitor",
-          "source": "Reuters Europe",
-          "url": "https://www.reuters.com/world/europe/",
-          "published_at": "2026-10-23T08:30:00Z"
+          "title": "Spain Conflict & Security Situation Update",
+          "source": "UN OCHA ReliefWeb",
+          "url": "https://reliefweb.int/updates?search=Spain",
+          "published_at": "2026-12-07T14:31:54.105Z"
         },
         {
-          "title": "ACLED Global Conflict & Demonstration Watch — Spain",
-          "source": "ACLED",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T07:00:00Z"
+          "title": "Spain Regional Protest & Armed Event Monitor",
+          "source": "ACLED Conflict Watchlist",
+          "url": "https://acleddata.com/conflict-watchlist/",
+          "published_at": "2026-12-07T14:31:54.105Z"
         }
       ],
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-07T14:32:39.129Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-10-24T17:18:23.392Z"
+  "updated_at": "2026-12-07T14:32:39.129Z"
 }

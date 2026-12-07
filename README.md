@@ -9,7 +9,7 @@ This repository contains the daily verified snapshot of global armed conflicts, 
 ## Latest Daily Batch Snapshot
 
 - **Batch Date**: `2026-12-07`
-- **Generated At**: `2026-12-07T14:05:04.461Z`
+- **Generated At**: `2026-12-07T21:28:40.492Z`
 - **Total Countries & Territories Monitored**: **260**
 - **Countries with Active Unrest / Conflict**: **49**
 - **Baseline Peaceful / Stable Countries**: **211**
@@ -91,11 +91,11 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Serbia** (`SRB`) | Tier 3 | Protests & Civil Unrest | 1 | 1 / 1 | [JSON](latest/countries/SRB.json) · [1-Page Brief](latest/countries/SRB.md) |
 | **Somalia** (`SOM`) | Tier 3 | Insurgency / Militia / Terror | 1 | 1 / 1 | [JSON](latest/countries/SOM.json) · [1-Page Brief](latest/countries/SOM.md) |
 | **South Africa** (`ZAF`) | Tier 3 | Protests & Civil Unrest | 1 | 1 / 1 | [JSON](latest/countries/ZAF.json) · [1-Page Brief](latest/countries/ZAF.md) |
+| **Spain** (`ESP`) | Tier 3 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/ESP.json) · [1-Page Brief](latest/countries/ESP.md) |
 | **Taiwan** (`TWN`) | Tier 3 | Border & Maritime Standoff | 1 | 1 / 0 | [JSON](latest/countries/TWN.json) · [1-Page Brief](latest/countries/TWN.md) |
 | **Turkey** (`TUR`) | Tier 3 | Insurgency / Militia / Terror | 1 | 1 / 0 | [JSON](latest/countries/TUR.json) · [1-Page Brief](latest/countries/TUR.md) |
+| **United Kingdom** (`GBR`) | Tier 3 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/GBR.json) · [1-Page Brief](latest/countries/GBR.md) |
 | **Venezuela** (`VEN`) | Tier 3 | Political Turmoil / State Crisis | 1 | 1 / 1 | [JSON](latest/countries/VEN.json) · [1-Page Brief](latest/countries/VEN.md) |
-| **Spain** (`ESP`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/ESP.json) · [1-Page Brief](latest/countries/ESP.md) |
-| **United Kingdom** (`GBR`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/GBR.json) · [1-Page Brief](latest/countries/GBR.md) |
 
 *(All remaining 211 monitored countries and territories have baseline dossiers available under [`latest/countries/`](latest/countries/).)*
 
