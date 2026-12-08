@@ -1,29 +1,76 @@
 {
-  "id": "CHN:2026-10-23",
+  "id": "CHN:2026-12-08",
   "country_iso": "CHN",
   "country_name": "China",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-08",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: China (CHN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **China (CHN)** centered at `33.262°, 109.73°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for China.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: China (CHN)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for China (CHN) on 2026-12-08 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for China.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for China.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — China (CHN)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "China's military equipment spending surges past Pentagon's, new report says - CBS News",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Yelk2TWxXUEJwWkdRVXVpZzY1YW1KbXozZExITU4yZ0pVaGpnbE5EVk9nVDJreU9SSGJVcGo5R2VRTm5rRHE5LXZvbENya09WRmpqa0NSdGVydUJxQ3k4dWhWY05zeFcwUkVlRw?oc=5",
+      "published_at": "2026-12-04T15:57:00.000Z"
+    },
+    {
+      "title": "EXCLUSIVE: China tested new space weapon in orbit in October, sources say - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU1tdDN2VlRUX0ZvR2lqWi0xd3UxX0plTzY1Y1VvS1hUcEVzemFWSTNZUjJVWW9ZdEtpMTdJUE5iYnFTb01wS2J2Z3dEdFd6QUVqMTk2NUlSMHlnaE5nQVc3ajZJSHViYVpLTEluaV81cFIyb0FvX1lES0R5SDY4bFdkNlktYUxvTmZvck9SYzRtWW1aRTR1bnpFSWUwY1lBZlJmX3RrVDNta1F0TnI2dFF2bEY?oc=5",
+      "published_at": "2026-12-02T23:00:34.000Z"
+    },
+    {
+      "title": "China’s Military Education in Africa: Cultivating Influence and Shifting Norms - Africa Center for Strategic Studies",
+      "source": "Africa Center for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwd3lsd0RoOUNTUE1XQ3hhdTg5eDdrTU1saW5lSTE1Y1dpR1NyREpFOGJGc2hhN1pITVFDaVh5WWhiYVl2VXdyQVZrOEt0M0R0TlpvdWd4bzlfSzRrMXdkMHJR?oc=5",
+      "published_at": "2026-12-03T01:06:33.000Z"
+    },
+    {
+      "title": "Why Nvidia's AI chips matter to China's military, according to an expert - NPR",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbTczUlBxWnVoU0lCQ3BEald3V3hhYnZGc2hRck1fWk5ZelBuYTJOT3RuN2EyQW5nN0I3bDFtR3NiV0VDWmd3MTFzQlRmTzAtMzRQX2lmS3ZrT1NVLVBUTzVkekhMck5RYnFhb2pMWk5ocVU0NVZvanFLMEhNUE1MVEFrbzNLSEdKZGc2cUlmZTVlOTNVbWJ2aA?oc=5",
+      "published_at": "2026-12-02T09:42:54.000Z"
+    },
+    {
+      "title": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death - PBS",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWFVGcXpZVWhJVDZ0N0ZWMkM4MGk2Tkkzd3VNd2F0OHhmRGhYZlZ2aUM3a3R0TGo0VTdzZjRZcldtUElJbTg2ZmstX25EX0NOZkpDRVFxaVNLd1RMNEg4emw1VnZnYkg4X0c5QWJGb3BwekNNSVpRVWkwb0tkbFFkT2g2UTlWWjduNmVHNWVfa1NvN2tUMDlscnNn?oc=5",
+      "published_at": "2026-12-07T18:56:53.000Z"
+    },
+    {
+      "title": "A fatal New York subway beating sparks a protest from China - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVm5CbVNDWHVWNW5JazVCTkRMRjMzRUxZZDhielFEc3JkeEpJUFRCUGJTQlZVdnpSOUtIN0ZFRHBWWm5DdG9Ic1dfT1ZnN0Q1RTlRVDIxdFdRM2o0ajFTYmhOeHRtV3NiQjNRNnpxd0dpWWtFMXBWRmFxUm1NWU8yUm4tdTNfY2ItcEY3alBpXzNLS1Y5OGU3X9IBngFBVV95cUxNRlMtc1VQTUJueEhYMmk2UWFFem1QblpCRXZfM2pmaEh3RTRVVDBMdEpJYUZDbUNMZHJGX1U0dENSZk5OUFBVN0k5V2RtNDB6TDdrcWdxdkU0ckV0bTU2QkRjd193aFN3V1dhVlByaGZ6NTg2a1ctWHdRc08waVRjb0NaUldaOXNZRU1FVjZjd2NyUXVJMnctTXlXZjhOZw?oc=5",
+      "published_at": "2026-12-07T15:39:13.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-08T12:30:01.866Z",
+      "status": "COMPLETED",
+      "durationMs": 6,
+      "message": "Triaged 6 daily news items for China (CHN) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (CHN)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for China (CHN) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-08T12:30:01.868Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 2,
+      "message": "Daily OSINT sweep for China (CHN) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-08T12:30:01.868Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for China (CHN) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

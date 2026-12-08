@@ -1,29 +1,76 @@
 {
-  "id": "BGR:2026-10-23",
+  "id": "BGR:2026-12-08",
   "country_iso": "BGR",
   "country_name": "Bulgaria",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-08",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bulgaria (BGR)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Bulgaria (BGR)** centered at `42.602°, 25.316°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Bulgaria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bulgaria (BGR)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Bulgaria (BGR) on 2026-12-08 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Bulgaria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Bulgaria.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Bulgaria (BGR)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Bulgaria’s military reserve at risk of being completely depleted within 10 years - БНР Новини",
+      "source": "БНР Новини",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZW5KcVA3U0pTeEphQ09keGxLUlJTLThvdjFMYzN5WjNxWjRHeVFJT2FSVEs1dk1DenI1X1lmRFY3dWkxV0pGWmxXYnFGcTRJZmM5UXJKTTFiQ1o2TE9UMUMtME1EQkxpN3lxMUFDdUotVG9VYWFiYTR0MzZ3NGR2ZU9wRzRIZmMxOExwcjVDVWZZb3JEcXFzb3ozZVdFY2ZYWm02MDVFaFpsWlJkTDdBZUtrSQ?oc=5",
+      "published_at": "2026-12-03T12:27:11.000Z"
+    },
+    {
+      "title": "Bulgaria warns Black Sea is now 'a theatre of military activity' - Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZHJCT1JnUjR5VDF5d2Q0WElhT1ZFR2RVRVRKaHI1Ukg5aG1CWmFVenM0dTVSdC1zMUtBS2RDOUo0blZya2V3WDdaNF9TMkEwTDQ2a3BBMFNQbjEzWVUyak9NLXVlWjZEVzFHQVRnVVBaN0pxRktsZlYyNmY0Z1NiaGxNYTVmLW5qdl9tdWlMaDBvT1dMSGk4WDFxenlWUEQ4VXNpVXAzdUtSUzNhRDdiWDNiXzRDaWxHUUdueGFlM1RVU3c?oc=5",
+      "published_at": "2026-12-07T13:58:37.000Z"
+    },
+    {
+      "title": "Marseille fan under investigation for violence after clashes at Europa League game with Levski Sofia - Norwalk Hour",
+      "source": "Norwalk Hour",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTM4S2xiU25OUUZ4NUtXbEx5UXdDbUI1eDdubjB1aGU4UHczWm9YT2t5cVg0YWxwWkxIM3FiVHhBSGpvT0FNWVozZV8xMG5ZNDJxR0Z5cTc2cVl4d0xvaXQ4MzZZWG56S0hIZW9fQmZQaVktMHFVemxBd25NVkZGOVhSc1BKQlhZZXdUeGVZRTdZRmd2YjVob09nUGgtLUU?oc=5",
+      "published_at": "2026-12-05T09:14:21.000Z"
+    },
+    {
+      "title": "Bulgarian authorities open investigation for attempted murder of 2 Levski Sofia fans in Marseille - Yahoo",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjJYdjVhYmhiRXlwR2tZWTZtUDJmVEhqRGNVVXc5OFRLQWdmTkVWQXl6OWFIRnREV3NsRko4c1RKV0FTWWtqRFE0TDNOeF9mZnJKelBzOTFOd2hRQlVNUHZSS01ZSnN3dU1pOVl1cXZzNzJ3UU5rZ2lKRnUzSktGNHVoUVhnTExZdWk3a2l5MEJ0TGE3akJDWWJyZjhSSnM?oc=5",
+      "published_at": "2026-12-01T14:13:11.000Z"
+    },
+    {
+      "title": "Putin’s hybrid war has already turned kinetic in this corner of Europe - POLITICO.eu",
+      "source": "POLITICO.eu",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTi1MZFlXSlJrZ19JZGVZZjRReFh2NlNhMHFHUG01ZVZPSFZwRmVwbmVmWkFkakZRRUlSQkRkdWJWbTZ6OEZreGhLTjdUQlJCOTZKM25Qcnd3cmdQREFZR0d1aURJQndONno0TXZLa2ZOYzMtQnNLNTV2cThuN2NPeF9vaEVPRWotZmdMdWtrQXFmSV9zS1A0?oc=5",
+      "published_at": "2026-12-02T17:47:00.000Z"
+    },
+    {
+      "title": "Romania, Bulgaria Discuss Black Sea Shipping Security After Deadly Drone Attacks - The Defense Post",
+      "source": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MeTB3UldzUWVSY0RJVkRlbkFKR1RGZTJpZVZqQ19ZX0tlbmV4WVFLNFA1T3FMN1hrTzdnTmVOU2Z1eTM4aHZVRmdwU3JubnUxVlRDQmM2b3dSenNPSUF3dDhia2hOS1hrNU1reEFpSDF5VWxYWGFDaUF5WThKZDA?oc=5",
+      "published_at": "2026-12-07T11:58:12.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-08T08:00:01.793Z",
+      "status": "COMPLETED",
+      "durationMs": 11,
+      "message": "Triaged 6 daily news items for Bulgaria (BGR) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (BGR)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Bulgaria (BGR) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-08T08:00:01.798Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 5,
+      "message": "Daily OSINT sweep for Bulgaria (BGR) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-08T08:00:01.798Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Bulgaria (BGR) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

@@ -1,29 +1,76 @@
 {
-  "id": "AUT:2026-10-23",
+  "id": "AUT:2026-12-07",
   "country_iso": "AUT",
   "country_name": "Austria",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-07",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Austria (AUT)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Austria (AUT)** centered at `47.595°, 13.549°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Austria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Austria (AUT)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Austria (AUT) on 2026-12-07 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Austria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Austria.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Austria (AUT)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Austria to extend compulsory military service to 9 months - Defense News",
+      "source": "Defense News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNHZDdnVQYlJGWmpFcmktYzhTOVZ5VEI1bTZXdGlNUnowcHBLanI4OVdSelBjSEpXNllqb3R0dkFBLWtlbVRCVUlEdmpuVkluS0dSbUlMQmtpc0lydTI4NXdIQW5HOGtpMXlIaTNiTHFjTTFRQjFjNGxNbDlwbXowVTJQc1M3TGdac0t3Z0VKOGVYamsyYlVRbk1ZalNiSnBCRkRQRVR4S25DQXJkMVFHdA?oc=5",
+      "published_at": "2026-12-04T17:02:14.000Z"
+    },
+    {
+      "title": "Austria to extend compulsory military service to nine months - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQlNPS2JoaHFYVXRJWFByN3dSRTl4Vk5McWxkb0hHellrLTRIdG45U1g0bnlvTHF2b3NETXIwQ2xLd1VFSXdRZDk1bXllN1dTWkZNeXBBQ252WXc3bkZ0VXBDWFdXTS03cWkyYXBXVXZhTWllcWN1NjN1MzhyaWZWNWNlWWFfUXBLMjFIWjgwRTJNY3BEeERJR1BUM0Q?oc=5",
+      "published_at": "2026-12-04T13:38:14.000Z"
+    },
+    {
+      "title": "Austria to extend compulsory military service to nine months - Merced Sun-Star",
+      "source": "Merced Sun-Star",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWZaMzVGUjJVZ0xLQ0JBeU5wSnE4ZEtoa1lGVzNjMlZjeS00V0hLT2trM1VLVkt5TjRFTml0TnlaT2ZiRmF1aWVaYmdESkRQNkltcEdPVDM2SE8zWWYxb3ZlN1JTLTdDR0NwVVZmcDhzUkZydWR6dzFuSHdRNkgwcw?oc=5",
+      "published_at": "2026-12-04T13:53:08.000Z"
+    },
+    {
+      "title": "Austria set to extend compulsory military service - Yahoo",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMnpYaENnTDhuVFNod0pLME92VVE0TnNBaEdqbE9ldC1GeVVfVkVFZmVWSHl5Rk5KaExUd1JJYktYN0VWNG1fM3plRWY0c3dkUE15LUZpaThhQTFsUnoteEtfV0tkeDJnRDRidjVBdlZ2UnZUNXBIcTZWY1ROWERYX3JxcTVoZE9MUVIydE1zd3ZEZUdySWpUVHZMUQ?oc=5",
+      "published_at": "2026-12-04T20:03:36.000Z"
+    },
+    {
+      "title": "Austria to Extend Compulsory Military Service to Nine Months - The Defense Post",
+      "source": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcGdOSzVPV1dPakhtM2QwR0N4ZnQ3S1FUVFVES0tacUk0THdqS0ZsTjV2YjVDekdSd3lraTJOODRDTmtxcGxUN0cxbUs1WVpxWUx1Yy1GczFrYXJVMzB0UWxBZENNc1FUbUdLV2d0MU56R3VSVjFib0NyOVhwcTdVZ284R1VRWmdLd2JOYjN1eUpqRTlYV3Y5SDlZYnhQMTNO0gGmAUFVX3lxTE1jOXpocS1qeGpfU2hwdTVZZk9RWERNTVdsUDJsNlA2XzY0SjVvU3lLd0xGbldWTlNoMzRxazBIVV9GeGV3V09RYWNoNEVHREN0aXdRd25lZE9seHNza3JJR3Y0by1YX2RXclBvX1p5eGE5eXZpYVFwODh6N1AxeE5EOUk0YnRaWmJDZ2dmaXRKQlpFd05yMVpfMkdtdmswcUJCVFdkWEE?oc=5",
+      "published_at": "2026-12-05T18:10:28.000Z"
+    },
+    {
+      "title": "Why did Austria abandon its alliance with Great Britain in 1756? - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVNXaEkybzNrOURuUDlkX1doclRxTzN0Rl9CSUtJbGdDV0VrTm1Sc25weWx1N3RhNEYtUVNIRjdQTmNKVmdJZ2hxMG1CLWwtc1h5YUYwN1k4enhUTjFRdXBaZ0hwTS1GRWlhSnBfd2NnbFpSVVVjR0p5ODZHWENMWHJPV2VDRjZIamJVMGJlMWxOaTVhTm9nR0VCUDA?oc=5",
+      "published_at": "2026-12-01T18:57:51.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-07T22:30:02.047Z",
+      "status": "COMPLETED",
+      "durationMs": 9,
+      "message": "Triaged 6 daily news items for Austria (AUT) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (AUT)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Austria (AUT) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-07T22:30:02.049Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 2,
+      "message": "Daily OSINT sweep for Austria (AUT) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-07T22:30:02.049Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Austria (AUT) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []
