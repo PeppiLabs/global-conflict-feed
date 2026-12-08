@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-12-08T14:00:34.381Z",
+  "generated_at": "2026-12-08T17:00:08.635Z",
   "batch_date": "2026-12-08",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
@@ -1469,10 +1469,10 @@
       "updated_at": "2026-12-08T14:00:31.611Z"
     },
     {
-      "id": "CUW:2026-10-23",
+      "id": "CUW:2026-12-08",
       "country_iso": "CUW",
       "country_name": "Curaçao",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -1480,13 +1480,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-08T14:30:01.566Z"
     },
     {
-      "id": "CYP:2026-10-23",
+      "id": "CYP:2026-12-08",
       "country_iso": "CYP",
       "country_name": "Cyprus",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -1494,13 +1494,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-08T15:00:01.622Z"
     },
     {
-      "id": "CNM:2026-10-23",
+      "id": "CNM:2026-12-08",
       "country_iso": "CNM",
       "country_name": "Cyprus No Mans Area",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -1508,13 +1508,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-08T15:30:08.592Z"
     },
     {
-      "id": "CZE:2026-10-23",
+      "id": "CZE:2026-12-08",
       "country_iso": "CZE",
       "country_name": "Czechia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -1522,13 +1522,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-08T16:00:01.532Z"
     },
     {
-      "id": "DNK:2026-10-23",
+      "id": "DNK:2026-12-08",
       "country_iso": "DNK",
       "country_name": "Denmark",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -1536,13 +1536,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-08T16:30:01.600Z"
     },
     {
-      "id": "ESB:2026-10-23",
+      "id": "ESB:2026-12-08",
       "country_iso": "ESB",
       "country_name": "Dhekelia Sovereign Base Area",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -1550,7 +1550,7 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-10-24T17:18:23.392Z"
+      "updated_at": "2026-12-08T17:00:08.426Z"
     },
     {
       "id": "DJI:2026-10-23",
@@ -130321,181 +130321,409 @@
       "conflict_areas": []
     },
     "CUW": {
-      "id": "CUW:2026-10-23",
+      "id": "CUW:2026-12-08",
       "country_iso": "CUW",
       "country_name": "Curaçao",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Curaçao (CUW)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Curaçao (CUW)** centered at `12.209°, -68.984°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Curaçao.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Curaçao (CUW)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Curaçao (CUW) on 2026-12-08 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Curaçao.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Curaçao.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Curaçao (CUW)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Belgian military diver dies during training exercise off Curaçao - DIVE Magazine",
+          "source": "DIVE Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3JCN2xsN21Ic2U1MV9mc2NfVGxGUFh0akpRNWxXZEppZGRibWRWVkpEdElhclJmM2p2Nm1EV2FGT0MySEpJcDR0LUtDdUlNM1VuZE5YMlNNVzRjcVZ5VWV4M094RFpCb0FlRklEdVVPbXZSLVRaQVZpeklzdHMxZjM3eW5WYkVTZlFkZlAxY3MwVzZjUFZGV2N0UWhMMUQ4VGRwWUd0VF8tYmc?oc=5",
+          "published_at": "2026-12-04T15:10:19.000Z"
+        },
+        {
+          "title": "Belgian Special Forces Diver Dies During Dutch Military Training Exercise Off Curaçao - DeeperBlue.com",
+          "source": "DeeperBlue.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMVlxblp6WVpGSUo2cERrRHBmMkVsUlhyZ0prVFlVakdNTnFIclBqNHNzUkFFNldfR2NDVldFUnU0T0FsVk5RbGFma2pzeWR0VVFWVnQwMzRBV0tIbHlIUV9ubjJ3eXBsRkJWVnlLMFFMdWtYUUhvZGpMYjVrMUt1N0lNdWZHS1l4OC1mVDJXeUMtVXMwRU1PQUJmcmtSM3U3OU5Ma0pUV2NYcU05QkJzaDBFTQ?oc=5",
+          "published_at": "2026-12-05T06:00:00.000Z"
+        },
+        {
+          "title": "Belgian Military Diver Dies During Training Exercise off Curaçao’s Coast - Curaçao Chronicle",
+          "source": "Curaçao Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb1BrYVNkMXM3QkluVC1Ma3hVQzhpREJwME5TbHVXVjZYTDlTOXVsN1F6LWU5SXNlRjBzRlpHb3hMSjdqblhjRkl4NVlkMVBSaFAwV3VVUV84NWRobTJKZTZtSk9EeU5jd2ttY3Z6OXJES3dLeEx6WVZYendWSzdocW8yN3ducmxoMmp2ZjVIX0Jwa3d2VWMtWFAwRlVfUUlNQVc4em5ibC1LVzVQQVVJTHlSN2ZQVXVB?oc=5",
+          "published_at": "2026-12-04T14:08:56.000Z"
+        },
+        {
+          "title": "Belgian soldier dies during diving exercise near Curaçao - The Brussels Times",
+          "source": "The Brussels Times",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYVZYeXFKTW5GZ25pU3pOUmJ1YkxIbmxLVWVwUHdCYXk4dnBDMFFFZTJrdzJiaEMxREZhU3QteEVHODdhLVlfT19zeTc2RUFxVjR0XzduUGtQRmJpLUM1NUtQMTVPcGJpRXNDUjlqRHM2UFdycFZwQ3Q3Z0ZRNTBrZWlqcE9fM3dLeXdYMTBYWXc0NUZNdUM4MFNR?oc=5",
+          "published_at": "2026-12-05T03:17:16.000Z"
+        },
+        {
+          "title": "Dutch Defense Minister Concludes Curaçao Visit Amid Plans to Strengthen Caribbean Military Presence - Curaçao Chronicle",
+          "source": "Curaçao Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQV9lMFNETExSeEkwSEJ4LW5JYjRIenVBSmdqdTFmUnlxUHlMcDdFV3UxWU00bXB2UFRoRlkwS2pKU1VGNnIzX21QdFRTdUhOT2IzN0NjUzZiRXFpd3ZoUDh0S0tGc2dlbkFlSC04blFnV3ktckpMYzZSYWRHY1laWC1LSmdTdk9JVnNOSVZ5RzR5WUxJM1AwMFNSVDA3cVRZYzRHQS1WODB4V192QVYxajdydGlJYlRBd25DQTM2cjk3eWFmWlVDTEVwdWlVSk5FUmFlbzc1eGlSRkVmWmc?oc=5",
+          "published_at": "2026-12-02T13:47:45.000Z"
+        },
+        {
+          "title": "Netherlands renews Caribbean counterdrug agreement with US for five years - Baird Maritime",
+          "source": "Baird Maritime",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaEYxZUhKUjNvQkRkZlhnS25rT0p0X2dKb2l6T2ZRVkRfUkMxcURfdkxzMWhFbzdWTjhDRmxrWFhKbjBOa3hJcU51eG1FTnROZF8xMVpIWVVXbW93eHBSanBxVVNFTGhKSTVENFRZTElaSEV5a0szeWRjMmJmX3d6eG9iT2xLbkh3djlBY1NBeVZJRFN2RHdJOHN1cjNXdTUwcjdaRUZzWU9xNUpVdmJhSjdncELSAcIBQVVfeXFMTVpTTmM3c2U1cFdWZ0R4MFZYbzFOZ3lBZW9iLVR3Mk0xa01ZSUhTazJFZUg1eDcybXpXZDJBdWU5QkFVcjNMT2I4T0pMNjlBRFdTMFdWWmZtQlA1cTdtNmtfVGFsZmMyd191cER4bnNCelo2c3FqZGQxemwyNVIwOENwSUdQa0hQSUFSY1pfTWd2V1MxQzEtM29oQnctaVNiaTB0aUdSWE5yajVPcGpEeFVnYlNkRFlHSDhuWFdCZzdMSFE?oc=5",
+          "published_at": "2026-12-03T06:11:43.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-08T14:30:01.564Z",
+          "status": "COMPLETED",
+          "durationMs": 4,
+          "message": "Triaged 6 daily news items for Curaçao (CUW) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (CUW)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Curaçao (CUW) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-08T14:30:01.566Z",
+          "status": "BASELINE_PEACEFUL",
+          "durationMs": 2,
+          "message": "Daily OSINT sweep for Curaçao (CUW) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+        },
+        {
+          "speaker": "Veracity-Checking Auditor Agent",
+          "role": "veracity_checker",
+          "timestamp": "2026-12-08T14:30:01.566Z",
+          "status": "VERIFIED_PEACEFUL",
+          "message": "Confirmed baseline peaceful status for Curaçao (CUW) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []
     },
     "CYP": {
-      "id": "CYP:2026-10-23",
+      "id": "CYP:2026-12-08",
       "country_iso": "CYP",
       "country_name": "Cyprus",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Cyprus (CYP)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Cyprus (CYP)** centered at `34.915°, 33.004°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Cyprus.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Cyprus (CYP)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Cyprus (CYP) on 2026-12-08 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Cyprus.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Cyprus.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Cyprus (CYP)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Cyprus - Reunification, Negotiations, Conflict - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wRWdYYmFncGJYYXdTTnpZRzdFSEhXbEhRQTlkYjdaLVFQNVdlYVk4cVJNVmVZQTBGaWVnNU4xcjlHUDZfTHIxZm56Z2xKZHhBMWFtQXV0R2dBRzJfeTFBaElpV1l6eUF4bFllSFlhZ1c4eE4tbFY0?oc=5",
+          "published_at": "2026-12-08T08:35:22.000Z"
+        },
+        {
+          "title": "U.S. Marines with FAST Company Europe and Cyprus National Guard conduct use of force training - DVIDS",
+          "source": "DVIDS",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGlWZ1hlclhlU1VqYnBYUV9yVHVNRloyUms0WlNHNnJpMnNEUjlLOXQ4V0ZYMGlSbzd4YTFWc3MzNm9xVWlCdFNKTDM1TzV6SGwwcGdiUDR5UXFHV3c1bDdPbXM1RHBWbW9jVnpOc0tyNVhYa19LaXJlQkdiSHBlcEtNRVV5SWhSZUEzNlNsY3BVcEZPUjlaUmxzTVN2RE1oMGdFQ3pZQkNVUDdTY1BnaW1yVEZhVVZ4RVd0OUtqNUdWdFFuUmc?oc=5",
+          "published_at": "2026-12-02T12:49:00.000Z"
+        },
+        {
+          "title": "Cyprus legally ready to join Schengen travel zone, but its Green Line with Turkish republic may prove hard to swallow - EUobserver",
+          "source": "EUobserver",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1gtWGdsUDR4TDNNTGZZaW5zbGc1YnNDdGVtbmI1anRNTXFPVU5SXzc5OTFESm9CUkJITlByRzhXdjgzeDhkc1ZQOElTWWdjWG1DWHdvMnVMaG1aZW16eU9WSHlFR0pOamhrUE00QzVGVjJfSE4tVFdjMG5raC05eGJXQTVGVXpkSFM5MG1aSXVhQnNsRVdQbjRLVjNvcTR4R2VZWlMtNnk2OGdISUNWeVJiUG94RngxOTU0ZEhodGRkRnpKZ0oweGFoMDd1WnA2Z3h3bUIxQ3hOckJBcTZOUw?oc=5",
+          "published_at": "2026-12-01T17:13:50.000Z"
+        },
+        {
+          "title": "Turkish Cypriots vote in pivotal parliamentary and local elections - Euronews.com",
+          "source": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWNzWnF6V2s5MFBiem5FeFB1SkRlTHhkc1RNQWptZkpwMjhqZWJiTzBEYktERWpNdlhaMjhiZDVrZGtvTXJ3bG1HazF3dGttQ29nMWFJQlhpNWxhUXd6YXNPVmJ6NF9fM2l5MlRSYjNMZjQzUlE5TmI0cERydUJTZ2JWa285TDhVSlpESEVTb1hUeEc5em9sS1UzNFZDUFlWSFdUZ0MtVktBdDN3MHB0aTFPOEFiZw?oc=5",
+          "published_at": "2026-12-06T12:35:36.000Z"
+        },
+        {
+          "title": "Northern Cyprus Elections Put Reunification Prospects Back in the Spotlight - EU Today",
+          "source": "EU Today",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FbW1hclBTM25UYzBLS3l4cUNVNEx3b095RUdKQmpLNkZicVVqWUlLNUVMREZUdmw0X1lmX3o4OExHN0plWDVielJLZU5FdUd5TkR2eWRuR01tR0JjR3gwQVY0bGJCOURuRk40WQ?oc=5",
+          "published_at": "2026-12-07T07:30:00.000Z"
+        },
+        {
+          "title": "Why did Britain keep military bases at Akrotiri and Dhekelia after Cyprus became independent? - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTENlSTJieGw1bDZ5R2gxN29Fb0l2cjluMnBpRWdrVnEwb0w4bGwtWUF0SU9hanlFYnoyMG9pdkZjS040bTRyOXZlTnZSems0eXBrLU5hbEFGbzVNOHlaWEV3ZVdwdVAtMjAzN2ZTb2dIRDQtX0ZHaUgzYkhjS0VsdUszREZlNG5tSVJoMnNBQjRYY0NaTkdqd0dFSE9MYVdoakZIQmFibFc5aXh6UmdPUkc3T21kWEdhc1BOSDljMDYtck0?oc=5",
+          "published_at": "2026-12-05T17:11:49.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-08T15:00:01.620Z",
+          "status": "COMPLETED",
+          "durationMs": 5,
+          "message": "Triaged 6 daily news items for Cyprus (CYP) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (CYP)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Cyprus (CYP) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-08T15:00:01.622Z",
+          "status": "BASELINE_PEACEFUL",
+          "durationMs": 2,
+          "message": "Daily OSINT sweep for Cyprus (CYP) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+        },
+        {
+          "speaker": "Veracity-Checking Auditor Agent",
+          "role": "veracity_checker",
+          "timestamp": "2026-12-08T15:00:01.622Z",
+          "status": "VERIFIED_PEACEFUL",
+          "message": "Confirmed baseline peaceful status for Cyprus (CYP) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []
     },
     "CNM": {
-      "id": "CNM:2026-10-23",
+      "id": "CNM:2026-12-08",
       "country_iso": "CNM",
       "country_name": "Cyprus No Mans Area",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Cyprus No Mans Area (CNM)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Cyprus No Mans Area (CNM)** centered at `35.085°, 33.273°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Cyprus No Mans Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Cyprus No Mans Area (CNM)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Cyprus No Mans Area (CNM) on 2026-12-08 analyzed 1 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Cyprus No Mans Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Cyprus No Mans Area.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Cyprus No Mans Area (CNM)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Cyprus at the crossroads of spies and its invisible shield - Financial Mirror",
+          "source": "Financial Mirror",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSkdub3VvX3JMUlZjZGN1dHRTbi1hQzdpZ0FubTJaZW9TbTNfV0UxVVpCRGw5RGE5ZzhGUDNTRHVJTUJ6SGZEMHRCVW5hYUE5TGRvZlFmN0xkX2VJVGt2X19ScVp2SUpyOExHdks4UVpDaUp0MjRiQXg1aUFIQXJCbkZaZDdwOGlLamFQZzFsS2cyaDNtWFVCSUlCbjlKdEhEV3FvMQ?oc=5",
+          "published_at": "2026-12-03T08:33:36.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-08T15:30:08.590Z",
+          "status": "COMPLETED",
+          "durationMs": 4,
+          "message": "Triaged 1 daily news items for Cyprus No Mans Area (CNM) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (CNM)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Cyprus No Mans Area (CNM) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-08T15:30:08.592Z",
+          "status": "BASELINE_PEACEFUL",
+          "durationMs": 2,
+          "message": "Daily OSINT sweep for Cyprus No Mans Area (CNM) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+        },
+        {
+          "speaker": "Veracity-Checking Auditor Agent",
+          "role": "veracity_checker",
+          "timestamp": "2026-12-08T15:30:08.592Z",
+          "status": "VERIFIED_PEACEFUL",
+          "message": "Confirmed baseline peaceful status for Cyprus No Mans Area (CNM) across 1 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []
     },
     "CZE": {
-      "id": "CZE:2026-10-23",
+      "id": "CZE:2026-12-08",
       "country_iso": "CZE",
       "country_name": "Czechia",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Czechia (CZE)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Czechia (CZE)** centered at `49.9°, 15.405°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Czechia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Czechia (CZE)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Czechia (CZE) on 2026-12-08 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Czechia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Czechia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Czechia (CZE)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Czechia ends military police help in Ukraine war crimes probes - Around Prague",
+          "source": "Around Prague",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHV5N0Z2M3Z6OWlER3NmcjNuMFA1TFZwbDZ6Ql9xdDdSNTRlMjEwVnRReGhReXkwVkMzRHRXYkk3Q1NEcERtcWJzMFl6bk1IakZ0ckgxWl85Nk01Mk5tMFMwOWpXOEFvQWJBdlgwV25iN1IzUmlZaDgtcWdmOUdib29pUzJ5eGcxLWRSMGQwY0l5WFo2WW8zWjRhZGFWMi1TaFBBZFJiUTVHM0FVT2RCaTZteE1ZOFJq?oc=5",
+          "published_at": "2026-12-05T16:33:37.000Z"
+        },
+        {
+          "title": "Europe leads global arms sales growth as two US AI firms enter the top 100 - DW.com",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl6dGFsWW1oa2lZYnVhazBDUERKTGhmY09FUWF6VGg2MkpyNUhYTGR6ZFk5WXRObkRpRGJlUWxnZzRiakplMHo5T1AzOHJQMi1NbkFiSjJRbWMtX1EtajFiLW9XWlctZ1ZJV3FKbnpVYkRobWFzZ2ZnLUQwaHFyMERSajJLelRM0gGIAUFVX3lxTFBmU3NBZ2FxRS0wSU93ZUVfbjZPRXl1RHBDeUhDZEctUmJfOVRyV2RwN3ItLXJPOGFUcVhHcW9xRWpNeXBrcW9qOG9lQnplQ1Q4RXIwWFN6YnFoTHF4TzZTU0NQS2ZMSDlTeUlfd3FEb0JvUy1xbnNpYldRTW1HYmxCNldnSDdfUWQ?oc=5",
+          "published_at": "2026-12-07T13:25:26.000Z"
+        },
+        {
+          "title": "A Year After Taking Office, is Czechia’s Prime Minister in Trouble? - Balkan Insight",
+          "source": "Balkan Insight",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXM3aGtGczZEX0lFWnVoeFNtTEdCaGFzcHktSGVyNW4tU2tCcXRqTFE2RlZVa0JGTkRacDlhUzJYdTYzSF9sRFkxdEh2TnpMNG43Z1VfZnE3empZT01PNGFGaGxBNjJQRTR5TTJhM3huQVVRa3lHVmx4UkIzUUYxQmdrNWtZTE5tUVpHQTVVWDI5RmhPOXRpS2hSNzRMVE40bHhhMjFvUjc?oc=5",
+          "published_at": "2026-12-02T07:03:28.000Z"
+        },
+        {
+          "title": "Czech archaeologists uncover 1,200-year-old remnants of Charlemagne’s campaigns - Expats.cz",
+          "source": "Expats.cz",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNemdhd3dkcnBzUFU4c3MzV0RwSFhIbktnc1VuR3BjdEItM1hta0tWZ200cFRyWDhsMVdRNk5PWFltTnBxbmlKVm1uZ3BZYURJWDdCaDk1OGx2bTh0ZW8wczRwYUFQRVpuR2pESE1EazhZakt4WVVWTHZTMVBlZE9ldHBKSkNYcy12c2UwMzRBMVltVUU1dWNKUmhYNVFtMTAwU3hSTFNpbjBjcHozaThmQXlqWGxoLXhpalh5cg?oc=5",
+          "published_at": "2026-12-03T06:23:00.000Z"
+        },
+        {
+          "title": "Ex-smokers protest at Czech Ministry of Health: \"Decisions about us are made in a bubble\" - GlobeNewswire",
+          "source": "GlobeNewswire",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQY0ExTE5yVTZ6SlNXa0xQM3pjV0VFcnpMVTM3MGhkdXJrNy15c1lVTWtaLXRQNW5BeUx3V0hyUU5NMzZwNVFiZFF2eVhjR3dicFJYQXV5OW12cFNGSkJ2ZmlvVVc5LWN3M2puakJkenJpQTVDS0NscW5WTWxOUjY0N3RGT1MySW5VTm82bEU3Z0ItYW9zVlM0UTZmc2hKMFpnTzVCRUdGeFZ1NUZIc3BiZXp2eGxiTDhHWE5WLUxYTTJJeXV6THlLSUVqT0NyMkJENFNLcGRTQ0FfdnI5dkNiazlvYVlNRExlOS1mck5xQQ?oc=5",
+          "published_at": "2026-12-08T13:13:54.000Z"
+        },
+        {
+          "title": "Missile War Monitor: Russian glide bomb kills two in Izium and a gas worker dies in a strike on a Naftogaz site - IntelliNews",
+          "source": "IntelliNews",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY3A2REw3bDd5TkpfQ1ZzNzVaWlprQm5ScDc0UFZfQjlqalNkQm1Tc2Y3UHYzbGg1R0F1dTVNQTlJYndaeXllRFBRNlMxMXVENEZSZS1MTGI2NThRVGx2VUUzS2dqVFZPeGV6bkRLVTQ2TTEzTmlHbVoyWld2Mk1aTENid2JyZU5kOHVNdktjT250a0tyc0g2bFB1VDNDVm0xLWNGTC1WclEyVEZFMTJuZzl0azVSR1BuYUw5a0lmelJ4UWczRHhYQVJTMnBMQlptaXhjQXZn?oc=5",
+          "published_at": "2026-12-08T07:42:46.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-08T16:00:01.528Z",
+          "status": "COMPLETED",
+          "durationMs": 8,
+          "message": "Triaged 6 daily news items for Czechia (CZE) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (CZE)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Czechia (CZE) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-08T16:00:01.532Z",
+          "status": "BASELINE_PEACEFUL",
+          "durationMs": 4,
+          "message": "Daily OSINT sweep for Czechia (CZE) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+        },
+        {
+          "speaker": "Veracity-Checking Auditor Agent",
+          "role": "veracity_checker",
+          "timestamp": "2026-12-08T16:00:01.532Z",
+          "status": "VERIFIED_PEACEFUL",
+          "message": "Confirmed baseline peaceful status for Czechia (CZE) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []
     },
     "DNK": {
-      "id": "DNK:2026-10-23",
+      "id": "DNK:2026-12-08",
       "country_iso": "DNK",
       "country_name": "Denmark",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Denmark (DNK)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Denmark (DNK)** centered at `56.238°, 9.372°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Denmark.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Denmark (DNK)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Denmark (DNK) on 2026-12-08 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Denmark.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Denmark.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Denmark (DNK)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Trump signs security agreement with Greenland and Denmark, but isn't 'complete' change - ABC7 Los Angeles",
+          "source": "ABC7 Los Angeles",
+          "url": "https://news.google.com/rss/articles/CBMikghBVV95cUxNZW1EdGhJcVpTcFFLY3hfVFIwdFluLVA0emlmNXRLQ0xVMmZKZmNsQ1Z2aW1VUVU4TlRoejNNTU5sTUlSUTVaYVN0VnM2US1Odl84MWtHN25JeGVmNGtXbGNhZXM1em85b1c3a2dvRXhPZENCMlNqbDktY2VTYjhSTWJYc0RGVTRBR2VJT1pxRktHRVZVcjlmNlF1RUtpYXdaRHJGZktycGNvbmMxNkp3ZnpqYkNaWnBUdzBGTTRySm1HNjM5cURiVGNOOFg5LUlRN0QzTGIySU5ndUhJSk9hRFZpaGZqaTBDTDZvLWxmTklFckdfa0pHVEF1ZkJ4d3RoQ1JUYjRIMzhwclotTml4SkRrbE5HX3ViT3VvSHlDTHVpN2Z2UDA0MnBlcTlXLTlrY3Q2MXpCdkFrLVctMFRHMjZCUHI1ZkVzOFBRMDNwMFdENGd2MmoyRjVaa1FVcXdJRVBYTHdZcy1qSHNCcjQ3ZHhFTkFMWnhnUm5FM3NRamo3QmZfMEVDUUwwY1dBS3pDV2pwOU1rTVpkemFYVGpYbWFYTTR4djVHbEh3N1lGeDZGMF83dDJIOHBMZ0xVZTZDQjBkMUxnb3BjaXc0RXlYaHVWOHI3NUVQdnJua3VrU1hhSmZ0VWpRcktjcVMxVTVSRlpkM2YzcmVxdjlsc2Rqd3FadWhoeldUYVc2ck9IWGFYSF8zRHdaYy1qYV9mb0MtTXI1ZS15RUp6dk9ZY0liZGlKcWdCa28tcFZkTXEzNVBRMHZJdXJkU09KZ2kzUHhrYmNMWEVwcElZOGhKaF96b3BlNVVBWEt2YVRXMXRkZVZ3SG5WVmdMUDN0OTRPYkpkMjZZT3ZkYXZYcXFtNzM5bE12RGw2ZkplN1F3WFhzOC1IZ09Rdlc0Rnl3VV9zUHpmb1NxdFpGYVBvSFlUdkRLNE14LVI1NmQ3cjBmMnc4RVRwU0tKaUIxVHlMU205d2NOeUJwZFFTazc3cHZVV0E2dTJxU09UR2hHTGZCbDdKWTdOM19rMU1vMmZDeUJjLWpaSldzNlJGSS1hRjBsVlFRY3BnVzhab1V5TXdDcjl0SlZydzJmWUIzdmZaVjl4WmpMRHV6TGR6ZFpKMTZkanNqU3VJZ29Zeks3b0JKNW03ZzVvZHA0enRGbnFnU3NhWE8wbDl3TmRON2k2ai13R3p0NnFBNGFIU1VkWloxUHB3cUh1d205d3pyVWtRdGdFLWpKT3lFU2N4ZXVULXFlb3AzQ0J5akxyUWlSamVwLXBPSjlxbWNQSGVfZngwNnJzdkFCNkh5LUhwX3p3S1dGVzFPRENTeEk4cWY1NFhWNmY4eXB5eUdrLVNPZm1vdjF5bzdXcExRbkNJYUZNUG1PNUYwRDln?oc=5",
+          "published_at": "2026-12-06T23:37:21.000Z"
+        },
+        {
+          "title": "New from Old: Making Sense of the 2026 U.S.-Greenland-Denmark Defense Agreement - HARVARD Kennedy School - Belfer Center",
+          "source": "HARVARD Kennedy School - Belfer Center",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWjFiNlAtQ0gxUHhlcTFIUU84dWplUm1mZEx2V3Z2TzFLQ2JTNTFqUTlyV3dOYkt2bG9OdU5xaS1NRXRPeFlrSUxlLUpJYnpGU3BiTVE3eEh5alZSUXNVZU1qWWJISEFsOEVWUEg1VzdURF85ZnRGYUY0clRXLVFFRTFWZWhpZ0RBQ3JDS0sydnBEZ0kzS0RYSXpiU0hmZUx5NmpOZVlvRUxsWnFzTHV0eQ?oc=5",
+          "published_at": "2026-12-07T12:00:00.000Z"
+        },
+        {
+          "title": "Military aid and joint production: Ukraine and Denmark set priorities for 2027 - Міністерство оборони України",
+          "source": "Міністерство оборони України",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZaUx4S1VOSFhRTmt6dXpIelJ1ZlZVYTVScWdRd3o5emlrcmFTMGZPNWY5aG95eFMwZjQyeTg1TWg3YXFuMjU4NW9kdnRuT0FabjJlSGZiMHM0Y2dxUm9KbGstdElPTlVGb2V2TWRXQnh1V2xCT2tTX3Zicw?oc=5",
+          "published_at": "2026-12-07T10:29:00.000Z"
+        },
+        {
+          "title": "More Drones, Fewer Tanks as Denmark Adapts to Changed Warfare Technology - U.S. News & World Report",
+          "source": "U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb1FCMk5Iand2SU1LUi1DVWhrUXIwUkdpaHZoaVVMU3FnMEhjM1hHXzVVbGRJU3NsOXpzYWNDbDhGUDdPc0dodzJDdThzVVZIdFJPRENrYVpuRjZ0QVBSNlQ2LUUtNi1MZXBBd1kxUjZJZDE0VWF2ejdfdFF1MW9VZDRSZVlyRjVuZ2EwTzhQd3lXZ1Z0UHBWMFBEX1VnSGsyTG10NmxaQnlMc2pfc25MeFk5bnpsb2tMTjBOZU82M3dEY3c?oc=5",
+          "published_at": "2026-12-08T14:42:49.000Z"
+        },
+        {
+          "title": "Russia Expels Danish Military Attaché in Retaliatory Move - Caspian Post",
+          "source": "Caspian Post",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYjZzM3pFY0toOW5kWE5ZLXlXbUdzS3BuTDVoU0NMcU9BbGdlZEtrQ0RCQnluV0JZczRuUUsyY1pYNUM3MWlVSWtDWktoSHNsMlM3NDIzbmdDMkVlVmk0M1JZNnRiNERScVhUdlBOM3NoTEtZQUd2M1RGLW93RnZRUE55V2cxQmxNQU9vTU9kNnpuOURS?oc=5",
+          "published_at": "2026-12-01T16:50:30.000Z"
+        },
+        {
+          "title": "Denmark Gains Access To Ukraine’s Battlefield Data AI Labs - DSEI Gateway",
+          "source": "DSEI Gateway",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaHRlc0NfazV3TzQtSGZ3eUJLOU80dnJERlVoS0x0YzRDR2JWaUNfSnI0VVFCOGdtVWJYbGdJckV0b19EcFZuQ3JtbG16TzItNkZEcHBEVkh1ejVsTmVZUm1XcXc1eWZiSmtoM0ZVRHNvLUdUcmtvek5kQ19CNTExOHNpYWREU0ZQUnE2MklmZ3U3RzdTYnVIUXJISnpMNkdBbkZ0Sw?oc=5",
+          "published_at": "2026-12-01T17:11:47.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-08T16:30:01.598Z",
+          "status": "COMPLETED",
+          "durationMs": 6,
+          "message": "Triaged 6 daily news items for Denmark (DNK) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (DNK)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Denmark (DNK) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-08T16:30:01.600Z",
+          "status": "BASELINE_PEACEFUL",
+          "durationMs": 2,
+          "message": "Daily OSINT sweep for Denmark (DNK) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+        },
+        {
+          "speaker": "Veracity-Checking Auditor Agent",
+          "role": "veracity_checker",
+          "timestamp": "2026-12-08T16:30:01.600Z",
+          "status": "VERIFIED_PEACEFUL",
+          "message": "Confirmed baseline peaceful status for Denmark (DNK) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []
     },
     "ESB": {
-      "id": "ESB:2026-10-23",
+      "id": "ESB:2026-12-08",
       "country_iso": "ESB",
       "country_name": "Dhekelia Sovereign Base Area",
-      "update_date": "2026-10-23",
+      "update_date": "2026-12-08",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Dhekelia Sovereign Base Area (ESB)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Dhekelia Sovereign Base Area (ESB)** centered at `35.03°, 33.803°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Dhekelia Sovereign Base Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Dhekelia Sovereign Base Area (ESB)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Dhekelia Sovereign Base Area (ESB) on 2026-12-08 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Dhekelia Sovereign Base Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Dhekelia Sovereign Base Area.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "GDELT 2.0 & ACLED Global Country Monitor — Dhekelia Sovereign Base Area (ESB)",
-          "source": "ACLED Global Explorer",
-          "url": "https://acleddata.com/explorer/",
-          "published_at": "2026-10-23T06:00:00Z"
+          "title": "Why did Britain keep military bases at Akrotiri and Dhekelia after Cyprus became independent? - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTENlSTJieGw1bDZ5R2gxN29Fb0l2cjluMnBpRWdrVnEwb0w4bGwtWUF0SU9hanlFYnoyMG9pdkZjS040bTRyOXZlTnZSems0eXBrLU5hbEFGbzVNOHlaWEV3ZVdwdVAtMjAzN2ZTb2dIRDQtX0ZHaUgzYkhjS0VsdUszREZlNG5tSVJoMnNBQjRYY0NaTkdqd0dFSE9MYVdoakZIQmFibFc5aXh6UmdPUkc3T21kWEdhc1BOSDljMDYtck0?oc=5",
+          "published_at": "2026-12-05T17:11:49.000Z"
+        },
+        {
+          "title": "Cyprus Clears Major Hurdle Towards Schengen Membership - EU Today",
+          "source": "EU Today",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rM01RTXNRVVRoV0FXWVFZdzIycWdwdHVacHo0YlRobzhocWU1Zk9McmdodGFvbFVackpGWnM5TVE5T25EQ2xLWlM5Unpsa0tLTzdEZ1ZpU3ZKUURYb2FYcEoybTBkN2szaW9wQ0tR?oc=5",
+          "published_at": "2026-12-02T07:00:00.000Z"
         }
       ],
       "agent_conversation": [
         {
+          "speaker": "News Triage Agent",
+          "role": "triage",
+          "timestamp": "2026-12-08T17:00:08.422Z",
+          "status": "COMPLETED",
+          "durationMs": 14,
+          "message": "Triaged 2 daily news items for Dhekelia Sovereign Base Area (ESB) covering armed clashes, protests, and regional security developments."
+        },
+        {
           "speaker": "Country Collector Agent (ESB)",
           "role": "country_collector",
-          "timestamp": "2026-10-23T06:00:00Z",
-          "message": "Completed daily news scan for Dhekelia Sovereign Base Area (ESB) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+          "timestamp": "2026-12-08T17:00:08.426Z",
+          "status": "BASELINE_PEACEFUL",
+          "durationMs": 3,
+          "message": "Daily OSINT sweep for Dhekelia Sovereign Base Area (ESB) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+        },
+        {
+          "speaker": "Veracity-Checking Auditor Agent",
+          "role": "veracity_checker",
+          "timestamp": "2026-12-08T17:00:08.426Z",
+          "status": "VERIFIED_PEACEFUL",
+          "message": "Confirmed baseline peaceful status for Dhekelia Sovereign Base Area (ESB) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []

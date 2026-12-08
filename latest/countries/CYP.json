@@ -1,29 +1,76 @@
 {
-  "id": "CYP:2026-10-23",
+  "id": "CYP:2026-12-08",
   "country_iso": "CYP",
   "country_name": "Cyprus",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-08",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Cyprus (CYP)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Cyprus (CYP)** centered at `34.915°, 33.004°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Cyprus.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Cyprus (CYP)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Cyprus (CYP) on 2026-12-08 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Cyprus.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Cyprus.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Cyprus (CYP)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Cyprus - Reunification, Negotiations, Conflict - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wRWdYYmFncGJYYXdTTnpZRzdFSEhXbEhRQTlkYjdaLVFQNVdlYVk4cVJNVmVZQTBGaWVnNU4xcjlHUDZfTHIxZm56Z2xKZHhBMWFtQXV0R2dBRzJfeTFBaElpV1l6eUF4bFllSFlhZ1c4eE4tbFY0?oc=5",
+      "published_at": "2026-12-08T08:35:22.000Z"
+    },
+    {
+      "title": "U.S. Marines with FAST Company Europe and Cyprus National Guard conduct use of force training - DVIDS",
+      "source": "DVIDS",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUGlWZ1hlclhlU1VqYnBYUV9yVHVNRloyUms0WlNHNnJpMnNEUjlLOXQ4V0ZYMGlSbzd4YTFWc3MzNm9xVWlCdFNKTDM1TzV6SGwwcGdiUDR5UXFHV3c1bDdPbXM1RHBWbW9jVnpOc0tyNVhYa19LaXJlQkdiSHBlcEtNRVV5SWhSZUEzNlNsY3BVcEZPUjlaUmxzTVN2RE1oMGdFQ3pZQkNVUDdTY1BnaW1yVEZhVVZ4RVd0OUtqNUdWdFFuUmc?oc=5",
+      "published_at": "2026-12-02T12:49:00.000Z"
+    },
+    {
+      "title": "Cyprus legally ready to join Schengen travel zone, but its Green Line with Turkish republic may prove hard to swallow - EUobserver",
+      "source": "EUobserver",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1gtWGdsUDR4TDNNTGZZaW5zbGc1YnNDdGVtbmI1anRNTXFPVU5SXzc5OTFESm9CUkJITlByRzhXdjgzeDhkc1ZQOElTWWdjWG1DWHdvMnVMaG1aZW16eU9WSHlFR0pOamhrUE00QzVGVjJfSE4tVFdjMG5raC05eGJXQTVGVXpkSFM5MG1aSXVhQnNsRVdQbjRLVjNvcTR4R2VZWlMtNnk2OGdISUNWeVJiUG94RngxOTU0ZEhodGRkRnpKZ0oweGFoMDd1WnA2Z3h3bUIxQ3hOckJBcTZOUw?oc=5",
+      "published_at": "2026-12-01T17:13:50.000Z"
+    },
+    {
+      "title": "Turkish Cypriots vote in pivotal parliamentary and local elections - Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWNzWnF6V2s5MFBiem5FeFB1SkRlTHhkc1RNQWptZkpwMjhqZWJiTzBEYktERWpNdlhaMjhiZDVrZGtvTXJ3bG1HazF3dGttQ29nMWFJQlhpNWxhUXd6YXNPVmJ6NF9fM2l5MlRSYjNMZjQzUlE5TmI0cERydUJTZ2JWa285TDhVSlpESEVTb1hUeEc5em9sS1UzNFZDUFlWSFdUZ0MtVktBdDN3MHB0aTFPOEFiZw?oc=5",
+      "published_at": "2026-12-06T12:35:36.000Z"
+    },
+    {
+      "title": "Northern Cyprus Elections Put Reunification Prospects Back in the Spotlight - EU Today",
+      "source": "EU Today",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FbW1hclBTM25UYzBLS3l4cUNVNEx3b095RUdKQmpLNkZicVVqWUlLNUVMREZUdmw0X1lmX3o4OExHN0plWDVielJLZU5FdUd5TkR2eWRuR01tR0JjR3gwQVY0bGJCOURuRk40WQ?oc=5",
+      "published_at": "2026-12-07T07:30:00.000Z"
+    },
+    {
+      "title": "Why did Britain keep military bases at Akrotiri and Dhekelia after Cyprus became independent? - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTENlSTJieGw1bDZ5R2gxN29Fb0l2cjluMnBpRWdrVnEwb0w4bGwtWUF0SU9hanlFYnoyMG9pdkZjS040bTRyOXZlTnZSems0eXBrLU5hbEFGbzVNOHlaWEV3ZVdwdVAtMjAzN2ZTb2dIRDQtX0ZHaUgzYkhjS0VsdUszREZlNG5tSVJoMnNBQjRYY0NaTkdqd0dFSE9MYVdoakZIQmFibFc5aXh6UmdPUkc3T21kWEdhc1BOSDljMDYtck0?oc=5",
+      "published_at": "2026-12-05T17:11:49.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-08T15:00:01.620Z",
+      "status": "COMPLETED",
+      "durationMs": 5,
+      "message": "Triaged 6 daily news items for Cyprus (CYP) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (CYP)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Cyprus (CYP) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-08T15:00:01.622Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 2,
+      "message": "Daily OSINT sweep for Cyprus (CYP) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-08T15:00:01.622Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Cyprus (CYP) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []
