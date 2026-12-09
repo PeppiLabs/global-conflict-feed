@@ -1,29 +1,76 @@
 {
-  "id": "FIN:2026-10-23",
+  "id": "FIN:2026-12-09",
   "country_iso": "FIN",
   "country_name": "Finland",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-09",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Finland (FIN)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Finland (FIN)** centered at `63.688°, 24.595°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Finland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Finland (FIN)\n**Update Date:** 2026-12-09 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Finland (FIN) on 2026-12-09 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Finland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Finland.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Finland (FIN)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Russia expands military sites near Finland as tensions with Europe mount - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXp6dEY2VFpVQUVJOThBUlNhMjA3MTN2YVdTQ1EwRzNsX3YzcDl4Rl8zNm9rVmktSGJOa1QzSHM3OWIweUpDbzNSa0lnXzMtWExTUUhSUHdPbExWMzgwUkxZcS1zeWo3bHJ6MWVVNVM2NDJPeE8zbGZuWVNKNzl5WHZYYVdPak8wVEUycG9EcVowdjVzNVNuY3Z0bVpDSFg0Y3dQT2wwWC11bUtyUWwtYVROTlI1Njh3OEVyRTBOTkF3Wl85czJINElGM2M?oc=5",
+      "published_at": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "title": "Russia Builds Up Military Infrastructure Near NATO Borders as Finland Tensions Rise - Modern Diplomacy",
+      "source": "Modern Diplomacy",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU2RHdFA4cXF5SVU3MEZMZF9xVFhVS0hJMXVXUHNJYUFfMGRrREg2ZGNjY05lb0x0anNhTFdJQ3oyb1JGMl9fU0ZzQUItdndVQnRjTTFZaVBDcmgxVkVXblJOT0djLVFIR0JMd2hHMXVPNWNHOE1zY2I5Z1ZtU0hCa19yUFAxeHRHRGZvY3U5OU1rc2hGbDJKYmFqMWdVcjFtVUhOZ0ktSUJyRjB4c09mcmcySDJITGxJMU9sb3dsdw?oc=5",
+      "published_at": "2026-12-04T08:24:54.000Z"
+    },
+    {
+      "title": "Satellite images show Russian military infrastructure build-up on Finnish border - France 24",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN1RJQVRWMW9fWm5VWVU4TjNPOUhmNjhUUEhOODNCZGYzTlFyeGZyT2FhOWVuWWZmSFM0NWJuNEkyeFZjVThYN193R21DcW9MVnc3NDB0Z2gySGZ5QnlReklfV1RpakdscVNVTzVweWFsdEdxQllSZ21YdlBsSjZQODNKUjhkSjc4bWJDaXM0WlREMTFNYVhzUnhTNVkwdHBJMGQ2T0p2LU9qRDBh?oc=5",
+      "published_at": "2026-12-08T20:24:59.000Z"
+    },
+    {
+      "title": "Finland Prepares $369 Million Military Aid Package to Strengthen Ukraine’s Air Defenses - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc1dGWTBJUExHb1F1eEF2MU5CakdfRHJuN0dOV1N2SVpQQ1Y1cEFvbC1acVgxeHNZUmQ2YXBKN2tWRnZob2ZmTFJOUVh5ZjFDQjEzTHdiSDNNNDdVVDdMa3BlN2I1SVBIOTljclpVMkNoNlVtendlVmJ5YmFuRTBmaVg3WXVyOUZTdnhWTlRPaDJpRHdZaUs1THlabDBXcjV3Wk93ZGNzWkxSV2EyTEZMUnhObk1DWTRWZ2lzT1BUTDQ?oc=5",
+      "published_at": "2026-12-08T13:24:02.000Z"
+    },
+    {
+      "title": "Satellite images show expansion of Russian military facilities near Finnish border, Reuters reports - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSEQybmRDQUNoUUt5RGY1aklJeFE5eDBieWVJMzZFc3pnWTg5TUJ4ZFlWNE9LOGE4elVHS0hDOWxlZzFMUndxSWVtTGtUNFhaWHpqWGRDbzVFc3B4Z0szb0hUd2t0aWMxYkpHNHhnZmpwRUxRSURFdVZ2c3dvZzh0VVVjd3VhbkVzMS1qUHBSR2RSRmtvVzlvN0FXa3pnNjYzTzgyeWQ2WjBYWXgwQUNnOEpxNHNBemNJMGVkX0t5c1pxTk01cWc?oc=5",
+      "published_at": "2026-12-04T16:49:28.000Z"
+    },
+    {
+      "title": "Finland to provide Ukraine with new EUR 340M military aid package – Orpo - Ukrinform",
+      "source": "Ukrinform",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSWJYYWdERGlwdnhiaHZRbVRKRlcybHA4M3Y3Qld2ZC12ZFlpcjR1ajVscDNQTnc4WXhWbmp3N2EtYkRjR1pyOE1mSGczZHFMYlB2MWp2ei1oNVhsQnVrZkVhTkdCTGFQNXpsS3NxcUFPY2ZxUXVsUUVyOWtSdWhsVjZSUHM5UzdRM18yWDVvZDd5YTA4R09tbk96X3BXTmFScGNubW9RQmJNS0FYb3BCX1BUZ1NfLTBMWGJXd2ZYX1YzUVXSAcgBQVVfeXFMUEFLSGJ2VV9lRzNCTW9USlJPQ29LbFdQenZvVHNiSlhkVFVPSDJtNlAwTjVTcGZpQnV6TEtLV3hHOU16clBYX1FiNXRpX1hwcFZfaHNyR1U0dGhFVFlTa18wcFlNT1huNDByYjhRdENucF9BNVZScXFza3haRjRoOGJCY1N3ck02cXhqRWJWeUZjZ2E5Tm54c0NNdm1FeXV6a3FRTlVhRW9IUGYtalgwTng2c0hlR2NqQlU1NTBVRlRpSnlHdkVWNTk?oc=5",
+      "published_at": "2026-12-08T12:38:00.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-09T00:30:01.362Z",
+      "status": "COMPLETED",
+      "durationMs": 6,
+      "message": "Triaged 6 daily news items for Finland (FIN) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (FIN)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Finland (FIN) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-09T00:30:01.364Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 1,
+      "message": "Daily OSINT sweep for Finland (FIN) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-09T00:30:01.364Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Finland (FIN) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

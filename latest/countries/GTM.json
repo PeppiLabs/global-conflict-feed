@@ -1,29 +1,76 @@
 {
-  "id": "GTM:2026-10-23",
+  "id": "GTM:2026-12-09",
   "country_iso": "GTM",
   "country_name": "Guatemala",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-09",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Guatemala (GTM)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Guatemala (GTM)** centered at `15.66°, -90.129°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Guatemala.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Guatemala (GTM)\n**Update Date:** 2026-12-09 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Guatemala (GTM) on 2026-12-09 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Guatemala.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Guatemala.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Guatemala (GTM)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Guatemala Strengthens Military Capabilities to Combat Transnational Crime - Diálogo Americas",
+      "source": "Diálogo Americas",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOVNHUEpCZHE2azV6bWt0TjdTLXc0VlJTYkM5SWE4RTRobHU0bTVQWWlfY1hnc09jVG1UUWJNWG1vZFFFcWxYRGxjc3pGT25pemk4OEhYdzVKQlRBbTQ1WVlGNzhTaFZVQ1Yyd0sxUjAxNXRPYklndVlvYmxfZEV2b2RkSm9hRjZmaVBFaEdBUjktSTZ2eWoxMFBGR21zZUZFbFZZSER4b2VBd1dUUjVaeldB?oc=5",
+      "published_at": "2026-12-07T12:00:34.000Z"
+    },
+    {
+      "title": "Guatemala’s lost generation traces its roots - Le Monde diplomatique - English edition",
+      "source": "Le Monde diplomatique - English edition",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXZUN3SUREX3RXMEFXRXl5a2FWc1NQUDRqOVdkbFNhSS1JQXg1RHZTb25QWTlKRUxPLW5iR2lxekNlNC0tVHFhRzBldTBxT2xTR0k5eg?oc=5",
+      "published_at": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "How did the 1837 cholera outbreak contribute to political unrest in Guatemala? - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc2hKZ3VVLTlFZnN4dlM3SUdHcGVqbWtVMnU1d3pkZ3d0Ti1YVi01ajhhUDk1Z3Jobk9oOGcxTGgtU3JZaURtZm53RTFVSXJ1OGdLdmU2NjgzV2RsdDF4V2R6TWp3QVZSMldsTEswM0ktS296S2NMYzdmc1RWdkVjdW1jVV8tY0RUUG1tcmpiSUd6TXI4eDZfa2NDd09rb2NmbDNFY1hXSG9nci1sMlM4?oc=5",
+      "published_at": "2026-12-05T17:13:37.000Z"
+    },
+    {
+      "title": "PBI-Guatemala monitors the Military Diary case and the long court process for families seeking justice for the disappeared - Peace Brigades International-Canada",
+      "source": "Peace Brigades International-Canada",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQXB0X1licS1iTEFyZ1h6RHYzWGowWXVxdjFRanFVa1JjR243SWZubDZQTVlKc3UyZlFWQi1GQkhEdm90YThnWG5odVBfY04yVlBkNWd6bXNWcDRMbEN6ZFZGUWJLVkpfQmxFZXA1Z1lERVg4UEs2TW0xZEFPeDhVel9fX3IzOVhsSEx5RmZqeXo3V3BLSmo5bHlNLWZyMWlWTjA0aFVtSEhfSmY5Q3VLd3F2clJFNmRHV19Wa05JbE5obzJrcFBIb2hNQmxnQ1Fqa3B1OTZ2aDdwWm10?oc=5",
+      "published_at": "2026-12-07T23:31:45.000Z"
+    },
+    {
+      "title": "From Guatemala to an Open Door and Renewed Hope - Military Times",
+      "source": "Military Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMmFBWjNPdjRvR2ljemN5RzlkTFBDS2w0MUdQcXRZVXdweldwS1ZvMXA1TTB0bVA3emdZUGwzLVJleDhqNEJmYmF3eUM2dUNkYzFEM3VLUERZcmZ3UW9RVXhPRG9GVzVFV0tLS3VQb2NnZkszQ2p2a3JpeTd5WHRGanBVbEpyVWJHM1dYaGExT3J2MzhicGpERTVpQlZ2M2VyeVRXR1U3bVZmZnZhelE?oc=5",
+      "published_at": "2026-12-02T22:43:48.000Z"
+    },
+    {
+      "title": "Pilgrimage sites in Guatemala, Panama receive UNESCO 'heritage of humanity' designations - EWTN News",
+      "source": "EWTN News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS1BMSnNOUUVYYXZBZVhiMEZlMWR0UkRFcGYydGRpbFg1M21PUVBoWkRNb1EtLVNTS1RfQ1kxandHUkItWlBnRXdrSnR2dzJtTXFqWllVNFp5dlRRTUhyTGQ1OWRyVW15X3lYSGxqa0FWZkFHWk9RMkY4VHhDVVJBek8zQ3Znb3NtNXFMQ0FZaVI0NUU4Z0pjSjREMkxzc3V1YWFyMHNKRVB2RnhKUm5QT3hPbzFOR3NQN09rVg?oc=5",
+      "published_at": "2026-12-03T14:00:00.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-09T05:30:01.331Z",
+      "status": "COMPLETED",
+      "durationMs": 4,
+      "message": "Triaged 6 daily news items for Guatemala (GTM) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (GTM)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Guatemala (GTM) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-09T05:30:01.333Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 2,
+      "message": "Daily OSINT sweep for Guatemala (GTM) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-09T05:30:01.333Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Guatemala (GTM) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

@@ -1,14 +1,14 @@
 # Daily Conflict & Turmoil Dossier: Greenland (GRL)
-**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)
+**Update Date:** 2026-12-09 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)
 
 ### 1. Executive Situational Overview
-Daily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Greenland (GRL)** centered at `70.761°, -42.685°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.
+Daily OSINT and wire scan for Greenland (GRL) on 2026-12-09 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.
 
 ### 2. Active Conflict & Turmoil Areas Summary
-- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Greenland.
+- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Greenland.
 
 ### 3. Civil Society, Humanitarian & Infrastructure Impact
-No conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.
+No conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Greenland.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.
+Audited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.

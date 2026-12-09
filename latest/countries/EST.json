@@ -1,29 +1,76 @@
 {
-  "id": "EST:2026-10-23",
+  "id": "EST:2026-12-08",
   "country_iso": "EST",
   "country_name": "Estonia",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-08",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Estonia (EST)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Estonia (EST)** centered at `58.75°, 25.316°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Estonia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Estonia (EST)\n**Update Date:** 2026-12-08 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Estonia (EST) on 2026-12-08 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Estonia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Estonia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Estonia (EST)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Testing Preparedness and Forward Defence in Europe: a 2029 Scenario - The International Institute for Strategic Studies",
+      "source": "The International Institute for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTnFoSDRfUUtkQjhHWGtHcGtqMENjM1lSV2dMQk5hQ01udklVMmpINFFSRmhJSmNlQjExM19OZnlGeVFJYmRDZ0tBTzdpd0pkQ1NYaGhKMlhXOElubFZCbWhkcE92N01rVER2d1c1S3BGdXZJLUFXdXRJZVVyZFA3RUJoY05kTEZ3elV3VUdxSlYxYW1UUGRQNkFCUXNoQ2o3ZzdfVU5samgtVDNhZmxlaQ?oc=5",
+      "published_at": "2026-12-02T09:56:52.000Z"
+    },
+    {
+      "title": "Russia would gain foothold in Estonia in military attack, war simulation finds - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbi1wYjd5U2ZkTXNJRFd1NzJTOXJWYlhMZWRzTE5wZl81THZqUzYwVm1xekJHbHB0LVF3SGlJbnplTXVfUi02NjFELWgteEo4NkxRZHQtUG9nVXRfVExhWmhWb3N0QjNTd0E4QVRpS3Nxa0pjcmJFYzU4aHBxSkF6MzhHUWo2SVU?oc=5",
+      "published_at": "2026-12-02T21:56:00.000Z"
+    },
+    {
+      "title": "Russia Is Waging 'Covert War' Against the West, Top Estonian Lawmakers Tell RFE/RL - Radio Free Europe/Radio Liberty",
+      "source": "Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmdpQ2x6OVc3WGxjekl2Vlc3ZlhkRFYtS2Y4TFNFTV9JandzNE85bERVTHJGRFRtZXVhalFHZDMyaHZJS3VkNGtCVlVrZ29LcEp4MUw2YUVXWDBGSW02bERMMVdOOEFEOVk0cTVtczJ6RlRaNWFlM0w5aWhTV1VqLdIBgwFBVV95cUxQeENmNWNxQVpFMXpDZVZaMVJMLXpWZzdUaFVmNVpNTUNsMzJnSTYzaTF4dHdvOGUyZnRVREhBYUdETDNNLUpZN0xwVjZPMEU2OFg3bmN2V1AwVWk2VTAwWXluOXY1VWZrYXM0Ml9JVTFUbmg3dzMybUliZDZWc3BkWnBWWQ?oc=5",
+      "published_at": "2026-12-04T00:48:08.000Z"
+    },
+    {
+      "title": "French-British military exercises in Estonia test NATO's readiness for Russian attack - France 24",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNkc1c0cwLXJaYzM2d3QtUW1aRkF3V1kxempKLTlCMGZYeWQtMjhDV2U4T0R2ZWhVWTIzQ3ZqcFBPeWd6LVhpMzFKb282OTlGSk1iSTdOMmVwRVBHZ0laZHh6Y0FfdXBoOFoxQWRmc2FqTGU2ZlRhWm42ZnRJbTd3anZGYVZIb1Y0WEhXSlBpWloybjJYR2ItUzhwcjdlcmlXQ3c0WGFnd2xVZw?oc=5",
+      "published_at": "2026-12-05T09:51:22.000Z"
+    },
+    {
+      "title": "Russia Is Quietly Expanding Military Infrastructure Near NATO’s Eastern Border With Estonia - UNITED24 Media",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXBJUFp6M216QVAwVzRtcC1GTzVjWFBwOFZQVVkzWjVrNzlqc2Q2XzFjZ3pXa1ZydDdIbzFyLUs2TG9EaUY4MVZhOXY0YkpxQjh6UUFPeDRLdUNSQjN4SlRvOHZwU3BKSVkzVnpSTGVUUG5DMVZGODNaSm0wc0N6cmNLc1V3WGpMYkhWSk1hM1FQYUdjVFBjRHV0UnRPTVRWdndLVnhHX0oybWVqVmpMWDVVZkhGRGFua1JTZzNJZF9BR0pPWWMw?oc=5",
+      "published_at": "2026-12-03T09:51:20.000Z"
+    },
+    {
+      "title": "Estonia Admits to Paying for Think Tank Study on Russian Attack - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOXVETG51bmJEbEVsZFp6dHdvbWtUQlhkN2p5ei1kR2ZJY1cycDEzRUN1TXhWRFJDN3A1OEdjakdtYnRJN1kzM21lOVBnVHBMM3VpWTM4ZDRHNTczdEJoV0s5TWZhYUFPLUhodmRQS2FBTVBVeFJ6ek5zR2JqX3d3SzlVcGRWMG9wNWhNOEllUmlqQ2Q3c2N5OFN6QVkyVldoU1MwRHQwZjR3a2pmSHo3cU81Y1E?oc=5",
+      "published_at": "2026-12-03T19:27:26.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-08T22:00:01.613Z",
+      "status": "COMPLETED",
+      "durationMs": 12,
+      "message": "Triaged 6 daily news items for Estonia (EST) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (EST)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Estonia (EST) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-08T22:00:01.618Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 5,
+      "message": "Daily OSINT sweep for Estonia (EST) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-08T22:00:01.618Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Estonia (EST) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []
