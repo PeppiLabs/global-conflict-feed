@@ -1,29 +1,76 @@
 {
-  "id": "PRT:2026-10-23",
+  "id": "PRT:2026-12-10",
   "country_iso": "PRT",
   "country_name": "Portugal",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-10",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Portugal (PRT)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Portugal (PRT)** centered at `39.767°, -8.04°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Portugal.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Portugal (PRT)\n**Update Date:** 2026-12-10 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Portugal (PRT) on 2026-12-10 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Portugal.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Portugal.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Portugal (PRT)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "More than half of EU residents now face curbs on speech and protest, report finds - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcTBQX3Q2dzc5UlRIaGpnWl9jbEZxckNobzJ0emVjT3hCeExxTkI5WU8tT2VfbU5NaWlocGlUcWptbEUyekk1a3NSRkFRWGZDWmtHZmdONTlSdHFCNnprdUdKcUo5clN0ek1ULUozNk1BcWVyNzl0U3E4RktLQ2NLeE8xdUtmVGJCTlVibF9LcjFlWjVLN3k0eVd5NzVNamVLeW5tUHVXX19DLVlEdXFXWnZsaFAtclpsUm9kSklOTENtVVZT?oc=5",
+      "published_at": "2026-12-08T05:01:00.000Z"
+    },
+    {
+      "title": "He Claimed to Work for the Kremlin. The Truth Was Far Stranger. - Politico",
+      "source": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNU10RzdDM3A0U1V6Y25zNmxEVU5jeFpMcHlURWRoTF9zWFB3SGZXRVZoVkhFMlBKMEtMVlBVS09VY0NNODdwNUpSN2R4b2RORVBZNHA1ejRqbWdpUEYxUmFwWEdMQ3gtNzF4R0xtbkRBeHl2eFY4akg3blh2Ym42TUQ0UW5ud2M3X1RXb25YX1piRG9mWG5MRHBsMA?oc=5",
+      "published_at": "2026-12-06T05:01:00.000Z"
+    },
+    {
+      "title": "Portugal - Revolution, Autocracy, Dictatorship - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qZ3Rtc3lPa0ZLbWVxWDE4MjRTUWFPWmtpSFQ3QVZBN3BOaVZxS1o3Ml9Eb1k2Vk5WSFpJOU90UnNOWnBpR2Vzb2l4OW9nVWlmY2pEbG82MlVpWE4taEhaV3NYR2RIa3lWYV9KVFJRMGNhb1ZFNHRGMQ?oc=5",
+      "published_at": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "title": "STMicroelectronics acquires photonics specialist PICadvanced - Military Aerospace",
+      "source": "Military Aerospace",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHN6U2xOUVJrMDNtdlhaNHhGbzF3d1dDUGZtWHdNSlBUZG5NY2I4Y3VfZGx0X3dNNUptS1pqSEVYNG9aeEtFTlFUd25mWjFXWE9qY3NBdlVvdTBQcEJQQXR1bEpIMnQ2NUJjMk5vaHVLNldIUDRPcVhHcUw4Mjkxc1ZJczZjV2hCQnZPaVphSnlrNm5iak55NDJaTkRPVWczQUtvV0h3VUIzQXRpVnQxQUpfTVZTRjQ?oc=5",
+      "published_at": "2026-12-04T08:32:23.000Z"
+    },
+    {
+      "title": "Portugal’s In We Fall Explore Chaos, Isolation and Inner Conflict on New Album ‘A New Fear’ - That Eric Alper",
+      "source": "That Eric Alper",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT082eVlrdkFWY0dMdDdUVkJPR0pDSnJjUldLUDlzOXhyUVFXRFUzdmlzdVZkTXhXZElCdnN3VE5GNFM4bnkySW1kaVVpaElfdHVCQmlKQXJjc0VjY2NpMi1fc1VuRFBzWlNPQ01PU0NNM3RjWENWc3lsMmVrVGlZTzZrcHZEMVY2cGVKcnN0OTlFZFgzU1ZsazVTQmtZV2YzZmtTcFdkZklBZ2prRzJFSkRsLTZ2WmhIdUgwSUZkSDAtaTF0OEJBWg?oc=5",
+      "published_at": "2026-12-04T18:58:52.000Z"
+    },
+    {
+      "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWMyVEJXQXZwaXg0V1BFbWhTMmZEeXZrclNoUGxQSlBqMFNJbXMtTXBSX3l5Ujl4V3pwRDk5S1NaemxmTHFqRE5nZUZMZnk2SHVxME51N3J4OXNibnZjbURfakVNaWY4VmZhUU4yZnQ4UzZ4bzkwT3RJUENaU19PV3h6YnU2UkZCUXN5MTd0c3lvWElzeVZ1UFdyemRFbmptdlg3Y2lxSUpiUzFXa1Jj0gG0AUFVX3lxTE5qcUVsMTJUZW0tX2p2YUplZVZVd3JMa29xRXdmNEhvVkZmeS1mUklhLUMzT2Z3eVhEMzRweG5LZEFxSjJfdUhuN1NST1NUdHR0WmQwRFYzTFVjZW5pdzNjbi04dGlUc3M4NWVnSy1KNkJ6QzRLcVhiSzFOc0dtaTBsQzZkMU9mcFRYTHZMbmlPdElsbUFmZXhKNTFGdDA4SnY0cUI3d1FtOVdaQjdtbTNLR1BjNQ?oc=5",
+      "published_at": "2026-12-06T09:51:40.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-10T14:00:30.176Z",
+      "status": "COMPLETED",
+      "durationMs": 5,
+      "message": "Triaged 6 daily news items for Portugal (PRT) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (PRT)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Portugal (PRT) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-10T14:00:30.181Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 5,
+      "message": "Daily OSINT sweep for Portugal (PRT) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-10T14:00:30.181Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Portugal (PRT) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

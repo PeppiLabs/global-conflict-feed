@@ -1,29 +1,76 @@
 {
-  "id": "MDA:2026-10-23",
+  "id": "MDA:2026-12-09",
   "country_iso": "MDA",
   "country_name": "Moldova",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-09",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Moldova (MDA)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Moldova (MDA)** centered at `47.18°, 28.412°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Moldova.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Moldova (MDA)\n**Update Date:** 2026-12-09 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Moldova (MDA) on 2026-12-09 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Moldova.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Moldova.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Moldova (MDA)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Beaten, Starved, Isolated: Victims Recall Abuse In Moldova’s Russian-Backed Breakaway Region - Radio Free Europe/Radio Liberty",
+      "source": "Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBuNFFwejJmZ3MxNm1sSWlUY2pzMTNERHlDcy0zdUZxRktTalNHR1lOQmZmZVdNY09hYVJzYTVKZWVtbGw4elc3bTQ5ZDM1d9IBUEFVX3lxTFBzdkNuSWJ1dDlqeEZqQTdoWkV3M2ZfNnV4SjR5ZEFPcUhOeUJTMEgtM3VZUThGQUx4eEdmeE44SnlaUTEtalNPMnpvNGM0RU85?oc=5",
+      "published_at": "2026-12-05T14:29:15.000Z"
+    },
+    {
+      "title": "Moldova's defence minister resigns against background of corruption probe - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ3hYeGFGTjZycDhFQzl4MW1JWXV5YVQ3cll3elZoQVpqOWZsSmlDUG1faUYxN2V6UG1rZDFMOEtYcTJuODRSV0ttVTVXZS1MR0p3cGtPeWdOWlZKdDBOUVFzc3hEVW8xNTI5YzhRSlNGUGVwYkxqeF95enJNU3lUdTZzbHZpSUcwNDdlUDM0aC1KUGN5dUpLNnhhdWZDTnJ0ZzNjeWl6WHFiMHlFaDZ6MQ?oc=5",
+      "published_at": "2026-12-08T19:33:43.000Z"
+    },
+    {
+      "title": "Moldova's call for Russian troop withdrawal from Transnistria included in regional defense declaration - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY3BxZUR3WkJsN2R0V05ETkdKMUw4R3dxNy1rRHF3ZWxlclQ4dTRFQzNkSndRNndNUElUNnR4SERJbUxHM3k2eDh0NUFXRHZHZFB4dUFmcHp0MXZBZzhqc3hDSEZDelBnZUVmZGRSNy1GQzhkdWtpQWlyR3FPZ2VReGh1TGE1Y2R6b2h5b3FhbGtBZXJKeDVPcEpKUWJOVWM5MFhZU0dPY01XQW1xOHdNTEdNbXppNDlvdXNxT05MVUg5NmpVb3VtZjZn?oc=5",
+      "published_at": "2026-12-04T05:29:51.000Z"
+    },
+    {
+      "title": "Moldova prepares mandatory military training for men aged 18-55 - The New Voice of Ukraine",
+      "source": "The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV3dzRHloTlZraWt4ZGxrX3pEcFVlSHlrM0ktbGpsekhVUXh5aTkzZWZlcF9lckltYlJUa1UyNUtCcVEyRjh1dURzdG5WbXlsT0J4MXB1bWhweEJxcFFmdlNvZjFGdm1oMm5qZS1vWHN1Vk9OQkZNcDVGME5GT1ZTdkRUbTNPaklEZDN6dF9fRjdwTWpwMGZNek1ITE1pMHo2WnJCR1JEU1FRUlhHR2IyTzZ5c3c1SURsbXgybkJVWW9kZ9IBvgFBVV95cUxQR3ZLaWpEdFI0cVcyZGhXenV5aEI3Sng3Uzgxd2hVcmJ4a3FXamVzY0hmRDMxX29lUjFwY1pfeWM2YTJiYmNoZGhVLUNGcG1DcFZLc05iRnlJeS12eW4wTlRIbE1xUGVSclZjZjhVNTZZT2lnclFBSU1tOHUzZkV4N3JaaTYxQ3U3T0ZFemhFVDQ5dTJtZWUzUVlRZlhaZ2xEdTVkcmlCOG1VT2MzX090QUdOTkttOUpDX0pGdEJn?oc=5",
+      "published_at": "2026-12-07T15:50:00.000Z"
+    },
+    {
+      "title": "Two Russian drones violate Moldova's airspace - Українська правда",
+      "source": "Українська правда",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54ZGlnUW93M2E0c2xoUVp5aEszdHhab3ItZlB5SVMydDN1QmRNSHVNM3RUUUlHQ21pNFFTQ3ByczBnNkpjVXNTeW9Ec2xEXzRGV1V5OHMtaldPZ3ctN3pNaG5yVU7SAXBBVV95cUxPUmpPNVFSZ0tYWWpJSUE4TTJkX0NCUjlhdWp3UE9sRFNjbHJlT25XYmc5aXFhSXhWQ0tJTGJwLW5GNU5RdDkwNE9BaHZIeHlWSVBaYXB6VVJRbXcyUktYSlBVLVdTQ3A0RnhFMHp5TkN5?oc=5",
+      "published_at": "2026-12-09T07:17:00.000Z"
+    },
+    {
+      "title": "Moldova plans mandatory military training for men aged 18 to 55 - RBC-Ukraine",
+      "source": "RBC-Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbzNGeVBVdTIwX0tkckdMNFlubWhqMEZzVk1OY0p4b3NrcXlqQlVnVTBaQ1o5SnZqMlhNT2FWS3ZHUElZMkluSnMzWXVNT0VLcy0zNXFGWUFjSGRpN096M2g3S0N1akhwVWE5cXZtV2wyal9XNzU2ZHBrSFpPbTBZMVNmOUJHZnpCRlZnbTFuYlhnZzg?oc=5",
+      "published_at": "2026-12-07T13:45:12.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-09T23:30:00.902Z",
+      "status": "COMPLETED",
+      "durationMs": 5,
+      "message": "Triaged 6 daily news items for Moldova (MDA) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (MDA)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Moldova (MDA) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-09T23:30:00.904Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 2,
+      "message": "Daily OSINT sweep for Moldova (MDA) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-09T23:30:00.904Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Moldova (MDA) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

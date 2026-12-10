@@ -1,29 +1,76 @@
 {
-  "id": "MKD:2026-10-23",
+  "id": "MKD:2026-12-10",
   "country_iso": "MKD",
   "country_name": "North Macedonia",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-10",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: North Macedonia (MKD)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **North Macedonia (MKD)** centered at `41.574°, 21.693°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for North Macedonia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: North Macedonia (MKD)\n**Update Date:** 2026-12-10 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for North Macedonia (MKD) on 2026-12-10 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for North Macedonia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for North Macedonia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — North Macedonia (MKD)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "North Macedonia Puts 42 US-Made Stryker Armoured Vehicles Into Service - defensearabia.com",
+      "source": "defensearabia.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZVNzZ3JJOWhMVmVkMjZ1bmhMME85WERpRU4zTFE0MmZUV0xJbDN2WnR1ZUlvOUEwdWphSkJzS0dIUG9pS3EzaHQxQ3NUM0MyQ1BZOTJMamhCRW1FNWNtcV9qZ0ZCN2I2VXpqYXJXMFpoYnpIM1NxbDVDTF9iZHBRdVg1aFNXQ0lkdGFha2I1NGFScGlDVWV4NXZkQUpPNXFBNEE?oc=5",
+      "published_at": "2026-12-03T21:22:39.000Z"
+    },
+    {
+      "title": "All 42 Army of the Republic of North Macedonia Stryker vehicles become operational - Janes Defence Intelligence",
+      "source": "Janes Defence Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbDI5WTNOa1dvOG41dExRWEZiSlhzZm56WDBUaE40bFZKSWFFbUpRcV9zcjZoUjBkQzVJOGFIVHFxXzlSOXRKcW1CWVViNzFPWU90Y0E1NXdBNS1MMWpKRzBwVzcxbF9uMDhiWGF2cGF6OXZDNlRVdlpQSFpOMlcyVWFqblVfN0libzBSR3A1MjQwdDFiRmMxYzJ5RmhXejdYNTcxSFhuLWdXT0VXS18yT2h3OWx2WnNGVmRhYWZtU1dXWl9VYjdIc3FkZzJxUzUtNUU3N1lfd2hCaWRwbUdER2tNQlo4VU0?oc=5",
+      "published_at": "2026-12-09T18:06:50.000Z"
+    },
+    {
+      "title": "Europe and Central Asia - Civicus Monitor",
+      "source": "Civicus Monitor",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nT0Z3RFhoNFdaMFg3M2U3NGhLN1IzcUNVX0p4d3lBbDJnZXNYRXhsS0R5MjlpRjRPY0RFeExraVZ5TENUdEd1aURtYm8xT01SeWV2VjdyOFR6eDNyaUFNbkJXcjFodmZySXpWSDZJMmhqRE1XbW9SRQ?oc=5",
+      "published_at": "2026-12-08T02:55:50.000Z"
+    },
+    {
+      "title": "Israel’s Decision to Seek a Death Sentence for a Palestinian Is a Mistake - Verdict | Legal Analysis and Commentary from Justia",
+      "source": "Verdict | Legal Analysis and Commentary from Justia",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQME9lNk4xR1ZNT2hBQ1AyMlFTV0QwNF9DQm9aNlEyallRTkdQSjAtUW1PcDNYaVJPTmRIR190V0t6TmlsVkstTHpNSFVDYlhHMHRKMXlYUFFBSVF1YzQzVVYwNE1DMURDMWpIRU5WSHpzenJaN21tZWI5MkFEQWpfeVJsMFVZa09nUXpkWU1KMGVPRndobE9sVUhNdGh5R21ZTDBkX3ZCWE5meTc2TkhV?oc=5",
+      "published_at": "2026-12-09T10:01:29.000Z"
+    },
+    {
+      "title": "[BREAKING] First AW149 multirole helicopter for North Macedonia spotted in Italy - Tango Six",
+      "source": "Tango Six",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaUFkeS13Tm96Z1Fnc3hmdjVmT2xYTmFYU0JtZUpzQW5ZUm5IUFc5eHhiQ25rNUhTZElRblR2NF81QUo1UUdZUTRMN0oyQl9ablZGNGg4S0pCbHRhZVJMdDNzMFdtOFBxdVFrZVdMWnkzREFaYm52RGtKTk9sSHdXSnVR?oc=5",
+      "published_at": "2026-12-08T00:51:31.000Z"
+    },
+    {
+      "title": "UN rights chief urges Security Council to refer Myanmar situation to ICC after genocide ruling - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTi1JSjN2QkpHb3JNNUlzOUlNbHZXbV9Kd1drS2pWbXZVZVRUYmMwclVGa3FxYXp3c3N6dEphcndHUDdLOVlpQWxVenlIT0JOYjl0Q2lSLWV0cF83UU1Gbk9lV2FoN3VKSjlnWU0zX2tXZlV4bGtNWjgxdFRJNkRobGQ1M09pS1BSUFFlbXJhV3huem05UVJ2d0s0NFdWZ2JPUHlZTkZoczUtT0lEbnJLWVd6Ul9VdFB1Rzg0V3gtTWV6SXFJNVlWNU5XYllXVjhmM2ZCOVhHdw?oc=5",
+      "published_at": "2026-12-07T14:01:12.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-10T08:00:00.730Z",
+      "status": "COMPLETED",
+      "durationMs": 7,
+      "message": "Triaged 6 daily news items for North Macedonia (MKD) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (MKD)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for North Macedonia (MKD) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-10T08:00:00.732Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 2,
+      "message": "Daily OSINT sweep for North Macedonia (MKD) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-10T08:00:00.732Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for North Macedonia (MKD) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []
