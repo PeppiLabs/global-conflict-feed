@@ -1,29 +1,76 @@
 {
-  "id": "TTO:2026-10-23",
+  "id": "TTO:2026-12-11",
   "country_iso": "TTO",
   "country_name": "Trinidad and Tobago",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-11",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Trinidad and Tobago (TTO)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Trinidad and Tobago (TTO)** centered at `10.429°, -61.401°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Trinidad and Tobago.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Trinidad and Tobago (TTO)\n**Update Date:** 2026-12-11 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Trinidad and Tobago (TTO) on 2026-12-11 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Trinidad and Tobago.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Trinidad and Tobago.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Trinidad and Tobago (TTO)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Trump in Latin America: Rubio Defends Cuba and Venezuela Policies, Leaders Ready for G20 - AS/COA",
+      "source": "AS/COA",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3BEQlJrUi1PV2RfSDJyVjU2MjdMQXE1T2oxWEJlS192NVNjSzMxWTJYcnZwREFGRlFNZ0lPUVpDcElEUnVkYnVOcDM0NWI5R2VudWV4YlktUEpsOUFLdFdGQVJ2RW5HakcwVXhIekpXRk95MUItSFNjLTJtd09ZSUFfZy04NEZPQ3RSREJtUXhXRk5XeEh2N0lUdnUzWmdoS1l5bDh5SVgtU09RRVNyVw?oc=5",
+      "published_at": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "title": "US military launches another boat strike in Caribbean Sea, killing two - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnVDVm12Nmwta0hvXzJGSE80dVJXTVVnLTY3dkRGbE1Ra25kWE1TdXdTeUdRVWdPRGdqZm1NcENiSGVWUGpydU9kUG95V2RmY0FsRHcyQVNsYy1naVRpNFRkRkl1VmhKZlRiRVRKbDFMTU52amVTdzVBc0tLWXA1WVlhVXVGN1dzb2x6WEVHSi04VWtEU3ZJakR3UW9HSWNBVF9LSEZmQzlHNlY3VGFJ0gG0AUFVX3lxTE5WcExaalVwcHc0dmtLNzdZT3pMN0pHREFVLXRzYUVhQzNXRGtOUmQ5TlU2VGc0NUR3aWVJaUxGSklseFJMRW9pUXRqZlh3Nk5xRE9pWTFDakxXYWdIdjZoM3BiUHhFTFRROGtBcGhyNWVCMXZlaEcwbGs5WFRUbS1BSUk1N3NrMFVRS1dyX3lqMVFBZlBDTWt3bFZVcFNRRU40YkVnNjF5MDlpRDh4RUQ3WkdGNw?oc=5",
+      "published_at": "2026-12-07T01:02:47.000Z"
+    },
+    {
+      "title": "Trump Allies Mas, Hamm Strike Major Deals with Venezuelan Gov’t - Venezuelanalysis",
+      "source": "Venezuelanalysis",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXhZR0hkampSaWo2VlUtU0h3eHJXVUlUMGRyamVqMjJJdlpvYXNiME1ya1lfQWlBMGFTWUNlR1ZXY1FLRU1UbVVkNFFNSkJvQWRlYlp4TDVMNUJJNk04VEo2TUhUTGxnWGNYa3NXMnZzMkVNZ3JEcHNuZVctS2ZTdnFnbERLcDhiUnQzbjlGWDdBQXBqcVZGbURxb3g?oc=5",
+      "published_at": "2026-12-04T20:01:00.000Z"
+    },
+    {
+      "title": "Shreveport-Bossier: Collaborating to Create Hope - Association of Defense Communities",
+      "source": "Association of Defense Communities",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRGxvdDd5SWRMVjZfTGlnNGF4YllQdDljOEVvb2c4RDdjM2tXcEo0V2lfTDVGY2pFNXpOUEsyRDVvYUdJcVgyeGg4RE81VFlNQlhKNnBJS0pvN19GdjNjTHhPOWNxQjJ2ZWtMZ1pnLWZXRW9ETWRrQTVwUTVScUVvQ3ZPaDJKN1BRaHpuaDI1UVY?oc=5",
+      "published_at": "2026-12-09T11:19:52.000Z"
+    },
+    {
+      "title": "Haiti completes first phase of training for special military unit - Caribbean National Weekly",
+      "source": "Caribbean National Weekly",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMTI4ZGZQVGtqb0RHSFpXR3dMZ0hhSFpFNlNObGJUbUFjeTNHd2lWbHRpWEt6TURFWU1rTVhxM0pSeGtRRGpWTUI1WHdhYTE1cFhVcFc0aHloMElZTkxSdFd1UVR2NU93Q0pxWkVrWFN5ajhIaHVGdFBuOVpVMTJFQ3hmUWpXNGYtT2JzVGNQRnlXZFlkY0tLVkpsT1NvYTVOaThtcTBXaGlzWEY1STB3Ng?oc=5",
+      "published_at": "2026-12-08T18:45:52.000Z"
+    },
+    {
+      "title": "DOJ Claims No Prosecutor Conflict in Silicon Valley Fraud Case - Bloomberg Law News",
+      "source": "Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNXpiLWJ2NTQ1ck1wVElCTFhFLWlnbTNfVzVjUmNSVjFjQlQ3MHJlQUJxbHNfOE9WcW1kRlJpc2YyR0RyMlhkakU5VnZvMUtsdHFyYU5PVjZIM0p0XzlmaTk0djZoaExKM0dCVVJFaVcxSWtrWFdLeXVCUHhLV0RRNHpuZ0Itdl9aQkpVQVFfVGFxcHNNZjE2dUw5OWJybWJMcEhweFNR?oc=5",
+      "published_at": "2026-12-09T22:06:00.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-11T09:59:59.899Z",
+      "status": "COMPLETED",
+      "durationMs": 8,
+      "message": "Triaged 6 daily news items for Trinidad and Tobago (TTO) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (TTO)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Trinidad and Tobago (TTO) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-11T09:59:59.904Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 5,
+      "message": "Daily OSINT sweep for Trinidad and Tobago (TTO) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-11T09:59:59.904Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Trinidad and Tobago (TTO) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

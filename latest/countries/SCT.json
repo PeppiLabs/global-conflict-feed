@@ -1,29 +1,76 @@
 {
-  "id": "SCT:2026-10-23",
+  "id": "SCT:2026-12-10",
   "country_iso": "SCT",
   "country_name": "Scotland",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-10",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Scotland (SCT)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Scotland (SCT)** centered at `56.783°, -4.592°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Scotland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Scotland (SCT)\n**Update Date:** 2026-12-10 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Scotland (SCT) on 2026-12-10 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Scotland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Scotland.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Scotland (SCT)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Senior doctors in Scotland vote to strike in pay dispute - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55YUE3bUMyX2Z5MmVIR21fOE13RjllZm52TFZEVEhEX3FhajlTRVQ4d01xWFhlam9nbnNtTjd2M1hBZjhSVWs3RjhkbGo2Z0Z6VDY0YWY0dHNWSWs?oc=5",
+      "published_at": "2026-12-07T18:01:11.000Z"
+    },
+    {
+      "title": "Scotland's papers: Public sector strike threat and NHS merger warning - Yahoo News Canada",
+      "source": "Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMjNNS1d6eFpKbWlmbGplZ0o1YTBfZlRybUR3X2FBSTg1T0tmZEVieWVjM2lsUFVoZjU5aW15amtGaUZHY0VVRWJnVDc4WTlmYkhIWXpqTEI0anZSNmtRYjdoM2pabDA0VWdvS0ZiR1U2Q3RqNmgxaXFsck5xeG1ZQjYteDA?oc=5",
+      "published_at": "2026-12-07T06:30:00.000Z"
+    },
+    {
+      "title": "Scotland's papers: Public sector strike threat and NHS merger warning - AOL.com",
+      "source": "AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0ZKMDVJTXFwQmpoWGhMcGZrRnhxNFI1T2phOERRM2dGMGtFeHpOMFpRNFR4SWtSWUdvWm0zbTg3dHF6d1YzcmF2M0NrZ28yT2R1SVB0Wkt1Z1V3aHlZZDdqbktadnNNQkdkTDgwSGVKeUZFWDktejEzeXBRSHhHTzNLTHJxVnVw?oc=5",
+      "published_at": "2026-12-07T06:30:00.000Z"
+    },
+    {
+      "title": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TEpWcnM3aE9xb3czX0ZESDg1NEVjSHluSnBvRkVpaG5XN2FMRDJKS0Jyb1FPRU5Ddm9meWhNeG9wdU5tQ01LQkY4LXNQTGJzSGRkaDU3UnhkLU0?oc=5",
+      "published_at": "2026-12-09T16:30:25.000Z"
+    },
+    {
+      "title": "Dundee Brake Brothers workers set for festive strikes in pay dispute - Unite the Union",
+      "source": "Unite the Union",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHBSTXoxdkZYNjdTZGQzRDVJT3pWYkRnN0UwREhTbi1IYVdXdXdyYmdkTDh1cHhmQ09OY0lBY0JwTk0tT3YtOGdZWkh1LUpPaWRkQk44dTVwLWJDRDBqQVJtZ2V0RmdSdmtnUmdKZ08tV0dDcF9TdW5PTEJIVWhRVEdzTlBteWtGTDRxajJtb1dEY0FsWGZvbjhIWlhEbWp6M24wQm5KU2d3TW1MSmlrUXRfRE1yR3BLRnNGQURKNG1rQzU3SUFXYw?oc=5",
+      "published_at": "2026-12-07T11:54:33.000Z"
+    },
+    {
+      "title": "Doctors call on government to ‘listen to concerns’ as strike action confirmed - The Independent",
+      "source": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOc2ZFZGZlM0xqSlgzWlFNNjlmSnlnSTRyc3hTbHFVZVo3MDNvQmFmZTBpUHFLaWpLbGxNa2cxXzU3ckxhdUV2YzFTa2tHdEdwWHBFZXBUOUtkNTRHWV9tRHRON1g4XzdxM1VwZ2FtZVF5c3FWUFctY2k1S0phNDJFU3VoOWlVcGNRRlhMOEI4X1VpX0ROSFdRZjRpWVRDamNXLUFrOExxQXJQeDR5eG5nNnNFTWtPZmgydTdud0hQNVBnSk1S?oc=5",
+      "published_at": "2026-12-07T17:48:00.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-10T21:30:00.186Z",
+      "status": "COMPLETED",
+      "durationMs": 5,
+      "message": "Triaged 6 daily news items for Scotland (SCT) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (SCT)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Scotland (SCT) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-10T21:30:00.188Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 1,
+      "message": "Daily OSINT sweep for Scotland (SCT) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-10T21:30:00.188Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Scotland (SCT) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

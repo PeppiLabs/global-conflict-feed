@@ -1,29 +1,76 @@
 {
-  "id": "SLE:2026-10-23",
+  "id": "SLE:2026-12-10",
   "country_iso": "SLE",
   "country_name": "Sierra Leone",
-  "update_date": "2026-10-23",
+  "update_date": "2026-12-10",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Sierra Leone (SLE)\n**Update Date:** 2026-10-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan (Google News RSS + GDELT Project 2.0 Global Knowledge Graph) for **Sierra Leone (SLE)** centered at `8.447°, -12.197°` detected **0 high-intensity armed conflicts, insurgencies, or emergency civil crises** as of 2026-10-23. Constitutional institutions, civil aviation, border crossings, and municipal infrastructure are operating under normal peacetime conditions.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active. Click **⚡ Run Daily Agent Scan** at any time to query live breaking Google News RSS & GDELT feeds for Sierra Leone.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today’s international wire or UN OCHA / ACLED feeds.\n\n### 4. Veracity & Multi-Agent Audit Notes\nBaseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Sierra Leone (SLE)\n**Update Date:** 2026-12-10 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Sierra Leone (SLE) on 2026-12-10 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Sierra Leone.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Sierra Leone.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "GDELT 2.0 & ACLED Global Country Monitor — Sierra Leone (SLE)",
-      "source": "ACLED Global Explorer",
-      "url": "https://acleddata.com/explorer/",
-      "published_at": "2026-10-23T06:00:00Z"
+      "title": "Sierra Leone • Freetown readies military deployment for Haiti - Africa Intelligence",
+      "source": "Africa Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaFMyZlpPVERWd1JCaDdnQ3h2SG56WlN5WmkwTmtyS3RfVm96VUxocms4ODdLMG1uZHp4VFBNRFB4OW9XdXBUWnpqQzUwYUx5R1ZYUjQxTkFtLWJOcnpUeXJlLXZKZTRHdEt3S1kxdEc5elN0OFZqYjlqSUhKYWtVQ3B3ZnBPYWNxVkFPbXB6Q3dPLWY3ZW41dFJJX3UxYUl1My1GN05BRkhLSjNXZHhKWThJMllwQ21Nd1E?oc=5",
+      "published_at": "2026-12-04T05:44:03.000Z"
+    },
+    {
+      "title": "Iran's Public Mood Darkens Amid War and Unrest - Gallup News",
+      "source": "Gallup News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ2s0NmJqLWp3RFdqSHZ1SkhrcEFoR25UVVUzQVRsbmx3N0lOWmx4bDZXbXczUnczSjZLODhpNlVOdExJcV9yd0FtalNXZUJqZ3hDOWpEOW9BX3AzbFFBS002YzBHdENTLTgyLTZYZGYxeWlWNy16LXJfQ3FlX0ZVR0pKRXZWcnlk?oc=5",
+      "published_at": "2026-12-07T07:05:15.000Z"
+    },
+    {
+      "title": "What can be targeted in war? Clarifying the concept of military objective under IHL - ICRC",
+      "source": "ICRC",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONGFOUU1YU2dpd2NZZWQwd3RQZzlRVlpJS0RibWl1b0VWc2hKQWhWZGRHemZmOEU0NHcyX2hEMGNWRFZmM0V4M1AzN3ZGa29aV1c5bUNMUkpsd2NVWnFkbGtXMHBJYVFPNU1abjk4WWxaaUY0S25ZNmFHWUk4QUk2MGc1TjJUb0hnVlV0Sm1oWHc3em1hc3JtX2dsYXB2bHVHMDRob2t5ZkdCZ2l0RTZqYV90RHBaSFFraTM3Y2l4ZGE5cUJOMHp2QWlfS0g?oc=5",
+      "published_at": "2026-12-10T08:55:28.000Z"
+    },
+    {
+      "title": "The First Lady of Sierra Leone’s Escape from Early Marriage - Global Issues.org",
+      "source": "Global Issues.org",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CeG9PUV91Vkp3bmdjenVBRlYweDZkNGs3aGZkMXlrUFZjczVhUjhrX3ZRLVRaQmo1cmZHX3Y3Z1NrcllwNElXZmZFS05zdUJDUURyaS1ZRG0zNjBFWUIw0gFkQVVfeXFMTXFSeTFVbHB2M05KdWJLT0EtdXVhbmFja0pPNTFmcmxnUDhZbHRGT3g3NzVudlJydXFrX2xGVlgyRC1mNW9yWGhjbl9JYmlWck8tODdCT2lfZFNUQm5ScDh0S2J3ZA?oc=5",
+      "published_at": "2026-12-10T00:32:52.000Z"
+    },
+    {
+      "title": "Assessing Co-Financing Requirements in the America First Global Health Strategy MOU Countries: Which Countries Face the Greatest Burden? - KFF",
+      "source": "KFF",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQN3g2S1lMbnVQTktLTWdlOXBodlB3T2MwZnBlTi1LRUlKdWZFOU1YT3R3aFBMMzRXSjZnWElGWTJUcHp4dWtGTU1LS2Z2bk5xdEdJaVhYQjlza2ItSTI4Wi1RT3ktX0Z1cU9rRFJoYXcxWnpqOTMwNS1uZVhPMEo4VjRtRVNWVUNuMWdZMzFQektHR01RSmt4akN3LXZ0LU44Vml4bFBrZWdXNnFRRzVnRW1Edl81ZTdpN2Rmanlla3JlVDBQa1o5NEdZVlU1aHJZNGdiMHp5MXFwb0t1bFNtcjFIbGR3aWszd3IwMW9PV19xb0VnWk9aRjVCRHNfbDVETFVEQXR3?oc=5",
+      "published_at": "2026-12-04T14:01:29.000Z"
+    },
+    {
+      "title": "UNHCR Regional Bureau for Europe: The impact of the fall of the Assad regime on Syrian displacement and protection in Europe - ReliefWeb",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQUZBbDlGQWNEb25VQkdUV2hCX0doa0FId3hnby15cE5pTlBBOGp2Ql9SRnZ1clZTenNNTU0xWlZ1MG5Sd2hBcXRtREVydEFEal9abWJEVEtVYk1sT2puczN2X0M3dEJDX0xQODIyWGppTVRTYzB0cHZSeGZCMk55U0NvckVidGJQUHNwZ1hPcUpYYWJUcmZTTnZzV0Y2QlpIM2xNX3lJeUw1X3BhdkpqWHhuYkhRWUZ2T2owd19HdklMZXE0RkRzQnhTTHd1a21DMWJqVWRWT0xhLWtvZGc?oc=5",
+      "published_at": "2026-12-07T15:03:35.000Z"
     }
   ],
   "agent_conversation": [
     {
+      "speaker": "News Triage Agent",
+      "role": "triage",
+      "timestamp": "2026-12-10T23:30:00.247Z",
+      "status": "COMPLETED",
+      "durationMs": 10,
+      "message": "Triaged 6 daily news items for Sierra Leone (SLE) covering armed clashes, protests, and regional security developments."
+    },
+    {
       "speaker": "Country Collector Agent (SLE)",
       "role": "country_collector",
-      "timestamp": "2026-10-23T06:00:00Z",
-      "message": "Completed daily news scan for Sierra Leone (SLE) for 2026-10-23. Extracted 0 active conflict/turmoil zone(s) with geocoded footprints, duration metrics, and 1 primary source URLs. Submitting 1-page daily summary and area metadata for Veracity Audit."
+      "timestamp": "2026-12-10T23:30:00.254Z",
+      "status": "BASELINE_PEACEFUL",
+      "durationMs": 6,
+      "message": "Daily OSINT sweep for Sierra Leone (SLE) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "timestamp": "2026-12-10T23:30:00.254Z",
+      "status": "VERIFIED_PEACEFUL",
+      "message": "Confirmed baseline peaceful status for Sierra Leone (SLE) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []
