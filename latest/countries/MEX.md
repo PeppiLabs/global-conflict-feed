@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Mexico (MEX)
-**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
+**Update Date:** 2026-12-11 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Mexico (MEX) on 2026-12-06 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Mexico (MEX) on 2026-12-11 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Culiacán & Central Sinaloa Cartel Intra-Faction Clashes (Sinaloa State):** `insurgency` · Scale Tier 4 · Coverage 58 km (provincial_corridor) · Duration 774d (entrenched) — Sustained armed confrontations between rival cartel factions in Culiacán and surrounding rural municipalities countered by Mexican Army and National Guard task forces.

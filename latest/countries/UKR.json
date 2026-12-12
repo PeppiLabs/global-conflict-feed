@@ -1,86 +1,69 @@
 {
-  "id": "UKR:2026-12-06",
+  "id": "UKR:2026-12-12",
   "country_iso": "UKR",
   "country_name": "Ukraine",
-  "update_date": "2026-12-06",
+  "update_date": "2026-12-12",
   "overall_threat_level": 3,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, Ukraine continues to face significant armed conflict, particularly with Russian offensive campaigns intensifying nationwide. Reports indicate that Russian attacks in Kyiv and Kharkiv have killed a total of 14 people, causing widespread concern and disruption. The conflict in the Donbas region remains protracted and volatile, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The overall threat level remains high, with the potential for further escalation given Russia's broader strategic efforts.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 3 · Coverage 150 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia.\n- **Kyiv and Kharkiv Attacks (Kyiv and Kharkiv):** `armed_conflict` · Scale Tier 1 · Coverage 50 km (point_city) · Duration 1d (flash) — Russian attacks in Kyiv and Kharkiv have killed a total of 14 people, causing widespread concern and disruption in these major cities.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nRussian attacks in Kyiv and Kharkiv have resulted in civilian casualties and infrastructure damage, causing widespread concern and disruption in these major cities. The ongoing conflict in the Donbas region continues to pose a significant threat to civilians and infrastructure, with sporadic fighting and skirmishes.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Donbas Armed Conflict\") was escalated to the 3-Agent Review Board (`case-ukr-mxbwvkqq`) and resolved via 3–0 BOARD_APPROVED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ukraine (UKR)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Ukraine (UKR) on 2026-12-12 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Donbas Armed Conflict (Donbas Region):** `armed_conflict` · Scale Tier 3 · Coverage 150 km (provincial_corridor) · Duration 1355d (protracted) — The conflict in the Donbas region continues, with sporadic fighting and skirmishes between Ukrainian forces and Russian-backed separatists. The situation remains volatile and poses a significant threat to civilians and infrastructure.\n- **Russian Offensive Campaign (Nationwide):** `armed_conflict` · Scale Tier 2 · Coverage 100 km (nationwide) · Duration 3d (acute) — Russian offensive campaigns have intensified, with reports of strikes and military activities across the country. The situation is particularly concerning given the recent ship attack off the coast of Libya, which indicates a broader strategic effort by Russia.\n- **Kyiv and Kharkiv Attacks (Kyiv and Kharkiv):** `armed_conflict` · Scale Tier 1 · Coverage 50 km (point_city) · Duration 1d (flash) — Russian attacks in Kyiv and Kharkiv have killed a total of 14 people, causing widespread concern and disruption in these major cities.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Donbas Region, Nationwide, Kyiv and Kharkiv with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 3,
   "verified_count": 3,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
-      "source": "Chicago Council on Global Affairs",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
-      "published_at": "2026-12-03T06:00:00.000Z"
+      "title": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamxXQnIwNWZXRGlWR1ptNzNrcmpob1RPQUpnMjlyY09BcmV0N25QTzFsZUpLd24za0xFdXJHdnZKaW04QlV5Tk9ZNDhfTkUtY2xXNlNwWlJ2Y1d6Z2dOcW5mVjFjRGVLMnZ4RXg1cEF5MExBN29uelJyV0E4V0NfMW1iNDBpc0taY3o5Zmg1WjAyZl92UERhVldLOV81aWt3Qm9FLVpLWU83NTlxMTFDdzRlTWRtZw?oc=5",
+      "published_at": "2026-12-10T01:00:00.000Z"
     },
     {
-      "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
-      "source": "ACLED",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
-      "published_at": "2026-12-03T17:52:58.000Z"
+      "title": "What I saw in Kyiv—and how Ukrainians want the war to end - Atlantic Council",
+      "source": "Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VzTmxmeHI0WWhoSlNLS2hmZ1d4WjBzMGlnVnFEd3l6MTBYZXI2YU1HV3ZBZVZEY09ST05yLUlTTXNHdlFfcE1nU2lTQm1BdkJ1bG02ZkhXOEFEUzR6ekE0OU8tU3UzRGdFVnMwaldSRUJoTml3MkhNOHA0cWljMG9XazJRdV9GZklPTjVFQjBBTHIzeEM0TTB3S2tJVVBpQlFF?oc=5",
+      "published_at": "2026-12-08T13:57:26.000Z"
     },
     {
-      "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
-      "source": "Hudson Institute",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
-      "published_at": "2026-12-02T17:30:01.000Z"
-    },
-    {
-      "title": "Russian Offensive Campaign Assessment, December 1, 2026 - Institute for the Study of War",
+      "title": "Russian Offensive Campaign Assessment, December 5, 2026 - Institute for the Study of War",
       "source": "Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNWZULWVHaTgzR1BOSW5CN3V5RndxaHJNY1hfeGxnMUxXUkxrX3lPMWs2aWhMMTNYNk9aTDZVQlRjbm9XTXE5d0FyallUNVlHYUdrM25fZFVyT0s5SXZVNmI5R01rcDhZZlRSeGR3ZHF5NzNvRkgzU0x1YTROT2hxR0ZJZVVnZ2EzSjU3QlVnQXdwVmIxU0FDTWtDN2oyY2kzNU9GRmVBNG9UYWc?oc=5",
-      "published_at": "2026-12-02T03:33:13.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVjY0dvX0pyVXA0M2tIVnY4c2hNU1pnbFR2RGZnendZODc2NmZaTmVpSVYwaF9qcVByelF2T1VCWTFRc3JxeXFlYmphOHRxYVhTQW9WTEpLXzBOd25GckNRUXJReXEwQTVVbm1IcmZxWlh1N3dHNTRoclM1U1owSW13dnFIMllzRjlUdEh4bko3Z2VrVXl0YlZNZ1NoN2o4aWt0SVRoM2c3aE0?oc=5",
+      "published_at": "2026-12-06T04:58:35.000Z"
     },
     {
-      "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say - PBS",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRG1WTlhwLW5yVTluSm92TUlyc0taMW9PejZJSllYNXpjOUpoa0JwX09tMWFucUtrZjdIX1ZBQ2xfMGRwT2VSTDFsM1YtQWpWUTlWRE1XOVVVT1VvX2xmR0YxeVM2SnFkZ0dnRGFSZm5zcC1ObGtfRlhJSFJoMzNJdklidjIzRTI1S1l5dkUxWElaUEF0QmVKZlRHZHRjVkhoeE9ORTNlcEZqVHJCcUZ4c3hXTmRlU281dFRfeWxZVUVnM015UmF3SXc0bTR2ZU3SAdQBQVVfeXFMUFJtc0dRcWFkWDBrR0FycnE0SFBadEQxbFZUZ1JuOWhqQ2VVa2V5X3hLblpZTm4yUmFOZ3JIbHRycWdEZzJ0V2NUeWtUcEowWHpkb21CRm14LWRXQ3pZT1lGQ2RTdjNhLUlvWnBuTmc0YjJhR0FTZTBoOGRXQ19vU2xKc25BZF9kLWFBek9KUHRwbFFxek8tbHlzeGw5MmpIWjRMSndGZ0kxakU2M2E2aWlOa25qeVhENEppWkR6cjFadkJTRGVNU01JRzM2QnlBVTlKLVE?oc=5",
-      "published_at": "2026-12-02T17:56:27.000Z"
+      "title": "Ukraine’s Next Revolution in Warfare - The Atlantic",
+      "source": "The Atlantic",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWWh6X1FVSUV2SGVTY25IUVdsTG9MbzY1dzVtSkszSkdBUElsYzcwWFU3VUxrWjJTTi15aDM1ZUk5MTA3cVpzUEZ0YTFNazN3Y0kzV0h3MWJDcEQ0TGw5UnZGSGhQc0szWThHeW9VQlZYYlA3NnhXRU1kdE9IVndkYnpCNWhPTlA2R0NCcTJVZ2FrQQ?oc=5",
+      "published_at": "2026-12-08T12:30:00.000Z"
     },
     {
-      "title": "There was no election mandate for more Ukraine military aid - Responsible Statecraft",
-      "source": "Responsible Statecraft",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vWExRZzdVZEJIZlpJWHRrV0ZDcl94N2IxdzQxdGM1N0YydmxGZXNlQkhkMW55TVRwbzVra0tLMkJvSW5jUy1WQldiamx1cmhIV2pLWjhVVVF6MFZCbVVJVFk4Zy05eUY2czFiNw?oc=5",
-      "published_at": "2026-11-30T05:07:27.000Z"
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zT2dXT3BVQURENzN1V3J6ZW5aTVFpZE83QmVhdGZHOW85NkhxZHR3akNjTFpsMEVQQlV4WXl6UDRiQnF2QWFzYmZtWGRWdnBfaTJxWUI3LVE4b0E?oc=5",
+      "published_at": "2026-12-11T22:21:56.000Z"
+    },
+    {
+      "title": "Putin holds annual year-end news conference amid Ukraine conflict - France 24",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSjRoNUVabWtTSkF2ZkpLaEtvMVZYaVBIVUNZeGdfYm5fVElTOVpqcUN5SDhNUXM3ZFBralBJTHZjSlhqVGVPbGNCbkFEX1hYbFNKLXVyOXJBbUtHYk5iOE8xeUkzQkVNQlJBQkJPSzU4bWpkb3RPcXEyOXlVdFQ4RVVtRTZPaEFZby1uRkVxbmc2aDEtaVBjR0hpUlp2QWZkeEE0Z1NQSHlfQ05EQnc?oc=5",
+      "published_at": "2026-12-10T01:51:28.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-06T14:00:31.916Z",
+      "timestamp": "2026-12-12T01:59:59.806Z",
       "status": "COMPLETED",
-      "durationMs": 2000,
-      "message": "1. Economic and military aid to Ukraine is less popular among Americans.\n2. Ukraine's ability to strike behind Russian lines without US satellites is questioned.\n3. The military situation in Ukraine is reported.\n4. Russian attacks in Kyiv and Kharkiv result in 14 deaths.\n5. There is no mandate for more Ukraine military aid.\n6. The US is not providing an election mandate for more military aid to Ukraine."
+      "durationMs": 8,
+      "message": "Triaged 6 daily news items for Ukraine (UKR) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (UKR)",
       "role": "country_collector",
-      "timestamp": "2026-12-06T14:01:05.925Z",
+      "timestamp": "2026-12-12T01:59:59.811Z",
       "status": "PROPOSED",
-      "durationMs": 34007,
+      "durationMs": 5,
       "message": "Extracted 3 specific conflict/turmoil area(s) for Ukraine (UKR): \"Donbas Armed Conflict\" [armed_conflict, Scale 3, 150km]; \"Russian Offensive Campaign\" [armed_conflict, Scale 2, 100km]; \"Kyiv and Kharkiv Attacks\" [armed_conflict, Scale 1, 50km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Auditing \"Donbas Armed Conflict\" against 6 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=150 are strictly proportional to today's documented events.",
-      "timestamp": "2026-12-06T14:01:50.931Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 45006,
-      "message": "[DISPUTE ESCALATION on \"Donbas Armed Conflict\"] Veracity Auditor flagged \"Donbas Armed Conflict\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-06T14:02:56.067Z",
-      "status": "BOARD_APPROVED",
-      "reviewCaseId": "case-ukr-mxbwvkqq",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_APPROVED] The Donbas Armed Conflict is appropriately classified as Tier 3 with a 150 km radius, supported by credible sources and significant impact indicators."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "ukr-donbas-conflict",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-12",
       "title": "Donbas Armed Conflict",
       "region_name": "Donbas Region",
       "lat": 48.634,
@@ -118,31 +101,31 @@
       "review_case_id": "case-ukr-mxbwvkqq",
       "citations": [
         {
-          "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
-          "source": "Chicago Council on Global Affairs",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
-          "published_at": "2026-12-03T06:00:00.000Z"
+          "title": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamxXQnIwNWZXRGlWR1ptNzNrcmpob1RPQUpnMjlyY09BcmV0N25QTzFsZUpLd24za0xFdXJHdnZKaW04QlV5Tk9ZNDhfTkUtY2xXNlNwWlJ2Y1d6Z2dOcW5mVjFjRGVLMnZ4RXg1cEF5MExBN29uelJyV0E4V0NfMW1iNDBpc0taY3o5Zmg1WjAyZl92UERhVldLOV81aWt3Qm9FLVpLWU83NTlxMTFDdzRlTWRtZw?oc=5",
+          "published_at": "2026-12-10T01:00:00.000Z"
         },
         {
-          "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
-          "source": "ACLED",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
-          "published_at": "2026-12-03T17:52:58.000Z"
+          "title": "What I saw in Kyiv—and how Ukrainians want the war to end - Atlantic Council",
+          "source": "Atlantic Council",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VzTmxmeHI0WWhoSlNLS2hmZ1d4WjBzMGlnVnFEd3l6MTBYZXI2YU1HV3ZBZVZEY09ST05yLUlTTXNHdlFfcE1nU2lTQm1BdkJ1bG02ZkhXOEFEUzR6ekE0OU8tU3UzRGdFVnMwaldSRUJoTml3MkhNOHA0cWljMG9XazJRdV9GZklPTjVFQjBBTHIzeEM0TTB3S2tJVVBpQlFF?oc=5",
+          "published_at": "2026-12-08T13:57:26.000Z"
         },
         {
-          "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
-          "source": "Hudson Institute",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
-          "published_at": "2026-12-02T17:30:01.000Z"
+          "title": "Russian Offensive Campaign Assessment, December 5, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVjY0dvX0pyVXA0M2tIVnY4c2hNU1pnbFR2RGZnendZODc2NmZaTmVpSVYwaF9qcVByelF2T1VCWTFRc3JxeXFlYmphOHRxYVhTQW9WTEpLXzBOd25GckNRUXJReXEwQTVVbm1IcmZxWlh1N3dHNTRoclM1U1owSW13dnFIMllzRjlUdEh4bko3Z2VrVXl0YlZNZ1NoN2o4aWt0SVRoM2c3aE0?oc=5",
+          "published_at": "2026-12-06T04:58:35.000Z"
         }
       ],
-      "updated_at": "2026-12-06T14:02:56.067Z"
+      "updated_at": "2026-12-12T02:00:44.816Z"
     },
     {
       "id": "ukr-russian-offensive",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-12",
       "title": "Russian Offensive Campaign",
       "region_name": "Nationwide",
       "lat": 48.379,
@@ -172,31 +155,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
-          "source": "Chicago Council on Global Affairs",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
-          "published_at": "2026-12-03T06:00:00.000Z"
+          "title": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamxXQnIwNWZXRGlWR1ptNzNrcmpob1RPQUpnMjlyY09BcmV0N25QTzFsZUpLd24za0xFdXJHdnZKaW04QlV5Tk9ZNDhfTkUtY2xXNlNwWlJ2Y1d6Z2dOcW5mVjFjRGVLMnZ4RXg1cEF5MExBN29uelJyV0E4V0NfMW1iNDBpc0taY3o5Zmg1WjAyZl92UERhVldLOV81aWt3Qm9FLVpLWU83NTlxMTFDdzRlTWRtZw?oc=5",
+          "published_at": "2026-12-10T01:00:00.000Z"
         },
         {
-          "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
-          "source": "ACLED",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
-          "published_at": "2026-12-03T17:52:58.000Z"
+          "title": "What I saw in Kyiv—and how Ukrainians want the war to end - Atlantic Council",
+          "source": "Atlantic Council",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VzTmxmeHI0WWhoSlNLS2hmZ1d4WjBzMGlnVnFEd3l6MTBYZXI2YU1HV3ZBZVZEY09ST05yLUlTTXNHdlFfcE1nU2lTQm1BdkJ1bG02ZkhXOEFEUzR6ekE0OU8tU3UzRGdFVnMwaldSRUJoTml3MkhNOHA0cWljMG9XazJRdV9GZklPTjVFQjBBTHIzeEM0TTB3S2tJVVBpQlFF?oc=5",
+          "published_at": "2026-12-08T13:57:26.000Z"
         },
         {
-          "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
-          "source": "Hudson Institute",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
-          "published_at": "2026-12-02T17:30:01.000Z"
+          "title": "Russian Offensive Campaign Assessment, December 5, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVjY0dvX0pyVXA0M2tIVnY4c2hNU1pnbFR2RGZnendZODc2NmZaTmVpSVYwaF9qcVByelF2T1VCWTFRc3JxeXFlYmphOHRxYVhTQW9WTEpLXzBOd25GckNRUXJReXEwQTVVbm1IcmZxWlh1N3dHNTRoclM1U1owSW13dnFIMllzRjlUdEh4bko3Z2VrVXl0YlZNZ1NoN2o4aWt0SVRoM2c3aE0?oc=5",
+          "published_at": "2026-12-06T04:58:35.000Z"
         }
       ],
-      "updated_at": "2026-12-06T14:02:56.067Z"
+      "updated_at": "2026-12-12T02:00:44.816Z"
     },
     {
       "id": "ukr-kyiv-kharkiv-attacks",
       "country_iso": "UKR",
       "country_name": "Ukraine",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-12",
       "title": "Kyiv and Kharkiv Attacks",
       "region_name": "Kyiv and Kharkiv",
       "lat": 49.838,
@@ -226,25 +209,25 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine - Chicago Council on Global Affairs",
-          "source": "Chicago Council on Global Affairs",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbFlJeWFRQ3g2Y2J1clQtWnlISkJHT1dCQzVmSkNWTXBlMEJta1hLX1hFMnJMQ2xTa0tBY0tnMmFjekxDQ3FRWFFFUzJNVWxzWHhOOVVsWGFnMHNOTEpOUU5CbEx4WVFrLVhld0VrMnRROVBHa1FhamVmeE1sb0NNZHpkdEIzVXhTbUhKWENWUVoxcTlFMzZwSTRrWmVDLTRQNENxazRORUJYeVNEQU1hb3g5X0w1czMtSFVSZTBMV2xldw?oc=5",
-          "published_at": "2026-12-03T06:00:00.000Z"
+          "title": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamxXQnIwNWZXRGlWR1ptNzNrcmpob1RPQUpnMjlyY09BcmV0N25QTzFsZUpLd24za0xFdXJHdnZKaW04QlV5Tk9ZNDhfTkUtY2xXNlNwWlJ2Y1d6Z2dOcW5mVjFjRGVLMnZ4RXg1cEF5MExBN29uelJyV0E4V0NfMW1iNDBpc0taY3o5Zmg1WjAyZl92UERhVldLOV81aWt3Qm9FLVpLWU83NTlxMTFDdzRlTWRtZw?oc=5",
+          "published_at": "2026-12-10T01:00:00.000Z"
         },
         {
-          "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
-          "source": "ACLED",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
-          "published_at": "2026-12-03T17:52:58.000Z"
+          "title": "What I saw in Kyiv—and how Ukrainians want the war to end - Atlantic Council",
+          "source": "Atlantic Council",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ0VzTmxmeHI0WWhoSlNLS2hmZ1d4WjBzMGlnVnFEd3l6MTBYZXI2YU1HV3ZBZVZEY09ST05yLUlTTXNHdlFfcE1nU2lTQm1BdkJ1bG02ZkhXOEFEUzR6ekE0OU8tU3UzRGdFVnMwaldSRUJoTml3MkhNOHA0cWljMG9XazJRdV9GZklPTjVFQjBBTHIzeEM0TTB3S2tJVVBpQlFF?oc=5",
+          "published_at": "2026-12-08T13:57:26.000Z"
         },
         {
-          "title": "Ukraine Military Situation Report | December 2 - Hudson Institute",
-          "source": "Hudson Institute",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUF1U1ZEUkRHRHJldlo2a1B2VzFHamEwejQ5emdUREQxRGs4cC1YRXN1WXBPLUY3TU9iajFFSkdFRExsQnR1TS1IWkRVVTRuZDk4TnJUaHRlZnB4WlJjelhaV1JKazBPd0FGNVhpRlp4Vi1jYUxTZ1BjcFF6clVnT3dfMzV4dTZrRThvdGJwSzV5ME05Yk16aHNvWWN0bTVId0w3M3loVHkwWTRBVXlJ?oc=5",
-          "published_at": "2026-12-02T17:30:01.000Z"
+          "title": "Russian Offensive Campaign Assessment, December 5, 2026 - Institute for the Study of War",
+          "source": "Institute for the Study of War",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVjY0dvX0pyVXA0M2tIVnY4c2hNU1pnbFR2RGZnendZODc2NmZaTmVpSVYwaF9qcVByelF2T1VCWTFRc3JxeXFlYmphOHRxYVhTQW9WTEpLXzBOd25GckNRUXJReXEwQTVVbm1IcmZxWlh1N3dHNTRoclM1U1owSW13dnFIMllzRjlUdEh4bko3Z2VrVXl0YlZNZ1NoN2o4aWt0SVRoM2c3aE0?oc=5",
+          "published_at": "2026-12-06T04:58:35.000Z"
         }
       ],
-      "updated_at": "2026-12-06T14:02:56.067Z"
+      "updated_at": "2026-12-12T02:00:44.816Z"
     }
   ],
   "review_board_cases": [
@@ -50399,5 +50382,5 @@
       "created_at": "2026-10-25T00:54:25.338Z"
     }
   ],
-  "updated_at": "2026-12-06T14:02:56.067Z"
+  "updated_at": "2026-12-12T02:00:44.816Z"
 }

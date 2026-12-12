@@ -1,86 +1,69 @@
 {
-  "id": "YEM:2026-12-06",
+  "id": "YEM:2026-12-12",
   "country_iso": "YEM",
   "country_name": "Yemen",
-  "update_date": "2026-12-06",
+  "update_date": "2026-12-12",
   "overall_threat_level": 4,
   "dominant_type": "border_tension",
   "dominant_type_label": "Border & Maritime Standoff",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Yemen (YEM)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Yemen (YEM) on 2026-12-06 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor (Al Hudaydah / Bab el-Mandeb):** `border_tension` · Scale Tier 4 · Coverage 100 km (multi_region) · Duration 1069d (entrenched) — Anti-ship missile/drone attacks on commercial shipping lanes in the Bab el-Mandeb corridor and coalition airstrikes on coastal launch infrastructure.\n- **Marib–Taiz Internal Ground Frontline (Marib / Taiz Governorates):** `armed_conflict` · Scale Tier 3 · Coverage 80 km (provincial_corridor) · Duration 4229d (entrenched) — Positional ground clashes and drone reconnaissance along the Marib and Taiz confrontation lines.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Al Hudaydah / Bab el-Mandeb, Marib / Taiz Governorates with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor\") was escalated to the 3-Agent Review Board (`case-yem-mxcf68pv`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Yemen (YEM)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Yemen (YEM) on 2026-12-12 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor (Al Hudaydah / Bab el-Mandeb):** `border_tension` · Scale Tier 4 · Coverage 100 km (multi_region) · Duration 1069d (entrenched) — Anti-ship missile/drone attacks on commercial shipping lanes in the Bab el-Mandeb corridor and coalition airstrikes on coastal launch infrastructure.\n- **Marib–Taiz Internal Ground Frontline (Marib / Taiz Governorates):** `armed_conflict` · Scale Tier 3 · Coverage 80 km (provincial_corridor) · Duration 4229d (entrenched) — Positional ground clashes and drone reconnaissance along the Marib and Taiz confrontation lines.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Al Hudaydah / Bab el-Mandeb, Marib / Taiz Governorates with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Yemen leader vows to continue military operations ‘until Houthis defeated’ - Al Jazeera",
+      "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Al Jazeera",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUxnQXV1NXEtLVQtWTIwOG1ZM0NJT2hQNWl2cUpJVGZxT095ZHhVaVptUGRfOEJjYVRHUWc4NkJVYWhNMmtkc0E4WWxEQjMwLWx0aEpBX1pOUkNRWUVQUXdaOEwwOU5HcUx0dGZPcnM0M3VWOERlYzgxS3dxcUZTZ1JsYmlFNVVndTRZeXNyYkNHZzdkdUlmQzNBVm8xelhfWE1kSzFwNmtkYmcxUldXZGNB0gG3AUFVX3lxTE5fZ25VMnJGWHlJYm05LW43cGhySVZZYWREdWVrMDA4czhyR2tBN2V5Z2d4X3pMbXFuM1E5dDk1OVllaS1xcW5sRmQ3Yi1EcFc0cHQySlNBLV9OSkVwUU9FMi15ajg3aG4wUFdCRnQtcU5mdDVUcWdHbURwU0kwbXpDRzlCbjVzREdOcmRSVHhTTVZtRk5ORFpid1FKRXVPV1Y1Z3FzMVpsQS13MExNYi1yeDVZNGdJbw?oc=5",
-      "published_at": "2026-11-30T06:12:44.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5",
+      "published_at": "2026-12-09T17:45:40.000Z"
     },
     {
-      "title": "Yemen’s Trajectory and the Need for a New Strategy - CSIS | Center for Strategic and International Studies",
-      "source": "CSIS | Center for Strategic and International Studies",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTTlLak8xMnhCNTJPdVJhMHBJbFg2TlVKd29xSDcwZ0dRYjhvWFZ4S0NpaTRFOWNpMnQ1NnFpbEtESW5KWG9SVzVLVnpKdVMySV85Vy1VdWo2U0M4TFZJaUl5LXFKLTdsX3JwQU1YU24yampCbzc2Yw?oc=5",
-      "published_at": "2026-12-01T17:49:42.000Z"
+      "title": "Houthi Drone Strike Damages Skyscraper in Saudi Capital - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNEN0tMV2RMb01kR0FWTE9sVUVxelVfRllxYkxhT01XVUxsckNRcVNsVkR0VGU3dFQtQUZvTWtZM3k3OVpwYXhpTUJHVER2Ty1LWXJnWE5BQkNUcGZBbW1nWUotZnpneFh3NHVyZ1R1MGUtRFdMNEdpdDJwMk1MWl9YU2IzUGNadDEw?oc=5",
+      "published_at": "2026-12-06T20:34:31.000Z"
     },
     {
-      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
-      "source": "UN News",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWUURiWmFBcUVYVXZBLTBEejNLaWc3UTg0NHE2X0xSUXRud2otWjc3bXVrcmNVajZxTV83YndjUlBidllyXzd3TW1tUHhQVnBta1J1aUVFZw?oc=5",
-      "published_at": "2026-11-30T13:04:39.000Z"
+      "title": "Conflict Escalation in Yemen - Situation Report #15 (Reporting period: 2–8 December 2026 | Issued: 9 December 2026) - ReliefWeb",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeTIyUmhqSHlPMlpSMEFGTmZRLWRkYnhQMElubUFVVUZjWUZqTUxZYnNZM3loQjhzbkItWlh1VkVfemwta1lqOGhsdHRhV08tYWdkbXV0VjBYNVJmcHZGSnhYbDlsY1FaSW5MVWtFbi1OSWxtaVlQUktUcWVXYU03UzFlYXo4NGlsdy1SV2M1RE9vNU9uZWlpNHVfcW83V1BtWmNyOVptVlpFdUZMeWdiVDBhM3ZlZVJEbS0xa3JIVWxNOXZXZmwtWmtaeDhEejQyeTJVag?oc=5",
+      "published_at": "2026-12-10T00:17:57.000Z"
     },
     {
-      "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers - The Guardian",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUEdoMjRHSVVfalJ5UUNlQjkzaE41Y0ZxemcyLWk1R3J3OGVMakpUQV9rYVpvTU5BSF9kUENXLVgweVNsMXYtLVNEbk9rdHh1U2JtbHJ0MlpXZDY4Y0NsTVN3SmYxYmdNZmFVekNnYTZlODVaS29RRDFabnhTMEFuLW1LU0dvaUR6RUIwUXRBQVdQM2lLYjM2N0ExZHVsbXJacEphRWs3bDg?oc=5",
-      "published_at": "2026-12-02T02:30:00.000Z"
+      "title": "The New York Times. . A Houthi strike hit Kingdom Tower in Riyadh, the Saudi authorities said, injuring at least 13 people. It was the latest in a string of attacks on the Saudi capital. - Facebook",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLWljUkV6X2JIaDNDOFRteFBueUhkV1lfZk9vQVQ5WDB6b1B0SGJrME1Cd01PWmRrUklBbTd5X2NtWmpqdC1uaUlyR0N4cWRYWktiakF0SFRTVjhtai14R3B3YzhTWktoei1VY1ZhQkJxNkZjMXpWYWtQWmhReTFWMjFhV0lKdzE2TF9hT2RxVGROTGdUbGdLNXd2R0pIRGdjQktr?oc=5",
+      "published_at": "2026-12-09T19:30:08.000Z"
     },
     {
-      "title": "Iran Update, November 29, 2026 - Institute for the Study of War",
-      "source": "Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdk56dnh3NlhYVlZ2UFNaVXEtMmEtOGlVWEN1SDg1UUVGaDg2WDIwcUUtWWhuRzAtbTBidnUzMXlyZDk2Yk1adEFRMDEzeGxQLW9mSmlsUnlCSFJsT2o2VHVHalpFMkZ4NjJDRGJMNUQycTJpeE1HOUQ0b3YtbUVTbklSclY1Zw?oc=5",
-      "published_at": "2026-11-30T00:17:57.000Z"
+      "title": "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+      "source": "East Asia Forum",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMEkxUTRrMG1RdHhKNXBOYlY1SEdWRXowdzFkZWtyQk04VU9UdjNvN3dqbkxsQnFjOWw1dG5CYlIyUVN6Q0FBS19ZY2hpWktvaEg5eWlfMDdsYUlLQ21aTGUzal9yWlFVNTFKa18weDJNWkZ3UWFnRms1U0dTcjNDdlNQckRiQVk0N3c?oc=5",
+      "published_at": "2026-12-09T23:00:00.000Z"
     },
     {
-      "title": "Yemen catastrophe warnings, Israel’s UNRWA hitlist, and unrest in Papua: The Cheat Sheet - The New Humanitarian",
-      "source": "The New Humanitarian",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSU55Y2xPLXFEX3dqT3VIcERJN2ZyejJ3ckxPU05Ra1JkVWtMQnpsWl9iNlk0eHNVTUlabERmaGZqV0J0eDBVak9sZVVTMnFuWHFEMmg1XzRhdUxlYlVNdDFaaWdXT1NwSjQ2bkhPLV95VkY4TldWQXMwNXlmQVd4MUlRZDU5MWFaVGNrM3o1cVo0ZVpyQ3ZKQTdUdzVxM2J5d3JRem5vLU12azM2LWUzV3VDb0FxMjlfZ0luQkM5LXc?oc=5",
-      "published_at": "2026-12-04T15:50:59.000Z"
+      "title": "Yemen’s military says it carried out 507 strikes on Houthis in 24 hours - Arab News",
+      "source": "Arab News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGVMVGw0MG5MaWFjNk9sRGFjamJYYV9PaEdZTnAxYzJjSjF3Z215aUN0c0FYdmlTbFhqUmpaSFh2V1lfaWt2YThubnN3cENiYzFUb2ZwblVCQVU0R2ZZMmFjRmU1VWxnTEtNWW9Db0dncmdTZkdmY2wtYzZiQ05JSUdGRmtTVXFUM1gzbU5WbHVKVzZrbkRXV2t6NTRyYmduNVBxSERReGtBY2VpVXA4RXdLVUh0UmxnOFBXYWFB?oc=5",
+      "published_at": "2026-12-07T16:14:08.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-06T22:32:07.037Z",
+      "timestamp": "2026-12-12T00:29:59.850Z",
       "status": "COMPLETED",
-      "durationMs": 20007,
+      "durationMs": 8,
       "message": "Triaged 6 daily news items for Yemen (YEM) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (YEM)",
       "role": "country_collector",
-      "timestamp": "2026-12-06T22:32:47.042Z",
+      "timestamp": "2026-12-12T00:29:59.856Z",
       "status": "PROPOSED",
-      "durationMs": 40004,
-      "message": "Extracted 2 specific conflict/turmoil area(s) for Yemen (YEM): \"Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor\" [border_tension, Scale 4, 150km]; \"Marib–Taiz Internal Ground Frontline\" [armed_conflict, Scale 3, 80km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Yemen is accurate. The proposed area is around Hodeidah and the Bab el-Mandeb Red Sea corridor, classified as a border tension with a scale level of 4. The coverage radius is 150 km, and it's been ongoing for over a year.\n\nLooking at the news citations provided, I see that Al Jazeera reports on Yemen's leader vowing to continue military operations until the Houthis are defeated. The CSIS article talks about Yemen's trajectory and the need for a new strategy, which might relate to ongoing conflicts. The UN News article mentions scaling up emergency aid due to the conflict, indicating that the situation is severe and ongoing.\n\nHowever, I notice that none of the provided news links directly mention the specific maritime strikes or border tensions in the Bab el-Mandeb corridor. Most of the articles focus on internal conflicts, military operations, and humanitarian crises within Yemen, not the external maritime issues. This makes me question whether the conflict type is correctly classified as \"border_tension\" since the cited sources don't support that specific aspect.\n\nAdditionally, the scale level is set to 4, which implies significant impact like maritime chokepoints and airstrikes. But without direct evidence of such activities in the cited news, this classification might be overstated. The coverage radius of 150 km might also be too broad if the actual area of conflict is more localized.\n\nI think the main issue is that the news sources don't back up the specifics of the maritime conflict and border tensions as described. Therefore, the classification and scale level might not be accurate based on the provided citations. The 3-Agent Review Board should consider tightening the conflict_type classification and possibly adjusting the scale_level and coverage_radius_km to better reflect the evidence.\n",
-      "timestamp": "2026-12-06T22:33:24.885Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 37842,
-      "message": "[DISPUTE ESCALATION on \"Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor\"] The news citations focus on internal conflicts and humanitarian crises, not maritime strikes. This raises concerns about the accuracy of the conflict type classification and scale level."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-06T22:35:06.787Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-yem-mxcf68pv",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] The classification of the conflict area as 'border_tension' is modified to 'maritime_strike_corridor' for accuracy, as the cited evidence does not directly support the 'border_tension' categorization. The scale level and radius remain unchanged."
+      "durationMs": 6,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Yemen (YEM): \"Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor\" [border_tension, Scale 4, 100km]; \"Marib–Taiz Internal Ground Frontline\" [armed_conflict, Scale 3, 80km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "yem-red-sea-hodeidah",
       "country_iso": "YEM",
       "country_name": "Yemen",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-12",
       "title": "Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor",
       "region_name": "Al Hudaydah / Bab el-Mandeb",
       "lat": 14.797,
@@ -118,31 +101,31 @@
       "review_case_id": "case-yem-mxcf68pv",
       "citations": [
         {
-          "title": "Yemen leader vows to continue military operations ‘until Houthis defeated’ - Al Jazeera",
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Al Jazeera",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUxnQXV1NXEtLVQtWTIwOG1ZM0NJT2hQNWl2cUpJVGZxT095ZHhVaVptUGRfOEJjYVRHUWc4NkJVYWhNMmtkc0E4WWxEQjMwLWx0aEpBX1pOUkNRWUVQUXdaOEwwOU5HcUx0dGZPcnM0M3VWOERlYzgxS3dxcUZTZ1JsYmlFNVVndTRZeXNyYkNHZzdkdUlmQzNBVm8xelhfWE1kSzFwNmtkYmcxUldXZGNB0gG3AUFVX3lxTE5fZ25VMnJGWHlJYm05LW43cGhySVZZYWREdWVrMDA4czhyR2tBN2V5Z2d4X3pMbXFuM1E5dDk1OVllaS1xcW5sRmQ3Yi1EcFc0cHQySlNBLV9OSkVwUU9FMi15ajg3aG4wUFdCRnQtcU5mdDVUcWdHbURwU0kwbXpDRzlCbjVzREdOcmRSVHhTTVZtRk5ORFpid1FKRXVPV1Y1Z3FzMVpsQS13MExNYi1yeDVZNGdJbw?oc=5",
-          "published_at": "2026-11-30T06:12:44.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5",
+          "published_at": "2026-12-09T17:45:40.000Z"
         },
         {
-          "title": "Yemen’s Trajectory and the Need for a New Strategy - CSIS | Center for Strategic and International Studies",
-          "source": "CSIS | Center for Strategic and International Studies",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTTlLak8xMnhCNTJPdVJhMHBJbFg2TlVKd29xSDcwZ0dRYjhvWFZ4S0NpaTRFOWNpMnQ1NnFpbEtESW5KWG9SVzVLVnpKdVMySV85Vy1VdWo2U0M4TFZJaUl5LXFKLTdsX3JwQU1YU24yampCbzc2Yw?oc=5",
-          "published_at": "2026-12-01T17:49:42.000Z"
+          "title": "Houthi Drone Strike Damages Skyscraper in Saudi Capital - The New York Times",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNEN0tMV2RMb01kR0FWTE9sVUVxelVfRllxYkxhT01XVUxsckNRcVNsVkR0VGU3dFQtQUZvTWtZM3k3OVpwYXhpTUJHVER2Ty1LWXJnWE5BQkNUcGZBbW1nWUotZnpneFh3NHVyZ1R1MGUtRFdMNEdpdDJwMk1MWl9YU2IzUGNadDEw?oc=5",
+          "published_at": "2026-12-06T20:34:31.000Z"
         },
         {
-          "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
-          "source": "UN News",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWUURiWmFBcUVYVXZBLTBEejNLaWc3UTg0NHE2X0xSUXRud2otWjc3bXVrcmNVajZxTV83YndjUlBidllyXzd3TW1tUHhQVnBta1J1aUVFZw?oc=5",
-          "published_at": "2026-11-30T13:04:39.000Z"
+          "title": "Conflict Escalation in Yemen - Situation Report #15 (Reporting period: 2–8 December 2026 | Issued: 9 December 2026) - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeTIyUmhqSHlPMlpSMEFGTmZRLWRkYnhQMElubUFVVUZjWUZqTUxZYnNZM3loQjhzbkItWlh1VkVfemwta1lqOGhsdHRhV08tYWdkbXV0VjBYNVJmcHZGSnhYbDlsY1FaSW5MVWtFbi1OSWxtaVlQUktUcWVXYU03UzFlYXo4NGlsdy1SV2M1RE9vNU9uZWlpNHVfcW83V1BtWmNyOVptVlpFdUZMeWdiVDBhM3ZlZVJEbS0xa3JIVWxNOXZXZmwtWmtaeDhEejQyeTJVag?oc=5",
+          "published_at": "2026-12-10T00:17:57.000Z"
         }
       ],
-      "updated_at": "2026-12-06T22:35:06.787Z"
+      "updated_at": "2026-12-12T00:30:44.862Z"
     },
     {
       "id": "yem-marib-taiz",
       "country_iso": "YEM",
       "country_name": "Yemen",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-12",
       "title": "Marib–Taiz Internal Ground Frontline",
       "region_name": "Marib / Taiz Governorates",
       "lat": 15.462,
@@ -172,25 +155,25 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Yemen leader vows to continue military operations ‘until Houthis defeated’ - Al Jazeera",
+          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike - Al Jazeera",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUxnQXV1NXEtLVQtWTIwOG1ZM0NJT2hQNWl2cUpJVGZxT095ZHhVaVptUGRfOEJjYVRHUWc4NkJVYWhNMmtkc0E4WWxEQjMwLWx0aEpBX1pOUkNRWUVQUXdaOEwwOU5HcUx0dGZPcnM0M3VWOERlYzgxS3dxcUZTZ1JsYmlFNVVndTRZeXNyYkNHZzdkdUlmQzNBVm8xelhfWE1kSzFwNmtkYmcxUldXZGNB0gG3AUFVX3lxTE5fZ25VMnJGWHlJYm05LW43cGhySVZZYWREdWVrMDA4czhyR2tBN2V5Z2d4X3pMbXFuM1E5dDk1OVllaS1xcW5sRmQ3Yi1EcFc0cHQySlNBLV9OSkVwUU9FMi15ajg3aG4wUFdCRnQtcU5mdDVUcWdHbURwU0kwbXpDRzlCbjVzREdOcmRSVHhTTVZtRk5ORFpid1FKRXVPV1Y1Z3FzMVpsQS13MExNYi1yeDVZNGdJbw?oc=5",
-          "published_at": "2026-11-30T06:12:44.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONm5lbzdwOElkRGVMM2ZvTzdzdjdBbjlaZzJQaVdQNXNMVVhrcHlCNHpMMDVocE1MM2dNV1lFYzBrUEk3MEtCQzNYOVN2TzdmaGN0TlhmUU5fTFZsS0Vsc21UUXFwd1d5NGI2a2ZEdlRDdlFYYjJTR3J0UC1jczFRT0FDOFpicm9TT0Q1ZnRqcGVWSHFiUFZnNG5XdE04clp2ZDdTdUNDZ0J2OEdKM2liYXdwMNIBuAFBVV95cUxNbWNyTHZQaTlRdXA0aGJIYkQxMmhBRTVQMVRZS2I2enhiNEVYdnBTVzRMdTdnUVFLNW1jQ2lab2ZtaUR6RzlhX0MzWUhuSXNHSjBSeEZsaVltT0RrTXlUdkExTzdFcHF4ZE5waWwzb0d6X2lLUlF6MlJVWG8tbHZIbFpkcVpXTlo5UTZHT1l4djJBZ2E4ME5Ic0ZReS1VcnctVU5SR1BMeGIzU0UwS2RFREhUX2RRalM1?oc=5",
+          "published_at": "2026-12-09T17:45:40.000Z"
         },
         {
-          "title": "Yemen’s Trajectory and the Need for a New Strategy - CSIS | Center for Strategic and International Studies",
-          "source": "CSIS | Center for Strategic and International Studies",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTTlLak8xMnhCNTJPdVJhMHBJbFg2TlVKd29xSDcwZ0dRYjhvWFZ4S0NpaTRFOWNpMnQ1NnFpbEtESW5KWG9SVzVLVnpKdVMySV85Vy1VdWo2U0M4TFZJaUl5LXFKLTdsX3JwQU1YU24yampCbzc2Yw?oc=5",
-          "published_at": "2026-12-01T17:49:42.000Z"
+          "title": "Houthi Drone Strike Damages Skyscraper in Saudi Capital - The New York Times",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORDNEN0tMV2RMb01kR0FWTE9sVUVxelVfRllxYkxhT01XVUxsckNRcVNsVkR0VGU3dFQtQUZvTWtZM3k3OVpwYXhpTUJHVER2Ty1LWXJnWE5BQkNUcGZBbW1nWUotZnpneFh3NHVyZ1R1MGUtRFdMNEdpdDJwMk1MWl9YU2IzUGNadDEw?oc=5",
+          "published_at": "2026-12-06T20:34:31.000Z"
         },
         {
-          "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement - UN News",
-          "source": "UN News",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWUURiWmFBcUVYVXZBLTBEejNLaWc3UTg0NHE2X0xSUXRud2otWjc3bXVrcmNVajZxTV83YndjUlBidllyXzd3TW1tUHhQVnBta1J1aUVFZw?oc=5",
-          "published_at": "2026-11-30T13:04:39.000Z"
+          "title": "Conflict Escalation in Yemen - Situation Report #15 (Reporting period: 2–8 December 2026 | Issued: 9 December 2026) - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeTIyUmhqSHlPMlpSMEFGTmZRLWRkYnhQMElubUFVVUZjWUZqTUxZYnNZM3loQjhzbkItWlh1VkVfemwta1lqOGhsdHRhV08tYWdkbXV0VjBYNVJmcHZGSnhYbDlsY1FaSW5MVWtFbi1OSWxtaVlQUktUcWVXYU03UzFlYXo4NGlsdy1SV2M1RE9vNU9uZWlpNHVfcW83V1BtWmNyOVptVlpFdUZMeWdiVDBhM3ZlZVJEbS0xa3JIVWxNOXZXZmwtWmtaeDhEejQyeTJVag?oc=5",
+          "published_at": "2026-12-10T00:17:57.000Z"
         }
       ],
-      "updated_at": "2026-12-06T22:35:06.787Z"
+      "updated_at": "2026-12-12T00:30:44.862Z"
     }
   ],
   "review_board_cases": [
@@ -245,5 +228,5 @@
       "created_at": "2026-12-06T22:35:06.787Z"
     }
   ],
-  "updated_at": "2026-12-06T22:35:06.787Z"
+  "updated_at": "2026-12-12T00:30:44.862Z"
 }

@@ -1,86 +1,69 @@
 {
-  "id": "ISR:2026-12-06",
+  "id": "ISR:2026-12-12",
   "country_iso": "ISR",
   "country_name": "Israel & Palestinian Territories",
-  "update_date": "2026-12-06",
+  "update_date": "2026-12-12",
   "overall_threat_level": 3,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nToday, the conflict in Israel and the Palestinian Territories remains tense, with ongoing armed conflicts, protests, and humanitarian crises. The Israeli Defense Forces (IDF) continue to engage in operations in Gaza, leading to civilian casualties and infrastructure damage. Simultaneously, tensions are rising in the West Bank due to the demolition of settler outposts, which has sparked protests and clashes between Israeli forces and Palestinian civilians. The humanitarian crisis in Gaza, exacerbated by the toxic waste crisis, continues to threaten the lives of its inhabitants, while the use of Palestinians as human shields by the IDF has raised serious ethical concerns.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Humanitarian Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 200 km (provincial_corridor) · Duration 5d (acute) — The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.\n- **Israeli Army Using Palestinians as Human Shields in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 50 km (provincial_corridor) · Duration 1d (flash) — The Euro-Med Human Rights Monitor has confirmed reports of Israeli army using Palestinians as human shields in Gaza, raising serious concerns about the safety and rights of civilians.\n- **Demolition of West Bank Settler Outposts (West Bank):** `armed_conflict` · Scale Tier 2 · Coverage 20 km (provincial_corridor) · Duration 2d (flash) — Israeli troops have demolished six settler outposts in the West Bank, leading to tensions and potential further clashes.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nThe humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants. The use of Palestinians as human shields by the IDF has further endangered civilian safety and rights, while the demolition of settler outposts in the West Bank has led to increased tensions and potential further clashes, impacting the lives and livelihoods of both Palestinians and Israelis.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Humanitarian Crisis in Gaza\") was escalated to the 3-Agent Review Board (`case-isr-mxbx1tdl`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Israel & Palestinian Territories (ISR) on 2026-12-12 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Humanitarian Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 200 km (provincial_corridor) · Duration 5d (acute) — The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.\n- **Israeli Army Using Palestinians as Human Shields in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 50 km (provincial_corridor) · Duration 1d (flash) — The Euro-Med Human Rights Monitor has confirmed reports of Israeli army using Palestinians as human shields in Gaza, raising serious concerns about the safety and rights of civilians.\n- **Demolition of West Bank Settler Outposts (West Bank):** `armed_conflict` · Scale Tier 2 · Coverage 20 km (provincial_corridor) · Duration 2d (flash) — Israeli troops have demolished six settler outposts in the West Bank, leading to tensions and potential further clashes.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gaza Strip, Gaza Strip, West Bank with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 3,
   "verified_count": 3,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine - Al Jazeera",
+      "title": "New report details Israel’s weaponisation of humanitarian aid in Gaza - The New Humanitarian",
+      "source": "The New Humanitarian",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHBwUEZ0Y2toRXh6RGV5WmhmclN3WVRfVlY0YTM1M204U3VmV3FkZzN4WUFxdnNQQUp4cnN1RFdWLUVHeGlkTGF6LWFyZFZyOVcwSklfeEFwd1Jnd1ZWb2s0UEdJMEx6a3JiaG15Ujd3Z0d2RzVpVGlKWGc4cnBjNS1aSzYzNmVnUm5nZ3MyNlJIclZzUWNzTURZRzFDdkJTS2RqR083alAtYjAxMXR2ZXJKN3NyVnZP?oc=5",
+      "published_at": "2026-12-08T15:55:32.000Z"
+    },
+    {
+      "title": "What Israel’s new Eisenkot government means for the region and the world - Atlantic Council",
+      "source": "Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEJOcy1PS0ZGcjRVN191eHJpU1ZwbnAzbXV6MWNqYVZuMkRyLUdCN0pEb1JLbl9CQUEzRFo0U2hWWkFQdUc0c3ROMkRMYUF3Tnh2UzJLbTZ2bVoyNXZaTHJabnhsY050dkxCMlVuVFlJOUVnYlhfT01ybWZIMjBIQkpobmdLYkFyWkhzTUNkdVFpU21iLUEyTS1SWF9PWHhXdTJHai0zOWt6ZjBKZmR0cDFCTmZyZw?oc=5",
+      "published_at": "2026-12-10T23:25:08.000Z"
+    },
+    {
+      "title": "Israeli government rushes through settlement changes to entrench occupation - Al Jazeera",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGdBb1JrUDI5NEctX2VGZlRzVlo2QVBYdDVGYnk2TVVGc0FaVXlUZTluQzFkSnd0R2V5WXVvRjk0R2h6ZHpYanVfQ1lsX2ZDMDN1S0Q1SlJad2x5cThsTWhnZ0hnZEo5V2hZTk9fdGcxbTR2cTlKaWZURGQwVWpIYXVfLUFNWlJWMW1mNzFZYTg5NkpYYkVqNkVfbWc2OVYtRWl2Zy1HNmJiZENVX2VlWE5R0gG3AUFVX3lxTFAwenFOQ1ZHRlEzR3ItVFI2bXU4NmE0N2ZWQ182TUxwTGNXZG5fblFYMGJsWXJibC14LXJfaWhGYml4T0FsNGtTa3o3QmRpaHRZWlRsVlJoN1FqODY2aDB2ZUN3VTRGZzFkeTlYcXFDbDk1cWZ4OXZDZFRwNURrVnA3bTczTF9OSWJsdEZkZVFKN011SnFiX0ZmYm1hMThJNHdZU05ORVVTRk03VFQ3azJkRjNpUTVtWQ?oc=5",
-      "published_at": "2026-12-02T03:51:55.000Z"
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2E0WklHaXJkRHpEMU1qTjJ2aTdCdFB2NktLM3UyUnd1QzEwM1c4cS1NY0s4MTVkMkJhSEJLYXdkUzlsX2xIazJHdzhQVUxpMVktR0VjVlo3QnFVVUFoQXFFZlBGYWZXdlJCTVBPa0ZsbDBZTmQybmlGLXpiZEpjTmRkNTRCYW5wQ3V1azAycU9JM1h6NVRFVWtZVU1mdUpxRE5mbnhaUk1MZlVta2REQUdpR2tqWTjSAbwBQVVfeXFMTk9QVGxTeXlBV3d4QjRET3NOQkV5WEdTbGlQbDd6RlhtTXozdmRHZzE3Q0pPbWplamsyYzJtcXVRXzdOZFVMMzJOY3NKa0lRWjBtWEdTTmlncWw3b1VJVDZsbEtoRUlMSjFrblZtaGE0SFFRTjNhcGtLZWpyV1E4VGZqbzJ0WkxnbG9Sa2xWYlk4NDliMHJEUUkwUlB2cXlVcWJfV1hXd3lEbHFSUEJkSkFueU9QTlFuUEJVQzk?oc=5",
+      "published_at": "2026-12-08T13:16:14.000Z"
     },
     {
-      "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
-      "source": ".::. UCLA International Institute",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
-      "published_at": "2026-12-03T23:59:46.000Z"
+      "title": "The New York Times. . Palestinians in Gaza and the Israeli-occupied West Bank said they were hopeful but unsure that Israel’s new prime minister, Gadi Eisenkot, would bring change after he ousted Benj",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMmttN2R3UXZ5U1Z6MmttSDZueERiNTZDWnFBT05LVm5CQU5rYWZ6eHZnU0M4eHZNWFo3LTVrUjk1Sl9DNjRsZzVGTmZtc1NtY2tvTjNJZ0hoOUoyS0lEcExsVTJFdlY4N2s4V0FZZS1qWVRSWTAwb290MU1Tb1RWQ1Vvc19mbE15TGpadG1KTVJwX2NUY09VQmhvSUMzWFhaMlR6UDM3eDh0MzljcmdVR1B0ejdFNTlNNzJEWHFCaVVrMVR4UkZ3Rg?oc=5",
+      "published_at": "2026-12-11T18:55:02.000Z"
     },
     {
-      "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
-      "source": "Haaretz",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
-      "published_at": "2026-12-03T19:45:00.000Z"
+      "title": "Hamas in Gaza: How strong is the group after years of war? - DW.com",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdGVMcVJNcE94TEg0T2tZOUh0bmEzVnphbFhJUnFQekV1NHRQNnlCMG5tTTI5WG5sUkRuSF8yV1EyczY5eXY3RUtyLUtrOUxLYnFFOG9HM3F2UjJJNTdMSTdRS3BwWDEySHlWMWdJWjMzYVhFcXRoS05hbWxsUjZiNVFRYVRKZ9IBhgFBVV95cUxNNVBTeVZ3ODlxSl82VzMzTTZBaFBuR3p2aWVGR1ZyTzFJLWttUmwxVE1sWUhWMUVnR3hxNVEzUTFfZnhTS0YtcEhLa1NXWDQtaURTMzVpOFFsWjlmOVVjeHItVTQ1U0VBcHVPZjRpSjVyN3RhWDRUZkRPOWM4MVdITVYybTd1dw?oc=5",
+      "published_at": "2026-12-11T14:02:23.000Z"
     },
     {
-      "title": "Israel kills Hamas military chief in Gaza - RFI",
-      "source": "RFI",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNWRaOFE4S19GSV9Ya2tTeU5tX2x0WHpPaUxZQzlKWGo0Z2cwbXdlaklLcFNZQnNIbUc5ZGpnWmFCNThRV3VoOEZaY0VIQnBRUF91aVJhQ3RreVNUeFByRF9SamZLQWRHZS15MW5BWUMxRW1kdlhBTEZoTWg4bktKWmYxNGhwNFZIanRGaw?oc=5",
-      "published_at": "2026-12-06T09:45:36.000Z"
-    },
-    {
-      "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+      "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
-      "published_at": "2026-11-30T21:57:04.000Z"
-    },
-    {
-      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hVGlZbURMQkM5SExBZk1KQTFrS1RRY3g3V3lxVHNzUG5XeDMzaGVROEJMTnZzX0JJdWx2NkRYdk45dzNtRG9YRkp4Z1F2dFBQWVBNUnRjQTRxT3M?oc=5",
-      "published_at": "2026-12-01T06:12:20.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
+      "published_at": "2026-12-10T05:04:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-06T14:05:18.870Z",
+      "timestamp": "2026-12-12T01:29:59.649Z",
       "status": "COMPLETED",
-      "durationMs": 2137,
-      "message": "Headline 1: The United Nations General Assembly calls for an end to Israel's illegal presence in the Palestinian territories.\nHeadline 2: Data-driven research explores the Israeli-Palestinian conflict through a platform that uses data to uncover insights.\nHeadline 3: The IDF plans to bar settler groups from entering military zones in the West Bank.\nHeadline 4: Israel kills a Hamas military commander in Gaza.\nHeadline 5: Foreign peacekeepers are expected to enter Gaza in January.\nHeadline 6: Retired Israeli generals are protecting Palestinians from attacks by West Bank settlers."
+      "durationMs": 13,
+      "message": "Triaged 6 daily news items for Israel & Palestinian Territories (ISR) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (ISR)",
       "role": "country_collector",
-      "timestamp": "2026-12-06T14:05:55.001Z",
+      "timestamp": "2026-12-12T01:29:59.653Z",
       "status": "PROPOSED",
-      "durationMs": 36130,
-      "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Humanitarian Crisis in Gaza\" [armed_conflict, Scale 4, 100km]; \"Israeli Army Using Palestinians as Human Shields in Gaza\" [armed_conflict, Scale 3, 50km]; \"Demolition of West Bank Settler Outposts\" [armed_conflict, Scale 2, 20km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Auditing \"Humanitarian Crisis in Gaza\" against 6 cited news URLs. Checking whether scale_level=4 and coverage_radius_km=100 are strictly proportional to today's documented events.",
-      "timestamp": "2026-12-06T14:06:40.004Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 45003,
-      "message": "[DISPUTE ESCALATION on \"Humanitarian Crisis in Gaza\"] Veracity Auditor flagged \"Humanitarian Crisis in Gaza\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-06T14:07:47.193Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-isr-mxbx1tdl",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Humanitarian Crisis in Gaza\" at Scale Tier 3 (200 km radius)."
+      "durationMs": 4,
+      "message": "Extracted 3 specific conflict/turmoil area(s) for Israel & Palestinian Territories (ISR): \"Humanitarian Crisis in Gaza\" [armed_conflict, Scale 3, 200km]; \"Israeli Army Using Palestinians as Human Shields in Gaza\" [armed_conflict, Scale 3, 50km]; \"Demolition of West Bank Settler Outposts\" [armed_conflict, Scale 2, 20km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "isr-gaza-humanitarian-crisis",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-12",
       "title": "Humanitarian Crisis in Gaza",
       "region_name": "Gaza Strip",
       "lat": 31.416,
@@ -119,31 +102,31 @@
       "review_case_id": "case-isr-mxbx1tdl",
       "citations": [
         {
-          "title": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine - Al Jazeera",
+          "title": "New report details Israel’s weaponisation of humanitarian aid in Gaza - The New Humanitarian",
+          "source": "The New Humanitarian",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHBwUEZ0Y2toRXh6RGV5WmhmclN3WVRfVlY0YTM1M204U3VmV3FkZzN4WUFxdnNQQUp4cnN1RFdWLUVHeGlkTGF6LWFyZFZyOVcwSklfeEFwd1Jnd1ZWb2s0UEdJMEx6a3JiaG15Ujd3Z0d2RzVpVGlKWGc4cnBjNS1aSzYzNmVnUm5nZ3MyNlJIclZzUWNzTURZRzFDdkJTS2RqR083alAtYjAxMXR2ZXJKN3NyVnZP?oc=5",
+          "published_at": "2026-12-08T15:55:32.000Z"
+        },
+        {
+          "title": "What Israel’s new Eisenkot government means for the region and the world - Atlantic Council",
+          "source": "Atlantic Council",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEJOcy1PS0ZGcjRVN191eHJpU1ZwbnAzbXV6MWNqYVZuMkRyLUdCN0pEb1JLbl9CQUEzRFo0U2hWWkFQdUc0c3ROMkRMYUF3Tnh2UzJLbTZ2bVoyNXZaTHJabnhsY050dkxCMlVuVFlJOUVnYlhfT01ybWZIMjBIQkpobmdLYkFyWkhzTUNkdVFpU21iLUEyTS1SWF9PWHhXdTJHai0zOWt6ZjBKZmR0cDFCTmZyZw?oc=5",
+          "published_at": "2026-12-10T23:25:08.000Z"
+        },
+        {
+          "title": "Israeli government rushes through settlement changes to entrench occupation - Al Jazeera",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGdBb1JrUDI5NEctX2VGZlRzVlo2QVBYdDVGYnk2TVVGc0FaVXlUZTluQzFkSnd0R2V5WXVvRjk0R2h6ZHpYanVfQ1lsX2ZDMDN1S0Q1SlJad2x5cThsTWhnZ0hnZEo5V2hZTk9fdGcxbTR2cTlKaWZURGQwVWpIYXVfLUFNWlJWMW1mNzFZYTg5NkpYYkVqNkVfbWc2OVYtRWl2Zy1HNmJiZENVX2VlWE5R0gG3AUFVX3lxTFAwenFOQ1ZHRlEzR3ItVFI2bXU4NmE0N2ZWQ182TUxwTGNXZG5fblFYMGJsWXJibC14LXJfaWhGYml4T0FsNGtTa3o3QmRpaHRZWlRsVlJoN1FqODY2aDB2ZUN3VTRGZzFkeTlYcXFDbDk1cWZ4OXZDZFRwNURrVnA3bTczTF9OSWJsdEZkZVFKN011SnFiX0ZmYm1hMThJNHdZU05ORVVTRk03VFQ3azJkRjNpUTVtWQ?oc=5",
-          "published_at": "2026-12-02T03:51:55.000Z"
-        },
-        {
-          "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
-          "source": ".::. UCLA International Institute",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
-          "published_at": "2026-12-03T23:59:46.000Z"
-        },
-        {
-          "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
-          "source": "Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
-          "published_at": "2026-12-03T19:45:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2E0WklHaXJkRHpEMU1qTjJ2aTdCdFB2NktLM3UyUnd1QzEwM1c4cS1NY0s4MTVkMkJhSEJLYXdkUzlsX2xIazJHdzhQVUxpMVktR0VjVlo3QnFVVUFoQXFFZlBGYWZXdlJCTVBPa0ZsbDBZTmQybmlGLXpiZEpjTmRkNTRCYW5wQ3V1azAycU9JM1h6NVRFVWtZVU1mdUpxRE5mbnhaUk1MZlVta2REQUdpR2tqWTjSAbwBQVVfeXFMTk9QVGxTeXlBV3d4QjRET3NOQkV5WEdTbGlQbDd6RlhtTXozdmRHZzE3Q0pPbWplamsyYzJtcXVRXzdOZFVMMzJOY3NKa0lRWjBtWEdTTmlncWw3b1VJVDZsbEtoRUlMSjFrblZtaGE0SFFRTjNhcGtLZWpyV1E4VGZqbzJ0WkxnbG9Sa2xWYlk4NDliMHJEUUkwUlB2cXlVcWJfV1hXd3lEbHFSUEJkSkFueU9QTlFuUEJVQzk?oc=5",
+          "published_at": "2026-12-08T13:16:14.000Z"
         }
       ],
-      "updated_at": "2026-12-06T14:07:47.193Z"
+      "updated_at": "2026-12-12T01:30:44.657Z"
     },
     {
       "id": "isr-human-shields-gaza",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-12",
       "title": "Israeli Army Using Palestinians as Human Shields in Gaza",
       "region_name": "Gaza Strip",
       "lat": 31.416,
@@ -173,31 +156,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine - Al Jazeera",
+          "title": "New report details Israel’s weaponisation of humanitarian aid in Gaza - The New Humanitarian",
+          "source": "The New Humanitarian",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHBwUEZ0Y2toRXh6RGV5WmhmclN3WVRfVlY0YTM1M204U3VmV3FkZzN4WUFxdnNQQUp4cnN1RFdWLUVHeGlkTGF6LWFyZFZyOVcwSklfeEFwd1Jnd1ZWb2s0UEdJMEx6a3JiaG15Ujd3Z0d2RzVpVGlKWGc4cnBjNS1aSzYzNmVnUm5nZ3MyNlJIclZzUWNzTURZRzFDdkJTS2RqR083alAtYjAxMXR2ZXJKN3NyVnZP?oc=5",
+          "published_at": "2026-12-08T15:55:32.000Z"
+        },
+        {
+          "title": "What Israel’s new Eisenkot government means for the region and the world - Atlantic Council",
+          "source": "Atlantic Council",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEJOcy1PS0ZGcjRVN191eHJpU1ZwbnAzbXV6MWNqYVZuMkRyLUdCN0pEb1JLbl9CQUEzRFo0U2hWWkFQdUc0c3ROMkRMYUF3Tnh2UzJLbTZ2bVoyNXZaTHJabnhsY050dkxCMlVuVFlJOUVnYlhfT01ybWZIMjBIQkpobmdLYkFyWkhzTUNkdVFpU21iLUEyTS1SWF9PWHhXdTJHai0zOWt6ZjBKZmR0cDFCTmZyZw?oc=5",
+          "published_at": "2026-12-10T23:25:08.000Z"
+        },
+        {
+          "title": "Israeli government rushes through settlement changes to entrench occupation - Al Jazeera",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGdBb1JrUDI5NEctX2VGZlRzVlo2QVBYdDVGYnk2TVVGc0FaVXlUZTluQzFkSnd0R2V5WXVvRjk0R2h6ZHpYanVfQ1lsX2ZDMDN1S0Q1SlJad2x5cThsTWhnZ0hnZEo5V2hZTk9fdGcxbTR2cTlKaWZURGQwVWpIYXVfLUFNWlJWMW1mNzFZYTg5NkpYYkVqNkVfbWc2OVYtRWl2Zy1HNmJiZENVX2VlWE5R0gG3AUFVX3lxTFAwenFOQ1ZHRlEzR3ItVFI2bXU4NmE0N2ZWQ182TUxwTGNXZG5fblFYMGJsWXJibC14LXJfaWhGYml4T0FsNGtTa3o3QmRpaHRZWlRsVlJoN1FqODY2aDB2ZUN3VTRGZzFkeTlYcXFDbDk1cWZ4OXZDZFRwNURrVnA3bTczTF9OSWJsdEZkZVFKN011SnFiX0ZmYm1hMThJNHdZU05ORVVTRk03VFQ3azJkRjNpUTVtWQ?oc=5",
-          "published_at": "2026-12-02T03:51:55.000Z"
-        },
-        {
-          "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
-          "source": ".::. UCLA International Institute",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
-          "published_at": "2026-12-03T23:59:46.000Z"
-        },
-        {
-          "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
-          "source": "Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
-          "published_at": "2026-12-03T19:45:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2E0WklHaXJkRHpEMU1qTjJ2aTdCdFB2NktLM3UyUnd1QzEwM1c4cS1NY0s4MTVkMkJhSEJLYXdkUzlsX2xIazJHdzhQVUxpMVktR0VjVlo3QnFVVUFoQXFFZlBGYWZXdlJCTVBPa0ZsbDBZTmQybmlGLXpiZEpjTmRkNTRCYW5wQ3V1azAycU9JM1h6NVRFVWtZVU1mdUpxRE5mbnhaUk1MZlVta2REQUdpR2tqWTjSAbwBQVVfeXFMTk9QVGxTeXlBV3d4QjRET3NOQkV5WEdTbGlQbDd6RlhtTXozdmRHZzE3Q0pPbWplamsyYzJtcXVRXzdOZFVMMzJOY3NKa0lRWjBtWEdTTmlncWw3b1VJVDZsbEtoRUlMSjFrblZtaGE0SFFRTjNhcGtLZWpyV1E4VGZqbzJ0WkxnbG9Sa2xWYlk4NDliMHJEUUkwUlB2cXlVcWJfV1hXd3lEbHFSUEJkSkFueU9QTlFuUEJVQzk?oc=5",
+          "published_at": "2026-12-08T13:16:14.000Z"
         }
       ],
-      "updated_at": "2026-12-06T14:07:47.193Z"
+      "updated_at": "2026-12-12T01:30:44.657Z"
     },
     {
       "id": "isr-west-bank-settler-outposts",
       "country_iso": "ISR",
       "country_name": "Israel & Palestinian Territories",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-12",
       "title": "Demolition of West Bank Settler Outposts",
       "region_name": "West Bank",
       "lat": 31.768,
@@ -227,25 +210,25 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "UN General Assembly urges end to Israel’s ‘unlawful presence’ in Palestine - Al Jazeera",
+          "title": "New report details Israel’s weaponisation of humanitarian aid in Gaza - The New Humanitarian",
+          "source": "The New Humanitarian",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHBwUEZ0Y2toRXh6RGV5WmhmclN3WVRfVlY0YTM1M204U3VmV3FkZzN4WUFxdnNQQUp4cnN1RFdWLUVHeGlkTGF6LWFyZFZyOVcwSklfeEFwd1Jnd1ZWb2s0UEdJMEx6a3JiaG15Ujd3Z0d2RzVpVGlKWGc4cnBjNS1aSzYzNmVnUm5nZ3MyNlJIclZzUWNzTURZRzFDdkJTS2RqR083alAtYjAxMXR2ZXJKN3NyVnZP?oc=5",
+          "published_at": "2026-12-08T15:55:32.000Z"
+        },
+        {
+          "title": "What Israel’s new Eisenkot government means for the region and the world - Atlantic Council",
+          "source": "Atlantic Council",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEJOcy1PS0ZGcjRVN191eHJpU1ZwbnAzbXV6MWNqYVZuMkRyLUdCN0pEb1JLbl9CQUEzRFo0U2hWWkFQdUc0c3ROMkRMYUF3Tnh2UzJLbTZ2bVoyNXZaTHJabnhsY050dkxCMlVuVFlJOUVnYlhfT01ybWZIMjBIQkpobmdLYkFyWkhzTUNkdVFpU21iLUEyTS1SWF9PWHhXdTJHai0zOWt6ZjBKZmR0cDFCTmZyZw?oc=5",
+          "published_at": "2026-12-10T23:25:08.000Z"
+        },
+        {
+          "title": "Israeli government rushes through settlement changes to entrench occupation - Al Jazeera",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGdBb1JrUDI5NEctX2VGZlRzVlo2QVBYdDVGYnk2TVVGc0FaVXlUZTluQzFkSnd0R2V5WXVvRjk0R2h6ZHpYanVfQ1lsX2ZDMDN1S0Q1SlJad2x5cThsTWhnZ0hnZEo5V2hZTk9fdGcxbTR2cTlKaWZURGQwVWpIYXVfLUFNWlJWMW1mNzFZYTg5NkpYYkVqNkVfbWc2OVYtRWl2Zy1HNmJiZENVX2VlWE5R0gG3AUFVX3lxTFAwenFOQ1ZHRlEzR3ItVFI2bXU4NmE0N2ZWQ182TUxwTGNXZG5fblFYMGJsWXJibC14LXJfaWhGYml4T0FsNGtTa3o3QmRpaHRZWlRsVlJoN1FqODY2aDB2ZUN3VTRGZzFkeTlYcXFDbDk1cWZ4OXZDZFRwNURrVnA3bTczTF9OSWJsdEZkZVFKN011SnFiX0ZmYm1hMThJNHdZU05ORVVTRk03VFQ3azJkRjNpUTVtWQ?oc=5",
-          "published_at": "2026-12-02T03:51:55.000Z"
-        },
-        {
-          "title": "Turning Data Into Insights: Exploring the Israeli–Palestinian Conflict Through a Data-Driven Research Platform - .::. UCLA International Institute",
-          "source": ".::. UCLA International Institute",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40OGU5azduSlFIVm95bkFaNVA2a1A4Vkc2TUF5WE1uNkdvaW0wak80ekJUT0ZrMFQyQXdOd2FTNmdtS0RCa09mNjlZN05YZTlfeDFySTJWVmlvZE1nOVQ2OEZia0EzMUE?oc=5",
-          "published_at": "2026-12-03T23:59:46.000Z"
-        },
-        {
-          "title": "IDF to Bar Settlers From West Bank Areas for Trespassing in Military Zones - Haaretz",
-          "source": "Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbWRnSDZKMnpxOEhJMkwtbDZDSzEzMUFwLUg3NjdDdnJscndqNzl1MGpZMmYtbjRtbC1XZl9SWUk4Ui03RHgwc2JGYUd4TGN0SzV0bEtqTGhPYm42WVY2WWNLWVdnUF9mbFVKWGdpUmxDUFRZaFY2d3BSNVA2bV9FWDI1eUxFbUh4SUZCYmNLQVMwMFJMdzgxYXZRWUcwLWRtRFdOWnhBYnlqTlVVLVFtYUp4RUVUSnZuLXV6Vl9xNnJzZTZKekc4N1FsXzdYUEY4WnF3ZHpUaXdzQXV5bEZseWxmZ3BQcUdQWmlTb1A0bksxcUp2LS15b1NMcXQ3NW9zSFdSNHR3VQ?oc=5",
-          "published_at": "2026-12-03T19:45:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2E0WklHaXJkRHpEMU1qTjJ2aTdCdFB2NktLM3UyUnd1QzEwM1c4cS1NY0s4MTVkMkJhSEJLYXdkUzlsX2xIazJHdzhQVUxpMVktR0VjVlo3QnFVVUFoQXFFZlBGYWZXdlJCTVBPa0ZsbDBZTmQybmlGLXpiZEpjTmRkNTRCYW5wQ3V1azAycU9JM1h6NVRFVWtZVU1mdUpxRE5mbnhaUk1MZlVta2REQUdpR2tqWTjSAbwBQVVfeXFMTk9QVGxTeXlBV3d4QjRET3NOQkV5WEdTbGlQbDd6RlhtTXozdmRHZzE3Q0pPbWplamsyYzJtcXVRXzdOZFVMMzJOY3NKa0lRWjBtWEdTTmlncWw3b1VJVDZsbEtoRUlMSjFrblZtaGE0SFFRTjNhcGtLZWpyV1E4VGZqbzJ0WkxnbG9Sa2xWYlk4NDliMHJEUUkwUlB2cXlVcWJfV1hXd3lEbHFSUEJkSkFueU9QTlFuUEJVQzk?oc=5",
+          "published_at": "2026-12-08T13:16:14.000Z"
         }
       ],
-      "updated_at": "2026-12-06T14:07:47.193Z"
+      "updated_at": "2026-12-12T01:30:44.657Z"
     }
   ],
   "review_board_cases": [
@@ -4300,5 +4283,5 @@
       "created_at": "2026-10-27T13:08:55.809Z"
     }
   ],
-  "updated_at": "2026-12-06T14:07:47.193Z"
+  "updated_at": "2026-12-12T01:30:44.657Z"
 }

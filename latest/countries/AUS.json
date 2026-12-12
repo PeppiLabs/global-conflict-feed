@@ -1,28 +1,16 @@
 {
-  "id": "AUS:2026-12-07",
+  "id": "AUS:2026-12-12",
   "country_iso": "AUS",
   "country_name": "Australia",
-  "update_date": "2026-12-07",
-  "overall_threat_level": 3,
+  "update_date": "2026-12-12",
+  "overall_threat_level": 2,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Australia (AUS)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Australia (AUS) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Sydney Hyde Park & Town Hall Civic & Labor Marches (New South Wales (Sydney)):** `protest` · Scale Tier 2 · Coverage 15 km (point_city) · Duration 12d (acute) — Weekend civic marches and public-sector/rail union demonstrations in central Sydney.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across New South Wales (Sydney) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Australia (AUS)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Australia (AUS) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Sydney Hyde Park & Town Hall Civic & Labor Marches (New South Wales (Sydney)):** `protest` · Scale Tier 2 · Coverage 15 km (point_city) · Duration 12d (acute) — Weekend civic marches and public-sector/rail union demonstrations in central Sydney.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across New South Wales (Sydney) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 0,
   "citations": [
-    {
-      "title": "As billions flow to deterrence, conflict prevention waits its turn - Lowy Institute",
-      "source": "Lowy Institute",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmd0NDRpdDBEU0xIUTFlbTNhZ0dZQWNDYmJKZk5OTkR2X2ZwMnU4NklsZ3p4blk5a29ocGZQcFU1UHYwV1VGRlJtS2x2TC01ZGhtRUYtSjVRLWxGS1hXY3BzOWhaVi1OYmN5R0kwbDNKbl9mcXVESlNvaTdmUkZDZWdPM0d1ZnBSaGVKZVhscWR0bmUtU0Z3Um9MQVpYZWhDUXVLekxfQnZ2TlUzOEV2Mg?oc=5",
-      "published_at": "2026-12-06T23:52:00.000Z"
-    },
-    {
-      "title": "Victoria Cross: Australian soldier awarded highest military honour for 'acts of gallantry' in Afghanistan - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrbmY3cjd5QU1oWDJQU3NobXd4SVV6emFoWGZVWk9WdnFIcWd4dWNXSkFNRHlFZnVaY011TVB6eklMSEJobFJneEJoNy1UVUlHN293MGJVZGgybUU?oc=5",
-      "published_at": "2026-12-03T01:06:20.000Z"
-    },
     {
       "title": "China hands over military facility to Fiji after Australia pact takes effect - South China Morning Post",
       "source": "South China Morning Post",
@@ -30,39 +18,51 @@
       "published_at": "2026-12-06T08:00:16.000Z"
     },
     {
-      "title": "Australia sends military aircraft to help fight Indonesia fires - AFP.com",
+      "title": "Viasat Wins Contract to Support Australian Military Ground Station - Via Satellite",
+      "source": "Via Satellite",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaDVhUVNEajd2MmZWREVxc1V2cUJ0Z3FBWTJDRTdFT3dNd1paUUgwdlk0UWNmdUZ1bGlaUUxKUlB1WVFHcVYweXFrV0FfWndFMXIwaTFSYkYwLUdFRXkwRlFDX2RyajBLc0RVZzl2Wnl3emt1cEdfdEFtS3hXbDh2QmExUlp0WjlUSWxja0N1cWJEQkpUYnRLbkIzRlZfdmI3VnRJVm9zSFY1VVFFQmdCT3RYUHBSS0M1dGh3WlgxazM4dnU3LTFHUQ?oc=5",
+      "published_at": "2026-12-08T22:43:10.000Z"
+    },
+    {
+      "title": "Australia fears China tested missile for 'weapon of mass destruction': govt documents - AFP.com",
       "source": "AFP.com",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9la0c1TjNSb0pJUlo1NWxKcXpfeHB3S2RETlRYUGZYOXRjbzJzV3pocC0zODNyU0NiR1RNTE1rcll1S3RjamhqZ3Q2NA?oc=5",
-      "published_at": "2026-12-04T20:49:35.000Z"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDhkUE5QNDZRQnhyb1ZXYjZSTlBYUVB1UG1DazJVNFRibXdUZEpOa3V1dEV5a05xSFM5MVdYRVh3Qy1IU3F3eUxCbjRDR1NhRzBmc2J2aXNjLUI1OWpOalhrX0lZclBYNkQ5eVhDckZJSndITzd6cjc4Z1lqUEdDUXcxcmxIZE1aUTV2Q3JzVXhfeER3MTh3dHZHSW5hMGs?oc=5",
+      "published_at": "2026-12-10T03:22:29.000Z"
     },
     {
-      "title": "Armaguard cash transport workers strike across Australia - World Socialist Web Site",
-      "source": "World Socialist Web Site",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IY1RiSElDQmtLdzZCVEdySm5ZSkVOdVM4V1dMYmdlUEZ3TWxBTnRUeG9nYkJTeVhWRS1QQTBFcVA5dzFDYUt6dUFGUi1vNjdOODlFRHlENWdxS0NHV0lUUDVtc1M1UVBK?oc=5",
-      "published_at": "2026-12-04T01:33:12.000Z"
+      "title": "Australian PM hits Trump over tariffs and Iran war oil spike — but not Putin invite - Politico",
+      "source": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3gwOUtpbWhhMTBFX1JfQ3pLZFkzWkQyZTNaSXVycnJUX0xPQllrSWVZNUtpRTB4amtHWmdCN0ppZUVGNFBtV2VUV2c2a2ZwdFdQNEt6OU9wakRUYS1xOGNfQklQdnMtNDlBeXZWUFlMYnotTWNfM2NrV2dpMkdOaExGVjJjeWdEZTgyY2cyYU1qUDdDVmFicVV3RUlkMGlXV2c?oc=5",
+      "published_at": "2026-12-08T12:00:00.000Z"
     },
     {
-      "title": "Australian duo strike gold at world short course swimming championships - The Guardian",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNXRPbVlKYzBwTTA0TVJPTm1laXA4b3Nla3JwMGZsRF9Yb3NHb01CZkEwbjJPMzN0dXJQVnlmNmozVUsweWNSSEx5ZjkwVFBYaHg2Z19oNG8zYkcxNy1vYjB2c3pDV3IwS0hGc0l4VnVEWkJDODN0WEpRWlF2MTNTczA3TkxYZ0xuLVgwcDJ1ancwM0o3Yy1HUjhsTVNrTHdYV0tTaGNEUkpERXpPcmN0a05UZE5Za3Rq?oc=5",
-      "published_at": "2026-12-05T22:54:00.000Z"
+      "title": "US, Australia conduct secretive hypersonic missile tests as China expands military might - Fox News",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOblJLZk9JTEVCSlBjck9Dem5LeHB4c0tuNHhfeTFJdGJjeHRtb19oMENEOUR3aTBvNU9NUnpJdWFmcTVDOXhKU210amYxdFZNMUhMZktWb2xrQ3JDUGpCZFZRUDNWY0Nrc3NsZVQtNUZiaG1iTjR3QWs1X3FQeU9BbmNnb1N4empubDlJX0lUSHczcDR1SGs4bGZ2X2dHa2FQNFFaQWVTdjFHMUlIaHdDX1JuZGjSAboBQVVfeXFMUExVSE9lTm8xNUk2dmNVQ1pkNG4wWjM4U0tCVDNqU2N4ZnVaY082Wi1wZlhOX19FSU9fMlZmRXFHaW5JZ2hkTGlZZVBEVXhJTEtRY00yWGo0eEpsRTRZdlNQbUFqTFhUeUVzaDRfMmF1MzczRUFUNm1lZDRqX0V3Ym12bkFlQWtWanc3OXBha1M2NnBMNm5VWGJUMEpSemFLODZqa0RwUnNNbjEwdEVoNXBnVllvZ1p6eUpB?oc=5",
+      "published_at": "2026-12-09T02:04:52.000Z"
+    },
+    {
+      "title": "Exercise Steel Knight tests military readiness for Australia - fox5sandiego.com",
+      "source": "fox5sandiego.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeWk2VldpTXo0SURHNnpwd2dEZnI2YlpzWHBYVjBGc0hOQVhmOGJCYTIzcHozVWpaM3ZYNHoxbHZoRHdqSW9oODNuNzg2REl3a2htUHp0b2pLaWVGS1dubE1zUllqSk0xb3pfZkJqNGpsdVJidGkxc29mUnE1UHhKdDhOWlBGUFhPYm5FcXdmQmxsVnJGNmNScGhHazZUNzZwSHA4?oc=5",
+      "published_at": "2026-12-09T07:09:47.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-07T12:32:07.235Z",
+      "timestamp": "2026-12-12T10:59:59.618Z",
       "status": "COMPLETED",
-      "durationMs": 20007,
+      "durationMs": 4,
       "message": "Triaged 6 daily news items for Australia (AUS) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (AUS)",
       "role": "country_collector",
-      "timestamp": "2026-12-07T12:32:47.240Z",
+      "timestamp": "2026-12-12T10:59:59.621Z",
       "status": "PROPOSED",
-      "durationMs": 40003,
+      "durationMs": 2,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Australia (AUS): \"Sydney Hyde Park & Town Hall Civic & Labor Marches\" [protest, Scale 2, 15km]. Submitting to Veracity-Checking Auditor."
     }
   ],
@@ -71,7 +71,7 @@
       "id": "aus-sydney-cbd-protest",
       "country_iso": "AUS",
       "country_name": "Australia",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Sydney Hyde Park & Town Hall Civic & Labor Marches",
       "region_name": "New South Wales (Sydney)",
       "lat": -33.873,
@@ -102,27 +102,27 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "As billions flow to deterrence, conflict prevention waits its turn - Lowy Institute",
-          "source": "Lowy Institute",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmd0NDRpdDBEU0xIUTFlbTNhZ0dZQWNDYmJKZk5OTkR2X2ZwMnU4NklsZ3p4blk5a29ocGZQcFU1UHYwV1VGRlJtS2x2TC01ZGhtRUYtSjVRLWxGS1hXY3BzOWhaVi1OYmN5R0kwbDNKbl9mcXVESlNvaTdmUkZDZWdPM0d1ZnBSaGVKZVhscWR0bmUtU0Z3Um9MQVpYZWhDUXVLekxfQnZ2TlUzOEV2Mg?oc=5",
-          "published_at": "2026-12-06T23:52:00.000Z"
-        },
-        {
-          "title": "Victoria Cross: Australian soldier awarded highest military honour for 'acts of gallantry' in Afghanistan - BBC",
-          "source": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrbmY3cjd5QU1oWDJQU3NobXd4SVV6emFoWGZVWk9WdnFIcWd4dWNXSkFNRHlFZnVaY011TVB6eklMSEJobFJneEJoNy1UVUlHN293MGJVZGgybUU?oc=5",
-          "published_at": "2026-12-03T01:06:20.000Z"
-        },
-        {
           "title": "China hands over military facility to Fiji after Australia pact takes effect - South China Morning Post",
           "source": "South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTVAydGNlV3FwdHE5RzN3a1VXUWJ5OW1iYXZ1dUtaeVNNRHYyejUza25yUzFVeGVuVkxIMHhCZEwySGxPWFdsNklQaFhlQkdyS3hIUVp1RHJUSzR2QUtMOGwyWUxvTlo3NE41QVQ3MHJMdU05R3J0Q2hsbjdrNWpOQ0NjUEN2Ni1oaEtjbm9KNU83S0YyT1MxWDVoMWdJVmhtS2hqWEozUUNiY3c5dnRaSEt6Xzl5TEJPY1NxRDR1Q3VSYURaeVg5WTR6R1RHdTltczVoOGl30gHWAUFVX3lxTE5Ka29nUERXZUkyWFBPLXBKN09pSWswNnhBTjMzU0Z6R0hBTGVzMkFtcmFnOTd0R0JwMXpmaVFDM1Q2TzZ2SlFWTFJRdFlXSDhLMmo3NnpMRnNTWkVjNDhIb2hadXM5alI5Mmh3Vk90V3hVOGUwRW40Q05MLUZYZ2lRMFB4aWU0YmtGd3F0SU9wZC1Zc2twNVFqTEFieXJPVWJzcFhvemNOZl9tU2t0enE5SkdGbFFrdi1BekNhNVNmWGZURXlVTkFrMWx1OHJIbEszbHdtbEE?oc=5",
           "published_at": "2026-12-06T08:00:16.000Z"
+        },
+        {
+          "title": "Viasat Wins Contract to Support Australian Military Ground Station - Via Satellite",
+          "source": "Via Satellite",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaDVhUVNEajd2MmZWREVxc1V2cUJ0Z3FBWTJDRTdFT3dNd1paUUgwdlk0UWNmdUZ1bGlaUUxKUlB1WVFHcVYweXFrV0FfWndFMXIwaTFSYkYwLUdFRXkwRlFDX2RyajBLc0RVZzl2Wnl3emt1cEdfdEFtS3hXbDh2QmExUlp0WjlUSWxja0N1cWJEQkpUYnRLbkIzRlZfdmI3VnRJVm9zSFY1VVFFQmdCT3RYUHBSS0M1dGh3WlgxazM4dnU3LTFHUQ?oc=5",
+          "published_at": "2026-12-08T22:43:10.000Z"
+        },
+        {
+          "title": "Australia fears China tested missile for 'weapon of mass destruction': govt documents - AFP.com",
+          "source": "AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDhkUE5QNDZRQnhyb1ZXYjZSTlBYUVB1UG1DazJVNFRibXdUZEpOa3V1dEV5a05xSFM5MVdYRVh3Qy1IU3F3eUxCbjRDR1NhRzBmc2J2aXNjLUI1OWpOalhrX0lZclBYNkQ5eVhDckZJSndITzd6cjc4Z1lqUEdDUXcxcmxIZE1aUTV2Q3JzVXhfeER3MTh3dHZHSW5hMGs?oc=5",
+          "published_at": "2026-12-10T03:22:29.000Z"
         }
       ],
-      "updated_at": "2026-12-07T12:33:32.241Z"
+      "updated_at": "2026-12-12T11:00:44.628Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-12-07T12:33:32.241Z"
+  "updated_at": "2026-12-12T11:00:44.628Z"
 }

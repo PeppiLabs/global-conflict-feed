@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Sudan (SDN)
-**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5
+**Update Date:** 2026-12-11 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Sudan (SDN) on 2026-12-06 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Sudan (SDN) on 2026-12-11 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Khartoum–Omdurman–Bahri Tri-City Urban War Zone (Khartoum State):** `armed_conflict` · Scale Tier 5 · Coverage 60 km (metro_zone) · Duration 1287d (entrenched) — Sustained urban combat across the Nile confluence separating Khartoum, Omdurman, and Khartoum North (Bahri), involving SAF air/artillery strikes and RSF mobile urban units.

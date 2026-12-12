@@ -1,44 +1,68 @@
 {
-  "id": "COD:2026-12-06",
+  "id": "COD:2026-12-11",
   "country_iso": "COD",
   "country_name": "Democratic Republic of the Congo",
-  "update_date": "2026-12-06",
+  "update_date": "2026-12-11",
   "overall_threat_level": 5,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Democratic Republic of the Congo (COD)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Democratic Republic of the Congo (COD) on 2026-12-06 analyzed 2 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Goma–Sake–Masisi M23 Frontline Corridor (North Kivu Province):** `armed_conflict` · Scale Tier 5 · Coverage 95 km (provincial_corridor) · Duration 1670d (entrenched) — Heavy artillery exchanges and hilltop battles around Sake, Masisi, and Lubero between M23 forces and FARDC/Wazalendo units.\n- **Ituri–Beni ADF & CODECO Militia Insurgency Zone (Ituri / Grand Nord Kivu):** `insurgency` · Scale Tier 4 · Coverage 110 km (provincial_corridor) · Duration 2550d (entrenched) — Guerrilla attacks by ADF and CODECO armed groups targeting rural communities and joint FARDC–UPDF Operation Shujaa patrols.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across North Kivu Province, Ituri / Grand Nord Kivu with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Democratic Republic of the Congo (COD)\n**Update Date:** 2026-12-11 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Democratic Republic of the Congo (COD) on 2026-12-11 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Goma–Sake–Masisi M23 Frontline Corridor (North Kivu Province):** `armed_conflict` · Scale Tier 5 · Coverage 95 km (provincial_corridor) · Duration 1670d (entrenched) — Heavy artillery exchanges and hilltop battles around Sake, Masisi, and Lubero between M23 forces and FARDC/Wazalendo units.\n- **Ituri–Beni ADF & CODECO Militia Insurgency Zone (Ituri / Grand Nord Kivu):** `insurgency` · Scale Tier 4 · Coverage 110 km (provincial_corridor) · Duration 2550d (entrenched) — Guerrilla attacks by ADF and CODECO armed groups targeting rural communities and joint FARDC–UPDF Operation Shujaa patrols.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across North Kivu Province, Ituri / Grand Nord Kivu with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Democratic Republic of the Congo Conflict & Security Situation Update",
-      "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/updates?search=Democratic%20Republic%20of%20the%20Congo",
-      "published_at": "2026-12-06T18:01:54.068Z"
+      "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence - UN News",
+      "source": "UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42dWlLazkzal9pSkNGWGh6c2NDcF9KWWJVWjdYTzV1cWFJTndpbkRmTWtPRG92SFZldTZpZ2RtYXAwX1dJdjhqbmt0Z1hUZ0JlVXF0ZnkxRQ?oc=5",
+      "published_at": "2026-12-07T14:20:15.000Z"
     },
     {
-      "title": "Democratic Republic of the Congo Regional Protest & Armed Event Monitor",
-      "source": "ACLED Conflict Watchlist",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-06T18:01:54.068Z"
+      "title": "Democratic Republic of the Congo: Significant escalation of the conflict in eastern DRC - Credendo",
+      "source": "Credendo",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnhrNDhxUXVGbm9QZTcwanFNZFF0Y0F3UGY2UmV3TmhtdFZGbklRcnAwajdEN3VHNVVmSjBzZVdwdDZGNktCZm9wZWwwQVlaY0ROczk3NmVob2ptdUVCNFM1TFU2UzFJSExkLVcwd1p0RzBHVDVlMlh5YWlWVGdwWkI3di1Qdjc0bmw0WWdXNFVOZmN1enQ3UzdicHZ4dFZpR29FSXh5bWpPTUk?oc=5",
+      "published_at": "2026-12-10T07:43:11.000Z"
+    },
+    {
+      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYTd5NXZmLVpVWUxCTVJ1bS1kQ2ozdlRoWUQwaXpYRkVSVUliS3R4UHRuYWpVT2tLLUdFTWl0cFhQLWwwcXlmTVZFZzQ2M1VyZEVYdGxreDdIZEFIMU1kTGd6M28xRFB3Wkt2SjFmaGJDNXBBblRkMS00V3pCQTJUa19xaEFMQmRZX3RzUjN1S0QyR09MLWxkOHNIWGoyVXFzRHY0X0VfM1BycUU10gGyAUFVX3lxTE1EdHlSYkI2Z1NMeWZYUUZIbGZ2VGRBNk9jT0tWS0NHWUpSRVc5NkhYMndRdXVLT2ZTZ19TY3JReEFYdEhBeWlVcHZnZjJfVW9UM2RSY1M5eGRrc1Y1SWYzVjI3elJuaFZ4VExBalpzNFZWeHhPQ0I0OUpCOW4xOVBDZTRYSzNBUFlOOTdxZDJodFhoNjJ1OUxzdjJEWEpTeG02WUNCcHFmcG1VeTVRdGVZNWc?oc=5",
+      "published_at": "2026-12-06T02:05:26.000Z"
+    },
+    {
+      "title": "Democratic Republic of the Congo: Briefing and Consultations : What's In Blue - Security Council Report",
+      "source": "Security Council Report",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRV8xQm8tUHpFSmZHNWM2TVJ3eU16eDYxMXhWVDlhSHVuMFhpS0RqcXB3SS1LRHktelAtZEFlamlUVkZVYmx4RTNwWVZMWXN1eUJMcVVQVm5WZGdYZ1pLajFENVZGdmhnMHJQb1Q0VkxUNXJXTEVJSHBqOUExdmtDVnZ6Y2Znc3RONnhGS0hhTlotUU11ekhOODdjczVYeUN4VERYZFFNdXdrd000dmIyQkpJUXlGeTR5aEFOcEJxTVBzdw?oc=5",
+      "published_at": "2026-12-08T22:03:28.000Z"
+    },
+    {
+      "title": "Kabila's rebels ask Burundi to stay out of DR Congo conflict - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WcnRDZmhNeTNETVc4aWROMDNwTkdNcTV5akN5eFJjUFRuaV83Z3puWHhYMmRlSHhCLTFtM3BhV0luSEZqbFl1X3dlcWVyVXVXTlBnZVRZS01HUG8?oc=5",
+      "published_at": "2026-12-10T14:45:00.000Z"
+    },
+    {
+      "title": "Reuniting families in the Democratic Republic of the Congo - ICRC",
+      "source": "ICRC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYXpBZUpacTZsOGQxejRscW9Ka2dRTmN6U0FING43d05XRl9Ubkd5WlEtSEFueGdBNzZ5dWhHYUhlVjRWNkFnSTVlWl9fbXlLRGZxaVNyRXdMZzYxQjVoNDZmVU45MkhsaUFtQnBScU50Qk9rVENVX2xNbFRDQVByR0hB?oc=5",
+      "published_at": "2026-12-06T16:19:42.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-06T18:02:14.072Z",
+      "timestamp": "2026-12-11T20:29:59.817Z",
       "status": "COMPLETED",
-      "durationMs": 20004,
-      "message": "Triaged 2 daily news items for Democratic Republic of the Congo (COD) covering armed clashes, protests, and regional security developments."
+      "durationMs": 15,
+      "message": "Triaged 6 daily news items for Democratic Republic of the Congo (COD) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (COD)",
       "role": "country_collector",
-      "timestamp": "2026-12-06T18:02:54.081Z",
+      "timestamp": "2026-12-11T20:29:59.821Z",
       "status": "PROPOSED",
-      "durationMs": 40003,
+      "durationMs": 3,
       "message": "Extracted 2 specific conflict/turmoil area(s) for Democratic Republic of the Congo (COD): \"Goma–Sake–Masisi M23 Frontline Corridor\" [armed_conflict, Scale 5, 95km]; \"Ituri–Beni ADF & CODECO Militia Insurgency Zone\" [insurgency, Scale 4, 110km]. Submitting to Veracity-Checking Auditor."
     }
   ],
@@ -47,7 +71,7 @@
       "id": "cod-north-kivu-goma",
       "country_iso": "COD",
       "country_name": "Democratic Republic of the Congo",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-11",
       "title": "Goma–Sake–Masisi M23 Frontline Corridor",
       "region_name": "North Kivu Province",
       "lat": -1.658,
@@ -78,25 +102,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Democratic Republic of the Congo Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Democratic%20Republic%20of%20the%20Congo",
-          "published_at": "2026-12-06T18:01:54.068Z"
+          "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence - UN News",
+          "source": "UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42dWlLazkzal9pSkNGWGh6c2NDcF9KWWJVWjdYTzV1cWFJTndpbkRmTWtPRG92SFZldTZpZ2RtYXAwX1dJdjhqbmt0Z1hUZ0JlVXF0ZnkxRQ?oc=5",
+          "published_at": "2026-12-07T14:20:15.000Z"
         },
         {
-          "title": "Democratic Republic of the Congo Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-06T18:01:54.068Z"
+          "title": "Democratic Republic of the Congo: Significant escalation of the conflict in eastern DRC - Credendo",
+          "source": "Credendo",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnhrNDhxUXVGbm9QZTcwanFNZFF0Y0F3UGY2UmV3TmhtdFZGbklRcnAwajdEN3VHNVVmSjBzZVdwdDZGNktCZm9wZWwwQVlaY0ROczk3NmVob2ptdUVCNFM1TFU2UzFJSExkLVcwd1p0RzBHVDVlMlh5YWlWVGdwWkI3di1Qdjc0bmw0WWdXNFVOZmN1enQ3UzdicHZ4dFZpR29FSXh5bWpPTUk?oc=5",
+          "published_at": "2026-12-10T07:43:11.000Z"
+        },
+        {
+          "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYTd5NXZmLVpVWUxCTVJ1bS1kQ2ozdlRoWUQwaXpYRkVSVUliS3R4UHRuYWpVT2tLLUdFTWl0cFhQLWwwcXlmTVZFZzQ2M1VyZEVYdGxreDdIZEFIMU1kTGd6M28xRFB3Wkt2SjFmaGJDNXBBblRkMS00V3pCQTJUa19xaEFMQmRZX3RzUjN1S0QyR09MLWxkOHNIWGoyVXFzRHY0X0VfM1BycUU10gGyAUFVX3lxTE1EdHlSYkI2Z1NMeWZYUUZIbGZ2VGRBNk9jT0tWS0NHWUpSRVc5NkhYMndRdXVLT2ZTZ19TY3JReEFYdEhBeWlVcHZnZjJfVW9UM2RSY1M5eGRrc1Y1SWYzVjI3elJuaFZ4VExBalpzNFZWeHhPQ0I0OUpCOW4xOVBDZTRYSzNBUFlOOTdxZDJodFhoNjJ1OUxzdjJEWEpTeG02WUNCcHFmcG1VeTVRdGVZNWc?oc=5",
+          "published_at": "2026-12-06T02:05:26.000Z"
         }
       ],
-      "updated_at": "2026-12-06T18:03:39.085Z"
+      "updated_at": "2026-12-11T20:30:44.828Z"
     },
     {
       "id": "cod-ituri-beni",
       "country_iso": "COD",
       "country_name": "Democratic Republic of the Congo",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-11",
       "title": "Ituri–Beni ADF & CODECO Militia Insurgency Zone",
       "region_name": "Ituri / Grand Nord Kivu",
       "lat": 1.564,
@@ -127,21 +157,27 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Democratic Republic of the Congo Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Democratic%20Republic%20of%20the%20Congo",
-          "published_at": "2026-12-06T18:01:54.068Z"
+          "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence - UN News",
+          "source": "UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42dWlLazkzal9pSkNGWGh6c2NDcF9KWWJVWjdYTzV1cWFJTndpbkRmTWtPRG92SFZldTZpZ2RtYXAwX1dJdjhqbmt0Z1hUZ0JlVXF0ZnkxRQ?oc=5",
+          "published_at": "2026-12-07T14:20:15.000Z"
         },
         {
-          "title": "Democratic Republic of the Congo Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-06T18:01:54.068Z"
+          "title": "Democratic Republic of the Congo: Significant escalation of the conflict in eastern DRC - Credendo",
+          "source": "Credendo",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnhrNDhxUXVGbm9QZTcwanFNZFF0Y0F3UGY2UmV3TmhtdFZGbklRcnAwajdEN3VHNVVmSjBzZVdwdDZGNktCZm9wZWwwQVlaY0ROczk3NmVob2ptdUVCNFM1TFU2UzFJSExkLVcwd1p0RzBHVDVlMlh5YWlWVGdwWkI3di1Qdjc0bmw0WWdXNFVOZmN1enQ3UzdicHZ4dFZpR29FSXh5bWpPTUk?oc=5",
+          "published_at": "2026-12-10T07:43:11.000Z"
+        },
+        {
+          "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYTd5NXZmLVpVWUxCTVJ1bS1kQ2ozdlRoWUQwaXpYRkVSVUliS3R4UHRuYWpVT2tLLUdFTWl0cFhQLWwwcXlmTVZFZzQ2M1VyZEVYdGxreDdIZEFIMU1kTGd6M28xRFB3Wkt2SjFmaGJDNXBBblRkMS00V3pCQTJUa19xaEFMQmRZX3RzUjN1S0QyR09MLWxkOHNIWGoyVXFzRHY0X0VfM1BycUU10gGyAUFVX3lxTE1EdHlSYkI2Z1NMeWZYUUZIbGZ2VGRBNk9jT0tWS0NHWUpSRVc5NkhYMndRdXVLT2ZTZ19TY3JReEFYdEhBeWlVcHZnZjJfVW9UM2RSY1M5eGRrc1Y1SWYzVjI3elJuaFZ4VExBalpzNFZWeHhPQ0I0OUpCOW4xOVBDZTRYSzNBUFlOOTdxZDJodFhoNjJ1OUxzdjJEWEpTeG02WUNCcHFmcG1VeTVRdGVZNWc?oc=5",
+          "published_at": "2026-12-06T02:05:26.000Z"
         }
       ],
-      "updated_at": "2026-12-06T18:03:39.085Z"
+      "updated_at": "2026-12-11T20:30:44.828Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-12-06T18:03:39.085Z"
+  "updated_at": "2026-12-11T20:30:44.828Z"
 }

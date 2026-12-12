@@ -1,44 +1,68 @@
 {
-  "id": "HTI:2026-12-06",
+  "id": "HTI:2026-12-11",
   "country_iso": "HTI",
   "country_name": "Haiti",
-  "update_date": "2026-12-06",
+  "update_date": "2026-12-11",
   "overall_threat_level": 4,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Haiti (HTI)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Haiti (HTI) on 2026-12-06 analyzed 2 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance (Ouest Department):** `insurgency` · Scale Tier 4 · Coverage 32 km (metro_zone) · Duration 968d (entrenched) — Urban firefights between the Viv Ansanm armed gang coalition and joint Haitian National Police (PNH) / Multinational Security Support (MSS) forces.\n- **Artibonite Valley Agricultural Corridor Armed Raids (Artibonite Department):** `insurgency` · Scale Tier 3 · Coverage 48 km (provincial_corridor) · Duration 751d (entrenched) — Armed attacks by the Gran Grif gang on Pont-Sondé and neighboring Artibonite Valley towns.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Ouest Department, Artibonite Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Haiti (HTI)\n**Update Date:** 2026-12-11 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Haiti (HTI) on 2026-12-11 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance (Ouest Department):** `insurgency` · Scale Tier 4 · Coverage 32 km (metro_zone) · Duration 968d (entrenched) — Urban firefights between the Viv Ansanm armed gang coalition and joint Haitian National Police (PNH) / Multinational Security Support (MSS) forces.\n- **Artibonite Valley Agricultural Corridor Armed Raids (Artibonite Department):** `insurgency` · Scale Tier 3 · Coverage 48 km (provincial_corridor) · Duration 751d (entrenched) — Armed attacks by the Gran Grif gang on Pont-Sondé and neighboring Artibonite Valley towns.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Ouest Department, Artibonite Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Haiti Conflict & Security Situation Update",
-      "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/updates?search=Haiti",
-      "published_at": "2026-12-06T20:31:54.021Z"
+      "title": "From Seasonal Trends to Early Warning: Leveraging Multi-Year mVAMData to Measure Shock Impacts - Evidence from Haiti, Cameroon, Mozambique and Madagascar (November 2026) - ReliefWeb",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQV01pU2xzd25HenQ5SGdxdEg4QXBjSW9YWlJGWmN5UlE2WlZBbmJPbklIckVGbDZxbGkzVHdXdE5vVFBiVldNN0x2NXhJMHZqbnREbEVNMk4ycFVoUjZKMkRSRHZMc1dFNmg3Q0hiWWhBU09JSzZYX1oyU2xNcWpKYnFDeUFKc1ZXcC00alVneW9LMVNIU1RQckxSNjRwS0x1ZjRZUW9WY0NEa3pYLWRwQi16cDFkYVdSWG9iMHY3ZDlteS1jRkptMWFqUnR6VzdnLVdiZUFvanhzYUpSZzUwMFIwdTM4cFhObDNtYzU2REdCcHVvT2U3ZURSM3hRbFdRcWROUHRsOW5uNjNLTkV6OEhzbTc?oc=5",
+      "published_at": "2026-12-09T08:39:58.000Z"
     },
     {
-      "title": "Haiti Regional Protest & Armed Event Monitor",
-      "source": "ACLED Conflict Watchlist",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-06T20:31:54.021Z"
+      "title": "When water runs dry - Welcome to the United Nations",
+      "source": "Welcome to the United Nations",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UckpveW5mN1lsSVZZZEU4b3VRc29xWXVtZjN4RHNDZndrMTBEdTc2MWFOdzQ0M3Utci1oT3JpdVBZWDZSbzY3eW9EeUdPQjBYMHJmVmc2SGVQck5Xb1FNNWdtUnZ5akhrTnc?oc=5",
+      "published_at": "2026-12-05T06:57:56.000Z"
+    },
+    {
+      "title": "El Salvador can’t afford its war in Haiti, so who’s paying? - People's World",
+      "source": "People's World",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWN4SkFKR2JiVVFFS0lxek05WFppcEJBV05FbjYwZkJWVnZKcFpQZ1lUNUtnSDJOUVhSdng5ZlRiZDM2VWN1M3p0eVhIUjZobGtMaEVJeEdJUjVRc2RHeG1zUDVrOEZ3YzRxdS1KQm4yMlFIZzhzRGRsMVFNbGpjXzhtRmNEeHZleFlIUGVHVGNscm8?oc=5",
+      "published_at": "2026-12-07T20:16:30.000Z"
+    },
+    {
+      "title": "Battle against armed gangs leaves Haitian neighbourhood under siege - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3QtQjd4X2dPSVM1N0hxRFRsOElJQ2s5TG1ERjhzc1hRTGdzUjJTVG4ybEdYMjZUUlNNVEdMTmNWLVp3QjA4bXk2Y3RSRjVoMjhPbW1uR3dTaGpoT19qSnRYVnJkcm1iWE5kU3YwQ3dEaWRBTU5vRGlSZFRENkVtZDFuNGdUSlBrWWtPZ2xmUFVJNXlNV3pMUlRNMF9QUEJwMTQ5YktmSF8tMW1xTnfSAbMBQVVfeXFMUDBOM0ktc0wwbHIwSEYyam1ZRktUZmc1ckFZOHQ3MGNnd1FNeGtLVl9lMGJxZzVsZmREYzVPWVlKRU52QjhuR2N5Z0hYaThVSExiZThGMkJpVUNKMXJzVDAzR245VmRVakJycHltdTNQbks5NDA0Z3JMQm1qTVVMaUJTVWE2alRTNl8yWEFjRDJiRlpzaUk4bldTMXdkWGRmZ1liTjJCRDhRbjUxS1pzVDkwNGc?oc=5",
+      "published_at": "2026-12-11T08:35:12.000Z"
+    },
+    {
+      "title": "Haiti Concludes First Phase of Training Programme For Special Military Unit - Caribbean Today",
+      "source": "Caribbean Today",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSXNkcUR3Rlh4dFRHMnFybVdVdGNUUV9vZDF5Yy03RE16VzJIY2FhOWRCbjNEY3NNMVpPdmwxSllzTjYwT0xRaDZJYnVEQkQ5NW1xZThyZ0dfdmNkMmFGd05KVlRRUW9hSThBTU9pd1VrNDd1OGdlaFpsV1JSU2toZjRTUXc1M2dTSWpEWG0yRHR0d19RWFV2VjNUZHFXWkZYMHphRW9lR09zX1BsWlM0VXZScUE0d2ZpQjVJWmpRa1REZw?oc=5",
+      "published_at": "2026-12-08T15:42:12.000Z"
+    },
+    {
+      "title": "El Salvador action against Haitian gangs spurs hope, raises questions - France 24",
+      "source": "France 24",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaWVNRmRYbzl2Skl3VWxWWktHNFRTbEZLdVc3N01GYUxIbTBPcklMOG9sT1JHZGRqRHVBczFMZzAtdUVCTU1taXNUQnZReGFpLUVDc3BYUG5BUTNIb0FFZkVheGVmU3ZobnQ3dmVkY3Fiek1ZVkQwY2FHbW5yMmJ6cjZodmJzbWpxZlgtM3dJN3Q1RDZHaUpxMGtJQVZoTWE0X1lYa2JDRDI3eVBub19rQnM3a0ZZZw?oc=5",
+      "published_at": "2026-12-04T23:41:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-06T20:32:14.028Z",
+      "timestamp": "2026-12-11T21:59:59.710Z",
       "status": "COMPLETED",
-      "durationMs": 20007,
-      "message": "Triaged 2 daily news items for Haiti (HTI) covering armed clashes, protests, and regional security developments."
+      "durationMs": 9,
+      "message": "Triaged 6 daily news items for Haiti (HTI) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (HTI)",
       "role": "country_collector",
-      "timestamp": "2026-12-06T20:32:54.036Z",
+      "timestamp": "2026-12-11T21:59:59.715Z",
       "status": "PROPOSED",
-      "durationMs": 40002,
+      "durationMs": 4,
       "message": "Extracted 2 specific conflict/turmoil area(s) for Haiti (HTI): \"Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance\" [insurgency, Scale 4, 32km]; \"Artibonite Valley Agricultural Corridor Armed Raids\" [insurgency, Scale 3, 48km]. Submitting to Veracity-Checking Auditor."
     }
   ],
@@ -47,7 +71,7 @@
       "id": "hti-port-au-prince",
       "country_iso": "HTI",
       "country_name": "Haiti",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-11",
       "title": "Port-au-Prince Metropolitan Gang Insurgency & MSS Clearance",
       "region_name": "Ouest Department",
       "lat": 18.547,
@@ -78,25 +102,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Haiti Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Haiti",
-          "published_at": "2026-12-06T20:31:54.021Z"
+          "title": "From Seasonal Trends to Early Warning: Leveraging Multi-Year mVAMData to Measure Shock Impacts - Evidence from Haiti, Cameroon, Mozambique and Madagascar (November 2026) - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQV01pU2xzd25HenQ5SGdxdEg4QXBjSW9YWlJGWmN5UlE2WlZBbmJPbklIckVGbDZxbGkzVHdXdE5vVFBiVldNN0x2NXhJMHZqbnREbEVNMk4ycFVoUjZKMkRSRHZMc1dFNmg3Q0hiWWhBU09JSzZYX1oyU2xNcWpKYnFDeUFKc1ZXcC00alVneW9LMVNIU1RQckxSNjRwS0x1ZjRZUW9WY0NEa3pYLWRwQi16cDFkYVdSWG9iMHY3ZDlteS1jRkptMWFqUnR6VzdnLVdiZUFvanhzYUpSZzUwMFIwdTM4cFhObDNtYzU2REdCcHVvT2U3ZURSM3hRbFdRcWROUHRsOW5uNjNLTkV6OEhzbTc?oc=5",
+          "published_at": "2026-12-09T08:39:58.000Z"
         },
         {
-          "title": "Haiti Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-06T20:31:54.021Z"
+          "title": "When water runs dry - Welcome to the United Nations",
+          "source": "Welcome to the United Nations",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UckpveW5mN1lsSVZZZEU4b3VRc29xWXVtZjN4RHNDZndrMTBEdTc2MWFOdzQ0M3Utci1oT3JpdVBZWDZSbzY3eW9EeUdPQjBYMHJmVmc2SGVQck5Xb1FNNWdtUnZ5akhrTnc?oc=5",
+          "published_at": "2026-12-05T06:57:56.000Z"
+        },
+        {
+          "title": "El Salvador can’t afford its war in Haiti, so who’s paying? - People's World",
+          "source": "People's World",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWN4SkFKR2JiVVFFS0lxek05WFppcEJBV05FbjYwZkJWVnZKcFpQZ1lUNUtnSDJOUVhSdng5ZlRiZDM2VWN1M3p0eVhIUjZobGtMaEVJeEdJUjVRc2RHeG1zUDVrOEZ3YzRxdS1KQm4yMlFIZzhzRGRsMVFNbGpjXzhtRmNEeHZleFlIUGVHVGNscm8?oc=5",
+          "published_at": "2026-12-07T20:16:30.000Z"
         }
       ],
-      "updated_at": "2026-12-06T20:33:31.682Z"
+      "updated_at": "2026-12-11T22:00:44.722Z"
     },
     {
       "id": "hti-artibonite-valley",
       "country_iso": "HTI",
       "country_name": "Haiti",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-11",
       "title": "Artibonite Valley Agricultural Corridor Armed Raids",
       "region_name": "Artibonite Department",
       "lat": 19.146,
@@ -126,21 +156,27 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Haiti Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Haiti",
-          "published_at": "2026-12-06T20:31:54.021Z"
+          "title": "From Seasonal Trends to Early Warning: Leveraging Multi-Year mVAMData to Measure Shock Impacts - Evidence from Haiti, Cameroon, Mozambique and Madagascar (November 2026) - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQV01pU2xzd25HenQ5SGdxdEg4QXBjSW9YWlJGWmN5UlE2WlZBbmJPbklIckVGbDZxbGkzVHdXdE5vVFBiVldNN0x2NXhJMHZqbnREbEVNMk4ycFVoUjZKMkRSRHZMc1dFNmg3Q0hiWWhBU09JSzZYX1oyU2xNcWpKYnFDeUFKc1ZXcC00alVneW9LMVNIU1RQckxSNjRwS0x1ZjRZUW9WY0NEa3pYLWRwQi16cDFkYVdSWG9iMHY3ZDlteS1jRkptMWFqUnR6VzdnLVdiZUFvanhzYUpSZzUwMFIwdTM4cFhObDNtYzU2REdCcHVvT2U3ZURSM3hRbFdRcWROUHRsOW5uNjNLTkV6OEhzbTc?oc=5",
+          "published_at": "2026-12-09T08:39:58.000Z"
         },
         {
-          "title": "Haiti Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-06T20:31:54.021Z"
+          "title": "When water runs dry - Welcome to the United Nations",
+          "source": "Welcome to the United Nations",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UckpveW5mN1lsSVZZZEU4b3VRc29xWXVtZjN4RHNDZndrMTBEdTc2MWFOdzQ0M3Utci1oT3JpdVBZWDZSbzY3eW9EeUdPQjBYMHJmVmc2SGVQck5Xb1FNNWdtUnZ5akhrTnc?oc=5",
+          "published_at": "2026-12-05T06:57:56.000Z"
+        },
+        {
+          "title": "El Salvador can’t afford its war in Haiti, so who’s paying? - People's World",
+          "source": "People's World",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWN4SkFKR2JiVVFFS0lxek05WFppcEJBV05FbjYwZkJWVnZKcFpQZ1lUNUtnSDJOUVhSdng5ZlRiZDM2VWN1M3p0eVhIUjZobGtMaEVJeEdJUjVRc2RHeG1zUDVrOEZ3YzRxdS1KQm4yMlFIZzhzRGRsMVFNbGpjXzhtRmNEeHZleFlIUGVHVGNscm8?oc=5",
+          "published_at": "2026-12-07T20:16:30.000Z"
         }
       ],
-      "updated_at": "2026-12-06T20:33:31.682Z"
+      "updated_at": "2026-12-11T22:00:44.722Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-12-06T20:33:31.682Z"
+  "updated_at": "2026-12-11T22:00:44.722Z"
 }

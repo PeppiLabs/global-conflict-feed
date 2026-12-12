@@ -1,39 +1,33 @@
 {
-  "id": "IRQ:2026-12-07",
+  "id": "IRQ:2026-12-12",
   "country_iso": "IRQ",
   "country_name": "Iraq",
-  "update_date": "2026-12-07",
-  "overall_threat_level": 3,
+  "update_date": "2026-12-12",
+  "overall_threat_level": 2,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Iraq (IRQ)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Iraq (IRQ) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations (Kirkuk & Diyala Governorates):** `insurgency` · Scale Tier 2 · Coverage 30 km (provincial_corridor) · Duration 3217d (entrenched) — Iraqi Security Forces and Counter-Terrorism Service operations clearing ISIS cells in rugged terrain between Kirkuk and Diyala.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Kirkuk & Diyala Governorates with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\") was escalated to the 3-Agent Review Board (`case-irq-mxczjh9z`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Iraq (IRQ)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Iraq (IRQ) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations (Kirkuk & Diyala Governorates):** `insurgency` · Scale Tier 2 · Coverage 30 km (provincial_corridor) · Duration 3217d (entrenched) — Iraqi Security Forces and Counter-Terrorism Service operations clearing ISIS cells in rugged terrain between Kirkuk and Diyala.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Kirkuk & Diyala Governorates with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\") was escalated to the 3-Agent Review Board (`case-irq-mxkhhhbk`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 1,
   "citations": [
     {
-      "title": "Baghdad, Erbil reach agreement on three of four longstanding issues - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRGotR3k3YXZEeTJjbVF2ckd5RGdBbzAzeW1xc0l5LXZ6SW1kRTZzNUtYbV9lNDFJU19VemxkRzZabGNrcEppS0FDMEJlRWNyZzMxQU56NGNBVTZfM0NQc2dpdW9uY2duUngxc0dRQzh0UGZVVV9pYmVaeGlXSmx5N1J3aThyaHBWZHFsY1ZFdFJvTVBlLXlxRWtndWdNY0F0ek1KeWF5ZVlaWFHSAbABQVVfeXFMTTIxQU1TWnhIQUY2MDllMFBuVkx3N0w3QWJFQ3dRZldvaWEwTU4xcXU0NjVxNHozZ0RVREowOWFnYWJGd196Q3RNZnZzcjRqUTZSSWlOeTc4WC11dHNCVWUxMG9YbDZYRDhlYlpNTWhPNnhkZHFKbGpqSDZEdThSOFRZS0Joa3Q5dXpiM09QbFJ3UmlFRU1JR2VRR2NEbkxCS0pnem5jd3A4UDhac3lsdmI?oc=5",
-      "published_at": "2026-12-02T07:20:38.000Z"
+      "title": "Iraq War Veteran Sen. Tammy Duckworth Climbs Capitol Steps to Protest Iran War - C-SPAN",
+      "source": "C-SPAN",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUQzemJoTDdSam5DLWljcG9qOVJDdmJsRnkyb1I2X1NRYXhDV3pmUGRpeC1Db3dOR1RwTkdpTXN3Y29Ba28wS0hPeEU2UjlIMHNobXFHbFh0Nld5QndZc2FvTU9OM2tTenI4d0ZHVW5xSjRaRFFIN2JocVNIZWtfcWZMZEtJcUxFN0tmaUFLMDZ2MXliUjNWdHRoY2tFMU1WMG5UZ0RPMDM0bnJ6YW9OYm5wUVg2RTBrVmg1bVhEQk15WDVfWXQ0X2dnNnY3QUU?oc=5",
+      "published_at": "2026-12-11T19:50:24.000Z"
     },
     {
-      "title": "They left Iraq for a better life. They died on the front lines of Russia's war - NPR",
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGlMVDM0VHpnN3JwcS0yUjdwclFvQVBiMmtMMG1tbVJocFVlMWVEdkFodmp4RWFSS1RPQ2dHTlp6M0wzM2EwZm5mTjF3dUhvUEswY2VZaExmbk9JSU9heDQ2N3hGbkZjWnhkSUhtejlhZ1pZY19hdUF1Mi1hclVaMGp1MEpVRHM?oc=5",
-      "published_at": "2026-12-04T10:00:00.000Z"
+      "title": "Baghdad-Erbil conflict in Iraq in the shadow of the war against Iran - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BbS1raUJZX0FkemJiTkUwSjBFWXlSNkFOSHFqQlR5WDZyQy13MW1jYXJTX3JKVTJMRjRFRXRsU0hUQzhHYzFWZVpSYmFhbl9sbWd4QVJQTlJ3d255YWk0RC1fOVkyV09m?oc=5",
+      "published_at": "2026-12-11T18:02:21.000Z"
     },
     {
-      "title": "Tens of thousands rally in Baghdad as Iraq turns on Iran-backed militias - Iran International",
-      "source": "Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9seng3RzN0a3pkR0FmbjllRXFVRU1PbmFIZTk5TE1PekVZNXlxZDVBSGxGX3d0QjZFR1ZDZjljRTl3aWRXMWlIVkFoaTNDejhscFE?oc=5",
-      "published_at": "2026-12-04T10:39:56.000Z"
-    },
-    {
-      "title": "Afghanistan War | History, Casualties, Combatants, Facts, & Timeline - Britannica",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtS1YtT0hReGlCRnRmMHoybldEOU5wdjZpcFBicDZxelNkLTBQZGtwenp5SzlXUkM0X3hESVdZREZ6Mkg1eUR1b29XZ1FCWEVGMDd0UTFYWkRoSnBG?oc=5",
-      "published_at": "2026-12-01T08:00:00.000Z"
+      "title": "The United States Must Not Abandon Iraq - THE INTERNATIONAL AFFAIRS REVIEW",
+      "source": "THE INTERNATIONAL AFFAIRS REVIEW",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2xyMGdBY25GNXBJelVNV29IdXROb3NrQnRyTEtBS3RjbkF0LVVFV0hvNm4xMnYyQ3lPb1QzZWRZeGJ2UlJZNU5VR0hJX25BVThoY0EyRlI0QlMwcnVDOE1sV1BhNFVsd3laV25vNDZrTF9lYll3QU1vcUVqUEU2RGJUZnR4d1RIbURJ?oc=5",
+      "published_at": "2026-12-08T15:00:48.000Z"
     },
     {
       "title": "Can Iraq see IS coming without the US-led Coalition? - Amwaj.media",
@@ -42,44 +36,50 @@
       "published_at": "2026-12-07T01:23:37.000Z"
     },
     {
-      "title": "What the 2026 Democratic Victory Could Mean for Washington and Baghdad - Foreign Policy in Focus",
-      "source": "Foreign Policy in Focus",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkZ2cTBJdGE3UG00b3BIUkVhZXZET1BoS0U0T003MjFQTWpWeGNPcTlSODhDN1ByRkdGcjZWR01QOVpHMzdEbXB2ZGZGbWR2M2wwMFMyZ3J3QnVFcF9mXzVvVkZESlgwVGs5NEc0VEtpYkJtdWFnWXo0WE1KRnhld1pNTEFYOFpDWW9nZjFQLWZQdw?oc=5",
-      "published_at": "2026-12-02T14:43:49.000Z"
+      "title": "Iraq War - Occupation, Insurgency, Sectarianism - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EUUhENmNPZGpVMkdlX0ZjUjRqVHNOaFJ6dGx6amN3TkFvX3NFZ2VUZFJpQWNEZFhIaWRSVS1uSV9ZM2FWOTY3cEwxOXg2VHFzc0JQNkhwZFVfMzhmMFdhRURyNzZPN1BNTW9tTllOMkRhanJnX1VlcUdrQjJZa28?oc=5",
+      "published_at": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "Senator who lost legs in Iraq walks Capitol steps to protest Trump’s Iran war funding - WKYC",
+      "source": "WKYC",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQaFJLYVFJOVJWOTBRbUkzMnEySlRrYkR3OUFIUkFTVndlZklPUUd6bTA5SVdEbVM2ci0tNTFaNFlQRzBFcHB5N05ZRjNpRjdiSXV1V1dkdklvQkd1VXdlSThXaWNrV2pCQmRWYUl1VnNEekIzRDB3MjJwVG56c3J5WXYwTGNQY0Y0ZFF2SXl6Ymx2REk5MkFNYkpSU3BLU21Gc0ZjTVczaVZvNEZYS1Ftb2FBODI5WEF2NUViZmxXeG1uTlRUdlkxd3BKLTF5OGFCOVl0X3MyS1FBUTEwRkNNSjhDd0xXcUhRa3A1ODRHaXRHRWpTWDF6cXNRRDBFNVRqNkg4Q3c0bUIwVWpCQkY5NA?oc=5",
+      "published_at": "2026-12-11T23:42:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-07T08:02:07.093Z",
+      "timestamp": "2026-12-12T14:00:29.778Z",
       "status": "COMPLETED",
-      "durationMs": 20004,
+      "durationMs": 2,
       "message": "Triaged 6 daily news items for Iraq (IRQ) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (IRQ)",
       "role": "country_collector",
-      "timestamp": "2026-12-07T08:02:47.099Z",
+      "timestamp": "2026-12-12T14:00:29.780Z",
       "status": "PROPOSED",
-      "durationMs": 40003,
-      "message": "Extracted 1 specific conflict/turmoil area(s) for Iraq (IRQ): \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" [insurgency, Scale 3, 52km]. Submitting to Veracity-Checking Auditor."
+      "durationMs": 2,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Iraq (IRQ): \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" [insurgency, Scale 2, 30km]. Submitting to Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "thinking": "\nOkay, so I need to audit the Country Collector Agent's proposed conflict area in Iraq, specifically the Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations. The task is to check if the proposed area aligns with the cited news headlines and determine if there's any methodological issue if forceBoardReview is false.\n\nFirst, I'll look at the proposed area details. It's categorized under \"insurgency\" with a scale level of 3, which is described as Tier 3: Mountain Ridge Airstrikes & CTS Sweeps. The coverage radius is 52 km, and it's an entrenched conflict lasting over a year.\n\nNow, I'll check the news citations provided. The first citation is about Baghdad and Erbil reaching an agreement, which seems more political than a direct conflict area. The second is about Iraqis dying in Russia's war, which doesn't directly relate to the insurgency in Kirkuk. The third is about a rally against Iran-backed militias, which is a protest, not an insurgency. The other citations are about Afghanistan and US Coalition withdrawal, which are different conflicts.\n\nThe proposed area is about Counter-ISIS operations, which are indeed related to insurgency. However, the news citations don't specifically mention the Hamrin Ridge operations. The third citation talks about protests against militias, which could be a different type of conflict, like a political crisis or protest.\n\nI think the main issue is the conflict type classification. The proposed area is labeled as insurgency, but the news mentions protests against militias, which might fall under a different category like \"political_crisis\" or \"protest.\" Also, the scale level and coverage radius might not accurately reflect the current situation if the operations have changed or if the area is more localized.\n\nSo, I should suggest adjusting the conflict type to better fit the news context and maybe recalibrate the scale level and coverage radius to match the actual operations' scope.\n",
-      "timestamp": "2026-12-07T08:03:26.720Z",
+      "thinking": "Auditing \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" against 6 cited news URLs. Checking whether scale_level=2 and coverage_radius_km=30 are strictly proportional to today's documented events.",
+      "timestamp": "2026-12-12T14:01:14.782Z",
       "status": "DISAGREE_ESCALATE",
-      "durationMs": 39621,
-      "message": "[DISPUTE ESCALATION on \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\"] The news citations highlight protests against Iran-backed militias, which fall under 'political_crisis' rather than 'insurgency'. The proposed area's classification does not match the cited context."
+      "durationMs": 45002,
+      "message": "[DISPUTE ESCALATION on \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\"] Veracity Auditor flagged \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
     },
     {
       "speaker": "3-Agent Review Board",
       "role": "review_board",
-      "timestamp": "2026-12-07T08:05:16.727Z",
+      "timestamp": "2026-12-12T14:01:59.792Z",
       "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-irq-mxczjh9z",
+      "reviewCaseId": "case-irq-mxkhhhbk",
       "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" at Scale Tier 2 (30 km radius)."
     }
   ],
@@ -88,7 +88,7 @@
       "id": "irq-kirkuk-hamrin-belt",
       "country_iso": "IRQ",
       "country_name": "Iraq",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations",
       "region_name": "Kirkuk & Diyala Governorates",
       "lat": 34.885,
@@ -115,31 +115,81 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-irq-mxczjh9z",
+      "review_case_id": "case-irq-mxkhhhbk",
       "citations": [
         {
-          "title": "Baghdad, Erbil reach agreement on three of four longstanding issues - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRGotR3k3YXZEeTJjbVF2ckd5RGdBbzAzeW1xc0l5LXZ6SW1kRTZzNUtYbV9lNDFJU19VemxkRzZabGNrcEppS0FDMEJlRWNyZzMxQU56NGNBVTZfM0NQc2dpdW9uY2duUngxc0dRQzh0UGZVVV9pYmVaeGlXSmx5N1J3aThyaHBWZHFsY1ZFdFJvTVBlLXlxRWtndWdNY0F0ek1KeWF5ZVlaWFHSAbABQVVfeXFMTTIxQU1TWnhIQUY2MDllMFBuVkx3N0w3QWJFQ3dRZldvaWEwTU4xcXU0NjVxNHozZ0RVREowOWFnYWJGd196Q3RNZnZzcjRqUTZSSWlOeTc4WC11dHNCVWUxMG9YbDZYRDhlYlpNTWhPNnhkZHFKbGpqSDZEdThSOFRZS0Joa3Q5dXpiM09QbFJ3UmlFRU1JR2VRR2NEbkxCS0pnem5jd3A4UDhac3lsdmI?oc=5",
-          "published_at": "2026-12-02T07:20:38.000Z"
+          "title": "Iraq War Veteran Sen. Tammy Duckworth Climbs Capitol Steps to Protest Iran War - C-SPAN",
+          "source": "C-SPAN",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRUQzemJoTDdSam5DLWljcG9qOVJDdmJsRnkyb1I2X1NRYXhDV3pmUGRpeC1Db3dOR1RwTkdpTXN3Y29Ba28wS0hPeEU2UjlIMHNobXFHbFh0Nld5QndZc2FvTU9OM2tTenI4d0ZHVW5xSjRaRFFIN2JocVNIZWtfcWZMZEtJcUxFN0tmaUFLMDZ2MXliUjNWdHRoY2tFMU1WMG5UZ0RPMDM0bnJ6YW9OYm5wUVg2RTBrVmg1bVhEQk15WDVfWXQ0X2dnNnY3QUU?oc=5",
+          "published_at": "2026-12-11T19:50:24.000Z"
         },
         {
-          "title": "They left Iraq for a better life. They died on the front lines of Russia's war - NPR",
-          "source": "NPR",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRGlMVDM0VHpnN3JwcS0yUjdwclFvQVBiMmtMMG1tbVJocFVlMWVEdkFodmp4RWFSS1RPQ2dHTlp6M0wzM2EwZm5mTjF3dUhvUEswY2VZaExmbk9JSU9heDQ2N3hGbkZjWnhkSUhtejlhZ1pZY19hdUF1Mi1hclVaMGp1MEpVRHM?oc=5",
-          "published_at": "2026-12-04T10:00:00.000Z"
+          "title": "Baghdad-Erbil conflict in Iraq in the shadow of the war against Iran - World Socialist Web Site",
+          "source": "World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BbS1raUJZX0FkemJiTkUwSjBFWXlSNkFOSHFqQlR5WDZyQy13MW1jYXJTX3JKVTJMRjRFRXRsU0hUQzhHYzFWZVpSYmFhbl9sbWd4QVJQTlJ3d255YWk0RC1fOVkyV09m?oc=5",
+          "published_at": "2026-12-11T18:02:21.000Z"
         },
         {
-          "title": "Tens of thousands rally in Baghdad as Iraq turns on Iran-backed militias - Iran International",
-          "source": "Iran International",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9seng3RzN0a3pkR0FmbjllRXFVRU1PbmFIZTk5TE1PekVZNXlxZDVBSGxGX3d0QjZFR1ZDZjljRTl3aWRXMWlIVkFoaTNDejhscFE?oc=5",
-          "published_at": "2026-12-04T10:39:56.000Z"
+          "title": "The United States Must Not Abandon Iraq - THE INTERNATIONAL AFFAIRS REVIEW",
+          "source": "THE INTERNATIONAL AFFAIRS REVIEW",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX2xyMGdBY25GNXBJelVNV29IdXROb3NrQnRyTEtBS3RjbkF0LVVFV0hvNm4xMnYyQ3lPb1QzZWRZeGJ2UlJZNU5VR0hJX25BVThoY0EyRlI0QlMwcnVDOE1sV1BhNFVsd3laV25vNDZrTF9lYll3QU1vcUVqUEU2RGJUZnR4d1RIbURJ?oc=5",
+          "published_at": "2026-12-08T15:00:48.000Z"
         }
       ],
-      "updated_at": "2026-12-07T08:05:16.728Z"
+      "updated_at": "2026-12-12T14:01:59.793Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-irq-mxkhhhbk",
+      "country_iso": "IRQ",
+      "country_name": "Iraq",
+      "conflict_area_id": "irq-kirkuk-hamrin-belt",
+      "conflict_title": "Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations",
+      "update_date": "2026-12-12",
+      "dispute_reason": "Calibration of Scale Level (Tier 2) and Geographic Coverage Radius (30 km) for \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" against daily news citations.",
+      "collector_position": "Proposed \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" (insurgency, Scale Tier 2, 30 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-12T14:01:59.792Z",
+          "message": "Audited 6 primary news URLs for \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-12T14:01:59.792Z",
+          "message": "Geospatial and scale check confirms Scale Tier 2 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-12T14:01:59.792Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" is verified at Scale Tier 2 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations\" at Scale Tier 2 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 2,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 30,
+          "to": 30
+        }
+      },
+      "created_at": "2026-12-12T14:01:59.793Z"
+    },
     {
       "id": "case-irq-mxczjh9z",
       "country_iso": "IRQ",
@@ -191,5 +241,5 @@
       "created_at": "2026-12-07T08:05:16.728Z"
     }
   ],
-  "updated_at": "2026-12-07T08:05:16.728Z"
+  "updated_at": "2026-12-12T14:01:59.793Z"
 }

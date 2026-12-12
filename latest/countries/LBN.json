@@ -1,62 +1,69 @@
 {
-  "id": "LBN:2026-12-06",
+  "id": "LBN:2026-12-12",
   "country_iso": "LBN",
   "country_name": "Lebanon",
-  "update_date": "2026-12-06",
+  "update_date": "2026-12-12",
   "overall_threat_level": 4,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Lebanon (LBN)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Lebanon (LBN) on 2026-12-06 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **South Lebanon Litani–Nabatieh–Tyre Conflict Zone (South & Nabatieh Governorates):** `armed_conflict` · Scale Tier 4 · Coverage 30 km (provincial_corridor) · Duration 1111d (entrenched) — Active artillery, airstrike, and ground engagements across southern Lebanese border districts south of the Litani River.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across South & Nabatieh Governorates with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\") was escalated to the 3-Agent Review Board (`case-lbn-mxc7oi9k`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Lebanon (LBN)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Lebanon (LBN) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **South Lebanon Litani–Nabatieh–Tyre Conflict Zone (South & Nabatieh Governorates):** `armed_conflict` · Scale Tier 4 · Coverage 30 km (provincial_corridor) · Duration 1111d (entrenched) — Active artillery, airstrike, and ground engagements across southern Lebanese border districts south of the Litani River.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across South & Nabatieh Governorates with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Lebanon Conflict & Security Situation Update",
-      "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/updates?search=Lebanon",
-      "published_at": "2026-12-06T19:01:53.889Z"
+      "title": "Lebanon: Two years after conflict, return is not recovery for displaced families - UN News",
+      "source": "UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrRlQzV2NxYVpmSlRDM3B3ZGx0cHhWdzdMWW9uQWtkQUhkR0FtZG1pTXV2a2dCTE14X0dtemFMckZaUkc5V1BvbFBxb2xsTzQ1YzBOejBObw?oc=5",
+      "published_at": "2026-12-07T14:41:30.000Z"
     },
     {
-      "title": "Lebanon Regional Protest & Armed Event Monitor",
-      "source": "ACLED Conflict Watchlist",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-06T19:01:53.889Z"
+      "title": "Why Hezbollah protesters have paralyzed parts of Lebanon for weeks - NBC News",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXJUQ0pBRkdIV21Yb19mbmJuZTFJWVlNN1FBTWZIcnBsTm5LWjhDZURPb3MtNFQ1OGVRWjRyeEFxQzJpdEJWd0kzSHNHckhxYU13MmxVZXB2YUZBS3haV3h5NVBaSS16MDdmR2JHMmhvN2ZVemU1WEo0Znd3OFMyUlpWYU0yX3RRVHM3SHEycFBwU2ZEdkU5aFZXdXlGU1Z2UEUzczJn?oc=5",
+      "published_at": "2026-12-10T12:26:29.000Z"
+    },
+    {
+      "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHVnTXlQY3RwWGU0eXNIdnpsaW50MG53X1JmeEpRT2lEc3RRSUZ3cmMtVTd2Y0dSV2wyeVFNVDVmNGdtLUJOTWJjYlBuU1Nadk5ZenZCby1xNVFxUU5ncTRGdGRmLTFlRHBNc1VKbThLY29lVy1Ec3d6ZUNjYjhDbFdPc2lVMVFzN2JEWm9SUzNTeTFu?oc=5",
+      "published_at": "2026-12-09T11:45:43.000Z"
+    },
+    {
+      "title": "Lebanon takes next step in Hezbollah arms case despite protests - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN0J3UVloUmVhT3BTTDlaY2c4OWhHZGI2SDJSOC1SXzBDUkU5amF5d1RGZEgxNjk0WUlFVjRiMUtrUWF2R0lxNUlDSzVLeVFqcE8wdU85Z3VQV2w1S19lLTF3cjBZcWVBWUFubi13LUtINmtCd0ZNQ2VjV2d4d1laTS1NdUlVNFhUSGJLbzNyeFVYWVJXMTVIRUdibEFaMFQ3czVrWFlkRWpwREF1QTlaQXBRYU8tcGROUkJRODdTZE4?oc=5",
+      "published_at": "2026-12-10T19:10:48.000Z"
+    },
+    {
+      "title": "The New York Times. . Supporters of Hezbollah, the Iran-backed militia in Lebanon, blocked major roads in the capital, Beirut, and called for a nationwide strike on Wednesday. It was part of a greater",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQzl1UjFhbG1yd0pCb0ZmcExQZzlOSkVkUkszcElhZzB5SlBLdElZdWU3ZmN4RDlPWklWUC11SGJlRFAzbTdJYTN0ckRac29tSFRRSHF2VDJUVl9lU19SMmN1VHpTM25kY3BJUnhVVUtrNWRYLVAwREVTNVRKSzNRWklfNW0xcXg1cmlMTTBVN2I2ZGxUY0JBS2l5N1hzQzhNVFczdkxneExOc3NWNnB1Y3VZWTM2OW5NaTZNUllocEd2R3Q0dWJrMkQtN3o3U180UXVLR0xR?oc=5",
+      "published_at": "2026-12-09T18:55:02.000Z"
+    },
+    {
+      "title": "Lebanon's President urges de-escalation after clashes with Hezbollah supporters - Haaretz",
+      "source": "Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWk83NTRXUjVsMTZ2d2JqZkVudXRqU1VYUlRKMC1QcGtyQWVxeTJBMlVUelA0Tmw3NkZLT19NS3p0OGpleDIyaURkQWpNbnBEcFFXMXRjYWx1Z1NwME1vZER2N3VhVUhpRDZqWFUtYzREblZ5VC1fTVJNc1lHQ09vZnBwMlNRSi1xX0ZGMVZGZm94ci16dDZRSUs2b3RMd1plUXBaU29lcExiT3dpSTAwdS1KS0tITWRGUnEwSW4xT3k1V2NBWEhuSjFEMU1SZDQ0VF9vSk9TMGVwazdTLWVoYldZOUtHZ1M3T0ZKLXF1RTVtZVpZM2pHN1UyY2l0YnE3TlBkZERwbzdZZlpZTzV2Y0tBR0U5TTROR0E?oc=5",
+      "published_at": "2026-12-06T14:55:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-06T19:02:13.894Z",
+      "timestamp": "2026-12-12T00:59:59.741Z",
       "status": "COMPLETED",
-      "durationMs": 20005,
-      "message": "Triaged 2 daily news items for Lebanon (LBN) covering armed clashes, protests, and regional security developments."
+      "durationMs": 6,
+      "message": "Triaged 6 daily news items for Lebanon (LBN) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (LBN)",
       "role": "country_collector",
-      "timestamp": "2026-12-06T19:02:53.903Z",
+      "timestamp": "2026-12-12T00:59:59.743Z",
       "status": "PROPOSED",
-      "durationMs": 40003,
-      "message": "Extracted 1 specific conflict/turmoil area(s) for Lebanon (LBN): \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" [armed_conflict, Scale 5, 48km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Lebanon is accurate. The proposed area is the \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone,\" classified as an \"armed_conflict\" with a scale_level of 5, coverage_radius_km of 48, and other parameters. \n\nFirst, I need to check the news citations provided. The first citation is from UN OCHA ReliefWeb, which is a reliable source for conflict and security updates. The second is from ACLED's Conflict Watchlist, which tracks protests and armed events. \n\nLooking at the proposed area, it's described as having active artillery, airstrikes, and ground engagements. The key actors are Hezbollah, Israel Defense Forces (IDF), and UNIFIL/Lebanese Armed Forces. The scale_level is 5, which is high-intensity, and the coverage_radius is 48 km, which seems quite large for a specific conflict zone.\n\nI'm a bit concerned about the scale_level. High-intensity conflicts usually involve major powers and significant military operations. While Hezbollah and IDF are major actors, the intensity might not always be at Tier 5. Maybe it's more appropriate to lower it to Tier 4, which still indicates serious conflict but not the highest level.\n\nAlso, the coverage_radius of 48 km might be too broad. The conflict is concentrated in specific areas like the Litani River region, so a smaller radius, say 30 km, might better reflect the actual affected area without overextending the zone.\n\nThe conflict_type is correctly identified as \"armed_conflict,\" but I should ensure that the activities reported align with this classification. The news sources mention protests and armed events, which might suggest a mix of both, but the primary classification remains armed conflict.\n\nI should also consider the duration. The conflict has been ongoing for over a year, which fits the \"entrenched\" category. However, the scale and coverage might need adjustment based on the specific areas affected.\n\nIn summary, while the proposed area is generally accurate, the scale_level and coverage_radius might be overestimated. Adjusting these could provide a more precise and accurate representation of the conflict zone.\n",
-      "timestamp": "2026-12-06T19:03:32.033Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 38130,
-      "message": "[DISPUTE ESCALATION on \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\"] The proposed scale_level of 5 and coverage_radius_km of 48 may not accurately reflect the localized intensity and extent of the conflict in South Lebanon, as indicated by the news citations. The conflict appears to be concentrated in specific areas rather than spanning a broad radius."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-06T19:05:22.040Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-lbn-mxc7oi9k",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" at Scale Tier 4 (30 km radius)."
+      "durationMs": 2,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Lebanon (LBN): \"South Lebanon Litani–Nabatieh–Tyre Conflict Zone\" [armed_conflict, Scale 4, 30km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -64,7 +71,7 @@
       "id": "lbn-south-litani",
       "country_iso": "LBN",
       "country_name": "Lebanon",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-12",
       "title": "South Lebanon Litani–Nabatieh–Tyre Conflict Zone",
       "region_name": "South & Nabatieh Governorates",
       "lat": 33.27,
@@ -95,19 +102,25 @@
       "review_case_id": "case-lbn-mxc7oi9k",
       "citations": [
         {
-          "title": "Lebanon Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Lebanon",
-          "published_at": "2026-12-06T19:01:53.889Z"
+          "title": "Lebanon: Two years after conflict, return is not recovery for displaced families - UN News",
+          "source": "UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrRlQzV2NxYVpmSlRDM3B3ZGx0cHhWdzdMWW9uQWtkQUhkR0FtZG1pTXV2a2dCTE14X0dtemFMckZaUkc5V1BvbFBxb2xsTzQ1YzBOejBObw?oc=5",
+          "published_at": "2026-12-07T14:41:30.000Z"
         },
         {
-          "title": "Lebanon Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-06T19:01:53.889Z"
+          "title": "Why Hezbollah protesters have paralyzed parts of Lebanon for weeks - NBC News",
+          "source": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQXJUQ0pBRkdIV21Yb19mbmJuZTFJWVlNN1FBTWZIcnBsTm5LWjhDZURPb3MtNFQ1OGVRWjRyeEFxQzJpdEJWd0kzSHNHckhxYU13MmxVZXB2YUZBS3haV3h5NVBaSS16MDdmR2JHMmhvN2ZVemU1WEo0Znd3OFMyUlpWYU0yX3RRVHM3SHEycFBwU2ZEdkU5aFZXdXlGU1Z2UEUzczJn?oc=5",
+          "published_at": "2026-12-10T12:26:29.000Z"
+        },
+        {
+          "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government - The New York Times",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHVnTXlQY3RwWGU0eXNIdnpsaW50MG53X1JmeEpRT2lEc3RRSUZ3cmMtVTd2Y0dSV2wyeVFNVDVmNGdtLUJOTWJjYlBuU1Nadk5ZenZCby1xNVFxUU5ncTRGdGRmLTFlRHBNc1VKbThLY29lVy1Ec3d6ZUNjYjhDbFdPc2lVMVFzN2JEWm9SUzNTeTFu?oc=5",
+          "published_at": "2026-12-09T11:45:43.000Z"
         }
       ],
-      "updated_at": "2026-12-06T19:05:22.041Z"
+      "updated_at": "2026-12-12T01:00:44.750Z"
     }
   ],
   "review_board_cases": [
@@ -162,5 +175,5 @@
       "created_at": "2026-12-06T19:05:22.041Z"
     }
   ],
-  "updated_at": "2026-12-06T19:05:22.041Z"
+  "updated_at": "2026-12-12T01:00:44.750Z"
 }

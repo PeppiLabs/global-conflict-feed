@@ -1,86 +1,69 @@
 {
-  "id": "ETH:2026-12-06",
+  "id": "ETH:2026-12-11",
   "country_iso": "ETH",
   "country_name": "Ethiopia",
-  "update_date": "2026-12-06",
+  "update_date": "2026-12-11",
   "overall_threat_level": 4,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ethiopia (ETH)\n**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Ethiopia (ETH) on 2026-12-06 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Western & Southern Oromia (Wellega–Guji) Insurgency Belt (Oromia Region):** `insurgency` · Scale Tier 3 · Coverage 30 km (provincial_corridor) · Duration 2838d (entrenched) — Asymmetric clashes between federal/regional forces and the Oromo Liberation Army (OLA) in western Oromia.\n- **Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict (Amhara Region):** `insurgency` · Scale Tier 4 · Coverage 95 km (multi_region) · Duration 1176d (entrenched) — Widespread armed clashes between federal ENDF troops and decentralized Fano militia formations across Amhara towns and rural highways.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Oromia Region, Amhara Region with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Western & Southern Oromia (Wellega–Guji) Insurgency Belt\") was escalated to the 3-Agent Review Board (`case-eth-mxc9tl27`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Ethiopia (ETH)\n**Update Date:** 2026-12-11 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Ethiopia (ETH) on 2026-12-11 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict (Amhara Region):** `insurgency` · Scale Tier 4 · Coverage 95 km (multi_region) · Duration 1176d (entrenched) — Widespread armed clashes between federal ENDF troops and decentralized Fano militia formations across Amhara towns and rural highways.\n- **Western & Southern Oromia (Wellega–Guji) Insurgency Belt (Oromia Region):** `insurgency` · Scale Tier 3 · Coverage 30 km (provincial_corridor) · Duration 2838d (entrenched) — Asymmetric clashes between federal/regional forces and the Oromo Liberation Army (OLA) in western Oromia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Amhara Region, Oromia Region with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Conflict in Ethiopia | Global Conflict Tracker - Council on Foreign Relations",
-      "source": "Council on Foreign Relations",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
-      "published_at": "2026-12-03T14:00:00.000Z"
+      "title": "Wing Loong III UAVs observed in Ethiopia - The International Institute for Strategic Studies",
+      "source": "The International Institute for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVF2V2gzbUF2WGtVZUFIZHoxdnd1QWdad2xtZnJFbVBFb2RHNVJLMUNCdjloUmpKbGx6YTM5LUViblFPLXZDQmtTLWZuRVZwWlJXbTdlRUlhdXVlYVNfNVVna0ZsdE5jS0pMeVU2M0J4elZ6bzRTOXdTdkgzdmtYeTkzblR3R0NSWFhTSDREUngtSHg0VVdsRXFndDJZc2x6elM1WGxB?oc=5",
+      "published_at": "2026-12-07T17:15:56.000Z"
     },
     {
-      "title": "Drone strike hits Ethiopian army base in northern Amhara - Arab News",
-      "source": "Arab News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEF4MUVVaGx2Q1QxZXFBdlZsUzZtUl9qVzhMYmplcTk0dFZQeTh6cWhCTzRFUTJpWmtBbzUwZk1pbGtLV2ZxREltUERHbFYteS11MlcxYUdnYVg4N0FFVDJjLW5PZlNLNzZWRnZOM09LZVBUY3lYdjhFY3A3Vmt6TDNrTk80TVJ3MFlxQ25nM0dpMG9Ya2MzS1ZmSQ?oc=5",
-      "published_at": "2026-11-30T12:36:36.000Z"
+      "title": "Ethiopia-Eritrea Tensions Could Raise Red Sea Shipping Costs - Global Finance Magazine",
+      "source": "Global Finance Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPak9VVXJ5eUg2cTg2ZUZLN0VXbVA5SF9nUHBaOFFtVEFtd2xoOFE0YkRrSXJ6MTNIU2cxaGcwVnRpck9CVXpMM2Rmd2lqUDV4cXE4UVp4ZGhIVXdSSGJHV0pSMGNqZ0hSMEtpSy1obXo1WlN6LWRUdUYwM1FlWjZGN3pxQVh1Tk91?oc=5",
+      "published_at": "2026-12-07T06:00:00.000Z"
     },
     {
-      "title": "Video of Ethiopians burning Somali flag amid border clashes is an AI fake - AFP Fact Check",
-      "source": "AFP Fact Check",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSFdmSmRxRF9pT3VMZnBheW04LVpJdUlYMjBMUk1sbUhMQ2VjSnAwSlV6aHN3cUMyYXA4Y3BTWm12MVlGZ3lNWUY4UWUzdjltZV9RY1UtUzE?oc=5",
-      "published_at": "2026-12-04T12:37:42.000Z"
-    },
-    {
-      "title": "Preventing A Third Ethiopia–Eritrea War Through Regional Diplomacy And Dialogue - The Organization for World Peace",
-      "source": "The Organization for World Peace",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZFhDTEdibk1sQzlHaWZ0azF3R0VEQ1BQQXV6dEk0NVZxaDRhdW12YVJDRHZEVHAzLUw0bVpDSzYyRmR1Uk8tUXdpY2hGeElrLU14Y3hrQm5BbjBSYjZOa2k0SGl0dkhVOWw5bUNZazRVQkxMZnVSOFNFc2ktbXpMUUVkV1YwQ0l2ZGJJU3FCN2I4WW8wdWtNc3YtT01faW53ZnJobjhrMzRxRmM?oc=5",
-      "published_at": "2026-12-04T20:33:04.000Z"
-    },
-    {
-      "title": "Defining Ethiopia’s Role in Ending the War in Sudan - Middle East Forum",
-      "source": "Middle East Forum",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmNIdUNJZTY5WHBlaHVWREpVOVU4MmxGVnBFdjgwZXlXNG9ycEhqMlNKTWp4OHdEVTBtTnBXVXJaa2ZkaVBzU2EzdVdhQTQ1U0JJUy1HUll0TEo2NURrRGNMZlJfT2QxLTFhdHpvbG8zWksxZUtGNUswLVlYb2RKYzBJdjB2QUk2cV91b1VFVDc?oc=5",
-      "published_at": "2026-12-06T11:03:25.000Z"
-    },
-    {
-      "title": "Ethiopia War Security Review, December 1, 2026 - Critical Threats",
+      "title": "Ethiopia War Security Review, December 8, 2026 - Critical Threats",
       "source": "Critical Threats",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeE50czRYdDlFaWVON3ZhY2xtZHBZNUNld0pZS3MwYW5CZ1pIZWgycVJ0bVdhYmpmVmdScE9NTEV6SUlfMTF0dHVwM0lXeHJ4d29wT2RkdE9mUkEzSWVmWmxsNzg1WVJiNGNnNkRzbmRfVDBieUw1VktVNk1ULWJmVThCd2tOdC1ScjBR?oc=5",
-      "published_at": "2026-12-02T09:28:38.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcXp6OXVrUWJFQjJDSVN3NmhiakZYQnZ6dnlDd3ZCcUhYRnFIT2ItUGxTWmVmUTg1bV9Ta3ZsSlR6eUdRR2xoZmlUV1UxckhvWVZwbk9ZckxHZGVHUWtTUDFobUFxaFVhNVVMc3VLUXlmMUh5cFVqTk1zTy1hQUxzdFJNRnR0VXN5MmVF?oc=5",
+      "published_at": "2026-12-09T01:16:10.000Z"
+    },
+    {
+      "title": "Eritreans flee to the mountains as military call-up intensifies - BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lUXhQd2E0QkRlQUZHMXg1TG90bXJXVUxOZjdKcFgtM3BiZVFnZW1oV19lZzh3OXEwdlNJQnBtNUlQNHhUYS00WVlGUE8xRTNTZ3BRQU9kbGFvLXc?oc=5",
+      "published_at": "2026-12-11T18:56:18.000Z"
+    },
+    {
+      "title": "Ethiopia: Unlawful Shelling Kills Civilians in Southern Tigray - Human Rights Watch",
+      "source": "Human Rights Watch",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV0ZPbjZqY05hRGh2ZHdRaEtzZXNGZkVyVzNHblJ2bjZpU1BqYS1pelBuQ2NMZ2ZsM1lpQzVkZTlYNk5sMmsxX2xEdEZnMVJlVzdCUjFrNjFTV01IVzBlZjJtNnIwYWxJb0NBYVgyb1FZRzhWZlZwRjRkXzEycG1TbUdjTENnbHJ6WEtLbkJaRTZxbHVoWlBEVGZWSThJUQ?oc=5",
+      "published_at": "2026-12-11T05:01:00.000Z"
+    },
+    {
+      "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUpmS1NSWlJONzM1dlFPVWxXRTBZRTlpTzV1d2NLcDIzOGtZNy1LNE9JcUNZMWdCeXpBTkxjZHcyclBpeGlPT1AxSjZtLWlONEJIdFBDbWJ3eFJNMk5zNlZ3S3lJZHJUb0hCb19EOGFMVXBrSHV4UVBYMHc4a1NUVkdXQjhhQlBEUjMwbmNVbEVkOFRSRUZuWm9jS3dBR0pfakw4c01Vbk01QklOWmdKWUtmTEhPdjjSAbwBQVVfeXFMUHQxZVBHblN1QXZrNk1zanBXWVpEVERnYUlfRTJPSE8xMTVSMTBxMnVjRU5RQjctRWdBTmRtQ2ZzR3NlVnBxaXlzNW5CVGlFdW9mRmpBay1MWkRqN1RNUUNic1piT1Y4TjN2RVU0QVpWVWFMT1dNMDJpOHhxNElkZ2pLdmdaOU5XQ2xUbGJMX09pSnZmUDBQMElsZVlNbUpJMm1jWkFyck9odjhZbXRoSWI5UzV0OUxrY1pJWWo?oc=5",
+      "published_at": "2026-12-11T17:30:40.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-06T20:02:06.968Z",
+      "timestamp": "2026-12-11T21:29:59.809Z",
       "status": "COMPLETED",
-      "durationMs": 20005,
+      "durationMs": 5,
       "message": "Triaged 6 daily news items for Ethiopia (ETH) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (ETH)",
       "role": "country_collector",
-      "timestamp": "2026-12-06T20:02:46.973Z",
+      "timestamp": "2026-12-11T21:29:59.811Z",
       "status": "PROPOSED",
-      "durationMs": 40002,
-      "message": "Extracted 2 specific conflict/turmoil area(s) for Ethiopia (ETH): \"Western & Southern Oromia (Wellega–Guji) Insurgency Belt\" [insurgency, Scale 4, 80km]; \"Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict\" [insurgency, Scale 4, 95km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Ethiopia is accurate. The proposed area is in the Western and Southern Oromia (Wellega–Guji) region, classified as an insurgency belt with the conflict type being insurgency. The scale level is set to 4, which means it's a Tier 4 conflict involving rural guerrilla clashes and displacement. The coverage radius is 80 km, and the duration is over four years, categorized as entrenched.\n\nLooking at the news citations provided, the first one from the Council on Foreign Relations talks about the conflict in Ethiopia, mentioning the Oromo Liberation Army (OLA) and asymmetric clashes. That seems to align with the proposed area. The second citation is about a drone strike in northern Amhara, which is a different region, so it doesn't directly support the proposed area. The third citation is about a fake video involving the Somali flag, which also doesn't relate to the Oromia region.\n\nThe fourth and fifth citations discuss Ethiopia's role in regional diplomacy and Sudan, which again don't directly tie into the insurgency in Oromia. The sixth citation is a security review from December 1, 2026, which might be relevant but isn't provided in detail here.\n\nI'm concerned that the coverage radius of 80 km might be too broad. The proposed area is in a specific region, so a smaller radius might better capture the localized insurgency. Also, the scale level is set to 4, but if the conflict is more localized and not widespread across the entire 80 km radius, maybe a lower scale level would be more accurate. \n\nThe conflict type is insurgency, which fits because it's between federal/regional forces and the OLA. However, the coverage area might be overestimated, leading to potential overclassification. The suggested adjustment would be to reduce the coverage radius to 30 km and lower the scale level to 3, indicating more localized and less intense clashes. This would better reflect the specific insurgency in the Oromia region without overextending the area.\n",
-      "timestamp": "2026-12-06T20:03:28.169Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 41196,
-      "message": "[DISPUTE ESCALATION on \"Western & Southern Oromia (Wellega–Guji) Insurgency Belt\"] The news citations focus on specific regions like Oromia and Amhara, suggesting localized conflicts rather than a broad 80 km radius. Adjusting the radius to 30 km would better reflect the localized nature of the insurgency."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-06T20:05:18.175Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-eth-mxc9tl27",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Western & Southern Oromia (Wellega–Guji) Insurgency Belt\" at Scale Tier 3 (30 km radius)."
+      "durationMs": 2,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Ethiopia (ETH): \"Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict\" [insurgency, Scale 4, 95km]; \"Western & Southern Oromia (Wellega–Guji) Insurgency Belt\" [insurgency, Scale 3, 30km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "eth-amhara-gondar-gojjam",
       "country_iso": "ETH",
       "country_name": "Ethiopia",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-11",
       "title": "Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict",
       "region_name": "Amhara Region",
       "lat": 11.6,
@@ -118,31 +101,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Conflict in Ethiopia | Global Conflict Tracker - Council on Foreign Relations",
-          "source": "Council on Foreign Relations",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
-          "published_at": "2026-12-03T14:00:00.000Z"
+          "title": "Wing Loong III UAVs observed in Ethiopia - The International Institute for Strategic Studies",
+          "source": "The International Institute for Strategic Studies",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVF2V2gzbUF2WGtVZUFIZHoxdnd1QWdad2xtZnJFbVBFb2RHNVJLMUNCdjloUmpKbGx6YTM5LUViblFPLXZDQmtTLWZuRVZwWlJXbTdlRUlhdXVlYVNfNVVna0ZsdE5jS0pMeVU2M0J4elZ6bzRTOXdTdkgzdmtYeTkzblR3R0NSWFhTSDREUngtSHg0VVdsRXFndDJZc2x6elM1WGxB?oc=5",
+          "published_at": "2026-12-07T17:15:56.000Z"
         },
         {
-          "title": "Drone strike hits Ethiopian army base in northern Amhara - Arab News",
-          "source": "Arab News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEF4MUVVaGx2Q1QxZXFBdlZsUzZtUl9qVzhMYmplcTk0dFZQeTh6cWhCTzRFUTJpWmtBbzUwZk1pbGtLV2ZxREltUERHbFYteS11MlcxYUdnYVg4N0FFVDJjLW5PZlNLNzZWRnZOM09LZVBUY3lYdjhFY3A3Vmt6TDNrTk80TVJ3MFlxQ25nM0dpMG9Ya2MzS1ZmSQ?oc=5",
-          "published_at": "2026-11-30T12:36:36.000Z"
+          "title": "Ethiopia-Eritrea Tensions Could Raise Red Sea Shipping Costs - Global Finance Magazine",
+          "source": "Global Finance Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPak9VVXJ5eUg2cTg2ZUZLN0VXbVA5SF9nUHBaOFFtVEFtd2xoOFE0YkRrSXJ6MTNIU2cxaGcwVnRpck9CVXpMM2Rmd2lqUDV4cXE4UVp4ZGhIVXdSSGJHV0pSMGNqZ0hSMEtpSy1obXo1WlN6LWRUdUYwM1FlWjZGN3pxQVh1Tk91?oc=5",
+          "published_at": "2026-12-07T06:00:00.000Z"
         },
         {
-          "title": "Video of Ethiopians burning Somali flag amid border clashes is an AI fake - AFP Fact Check",
-          "source": "AFP Fact Check",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSFdmSmRxRF9pT3VMZnBheW04LVpJdUlYMjBMUk1sbUhMQ2VjSnAwSlV6aHN3cUMyYXA4Y3BTWm12MVlGZ3lNWUY4UWUzdjltZV9RY1UtUzE?oc=5",
-          "published_at": "2026-12-04T12:37:42.000Z"
+          "title": "Ethiopia War Security Review, December 8, 2026 - Critical Threats",
+          "source": "Critical Threats",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcXp6OXVrUWJFQjJDSVN3NmhiakZYQnZ6dnlDd3ZCcUhYRnFIT2ItUGxTWmVmUTg1bV9Ta3ZsSlR6eUdRR2xoZmlUV1UxckhvWVZwbk9ZckxHZGVHUWtTUDFobUFxaFVhNVVMc3VLUXlmMUh5cFVqTk1zTy1hQUxzdFJNRnR0VXN5MmVF?oc=5",
+          "published_at": "2026-12-09T01:16:10.000Z"
         }
       ],
-      "updated_at": "2026-12-06T20:05:18.175Z"
+      "updated_at": "2026-12-11T21:30:44.816Z"
     },
     {
       "id": "eth-oromia-wellega",
       "country_iso": "ETH",
       "country_name": "Ethiopia",
-      "update_date": "2026-12-06",
+      "update_date": "2026-12-11",
       "title": "Western & Southern Oromia (Wellega–Guji) Insurgency Belt",
       "region_name": "Oromia Region",
       "lat": 9.09,
@@ -167,30 +150,30 @@
         "ENDF / Oromia Regional Forces",
         "Oromo Liberation Army (OLA)"
       ],
-      "verification_status": "BOARD_MODIFIED",
-      "veracity_score": 0.94,
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
       "review_case_id": "case-eth-mxc9tl27",
       "citations": [
         {
-          "title": "Conflict in Ethiopia | Global Conflict Tracker - Council on Foreign Relations",
-          "source": "Council on Foreign Relations",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
-          "published_at": "2026-12-03T14:00:00.000Z"
+          "title": "Wing Loong III UAVs observed in Ethiopia - The International Institute for Strategic Studies",
+          "source": "The International Institute for Strategic Studies",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVF2V2gzbUF2WGtVZUFIZHoxdnd1QWdad2xtZnJFbVBFb2RHNVJLMUNCdjloUmpKbGx6YTM5LUViblFPLXZDQmtTLWZuRVZwWlJXbTdlRUlhdXVlYVNfNVVna0ZsdE5jS0pMeVU2M0J4elZ6bzRTOXdTdkgzdmtYeTkzblR3R0NSWFhTSDREUngtSHg0VVdsRXFndDJZc2x6elM1WGxB?oc=5",
+          "published_at": "2026-12-07T17:15:56.000Z"
         },
         {
-          "title": "Drone strike hits Ethiopian army base in northern Amhara - Arab News",
-          "source": "Arab News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEF4MUVVaGx2Q1QxZXFBdlZsUzZtUl9qVzhMYmplcTk0dFZQeTh6cWhCTzRFUTJpWmtBbzUwZk1pbGtLV2ZxREltUERHbFYteS11MlcxYUdnYVg4N0FFVDJjLW5PZlNLNzZWRnZOM09LZVBUY3lYdjhFY3A3Vmt6TDNrTk80TVJ3MFlxQ25nM0dpMG9Ya2MzS1ZmSQ?oc=5",
-          "published_at": "2026-11-30T12:36:36.000Z"
+          "title": "Ethiopia-Eritrea Tensions Could Raise Red Sea Shipping Costs - Global Finance Magazine",
+          "source": "Global Finance Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPak9VVXJ5eUg2cTg2ZUZLN0VXbVA5SF9nUHBaOFFtVEFtd2xoOFE0YkRrSXJ6MTNIU2cxaGcwVnRpck9CVXpMM2Rmd2lqUDV4cXE4UVp4ZGhIVXdSSGJHV0pSMGNqZ0hSMEtpSy1obXo1WlN6LWRUdUYwM1FlWjZGN3pxQVh1Tk91?oc=5",
+          "published_at": "2026-12-07T06:00:00.000Z"
         },
         {
-          "title": "Video of Ethiopians burning Somali flag amid border clashes is an AI fake - AFP Fact Check",
-          "source": "AFP Fact Check",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSFdmSmRxRF9pT3VMZnBheW04LVpJdUlYMjBMUk1sbUhMQ2VjSnAwSlV6aHN3cUMyYXA4Y3BTWm12MVlGZ3lNWUY4UWUzdjltZV9RY1UtUzE?oc=5",
-          "published_at": "2026-12-04T12:37:42.000Z"
+          "title": "Ethiopia War Security Review, December 8, 2026 - Critical Threats",
+          "source": "Critical Threats",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcXp6OXVrUWJFQjJDSVN3NmhiakZYQnZ6dnlDd3ZCcUhYRnFIT2ItUGxTWmVmUTg1bV9Ta3ZsSlR6eUdRR2xoZmlUV1UxckhvWVZwbk9ZckxHZGVHUWtTUDFobUFxaFVhNVVMc3VLUXlmMUh5cFVqTk1zTy1hQUxzdFJNRnR0VXN5MmVF?oc=5",
+          "published_at": "2026-12-09T01:16:10.000Z"
         }
       ],
-      "updated_at": "2026-12-06T20:05:18.175Z"
+      "updated_at": "2026-12-11T21:30:44.816Z"
     }
   ],
   "review_board_cases": [
@@ -245,5 +228,5 @@
       "created_at": "2026-12-06T20:05:18.175Z"
     }
   ],
-  "updated_at": "2026-12-06T20:05:18.175Z"
+  "updated_at": "2026-12-11T21:30:44.816Z"
 }

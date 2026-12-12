@@ -189,41 +189,6 @@
     </Placemark>
 
     <Placemark>
-      <name>Kursk–Belgorod Cross-Border Mechanized &amp; UAV Sector [RUS · S5 · 75km]</name>
-      <styleUrl>#style-armed_conflict-outer</styleUrl>
-      <MultiGeometry>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>35.271,51.191,0</coordinates>
-        </Point>
-        <Polygon>
-          <tessellate>1</tessellate>
-          <altitudeMode>clampToGround</altitudeMode>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>35.271,51.8655,0 35.4418,51.8571,0 35.6083,51.832,0 35.7661,51.7909,0 35.9112,51.7349,0 36.0399,51.6654,0 36.1492,51.5842,0 36.2363,51.4933,0 36.2991,51.3949,0 36.3363,51.2917,0 36.3471,51.1861,0 36.3315,51.0807,0 36.2899,50.9781,0 36.2235,50.8809,0 36.1342,50.7913,0 36.0242,50.7116,0 35.8962,50.6436,0 35.7533,50.589,0 35.599,50.5491,0 35.437,50.5247,0 35.271,50.5165,0 35.105,50.5247,0 34.943,50.5491,0 34.7887,50.589,0 34.6458,50.6436,0 34.5178,50.7116,0 34.4078,50.7913,0 34.3185,50.8809,0 34.2521,50.9781,0 34.2105,51.0807,0 34.1949,51.1861,0 34.2057,51.2917,0 34.2429,51.3949,0 34.3057,51.4933,0 34.3928,51.5842,0 34.5021,51.6654,0 34.6308,51.7349,0 34.7759,51.7909,0 34.9337,51.832,0 35.1002,51.8571,0 35.271,51.8655,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </MultiGeometry>
-    </Placemark>
-    <Placemark>
-      <name>Kursk–Belgorod Cross-Border Mechanized &amp; UAV Sector (Core)</name>
-      <styleUrl>#style-armed_conflict-core</styleUrl>
-      <Polygon>
-        <tessellate>1</tessellate>
-        <altitudeMode>clampToGround</altitudeMode>
-        <outerBoundaryIs>
-          <LinearRing>
-            <tessellate>1</tessellate>
-            <coordinates>35.271,51.4473,0 35.3512,51.4424,0 35.4283,51.4277,0 35.4993,51.4039,0 35.5613,51.3719,0 35.6121,51.3329,0 35.6496,51.2885,0 35.6725,51.2403,0 35.68,51.1903,0 35.6717,51.1403,0 35.648,51.0923,0 35.61,51.0481,0 35.559,51.0094,0 35.4972,50.9777,0 35.4267,50.9541,0 35.3504,50.9396,0 35.271,50.9347,0 35.1916,50.9396,0 35.1153,50.9541,0 35.0448,50.9777,0 34.983,51.0094,0 34.932,51.0481,0 34.894,51.0923,0 34.8703,51.1403,0 34.862,51.1903,0 34.8695,51.2403,0 34.8924,51.2885,0 34.9299,51.3329,0 34.9807,51.3719,0 35.0427,51.4039,0 35.1137,51.4277,0 35.1908,51.4424,0 35.271,51.4473,0</coordinates>
-          </LinearRing>
-        </outerBoundaryIs>
-      </Polygon>
-    </Placemark>
-
-    <Placemark>
       <name>Nairobi CBD Civic Accountability &amp; Healthcare Funding Protest [KEN · S5 · 10km]</name>
       <styleUrl>#style-protest-outer</styleUrl>
       <MultiGeometry>
@@ -813,6 +778,41 @@
           <LinearRing>
             <tessellate>1</tessellate>
             <coordinates>-72.339,18.6564,0 -72.3165,18.6543,0 -72.2948,18.648,0 -72.2749,18.6379,0 -72.2574,18.6243,0 -72.2431,18.6077,0 -72.2324,18.5888,0 -72.2259,18.5683,0 -72.2237,18.547,0 -72.2259,18.5256,0 -72.2325,18.5051,0 -72.2431,18.4862,0 -72.2575,18.4697,0 -72.2749,18.4561,0 -72.2949,18.446,0 -72.3165,18.4397,0 -72.339,18.4376,0 -72.3615,18.4397,0 -72.3831,18.446,0 -72.4031,18.4561,0 -72.4205,18.4697,0 -72.4349,18.4862,0 -72.4455,18.5051,0 -72.4521,18.5256,0 -72.4543,18.547,0 -72.4521,18.5683,0 -72.4456,18.5888,0 -72.4349,18.6077,0 -72.4206,18.6243,0 -72.4031,18.6379,0 -72.3832,18.648,0 -72.3615,18.6543,0 -72.339,18.6564,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
+      <name>Kursk–Belgorod Cross-Border Mechanized &amp; UAV Sector [RUS · S4 · 30km]</name>
+      <styleUrl>#style-armed_conflict-outer</styleUrl>
+      <MultiGeometry>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>35.271,51.191,0</coordinates>
+        </Point>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>35.271,51.4608,0 35.3387,51.4575,0 35.4048,51.4475,0 35.4675,51.4312,0 35.5252,51.409,0 35.5767,51.3814,0 35.6205,51.3491,0 35.6556,51.3129,0 35.6812,51.2737,0 35.6966,51.2324,0 35.7015,51.1902,0 35.6958,51.148,0 35.6797,51.1069,0 35.6535,51.0679,0 35.6181,51.0319,0 35.5741,50.9998,0 35.5228,50.9725,0 35.4654,50.9504,0 35.4033,50.9343,0 35.338,50.9245,0 35.271,50.9212,0 35.204,50.9245,0 35.1387,50.9343,0 35.0766,50.9504,0 35.0192,50.9725,0 34.9679,50.9998,0 34.9239,51.0319,0 34.8885,51.0679,0 34.8623,51.1069,0 34.8462,51.148,0 34.8405,51.1902,0 34.8454,51.2324,0 34.8608,51.2737,0 34.8864,51.3129,0 34.9215,51.3491,0 34.9653,51.3814,0 35.0168,51.409,0 35.0745,51.4312,0 35.1372,51.4475,0 35.2033,51.4575,0 35.271,51.4608,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name>Kursk–Belgorod Cross-Border Mechanized &amp; UAV Sector (Core)</name>
+      <styleUrl>#style-armed_conflict-core</styleUrl>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>35.271,51.2935,0 35.303,51.2915,0 35.3337,51.2857,0 35.3621,51.2762,0 35.3869,51.2634,0 35.4072,51.2479,0 35.4223,51.2301,0 35.4315,51.2109,0 35.4346,51.1909,0 35.4314,51.1709,0 35.422,51.1517,0 35.4068,51.134,0 35.3865,51.1184,0 35.3617,51.1057,0 35.3335,51.0963,0 35.3028,51.0904,0 35.271,51.0885,0 35.2392,51.0904,0 35.2085,51.0963,0 35.1803,51.1057,0 35.1555,51.1184,0 35.1352,51.134,0 35.12,51.1517,0 35.1106,51.1709,0 35.1074,51.1909,0 35.1105,51.2109,0 35.1197,51.2301,0 35.1348,51.2479,0 35.1551,51.2634,0 35.1799,51.2762,0 35.2083,51.2857,0 35.239,51.2915,0 35.271,51.2935,0</coordinates>
           </LinearRing>
         </outerBoundaryIs>
       </Polygon>

@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-12-11T14:00:44.930Z",
+    "generated_at": "2026-12-11T23:30:45.225Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 77,
     "total_features": 154,
@@ -359,16 +359,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Democratic Republic of the Congo Conflict & Security Situation Update",
-            "source": "UN OCHA ReliefWeb",
-            "url": "https://reliefweb.int/updates?search=Democratic%20Republic%20of%20the%20Congo",
-            "published_at": "2026-12-06T18:01:54.068Z"
+            "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42dWlLazkzal9pSkNGWGh6c2NDcF9KWWJVWjdYTzV1cWFJTndpbkRmTWtPRG92SFZldTZpZ2RtYXAwX1dJdjhqbmt0Z1hUZ0JlVXF0ZnkxRQ?oc=5",
+            "published_at": "2026-12-07T14:20:15.000Z"
           },
           {
-            "title": "Democratic Republic of the Congo Regional Protest & Armed Event Monitor",
-            "source": "ACLED Conflict Watchlist",
-            "url": "https://acleddata.com/conflict-watchlist/",
-            "published_at": "2026-12-06T18:01:54.068Z"
+            "title": "Democratic Republic of the Congo: Significant escalation of the conflict in eastern DRC - Credendo",
+            "source": "Credendo",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnhrNDhxUXVGbm9QZTcwanFNZFF0Y0F3UGY2UmV3TmhtdFZGbklRcnAwajdEN3VHNVVmSjBzZVdwdDZGNktCZm9wZWwwQVlaY0ROczk3NmVob2ptdUVCNFM1TFU2UzFJSExkLVcwd1p0RzBHVDVlMlh5YWlWVGdwWkI3di1Qdjc0bmw0WWdXNFVOZmN1enQ3UzdicHZ4dFZpR29FSXh5bWpPTUk?oc=5",
+            "published_at": "2026-12-10T07:43:11.000Z"
+          },
+          {
+            "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYTd5NXZmLVpVWUxCTVJ1bS1kQ2ozdlRoWUQwaXpYRkVSVUliS3R4UHRuYWpVT2tLLUdFTWl0cFhQLWwwcXlmTVZFZzQ2M1VyZEVYdGxreDdIZEFIMU1kTGd6M28xRFB3Wkt2SjFmaGJDNXBBblRkMS00V3pCQTJUa19xaEFMQmRZX3RzUjN1S0QyR09MLWxkOHNIWGoyVXFzRHY0X0VfM1BycUU10gGyAUFVX3lxTE1EdHlSYkI2Z1NMeWZYUUZIbGZ2VGRBNk9jT0tWS0NHWUpSRVc5NkhYMndRdXVLT2ZTZ19TY3JReEFYdEhBeWlVcHZnZjJfVW9UM2RSY1M5eGRrc1Y1SWYzVjI3elJuaFZ4VExBalpzNFZWeHhPQ0I0OUpCOW4xOVBDZTRYSzNBUFlOOTdxZDJodFhoNjJ1OUxzdjJEWEpTeG02WUNCcHFmcG1VeTVRdGVZNWc?oc=5",
+            "published_at": "2026-12-06T02:05:26.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -627,22 +633,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
-            "source": "UN News",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
-            "published_at": "2026-12-03T13:19:46.000Z"
+            "title": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters - Human Rights Watch",
+            "source": "Human Rights Watch",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3hzZHZrMEdURG9nTUNSaGVNWmZSdzBRV3FRODdfUDF3Y0dZS3l6LXR4UHd6YzJfZkxiNnd1dUZFTm84dXBOaXgybjM0aEZxajhaSTI3QnkydDE0dWxHR09sS0ZrUExDN2poWjVFOEZDbUI5MFJtWDFKZlV1Mi01MDd2cFVOLVBTQVhlOXRtbW90Q09sTFE?oc=5",
+            "published_at": "2026-12-07T05:00:00.000Z"
           },
           {
-            "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
-            "published_at": "2026-12-03T23:45:21.000Z"
+            "title": "South Sudan: 80,000 people face catastrophic hunger as conflict and El Niño dry spells hit harvests amid declining aid funding - International Rescue Committee",
+            "source": "International Rescue Committee",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUtoUk5GejFBTmlXY1NZUUR5NzA4aWpmek1wUTJBeWpkeEc0MGdfbjJ4akQwVjljYjdTVThPQkZaVnFOXzUwRWRMOXhQUXVwa2pndWNhWENNcG5NTjhhbDh3c2hZdXpaeVhsLTMzTzF5QUUzd1BKLW4zV3pwSlE2ZGNpSmtscVhIaE1hazYtSnZnSlpXdUNjcjRXNm93a1lUY0IzVTVqYWJlNGdDVU1TY19MamZPOW13cUVURnFKRQ?oc=5",
+            "published_at": "2026-12-10T16:02:54.000Z"
           },
           {
-            "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
-            "source": "ReliefWeb",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
-            "published_at": "2026-12-04T06:38:42.000Z"
+            "title": "Exclusive: AP finds traces of a massacre in Sudan as group accused of killings tries to erase them - AP News",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN09BazIzMnBwcnZkTFhsRGRGdUN3LXBpR2JkQVdqMTVraDlNeWVkeTZEbjJxTDZySFdjVjh5dFJMdjZ1TXkyVTl3R1RmZzBPOHptS2huMHJabWhKbnBMTFR6SzVVaVE2cHRFNndLUGw3dnRHRkt5Q244cWpuUGhxcjZUZEZRb1hkWEZWUHI0VzA5X3BFYUl3dVBoaDV1aUFwdXdwTWJB?oc=5",
+            "published_at": "2026-12-10T07:59:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -902,22 +908,22 @@
         "review_case_id": "case-mmr-mvqpdzq4",
         "citations": [
           {
-            "title": "2021 Myanmar coup d’etat | Explained, Summary, & Photos - Britannica",
-            "source": "Britannica",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTWVIdFFkYV9PeUFWQzVLTGdNU3lGeGIzUWRhNGpjN1ZIbmV0WmNXXzVNR3FOMDBiR3BiRjBwaGlUcWE3X2p4OU1TTnVCZnZ2dmJBU2lCekpENVY0Z2xJSWF3b3ZKUDF0?oc=5",
-            "published_at": "2026-10-25T05:00:00.000Z"
+            "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar - news - Mongabay",
+            "source": "news - Mongabay",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnBaeFZtSmh4RnBybUFLbHZrM1hNU3pwOWlYZUF0V09uX0l5X3RpNGNCV1FtcVd3dlFvRzFmQ0lncEFWSG51Yk8zWUMtZkdEQVRrR2R6a2owUEhzVEVxWVB3b1E5WFRlTGV4NFFfNHA0UF9UWDh0V0RadlFZTnktUUg0VHgxX1RuLTgxRGduemZ4RUUzb01hR2MtaDJySUJSZy16bHB3MFJ6c2o3emhVanlfV180QQ?oc=5",
+            "published_at": "2026-12-11T05:30:11.000Z"
           },
           {
-            "title": "Myanmar attack survivor tests new Danish war crimes law - Courthouse News",
-            "source": "Courthouse News",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTFSdEdkaVZndFFNQXQxWTVIV2hzQjBoVVBPOHBWdFo5N09hUXhwYlQ0SXVNZWp5UlVDY1NKWGc3Y1JSSnpZSHc3N3JVcXJSSkVJb0NnTFhCaGRjT0FWbzZSczZYUDJIMU9jcHgzN1JyaWNicnl4QlMtQm5qLUkwQlVwNHYxREVJWFBhcEdoMA?oc=5",
-            "published_at": "2026-10-26T15:20:10.000Z"
+            "title": "Remarks by Special Envoy on Myanmar to the Security Council [as delivered] - DPPA",
+            "source": "DPPA",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3ZnQ2xpWkpfbmYxSnVtVmlyNkdKdXE1TWRxOWRTTE1xRDVzakkyNUdUcTVVUXJBbThGYXpuRXN6dTVlbzdCVXdRanlpRkt2SGFGaVIzWXRhWVVTSkFneVJKWUQtVDVGYWhkaU4ybDdnTHJIRGF5STcxTldzZmpRTnNseWd6MXpPYjdMZmtTUU40a2ltbU9FaktZdmVYRXR4VE9NaUhvZmRSU19rYmpDdTUtUTg5VEtOR1Zj?oc=5",
+            "published_at": "2026-12-07T16:37:59.000Z"
           },
           {
-            "title": "Thailand welcomes US-Myanmar engagement, expects ASEAN talks on country's future - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUUyZHJ0Mkx3TXIwS2l1TUxobU82RHNUX1NiUzU2dGZyb3l0d09PT3VYOWZuWU5ybEwzXzVudjdWUXRLN2VoZTZvWEJxdlk5dTlFNGtUYmJ6aHdDMFc1NDlySENkZmUtNnJkTHBCdVRjYTc5UmppNlVtV2I3Tk1RdXltalAwbk5rUDFMSnhMWEtrU210UFZrcV8wMHlhQm9rN2hQbk9sa19JakpnWldlclV4Y2phZ19fTlBMRUdfaWJlZnJvVmdHeVZR?oc=5",
-            "published_at": "2026-10-23T22:57:43.000Z"
+            "title": "Obligation to Protect: What the ICJ Decision on Myanmar Means for ASEAN and the International Community - Global Centre for the Responsibility to Protect",
+            "source": "Global Centre for the Responsibility to Protect",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcENIaFdvcnJ1UFVhbU9OYzVKa2Vyd1duMFdHMWVHalVHRWVmTzRBNkQ0dERJempwZnBHXzJCVTJ2cS14UEpuOF9yam0yTjRaNjRNVnlEM1pidVllT2w1SE0xYi1HQ2JGdFRpeFQ1SlJ4OWtTSlhEbHdjRXdKUVF2V2xOczlYNk9IeFBkaWh2aGNmcWdnV2wwM3VtLVJTS0swT05Ec3JyNEhkZUN2MElYMDdEa1pKZ3U2NmlXRjlacjU2eHJ1UzRpc1hyVTFVSHZnbWoxSFNR?oc=5",
+            "published_at": "2026-12-08T08:00:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -1177,296 +1183,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
-            "source": "UN News",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
-            "published_at": "2026-12-03T13:19:46.000Z"
+            "title": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters - Human Rights Watch",
+            "source": "Human Rights Watch",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3hzZHZrMEdURG9nTUNSaGVNWmZSdzBRV3FRODdfUDF3Y0dZS3l6LXR4UHd6YzJfZkxiNnd1dUZFTm84dXBOaXgybjM0aEZxajhaSTI3QnkydDE0dWxHR09sS0ZrUExDN2poWjVFOEZDbUI5MFJtWDFKZlV1Mi01MDd2cFVOLVBTQVhlOXRtbW90Q09sTFE?oc=5",
+            "published_at": "2026-12-07T05:00:00.000Z"
           },
           {
-            "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
-            "published_at": "2026-12-03T23:45:21.000Z"
+            "title": "South Sudan: 80,000 people face catastrophic hunger as conflict and El Niño dry spells hit harvests amid declining aid funding - International Rescue Committee",
+            "source": "International Rescue Committee",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUtoUk5GejFBTmlXY1NZUUR5NzA4aWpmek1wUTJBeWpkeEc0MGdfbjJ4akQwVjljYjdTVThPQkZaVnFOXzUwRWRMOXhQUXVwa2pndWNhWENNcG5NTjhhbDh3c2hZdXpaeVhsLTMzTzF5QUUzd1BKLW4zV3pwSlE2ZGNpSmtscVhIaE1hazYtSnZnSlpXdUNjcjRXNm93a1lUY0IzVTVqYWJlNGdDVU1TY19MamZPOW13cUVURnFKRQ?oc=5",
+            "published_at": "2026-12-10T16:02:54.000Z"
           },
           {
-            "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
-            "source": "ReliefWeb",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
-            "published_at": "2026-12-04T06:38:42.000Z"
-          }
-        ],
-        "marker-color": "#ff2442",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rus-kursk-sudzha-front-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              35.271,
-              51.8655
-            ],
-            [
-              35.4264,
-              51.8585
-            ],
-            [
-              35.5785,
-              51.8378
-            ],
-            [
-              35.7241,
-              51.8037
-            ],
-            [
-              35.8601,
-              51.757
-            ],
-            [
-              35.9836,
-              51.6986
-            ],
-            [
-              36.0922,
-              51.6298
-            ],
-            [
-              36.1836,
-              51.5521
-            ],
-            [
-              36.2559,
-              51.4671
-            ],
-            [
-              36.3078,
-              51.3765
-            ],
-            [
-              36.3384,
-              51.2821
-            ],
-            [
-              36.3471,
-              51.1861
-            ],
-            [
-              36.334,
-              51.0902
-            ],
-            [
-              36.2993,
-              50.9965
-            ],
-            [
-              36.244,
-              50.9068
-            ],
-            [
-              36.1692,
-              50.8229
-            ],
-            [
-              36.0766,
-              50.7465
-            ],
-            [
-              35.9681,
-              50.6792
-            ],
-            [
-              35.8458,
-              50.6222
-            ],
-            [
-              35.7122,
-              50.5766
-            ],
-            [
-              35.57,
-              50.5434
-            ],
-            [
-              35.422,
-              50.5233
-            ],
-            [
-              35.271,
-              50.5165
-            ],
-            [
-              35.12,
-              50.5233
-            ],
-            [
-              34.972,
-              50.5434
-            ],
-            [
-              34.8298,
-              50.5766
-            ],
-            [
-              34.6962,
-              50.6222
-            ],
-            [
-              34.5739,
-              50.6792
-            ],
-            [
-              34.4654,
-              50.7465
-            ],
-            [
-              34.3728,
-              50.8229
-            ],
-            [
-              34.298,
-              50.9068
-            ],
-            [
-              34.2427,
-              50.9965
-            ],
-            [
-              34.208,
-              51.0902
-            ],
-            [
-              34.1949,
-              51.1861
-            ],
-            [
-              34.2036,
-              51.2821
-            ],
-            [
-              34.2342,
-              51.3765
-            ],
-            [
-              34.2861,
-              51.4671
-            ],
-            [
-              34.3584,
-              51.5521
-            ],
-            [
-              34.4498,
-              51.6298
-            ],
-            [
-              34.5584,
-              51.6986
-            ],
-            [
-              34.6819,
-              51.757
-            ],
-            [
-              34.8179,
-              51.8037
-            ],
-            [
-              34.9635,
-              51.8378
-            ],
-            [
-              35.1156,
-              51.8585
-            ],
-            [
-              35.271,
-              51.8655
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Kursk–Belgorod Cross-Border Mechanized & UAV Sector [S5 · 75km]",
-        "id": "rus-kursk-sudzha-front",
-        "feature_role": "footprint_polygon",
-        "country_iso": "RUS",
-        "country_name": "Russia",
-        "region_name": "Kursk & Belgorod Oblasts",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 5,
-        "scale_label": "Tier 5 · High-Intensity Mechanized & Artillery Combat",
-        "estimated_impact": "Active frontline engagements around Sudzha and Korenevo districts",
-        "coverage_radius_km": 75,
-        "duration_days": 808,
-        "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "stroke": "#ff2442",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff2442",
-        "fill-opacity": 0.48000000000000004
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rus-kursk-sudzha-front-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          35.271,
-          51.191
-        ]
-      },
-      "properties": {
-        "name": "Kursk–Belgorod Cross-Border Mechanized & UAV Sector (RUS · S5)",
-        "id": "rus-kursk-sudzha-front",
-        "feature_role": "epicenter_point",
-        "country_iso": "RUS",
-        "country_name": "Russia",
-        "region_name": "Kursk & Belgorod Oblasts",
-        "conflict_type": "armed_conflict",
-        "conflict_type_label": "Armed Conflict / War",
-        "scale_level": 5,
-        "scale_label": "Tier 5 · High-Intensity Mechanized & Artillery Combat",
-        "estimated_impact": "Active frontline engagements around Sudzha and Korenevo districts",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 75,
-        "coverage_area_km2": 17671,
-        "start_date": "2024-08-06",
-        "duration_days": 808,
-        "duration_category": "entrenched",
-        "description": "High-intensity mechanized, artillery, glide-bomb, and FPV drone warfare across the Kursk and Belgorod border salients.",
-        "key_actors": [
-          "Russian Armed Forces",
-          "Armed Forces of Ukraine (AFU)"
-        ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "review_case_id": null,
-        "citations": [
-          {
-            "title": "Russia expands military sites near Finland as tensions with Europe mount - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUXp6dEY2VFpVQUVJOThBUlNhMjA3MTN2YVdTQ1EwRzNsX3YzcDl4Rl8zNm9rVmktSGJOa1QzSHM3OWIweUpDbzNSa0lnXzMtWExTUUhSUHdPbExWMzgwUkxZcS1zeWo3bHJ6MWVVNVM2NDJPeE8zbGZuWVNKNzl5WHZYYVdPak8wVEUycG9EcVowdjVzNVNuY3Z0bVpDSFg0Y3dQT2wwWC11bUtyUWwtYVROTlI1Njh3OEVyRTBOTkF3Wl85czJINElGM2M?oc=5",
-            "published_at": "2026-12-04T08:50:31.000Z"
-          },
-          {
-            "title": "Ukraine finds a weak spot in Russia’s military presence in Africa - CNN",
-            "source": "CNN",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWJjVFliS29wdHNUc0FTNmdZMFJBV0Q1aHNZUUxaczZzYnVwdElvVHZheF8xVFBUd3VkYmhaaGN2RWhDbklsNm8xTzN5dFpVWWtCS2dGT2JMaF9vOERJM1JXOVdvS3NlWmpGczRKLU5oOUVINWxYRnU5VUlRSk1TdXYwQ2tObVFFWjhNWEZacw?oc=5",
-            "published_at": "2026-12-06T05:00:15.000Z"
-          },
-          {
-            "title": "Starshield cuts: can Ukraine strike deep behind Russian lines without US satellites? - ACLED",
-            "source": "ACLED",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZU5taUdrYWtnb1dWb0pHYTFzNVd4QXZEZVhRbzRDeU0zTzZET0FRbXBJSWdGN3NOdGVMdXlSdE5WOFhXamJsLVBVcExCdm8xeTJEbzh4WHpXdTR6TW8tZ3JReU5YS014ZDVOSkZhOU1tYzFjbmZidzZlakt5WlAyRG8xdjFEV01ZZjdscEZ3SkNGbzZXM0hrY1dNNkc1aG1TMHVYZVhRbkpJTU5mZjRZWlNhZXF5MzlKV3NZ?oc=5",
-            "published_at": "2026-12-03T17:52:58.000Z"
+            "title": "Exclusive: AP finds traces of a massacre in Sudan as group accused of killings tries to erase them - AP News",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN09BazIzMnBwcnZkTFhsRGRGdUN3LXBpR2JkQVdqMTVraDlNeWVkeTZEbjJxTDZySFdjVjh5dFJMdjZ1TXkyVTl3R1RmZzBPOHptS2huMHJabWhKbnBMTFR6SzVVaVE2cHRFNndLUGw3dnRHRkt5Q244cWpuUGhxcjZUZEZRb1hkWEZWUHI0VzA5X3BFYUl3dVBoaDV1aUFwdXdwTWJB?oc=5",
+            "published_at": "2026-12-10T07:59:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -1995,22 +1727,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "U.S. and Nigerian Military Medical Teams Prep for Historic 2027 Medical Readiness Exercise - DVIDS",
-            "source": "DVIDS",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMldyMmpXM2RWb1I4ZDU4ajlDUlc0bGdvNFNUdXctWExEREJMYjdQeldBTkZZeEdHTVpTMHRmSnBXOE9aekU4azdmejlrWndoaFdoaEYzX1NhQXBNaDJ4UEtDU1Z4T0x3Zk4yMndxSm1IQk9HbFNoZHVQajZFNUhLRk9vMS1IaTZob2xtMFF3SkdqeTZwTUkzSWRMRlc2ZjFqUjQzTEdCMzhXYjBOVFM0aGdEemZSeTFCWkFBdENn?oc=5",
-            "published_at": "2026-12-03T12:44:00.000Z"
+            "title": "Nigeria Conflict - Dayton Daily News",
+            "source": "Dayton Daily News",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXladkNmaDhENlpqSkhMTnFFUWZFX2JtekV6R01WSlZ2S0NpMElDNjNZREZLY3RTektBVnF5aHBoZjhkN3hOWlZLeTZXNG1nT0ZFWkM2eE9ielhpeFZpczZGeThDdzN4UWl0YlR0MVRYXzAzQXJwV3FuN2xpOW5xQndPc0RfcnhmTUhhVWVPRDY1Ym9VOHNUbDdVVFZyVFRZazNjWUtyekFjejcySUE?oc=5",
+            "published_at": "2026-12-08T15:54:35.000Z"
           },
           {
-            "title": "Nigeria - Military Regimes, 1983-99 - Britannica",
-            "source": "Britannica",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ULTdLc3pld2FtbzE2MjE5cDFtSXFwX2ZfODlQdUsyekdCTTNpeXdCVU9sWUtDWnlleGg1WGp2VW5DVlFzUmswSkFZb3hNbHNxM0s3b2FfaGNZMk9selAybXVIeTRDLWJuQlNzeXc1Z2lFWTQ?oc=5",
-            "published_at": "2026-12-03T08:00:00.000Z"
+            "title": "Scores killed in Nigeria clashes - National Security News",
+            "source": "National Security News",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EbjRnUDJqeHJSVVI1VWhwUUJPb1plREpPeEUxLXc0b3dWOVI5ZXBRSG0zQ1U5UDVVZGxKSmRvOTBWN2xlbnQwLTJYcng1bDlXaHNZUUlKTFlwRW1UMmhSRDl1aWhmLWcwWDRGU3N0a0g0VmNZbzFoSy1NZFdFY28?oc=5",
+            "published_at": "2026-12-09T09:53:45.000Z"
           },
           {
-            "title": "Overcoming two-fold challenges: Voices of persons with disabilities within Nigeria’s armed conflict - ICRC",
-            "source": "ICRC",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZm11SnRwXzNzS1NncVZZX0ZRV1F6UTI5RkdvSnVRUXdnRTRwOC16eVVUOThNM1MwUzVSUW5OVEFrWDVaSkhVLVMyeEp4cldpckp2VnlpMTJUOXdCcXNwRENNck9WOGs4TERSZGc2N3pvSXNBSXNNUUdoN1paU3hzRDlKNHg1TEJSdzl2ZkNXN2o4WjhYTXpOdjktclcxdzByMEdRODVtSQ?oc=5",
-            "published_at": "2026-12-03T08:00:02.000Z"
+            "title": "Dozens killed in attacks in Nigerian plateau, local group says - BBC",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsckNrWXlVR004SVVMa3pnT25PTGkzRTc1WDFOOHV0emhhTmdvODZmM3VhWGQtRUkwemRzUTdBUloxdk1aNVp6YnFDMTdLQWpHS1NiZlk3MkJfcTA?oc=5",
+            "published_at": "2026-12-06T17:18:08.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -2538,22 +2270,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "U.S. and Nigerian Military Medical Teams Prep for Historic 2027 Medical Readiness Exercise - DVIDS",
-            "source": "DVIDS",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMldyMmpXM2RWb1I4ZDU4ajlDUlc0bGdvNFNUdXctWExEREJMYjdQeldBTkZZeEdHTVpTMHRmSnBXOE9aekU4azdmejlrWndoaFdoaEYzX1NhQXBNaDJ4UEtDU1Z4T0x3Zk4yMndxSm1IQk9HbFNoZHVQajZFNUhLRk9vMS1IaTZob2xtMFF3SkdqeTZwTUkzSWRMRlc2ZjFqUjQzTEdCMzhXYjBOVFM0aGdEemZSeTFCWkFBdENn?oc=5",
-            "published_at": "2026-12-03T12:44:00.000Z"
+            "title": "Nigeria Conflict - Dayton Daily News",
+            "source": "Dayton Daily News",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXladkNmaDhENlpqSkhMTnFFUWZFX2JtekV6R01WSlZ2S0NpMElDNjNZREZLY3RTektBVnF5aHBoZjhkN3hOWlZLeTZXNG1nT0ZFWkM2eE9ielhpeFZpczZGeThDdzN4UWl0YlR0MVRYXzAzQXJwV3FuN2xpOW5xQndPc0RfcnhmTUhhVWVPRDY1Ym9VOHNUbDdVVFZyVFRZazNjWUtyekFjejcySUE?oc=5",
+            "published_at": "2026-12-08T15:54:35.000Z"
           },
           {
-            "title": "Nigeria - Military Regimes, 1983-99 - Britannica",
-            "source": "Britannica",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ULTdLc3pld2FtbzE2MjE5cDFtSXFwX2ZfODlQdUsyekdCTTNpeXdCVU9sWUtDWnlleGg1WGp2VW5DVlFzUmswSkFZb3hNbHNxM0s3b2FfaGNZMk9selAybXVIeTRDLWJuQlNzeXc1Z2lFWTQ?oc=5",
-            "published_at": "2026-12-03T08:00:00.000Z"
+            "title": "Scores killed in Nigeria clashes - National Security News",
+            "source": "National Security News",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EbjRnUDJqeHJSVVI1VWhwUUJPb1plREpPeEUxLXc0b3dWOVI5ZXBRSG0zQ1U5UDVVZGxKSmRvOTBWN2xlbnQwLTJYcng1bDlXaHNZUUlKTFlwRW1UMmhSRDl1aWhmLWcwWDRGU3N0a0g0VmNZbzFoSy1NZFdFY28?oc=5",
+            "published_at": "2026-12-09T09:53:45.000Z"
           },
           {
-            "title": "Overcoming two-fold challenges: Voices of persons with disabilities within Nigeria’s armed conflict - ICRC",
-            "source": "ICRC",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZm11SnRwXzNzS1NncVZZX0ZRV1F6UTI5RkdvSnVRUXdnRTRwOC16eVVUOThNM1MwUzVSUW5OVEFrWDVaSkhVLVMyeEp4cldpckp2VnlpMTJUOXdCcXNwRENNck9WOGs4TERSZGc2N3pvSXNBSXNNUUdoN1paU3hzRDlKNHg1TEJSdzl2ZkNXN2o4WjhYTXpOdjktclcxdzByMEdRODVtSQ?oc=5",
-            "published_at": "2026-12-03T08:00:02.000Z"
+            "title": "Dozens killed in attacks in Nigerian plateau, local group says - BBC",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsckNrWXlVR004SVVMa3pnT25PTGkzRTc1WDFOOHV0emhhTmdvODZmM3VhWGQtRUkwemRzUTdBUloxdk1aNVp6YnFDMTdLQWpHS1NiZlk3MkJfcTA?oc=5",
+            "published_at": "2026-12-06T17:18:08.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -3636,16 +3368,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Democratic Republic of the Congo Conflict & Security Situation Update",
-            "source": "UN OCHA ReliefWeb",
-            "url": "https://reliefweb.int/updates?search=Democratic%20Republic%20of%20the%20Congo",
-            "published_at": "2026-12-06T18:01:54.068Z"
+            "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42dWlLazkzal9pSkNGWGh6c2NDcF9KWWJVWjdYTzV1cWFJTndpbkRmTWtPRG92SFZldTZpZ2RtYXAwX1dJdjhqbmt0Z1hUZ0JlVXF0ZnkxRQ?oc=5",
+            "published_at": "2026-12-07T14:20:15.000Z"
           },
           {
-            "title": "Democratic Republic of the Congo Regional Protest & Armed Event Monitor",
-            "source": "ACLED Conflict Watchlist",
-            "url": "https://acleddata.com/conflict-watchlist/",
-            "published_at": "2026-12-06T18:01:54.068Z"
+            "title": "Democratic Republic of the Congo: Significant escalation of the conflict in eastern DRC - Credendo",
+            "source": "Credendo",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnhrNDhxUXVGbm9QZTcwanFNZFF0Y0F3UGY2UmV3TmhtdFZGbklRcnAwajdEN3VHNVVmSjBzZVdwdDZGNktCZm9wZWwwQVlaY0ROczk3NmVob2ptdUVCNFM1TFU2UzFJSExkLVcwd1p0RzBHVDVlMlh5YWlWVGdwWkI3di1Qdjc0bmw0WWdXNFVOZmN1enQ3UzdicHZ4dFZpR29FSXh5bWpPTUk?oc=5",
+            "published_at": "2026-12-10T07:43:11.000Z"
+          },
+          {
+            "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYTd5NXZmLVpVWUxCTVJ1bS1kQ2ozdlRoWUQwaXpYRkVSVUliS3R4UHRuYWpVT2tLLUdFTWl0cFhQLWwwcXlmTVZFZzQ2M1VyZEVYdGxreDdIZEFIMU1kTGd6M28xRFB3Wkt2SjFmaGJDNXBBblRkMS00V3pCQTJUa19xaEFMQmRZX3RzUjN1S0QyR09MLWxkOHNIWGoyVXFzRHY0X0VfM1BycUU10gGyAUFVX3lxTE1EdHlSYkI2Z1NMeWZYUUZIbGZ2VGRBNk9jT0tWS0NHWUpSRVc5NkhYMndRdXVLT2ZTZ19TY3JReEFYdEhBeWlVcHZnZjJfVW9UM2RSY1M5eGRrc1Y1SWYzVjI3elJuaFZ4VExBalpzNFZWeHhPQ0I0OUpCOW4xOVBDZTRYSzNBUFlOOTdxZDJodFhoNjJ1OUxzdjJEWEpTeG02WUNCcHFmcG1VeTVRdGVZNWc?oc=5",
+            "published_at": "2026-12-06T02:05:26.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -3904,22 +3642,22 @@
         "review_case_id": "case-mmr-sagaing-01",
         "citations": [
           {
-            "title": "2021 Myanmar coup d’etat | Explained, Summary, & Photos - Britannica",
-            "source": "Britannica",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTWVIdFFkYV9PeUFWQzVLTGdNU3lGeGIzUWRhNGpjN1ZIbmV0WmNXXzVNR3FOMDBiR3BiRjBwaGlUcWE3X2p4OU1TTnVCZnZ2dmJBU2lCekpENVY0Z2xJSWF3b3ZKUDF0?oc=5",
-            "published_at": "2026-10-25T05:00:00.000Z"
+            "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar - news - Mongabay",
+            "source": "news - Mongabay",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnBaeFZtSmh4RnBybUFLbHZrM1hNU3pwOWlYZUF0V09uX0l5X3RpNGNCV1FtcVd3dlFvRzFmQ0lncEFWSG51Yk8zWUMtZkdEQVRrR2R6a2owUEhzVEVxWVB3b1E5WFRlTGV4NFFfNHA0UF9UWDh0V0RadlFZTnktUUg0VHgxX1RuLTgxRGduemZ4RUUzb01hR2MtaDJySUJSZy16bHB3MFJ6c2o3emhVanlfV180QQ?oc=5",
+            "published_at": "2026-12-11T05:30:11.000Z"
           },
           {
-            "title": "Myanmar attack survivor tests new Danish war crimes law - Courthouse News",
-            "source": "Courthouse News",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTFSdEdkaVZndFFNQXQxWTVIV2hzQjBoVVBPOHBWdFo5N09hUXhwYlQ0SXVNZWp5UlVDY1NKWGc3Y1JSSnpZSHc3N3JVcXJSSkVJb0NnTFhCaGRjT0FWbzZSczZYUDJIMU9jcHgzN1JyaWNicnl4QlMtQm5qLUkwQlVwNHYxREVJWFBhcEdoMA?oc=5",
-            "published_at": "2026-10-26T15:20:10.000Z"
+            "title": "Remarks by Special Envoy on Myanmar to the Security Council [as delivered] - DPPA",
+            "source": "DPPA",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3ZnQ2xpWkpfbmYxSnVtVmlyNkdKdXE1TWRxOWRTTE1xRDVzakkyNUdUcTVVUXJBbThGYXpuRXN6dTVlbzdCVXdRanlpRkt2SGFGaVIzWXRhWVVTSkFneVJKWUQtVDVGYWhkaU4ybDdnTHJIRGF5STcxTldzZmpRTnNseWd6MXpPYjdMZmtTUU40a2ltbU9FaktZdmVYRXR4VE9NaUhvZmRSU19rYmpDdTUtUTg5VEtOR1Zj?oc=5",
+            "published_at": "2026-12-07T16:37:59.000Z"
           },
           {
-            "title": "Thailand welcomes US-Myanmar engagement, expects ASEAN talks on country's future - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUUyZHJ0Mkx3TXIwS2l1TUxobU82RHNUX1NiUzU2dGZyb3l0d09PT3VYOWZuWU5ybEwzXzVudjdWUXRLN2VoZTZvWEJxdlk5dTlFNGtUYmJ6aHdDMFc1NDlySENkZmUtNnJkTHBCdVRjYTc5UmppNlVtV2I3Tk1RdXltalAwbk5rUDFMSnhMWEtrU210UFZrcV8wMHlhQm9rN2hQbk9sa19JakpnWldlclV4Y2phZ19fTlBMRUdfaWJlZnJvVmdHeVZR?oc=5",
-            "published_at": "2026-10-23T22:57:43.000Z"
+            "title": "Obligation to Protect: What the ICJ Decision on Myanmar Means for ASEAN and the International Community - Global Centre for the Responsibility to Protect",
+            "source": "Global Centre for the Responsibility to Protect",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcENIaFdvcnJ1UFVhbU9OYzVKa2Vyd1duMFdHMWVHalVHRWVmTzRBNkQ0dERJempwZnBHXzJCVTJ2cS14UEpuOF9yam0yTjRaNjRNVnlEM1pidVllT2w1SE0xYi1HQ2JGdFRpeFQ1SlJ4OWtTSlhEbHdjRXdKUVF2V2xOczlYNk9IeFBkaWh2aGNmcWdnV2wwM3VtLVJTS0swT05Ec3JyNEhkZUN2MElYMDdEa1pKZ3U2NmlXRjlacjU2eHJ1UzRpc1hyVTFVSHZnbWoxSFNR?oc=5",
+            "published_at": "2026-12-08T08:00:00.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -4452,22 +4190,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Jailed Imran Khan may hold key to Pakistan army's plan to split provinces - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThUdUlhcUE4blRTRzlMTE1BdFByX0xLeTRneW9JMFNQRW9kY3E3cmhwaXVIV2oxV2l0bjh1SnkwdDBxS0RTQ1hIdG50ZXZzazhMQk9FOE9SYTNuWVBPcGZ4NUdLM3VRR29zd3YyT2pDcW42QXZBZEpPVHNIbHVWMl94enhTWjFqU25jMGlQRG5STHdpaE1FdmloOFFIMkJkUVhuME1zbzdoTjJx?oc=5",
-            "published_at": "2026-12-02T07:31:00.000Z"
+            "title": "Afghanistan launches strikes on Pakistan as conflict intensifies - France 24",
+            "source": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWs1TWVZWm5aay1aS0JZWTlsWk5iQlRqeFB4VTNLcmUtMUF2dW5RcU5pTzA4M3M0NHNicXZfRG9XMl9Bb1gzVnhicGw3YmFKMTdXWUZReHdLdDhCY0JZVEp4M09fTnVzNDZySTMwWUtZaW85LWdVdlRheVlrMUNHWmpEVlc5TkthenIxQkJOemlob2UwUzBvaXhodkFTVExpbXRZY3Y5bjdYSi15bHotTU9CNU1LV2x2TGZDcHBKOGNjVTQ?oc=5",
+            "published_at": "2026-12-09T00:33:27.000Z"
           },
           {
-            "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen? - Al Jazeera",
+            "title": "Afghanistan claims retaliatory raids in Pakistan after border strikes - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa1V3WHNCOWFjMDdqWF9za3JPdnFEUXV2RTdqVjZFMXA4V2Y2Q3lJcTUyWHlvSWRVdThjYzFyMVJ0aVBld1VsTW9IYjZTX0xPRzlycDFGUS13UTNhME5tVEEwWnlybUZYaUMzRGZaZjNOZGxnMUFpZFFhb19CRloxUkNET1VBM0dtNTdhajBnU3phYXd2ZGNLSjBQMWxaeVEzb2VCeFRkLVgzbmpzSVNlQ0hJY2Jmd0UwYmfSAb8BQVVfeXFMTzJPRk85eHRwTl95Y1dmb09ibUlFQXhqMGgtNmxOZ2otbkRsRzlEbEE2SjdUc1EyQkRmSThOUXhSNU0zbUVIWERHRzhTaVlNTGtQQjk4ajA1RXVqUzVrMXdIbzg2aUlTOHo2bjE4WGFTYndXcGN6SXRNX3BSbHliT1lyWkxmZ3drbnZ4eHVJQmpKdzBWVjhSV3puelZmOXVYMl96eVh3VHA3MF8xcUdER0ZPeVpsLWlXYkFhTXBaNnM?oc=5",
-            "published_at": "2026-11-30T16:26:54.000Z"
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5",
+            "published_at": "2026-12-09T03:16:20.000Z"
           },
           {
-            "title": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued - Al-Monitor",
-            "source": "Al-Monitor",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkFuRFBpQ3BXZVJ1TEp1LTJkLVJGN0FFbEdXZGhEaGg4WllER3pBNkNCYm05eXZkNWlxaDI2b19nU3BlNlVudURwelZCOGtCejR2MkZibEI1V0Z4cTBZX0ZxZTIyRUZnY3J2aFpTenNVbGk3clBGZS1LQUVWVTFuaXh1NHdJQVAzNkJYSS1xajMtbHE2bWJxQkVRd3RNdUJickhHSEZWYktvQmRKdXBDTm5yX0tmOU5Db2hjZTVJY1A?oc=5",
-            "published_at": "2026-12-05T15:29:08.000Z"
+            "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project - The New York Times",
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0xzcTFHRmdEZkhWZ1F2REpjQXJqSDgwaUNzamhTQTdLSkVUYjZraXFZanFFSzVzQVpodnotRGhURE5wQ0hOMHR2YmRFMC1INkZFWGkwQmw2ZEtkUGM3MHYxOWR4SFczLVhwMnlQdlhhUURGSHRoWWRjNEpkems3QTNYaDFYLXpHc1BV?oc=5",
+            "published_at": "2026-12-09T14:54:21.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -4726,22 +4464,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Conflict in Ethiopia | Global Conflict Tracker - Council on Foreign Relations",
-            "source": "Council on Foreign Relations",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
-            "published_at": "2026-12-03T14:00:00.000Z"
+            "title": "Wing Loong III UAVs observed in Ethiopia - The International Institute for Strategic Studies",
+            "source": "The International Institute for Strategic Studies",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVF2V2gzbUF2WGtVZUFIZHoxdnd1QWdad2xtZnJFbVBFb2RHNVJLMUNCdjloUmpKbGx6YTM5LUViblFPLXZDQmtTLWZuRVZwWlJXbTdlRUlhdXVlYVNfNVVna0ZsdE5jS0pMeVU2M0J4elZ6bzRTOXdTdkgzdmtYeTkzblR3R0NSWFhTSDREUngtSHg0VVdsRXFndDJZc2x6elM1WGxB?oc=5",
+            "published_at": "2026-12-07T17:15:56.000Z"
           },
           {
-            "title": "Drone strike hits Ethiopian army base in northern Amhara - Arab News",
-            "source": "Arab News",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEF4MUVVaGx2Q1QxZXFBdlZsUzZtUl9qVzhMYmplcTk0dFZQeTh6cWhCTzRFUTJpWmtBbzUwZk1pbGtLV2ZxREltUERHbFYteS11MlcxYUdnYVg4N0FFVDJjLW5PZlNLNzZWRnZOM09LZVBUY3lYdjhFY3A3Vmt6TDNrTk80TVJ3MFlxQ25nM0dpMG9Ya2MzS1ZmSQ?oc=5",
-            "published_at": "2026-11-30T12:36:36.000Z"
+            "title": "Ethiopia-Eritrea Tensions Could Raise Red Sea Shipping Costs - Global Finance Magazine",
+            "source": "Global Finance Magazine",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPak9VVXJ5eUg2cTg2ZUZLN0VXbVA5SF9nUHBaOFFtVEFtd2xoOFE0YkRrSXJ6MTNIU2cxaGcwVnRpck9CVXpMM2Rmd2lqUDV4cXE4UVp4ZGhIVXdSSGJHV0pSMGNqZ0hSMEtpSy1obXo1WlN6LWRUdUYwM1FlWjZGN3pxQVh1Tk91?oc=5",
+            "published_at": "2026-12-07T06:00:00.000Z"
           },
           {
-            "title": "Video of Ethiopians burning Somali flag amid border clashes is an AI fake - AFP Fact Check",
-            "source": "AFP Fact Check",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSFdmSmRxRF9pT3VMZnBheW04LVpJdUlYMjBMUk1sbUhMQ2VjSnAwSlV6aHN3cUMyYXA4Y3BTWm12MVlGZ3lNWUY4UWUzdjltZV9RY1UtUzE?oc=5",
-            "published_at": "2026-12-04T12:37:42.000Z"
+            "title": "Ethiopia War Security Review, December 8, 2026 - Critical Threats",
+            "source": "Critical Threats",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcXp6OXVrUWJFQjJDSVN3NmhiakZYQnZ6dnlDd3ZCcUhYRnFIT2ItUGxTWmVmUTg1bV9Ta3ZsSlR6eUdRR2xoZmlUV1UxckhvWVZwbk9ZckxHZGVHUWtTUDFobUFxaFVhNVVMc3VLUXlmMUh5cFVqTk1zTy1hQUxzdFJNRnR0VXN5MmVF?oc=5",
+            "published_at": "2026-12-09T01:16:10.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -5269,22 +5007,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "2021 Myanmar coup d’etat | Explained, Summary, & Photos - Britannica",
-            "source": "Britannica",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YTWVIdFFkYV9PeUFWQzVLTGdNU3lGeGIzUWRhNGpjN1ZIbmV0WmNXXzVNR3FOMDBiR3BiRjBwaGlUcWE3X2p4OU1TTnVCZnZ2dmJBU2lCekpENVY0Z2xJSWF3b3ZKUDF0?oc=5",
-            "published_at": "2026-10-25T05:00:00.000Z"
+            "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar - news - Mongabay",
+            "source": "news - Mongabay",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnBaeFZtSmh4RnBybUFLbHZrM1hNU3pwOWlYZUF0V09uX0l5X3RpNGNCV1FtcVd3dlFvRzFmQ0lncEFWSG51Yk8zWUMtZkdEQVRrR2R6a2owUEhzVEVxWVB3b1E5WFRlTGV4NFFfNHA0UF9UWDh0V0RadlFZTnktUUg0VHgxX1RuLTgxRGduemZ4RUUzb01hR2MtaDJySUJSZy16bHB3MFJ6c2o3emhVanlfV180QQ?oc=5",
+            "published_at": "2026-12-11T05:30:11.000Z"
           },
           {
-            "title": "Myanmar attack survivor tests new Danish war crimes law - Courthouse News",
-            "source": "Courthouse News",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMTFSdEdkaVZndFFNQXQxWTVIV2hzQjBoVVBPOHBWdFo5N09hUXhwYlQ0SXVNZWp5UlVDY1NKWGc3Y1JSSnpZSHc3N3JVcXJSSkVJb0NnTFhCaGRjT0FWbzZSczZYUDJIMU9jcHgzN1JyaWNicnl4QlMtQm5qLUkwQlVwNHYxREVJWFBhcEdoMA?oc=5",
-            "published_at": "2026-10-26T15:20:10.000Z"
+            "title": "Remarks by Special Envoy on Myanmar to the Security Council [as delivered] - DPPA",
+            "source": "DPPA",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3ZnQ2xpWkpfbmYxSnVtVmlyNkdKdXE1TWRxOWRTTE1xRDVzakkyNUdUcTVVUXJBbThGYXpuRXN6dTVlbzdCVXdRanlpRkt2SGFGaVIzWXRhWVVTSkFneVJKWUQtVDVGYWhkaU4ybDdnTHJIRGF5STcxTldzZmpRTnNseWd6MXpPYjdMZmtTUU40a2ltbU9FaktZdmVYRXR4VE9NaUhvZmRSU19rYmpDdTUtUTg5VEtOR1Zj?oc=5",
+            "published_at": "2026-12-07T16:37:59.000Z"
           },
           {
-            "title": "Thailand welcomes US-Myanmar engagement, expects ASEAN talks on country's future - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONUUyZHJ0Mkx3TXIwS2l1TUxobU82RHNUX1NiUzU2dGZyb3l0d09PT3VYOWZuWU5ybEwzXzVudjdWUXRLN2VoZTZvWEJxdlk5dTlFNGtUYmJ6aHdDMFc1NDlySENkZmUtNnJkTHBCdVRjYTc5UmppNlVtV2I3Tk1RdXltalAwbk5rUDFMSnhMWEtrU210UFZrcV8wMHlhQm9rN2hQbk9sa19JakpnWldlclV4Y2phZ19fTlBMRUdfaWJlZnJvVmdHeVZR?oc=5",
-            "published_at": "2026-10-23T22:57:43.000Z"
+            "title": "Obligation to Protect: What the ICJ Decision on Myanmar Means for ASEAN and the International Community - Global Centre for the Responsibility to Protect",
+            "source": "Global Centre for the Responsibility to Protect",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcENIaFdvcnJ1UFVhbU9OYzVKa2Vyd1duMFdHMWVHalVHRWVmTzRBNkQ0dERJempwZnBHXzJCVTJ2cS14UEpuOF9yam0yTjRaNjRNVnlEM1pidVllT2w1SE0xYi1HQ2JGdFRpeFQ1SlJ4OWtTSlhEbHdjRXdKUVF2V2xOczlYNk9IeFBkaWh2aGNmcWdnV2wwM3VtLVJTS0swT05Ec3JyNEhkZUN2MElYMDdEa1pKZ3U2NmlXRjlacjU2eHJ1UzRpc1hyVTFVSHZnbWoxSFNR?oc=5",
+            "published_at": "2026-12-08T08:00:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -5818,22 +5556,22 @@
         "review_case_id": "case-sdn-jazirah-01",
         "citations": [
           {
-            "title": "UN condemns drone strike on humanitarian guesthouse in Sudan - UN News",
-            "source": "UN News",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWXzVjWno5Y080MXBBZnpia2h2b3BLdkRzLWdNa2cwTUJVVFRXNHYxTy14V0l5dTFMXzFQd1BqaE5LS1k2azQxWkJ0N19Bd1p2WUZ2MlViOA?oc=5",
-            "published_at": "2026-12-03T13:19:46.000Z"
+            "title": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters - Human Rights Watch",
+            "source": "Human Rights Watch",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3hzZHZrMEdURG9nTUNSaGVNWmZSdzBRV3FRODdfUDF3Y0dZS3l6LXR4UHd6YzJfZkxiNnd1dUZFTm84dXBOaXgybjM0aEZxajhaSTI3QnkydDE0dWxHR09sS0ZrUExDN2poWjVFOEZDbUI5MFJtWDFKZlV1Mi01MDd2cFVOLVBTQVhlOXRtbW90Q09sTFE?oc=5",
+            "published_at": "2026-12-07T05:00:00.000Z"
           },
           {
-            "title": "UN chief condemns drone strike on humanitarian site in Sudan - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUdQRzJfQmFLaC1UQWI4eHg5eFhBdDBPVEpfdXRPQWxxVnROVVVlb3h4b0JVZzF4VjZQTkNna0Z3TmZtNUxNcjJZNC1iNU1CVXBSSHc5QVZqRC1OY1lTNzFGOEdTX1ZmRmRjbDdwOWpfUnBscjlsUVZ5R1lKNFB1cVptOEZCVkJ4S2hPT3JGZDZFRk9Oc3Q5b2Y0bU5uNW9vdFA40gGoAUFVX3lxTE8tVEhaZlVHSS1KcWI3dVZkeERXMF82N2RYVGpYT2lYc3ppTzZTYlZaNjhjeXRhYXBhODBIVmthcHJIQUwyT3g0VnZPMUs2T19ZalZtMUt5UHJ2MFYzTVl3eko3ME4zS3pXWFYybGFSZ1NBRUQ5cGhnUlFwa28yaVpCcnR5Nm5qZm9BTTdHQjhyOVpIN19ET2h3M19WOWJtaFBlOXZyTTFQaw?oc=5",
-            "published_at": "2026-12-03T23:45:21.000Z"
+            "title": "South Sudan: 80,000 people face catastrophic hunger as conflict and El Niño dry spells hit harvests amid declining aid funding - International Rescue Committee",
+            "source": "International Rescue Committee",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbUtoUk5GejFBTmlXY1NZUUR5NzA4aWpmek1wUTJBeWpkeEc0MGdfbjJ4akQwVjljYjdTVThPQkZaVnFOXzUwRWRMOXhQUXVwa2pndWNhWENNcG5NTjhhbDh3c2hZdXpaeVhsLTMzTzF5QUUzd1BKLW4zV3pwSlE2ZGNpSmtscVhIaE1hazYtSnZnSlpXdUNjcjRXNm93a1lUY0IzVTVqYWJlNGdDVU1TY19MamZPOW13cUVURnFKRQ?oc=5",
+            "published_at": "2026-12-10T16:02:54.000Z"
           },
           {
-            "title": "Sudan INGO Forum Statement: “Nowhere Safe”: INGOs Alarmed as Drone Strike Hits Humanitarian Premises in Nyala - ReliefWeb",
-            "source": "ReliefWeb",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOY0NjclVMdmNmU0tnMWhEWWVJRWJwbDhwVnRtRXBXZk50OEFuREU2RHV3aWVrNUVLVzgyczlxMGNyYnlwRzJOVk51aTFQLWwwWHJpVGQwTzhFYnhPaXM2Y3VuVXM5cG1qY183OFdvUUJaS0RZVG9SRVVwSkNndlE5WlBodXk0eW9CbmlxMVJnNm14WVZyWTRPXy1QZVlPN3JQUDJqZlNaX0xSY3VFblhwdEZ2Qi11bXZIcW5ra1I5ZDJObm82eHZDRE1DSGIydDg?oc=5",
-            "published_at": "2026-12-04T06:38:42.000Z"
+            "title": "Exclusive: AP finds traces of a massacre in Sudan as group accused of killings tries to erase them - AP News",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN09BazIzMnBwcnZkTFhsRGRGdUN3LXBpR2JkQVdqMTVraDlNeWVkeTZEbjJxTDZySFdjVjh5dFJMdjZ1TXkyVTl3R1RmZzBPOHptS2huMHJabWhKbnBMTFR6SzVVaVE2cHRFNndLUGw3dnRHRkt5Q244cWpuUGhxcjZUZEZRb1hkWEZWUHI0VzA5X3BFYUl3dVBoaDV1aUFwdXdwTWJB?oc=5",
+            "published_at": "2026-12-10T07:59:00.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -6093,19 +5831,299 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Haiti Conflict & Security Situation Update",
-            "source": "UN OCHA ReliefWeb",
-            "url": "https://reliefweb.int/updates?search=Haiti",
-            "published_at": "2026-12-06T20:31:54.021Z"
+            "title": "From Seasonal Trends to Early Warning: Leveraging Multi-Year mVAMData to Measure Shock Impacts - Evidence from Haiti, Cameroon, Mozambique and Madagascar (November 2026) - ReliefWeb",
+            "source": "ReliefWeb",
+            "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQV01pU2xzd25HenQ5SGdxdEg4QXBjSW9YWlJGWmN5UlE2WlZBbmJPbklIckVGbDZxbGkzVHdXdE5vVFBiVldNN0x2NXhJMHZqbnREbEVNMk4ycFVoUjZKMkRSRHZMc1dFNmg3Q0hiWWhBU09JSzZYX1oyU2xNcWpKYnFDeUFKc1ZXcC00alVneW9LMVNIU1RQckxSNjRwS0x1ZjRZUW9WY0NEa3pYLWRwQi16cDFkYVdSWG9iMHY3ZDlteS1jRkptMWFqUnR6VzdnLVdiZUFvanhzYUpSZzUwMFIwdTM4cFhObDNtYzU2REdCcHVvT2U3ZURSM3hRbFdRcWROUHRsOW5uNjNLTkV6OEhzbTc?oc=5",
+            "published_at": "2026-12-09T08:39:58.000Z"
           },
           {
-            "title": "Haiti Regional Protest & Armed Event Monitor",
-            "source": "ACLED Conflict Watchlist",
-            "url": "https://acleddata.com/conflict-watchlist/",
-            "published_at": "2026-12-06T20:31:54.021Z"
+            "title": "When water runs dry - Welcome to the United Nations",
+            "source": "Welcome to the United Nations",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UckpveW5mN1lsSVZZZEU4b3VRc29xWXVtZjN4RHNDZndrMTBEdTc2MWFOdzQ0M3Utci1oT3JpdVBZWDZSbzY3eW9EeUdPQjBYMHJmVmc2SGVQck5Xb1FNNWdtUnZ5akhrTnc?oc=5",
+            "published_at": "2026-12-05T06:57:56.000Z"
+          },
+          {
+            "title": "El Salvador can’t afford its war in Haiti, so who’s paying? - People's World",
+            "source": "People's World",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWN4SkFKR2JiVVFFS0lxek05WFppcEJBV05FbjYwZkJWVnZKcFpQZ1lUNUtnSDJOUVhSdng5ZlRiZDM2VWN1M3p0eVhIUjZobGtMaEVJeEdJUjVRc2RHeG1zUDVrOEZ3YzRxdS1KQm4yMlFIZzhzRGRsMVFNbGpjXzhtRmNEeHZleFlIUGVHVGNscm8?oc=5",
+            "published_at": "2026-12-07T20:16:30.000Z"
           }
         ],
         "marker-color": "#d946ef",
+        "marker-size": "large"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rus-kursk-sudzha-front-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.271,
+              51.4608
+            ],
+            [
+              35.3326,
+              51.458
+            ],
+            [
+              35.393,
+              51.4498
+            ],
+            [
+              35.4508,
+              51.4363
+            ],
+            [
+              35.5049,
+              51.4177
+            ],
+            [
+              35.5542,
+              51.3946
+            ],
+            [
+              35.5976,
+              51.3672
+            ],
+            [
+              35.6343,
+              51.3363
+            ],
+            [
+              35.6635,
+              51.3024
+            ],
+            [
+              35.6847,
+              51.2663
+            ],
+            [
+              35.6975,
+              51.2286
+            ],
+            [
+              35.7015,
+              51.1902
+            ],
+            [
+              35.6967,
+              51.1518
+            ],
+            [
+              35.6834,
+              51.1143
+            ],
+            [
+              35.6616,
+              51.0783
+            ],
+            [
+              35.632,
+              51.0446
+            ],
+            [
+              35.5951,
+              51.0139
+            ],
+            [
+              35.5517,
+              50.9868
+            ],
+            [
+              35.5026,
+              50.9638
+            ],
+            [
+              35.4489,
+              50.9454
+            ],
+            [
+              35.3916,
+              50.9321
+            ],
+            [
+              35.3319,
+              50.9239
+            ],
+            [
+              35.271,
+              50.9212
+            ],
+            [
+              35.2101,
+              50.9239
+            ],
+            [
+              35.1504,
+              50.9321
+            ],
+            [
+              35.0931,
+              50.9454
+            ],
+            [
+              35.0394,
+              50.9638
+            ],
+            [
+              34.9903,
+              50.9868
+            ],
+            [
+              34.9469,
+              51.0139
+            ],
+            [
+              34.91,
+              51.0446
+            ],
+            [
+              34.8804,
+              51.0783
+            ],
+            [
+              34.8586,
+              51.1143
+            ],
+            [
+              34.8453,
+              51.1518
+            ],
+            [
+              34.8405,
+              51.1902
+            ],
+            [
+              34.8445,
+              51.2286
+            ],
+            [
+              34.8573,
+              51.2663
+            ],
+            [
+              34.8785,
+              51.3024
+            ],
+            [
+              34.9077,
+              51.3363
+            ],
+            [
+              34.9444,
+              51.3672
+            ],
+            [
+              34.9878,
+              51.3946
+            ],
+            [
+              35.0371,
+              51.4177
+            ],
+            [
+              35.0912,
+              51.4363
+            ],
+            [
+              35.149,
+              51.4498
+            ],
+            [
+              35.2094,
+              51.458
+            ],
+            [
+              35.271,
+              51.4608
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Kursk–Belgorod Cross-Border Mechanized & UAV Sector [S4 · 30km]",
+        "id": "rus-kursk-sudzha-front",
+        "feature_role": "footprint_polygon",
+        "country_iso": "RUS",
+        "country_name": "Russia",
+        "region_name": "Kursk & Belgorod Oblasts",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 4,
+        "scale_label": "Tier 5 · High-Intensity Mechanized & Artillery Combat",
+        "estimated_impact": "Active frontline engagements around Sudzha and Korenevo districts",
+        "coverage_radius_km": 30,
+        "duration_days": 808,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff2442",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff2442",
+        "fill-opacity": 0.44000000000000006
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rus-kursk-sudzha-front-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.271,
+          51.191
+        ]
+      },
+      "properties": {
+        "name": "Kursk–Belgorod Cross-Border Mechanized & UAV Sector (RUS · S4)",
+        "id": "rus-kursk-sudzha-front",
+        "feature_role": "epicenter_point",
+        "country_iso": "RUS",
+        "country_name": "Russia",
+        "region_name": "Kursk & Belgorod Oblasts",
+        "conflict_type": "armed_conflict",
+        "conflict_type_label": "Armed Conflict / War",
+        "scale_level": 4,
+        "scale_label": "Tier 5 · High-Intensity Mechanized & Artillery Combat",
+        "estimated_impact": "Active frontline engagements around Sudzha and Korenevo districts",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 30,
+        "coverage_area_km2": 2827,
+        "start_date": "2024-08-06",
+        "duration_days": 808,
+        "duration_category": "entrenched",
+        "description": "High-intensity mechanized, artillery, glide-bomb, and FPV drone warfare across the Kursk and Belgorod border salients.",
+        "key_actors": [
+          "Russian Armed Forces",
+          "Armed Forces of Ukraine (AFU)"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-rus-mxjh0zh3",
+        "citations": [
+          {
+            "title": "Ukraine finds a weak spot in Russia’s military presence in Africa - CNN",
+            "source": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWJjVFliS29wdHNUc0FTNmdZMFJBV0Q1aHNZUUxaczZzYnVwdElvVHZheF8xVFBUd3VkYmhaaGN2RWhDbklsNm8xTzN5dFpVWWtCS2dGT2JMaF9vOERJM1JXOVdvS3NlWmpGczRKLU5oOUVINWxYRnU5VUlRSk1TdXYwQ2tObVFFWjhNWEZacw?oc=5",
+            "published_at": "2026-12-06T05:00:15.000Z"
+          },
+          {
+            "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0UwTzFKSk15Tm9CbF9JeDkwbzM0YnJiSF9EZmlIU2xZMF9XakZQbzZYeVMzOGlUa2dyZ2tTMjVuTmhEUnc5a2NjcFp2cmdqdzNQYnhkUkZRVVc2ZWJWU0N0d2txbnREaG8tYS02VEd5TTVIWVI4S3I1ZjlmY0Frby1hMnNHSEJtVFhZU0R4SjZoa0w0OV9CWnU0OGN0Q3FaMlUtRlVnRdIBrAFBVV95cUxPT2lsdWtOc1hMQklvbzlrR0lyQi1LbUVBRHF0elZ3cUU5cXpKS0Zoc2FXWEFhNnZ2UHgxVFhycFVIb0xMLXpuLTFxeEowRlBXOS1hazBRUm9UUm9ERW5RZ0UwZWJlc01MVlVEamVHNEE3WlRCZ05LS05mLV9BWnBHcFkzbGNuQUkyOVhYWWM2NEZQcjlJa3B6U050STFHeU95STR5bGFjcGNERGNG?oc=5",
+            "published_at": "2026-12-10T11:59:10.000Z"
+          },
+          {
+            "title": "Russian Offensive Campaign Assessment, December 7, 2026 - Institute for the Study of War",
+            "source": "Institute for the Study of War",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1Z4Z1JOcThwa3pGZlpRcG1UcDBiNE9VSlVwZFVocW9tM1RDVGloWEdKeFZ6NHZtYUxQa3pCZG9KSlM5bS1NMU1HaWRwYzJIdlNQTjliUkdSeGlWYUJYUkllVG96bkd3SzlPMWRMaGktaHp0VGhzbTg2NGhBbTFOODVrVUFuX1p2dzhlMkhuVEtLZ3VMLWlMVlpRRVY1dlFPZW1wNUlfLTdRSTg?oc=5",
+            "published_at": "2026-12-08T02:12:36.000Z"
+          }
+        ],
+        "marker-color": "#ff2442",
         "marker-size": "large"
       }
     },
@@ -6361,22 +6379,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins - WSJ",
-            "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUZ6TVhBV3haWDNYX1M1M0xCcTdkZ2RmUURRZlowNjgydWdhbEhCSVh3MlVvODdaZHFfYUV1bno3S2EwX3BuRGR1bGtEeUdnY2xPQkVJWGJqSE9kTFlIMzN5bDY1TDBNaUE1MXNnYVFtSndENVhQNXVKeW9ITExZS2ZvVG94M2M2Z19pYUlDSXR4YWxLWDMtMWlzNUlmeGFrdjBMbkZ1SDVkVERuUUE?oc=5",
-            "published_at": "2026-12-03T01:00:00.000Z"
+            "title": "Thousands take to Mexico's streets to protest electoral rules - France 24",
+            "source": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3ptaXR3NzRpazJWVlVGQ21KX0pCbXRqaFhoR3R0THUtaHdNMDlHQ19MZDRPMnFtdXpRZGlXUFZ3Rk5UOHRlbXcwWGpnTzhiS0QyNUlFWlVsQUxrWFRTMkhkRGY0ZFpVbk43WmhVRDMzbllaQ2poOXY2Rkthd0gybEpiVldTaTdvcFBRd3F3VUNOb3V1MGZLT3h1aTdPZzYteGJtOFpDVy1tR0k?oc=5",
+            "published_at": "2026-12-06T20:35:09.000Z"
           },
           {
-            "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2dBdVZ2MlVUd0xTWkVnY1JCTWNOaklyVVJsTUxtY1pUT3c4VFJkM0IxLVRXUFQtcExDS3NOQWR4a1p4V1BNZGN2bmg5MG45UWFNbThYUGhvak5GX3JSNWp3YWp1bW1GcGNUQlZBX1ZmR3pkczRtTENNUDRDTFNKWG5EMTQzZzR6c3lfT0JJWk5KSHpWdW5NOUlTREpyZHJneWE1V1NBVXhFZ3JOTTVPOGJNTmtnR0p2cE1TQnB2UklNOVlT?oc=5",
-            "published_at": "2026-12-03T16:00:36.000Z"
+            "title": "U.S. temporarily halts avocado inspections in western Mexico over protests - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEhGRGV2T2Jpa08xSzFjVFRHbnlUbnB0NkstUE1oUkhEMUR6My05ZWcwSkRZblF2bDNBMjRCMkhKR3FESXl4WUpnZERFRnN6QnJZd2hmYzBWeG84c282RTMxU3FPRzBVaW1DdlJVZU8tNllZeVJMTlNsWXlDdlpwdkpYcGEyODZRbGl6TGttakJtZnR0V25Wa2h4SkZldmlKNHdfTUR1Y1pCNDQw?oc=5",
+            "published_at": "2026-12-07T22:18:03.000Z"
           },
           {
-            "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war - Al Jazeera",
+            "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDVSbTFCT3MyQjAyYjI3SjJtYlhtTEZ5d1EtYlhUVExwR0VqalVaMXQ0ampxZ0hEQmpxT3BQZndSR1h0VHNOckhPVGVldG9EZjdwdjRsWnVwSXdFb2pvMmdiZjlZZF8xWW5QTjZScV9hTzZxZURTNGt2N0VVcHplZXBxSXFlWjRPeG9Vd3FzWmVhVXNWQ0JIWVg0MG1RUGxVZVBPUlBBeDLSAa4BQVVfeXFMT054bWVVSUFtQm5nZXdTUkJRdGc0eDBnU1pFUXRqRUFnbWYyd0JiRzdqM1VrdDYxWFQtSEhkLXNsZmItMEtVbjhJeEpPYmZ6eThZb0lXNUNPOTRDT29zcjVORUtDMnpBY0UxOHZGQVBIa3FPOFdHY2xSeDlVdnR2cEM0YkxtTTRMTXp3eEFOeDVZZG9saVdxdTRKQk5aZjRCbjBVUWZMa0tXeXBudHp3?oc=5",
-            "published_at": "2026-12-02T01:55:14.000Z"
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNV9NVzhxV0R5QVp2cmNKaVN4V0paNG0xaUFzRlVTX2d5UGJSMjc4cENWUFhNNHYwN1lpc2U1ZWk2dTFFM0gyeURyMThPNlpkR1FDbnFmemNUVW9Qd0d6U2dCSjZxSHVjalM4ZHhoeFp0dDFmeDRmeFc4WGxQVHhPcnE3SVFreFNjeGFhbng0VS1LRU9iMUNUaUZuSjFrQXQyazZRN1V6RzA5VzAzR2VhMDRMNHV5a0luVDM0MHpZUdIBxAFBVV95cUxPOFFsMDZoSzkteUtadTBXLW5feVlaQTRRSXpiOEliVUdOd2g1ek9XUndPeF9kT2lacnpzbVg2c19aV1psWjZ1ckpqMFp4aTZGc1Ywa0dyV2FvUTZJUjdjYkFySjJrNllNemRlQ3FLbGpkNDBRSnlrUkdZTmllQ1JtRzBQMFVPUEtMNG5Mc3FJb1hzV2JFYm9QV0NIYzhmY21pWXRYQkRqTUwxQnpFUU1nN1dSQnhVR01YNHIwZzRfalVKWjA1?oc=5",
+            "published_at": "2026-12-07T21:54:38.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -7685,8 +7703,8 @@
         "coverage_radius_km": 30,
         "duration_days": 2838,
         "duration_category": "entrenched",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "stroke": "#d946ef",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -7727,27 +7745,27 @@
           "ENDF / Oromia Regional Forces",
           "Oromo Liberation Army (OLA)"
         ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "review_case_id": "case-eth-mxc9tl27",
         "citations": [
           {
-            "title": "Conflict in Ethiopia | Global Conflict Tracker - Council on Foreign Relations",
-            "source": "Council on Foreign Relations",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
-            "published_at": "2026-12-03T14:00:00.000Z"
+            "title": "Wing Loong III UAVs observed in Ethiopia - The International Institute for Strategic Studies",
+            "source": "The International Institute for Strategic Studies",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMVF2V2gzbUF2WGtVZUFIZHoxdnd1QWdad2xtZnJFbVBFb2RHNVJLMUNCdjloUmpKbGx6YTM5LUViblFPLXZDQmtTLWZuRVZwWlJXbTdlRUlhdXVlYVNfNVVna0ZsdE5jS0pMeVU2M0J4elZ6bzRTOXdTdkgzdmtYeTkzblR3R0NSWFhTSDREUngtSHg0VVdsRXFndDJZc2x6elM1WGxB?oc=5",
+            "published_at": "2026-12-07T17:15:56.000Z"
           },
           {
-            "title": "Drone strike hits Ethiopian army base in northern Amhara - Arab News",
-            "source": "Arab News",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEF4MUVVaGx2Q1QxZXFBdlZsUzZtUl9qVzhMYmplcTk0dFZQeTh6cWhCTzRFUTJpWmtBbzUwZk1pbGtLV2ZxREltUERHbFYteS11MlcxYUdnYVg4N0FFVDJjLW5PZlNLNzZWRnZOM09LZVBUY3lYdjhFY3A3Vmt6TDNrTk80TVJ3MFlxQ25nM0dpMG9Ya2MzS1ZmSQ?oc=5",
-            "published_at": "2026-11-30T12:36:36.000Z"
+            "title": "Ethiopia-Eritrea Tensions Could Raise Red Sea Shipping Costs - Global Finance Magazine",
+            "source": "Global Finance Magazine",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPak9VVXJ5eUg2cTg2ZUZLN0VXbVA5SF9nUHBaOFFtVEFtd2xoOFE0YkRrSXJ6MTNIU2cxaGcwVnRpck9CVXpMM2Rmd2lqUDV4cXE4UVp4ZGhIVXdSSGJHV0pSMGNqZ0hSMEtpSy1obXo1WlN6LWRUdUYwM1FlWjZGN3pxQVh1Tk91?oc=5",
+            "published_at": "2026-12-07T06:00:00.000Z"
           },
           {
-            "title": "Video of Ethiopians burning Somali flag amid border clashes is an AI fake - AFP Fact Check",
-            "source": "AFP Fact Check",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BSFdmSmRxRF9pT3VMZnBheW04LVpJdUlYMjBMUk1sbUhMQ2VjSnAwSlV6aHN3cUMyYXA4Y3BTWm12MVlGZ3lNWUY4UWUzdjltZV9RY1UtUzE?oc=5",
-            "published_at": "2026-12-04T12:37:42.000Z"
+            "title": "Ethiopia War Security Review, December 8, 2026 - Critical Threats",
+            "source": "Critical Threats",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcXp6OXVrUWJFQjJDSVN3NmhiakZYQnZ6dnlDd3ZCcUhYRnFIT2ItUGxTWmVmUTg1bV9Ta3ZsSlR6eUdRR2xoZmlUV1UxckhvWVZwbk9ZckxHZGVHUWtTUDFobUFxaFVhNVVMc3VLUXlmMUh5cFVqTk1zTy1hQUxzdFJNRnR0VXN5MmVF?oc=5",
+            "published_at": "2026-12-09T01:16:10.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -11555,16 +11573,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Haiti Conflict & Security Situation Update",
-            "source": "UN OCHA ReliefWeb",
-            "url": "https://reliefweb.int/updates?search=Haiti",
-            "published_at": "2026-12-06T20:31:54.021Z"
+            "title": "From Seasonal Trends to Early Warning: Leveraging Multi-Year mVAMData to Measure Shock Impacts - Evidence from Haiti, Cameroon, Mozambique and Madagascar (November 2026) - ReliefWeb",
+            "source": "ReliefWeb",
+            "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQV01pU2xzd25HenQ5SGdxdEg4QXBjSW9YWlJGWmN5UlE2WlZBbmJPbklIckVGbDZxbGkzVHdXdE5vVFBiVldNN0x2NXhJMHZqbnREbEVNMk4ycFVoUjZKMkRSRHZMc1dFNmg3Q0hiWWhBU09JSzZYX1oyU2xNcWpKYnFDeUFKc1ZXcC00alVneW9LMVNIU1RQckxSNjRwS0x1ZjRZUW9WY0NEa3pYLWRwQi16cDFkYVdSWG9iMHY3ZDlteS1jRkptMWFqUnR6VzdnLVdiZUFvanhzYUpSZzUwMFIwdTM4cFhObDNtYzU2REdCcHVvT2U3ZURSM3hRbFdRcWROUHRsOW5uNjNLTkV6OEhzbTc?oc=5",
+            "published_at": "2026-12-09T08:39:58.000Z"
           },
           {
-            "title": "Haiti Regional Protest & Armed Event Monitor",
-            "source": "ACLED Conflict Watchlist",
-            "url": "https://acleddata.com/conflict-watchlist/",
-            "published_at": "2026-12-06T20:31:54.021Z"
+            "title": "When water runs dry - Welcome to the United Nations",
+            "source": "Welcome to the United Nations",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UckpveW5mN1lsSVZZZEU4b3VRc29xWXVtZjN4RHNDZndrMTBEdTc2MWFOdzQ0M3Utci1oT3JpdVBZWDZSbzY3eW9EeUdPQjBYMHJmVmc2SGVQck5Xb1FNNWdtUnZ5akhrTnc?oc=5",
+            "published_at": "2026-12-05T06:57:56.000Z"
+          },
+          {
+            "title": "El Salvador can’t afford its war in Haiti, so who’s paying? - People's World",
+            "source": "People's World",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQWN4SkFKR2JiVVFFS0lxek05WFppcEJBV05FbjYwZkJWVnZKcFpQZ1lUNUtnSDJOUVhSdng5ZlRiZDM2VWN1M3p0eVhIUjZobGtMaEVJeEdJUjVRc2RHeG1zUDVrOEZ3YzRxdS1KQm4yMlFIZzhzRGRsMVFNbGpjXzhtRmNEeHZleFlIUGVHVGNscm8?oc=5",
+            "published_at": "2026-12-07T20:16:30.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -12646,22 +12670,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Jailed Imran Khan may hold key to Pakistan army's plan to split provinces - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdThUdUlhcUE4blRTRzlMTE1BdFByX0xLeTRneW9JMFNQRW9kY3E3cmhwaXVIV2oxV2l0bjh1SnkwdDBxS0RTQ1hIdG50ZXZzazhMQk9FOE9SYTNuWVBPcGZ4NUdLM3VRR29zd3YyT2pDcW42QXZBZEpPVHNIbHVWMl94enhTWjFqU25jMGlQRG5STHdpaE1FdmloOFFIMkJkUVhuME1zbzdoTjJx?oc=5",
-            "published_at": "2026-12-02T07:31:00.000Z"
+            "title": "Afghanistan launches strikes on Pakistan as conflict intensifies - France 24",
+            "source": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWs1TWVZWm5aay1aS0JZWTlsWk5iQlRqeFB4VTNLcmUtMUF2dW5RcU5pTzA4M3M0NHNicXZfRG9XMl9Bb1gzVnhicGw3YmFKMTdXWUZReHdLdDhCY0JZVEp4M09fTnVzNDZySTMwWUtZaW85LWdVdlRheVlrMUNHWmpEVlc5TkthenIxQkJOemlob2UwUzBvaXhodkFTVExpbXRZY3Y5bjdYSi15bHotTU9CNU1LV2x2TGZDcHBKOGNjVTQ?oc=5",
+            "published_at": "2026-12-09T00:33:27.000Z"
           },
           {
-            "title": "Will Pakistan’s troops be drawn into Saudi Arabia’s conflict in Yemen? - Al Jazeera",
+            "title": "Afghanistan claims retaliatory raids in Pakistan after border strikes - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa1V3WHNCOWFjMDdqWF9za3JPdnFEUXV2RTdqVjZFMXA4V2Y2Q3lJcTUyWHlvSWRVdThjYzFyMVJ0aVBld1VsTW9IYjZTX0xPRzlycDFGUS13UTNhME5tVEEwWnlybUZYaUMzRGZaZjNOZGxnMUFpZFFhb19CRloxUkNET1VBM0dtNTdhajBnU3phYXd2ZGNLSjBQMWxaeVEzb2VCeFRkLVgzbmpzSVNlQ0hJY2Jmd0UwYmfSAb8BQVVfeXFMTzJPRk85eHRwTl95Y1dmb09ibUlFQXhqMGgtNmxOZ2otbkRsRzlEbEE2SjdUc1EyQkRmSThOUXhSNU0zbUVIWERHRzhTaVlNTGtQQjk4ajA1RXVqUzVrMXdIbzg2aUlTOHo2bjE4WGFTYndXcGN6SXRNX3BSbHliT1lyWkxmZ3drbnZ4eHVJQmpKdzBWVjhSV3puelZmOXVYMl96eVh3VHA3MF8xcUdER0ZPeVpsLWlXYkFhTXBaNnM?oc=5",
-            "published_at": "2026-11-30T16:26:54.000Z"
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZU9lYkE1SVhrUXB4ME1ydjVMYUx5amJmU2VzVlNNR0lGY25yLWM2V1hGM21DRTZRbk00V0tnMVdPVFdQbjlQbFhHczRDRjduSDVSMVQydmpIS1Y4LVh0VUt3RlJkNlZ0UFZkWkhkR3JpXzFXYkJPbTBIR3pTdlhzQTdfVVc4UVNuYk9uMnpxQXVQUDhuWkktNjd6YVdvNk9aWk9HaklGTGJJNmlCMjZucVhhd9IBuAFBVV95cUxOZXF6SlZJWERFaXdpZU42VHpMUnpPWld3T01WN1ZwcDRzbVMxXzdIVmplSHhjMkNuWHUwRlFRZEdJNlkxV2pMVnk5XzN0WmN5VU04a1RGdnBqTGJ2dWRKQWo4bWpQUHFSYlJ6cUZNSEZ0UXl2bWNjLXIxejlSd2RDM08xa3l4WWt1anNXSm9rVy0wZ3BNZWhsYlRaVW9WbHZyZFVXTGkyMXNLQXZoTjllamliTmdqNXVV?oc=5",
+            "published_at": "2026-12-09T03:16:20.000Z"
           },
           {
-            "title": "Militants kill 5 at Barrick's military-guarded Pakistan gold mine, foreign hostages held, 950 rescued - Al-Monitor",
-            "source": "Al-Monitor",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObkFuRFBpQ3BXZVJ1TEp1LTJkLVJGN0FFbEdXZGhEaGg4WllER3pBNkNCYm05eXZkNWlxaDI2b19nU3BlNlVudURwelZCOGtCejR2MkZibEI1V0Z4cTBZX0ZxZTIyRUZnY3J2aFpTenNVbGk3clBGZS1LQUVWVTFuaXh1NHdJQVAzNkJYSS1xajMtbHE2bWJxQkVRd3RNdUJickhHSEZWYktvQmRKdXBDTm5yX0tmOU5Db2hjZTVJY1A?oc=5",
-            "published_at": "2026-12-05T15:29:08.000Z"
+            "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project - The New York Times",
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0xzcTFHRmdEZkhWZ1F2REpjQXJqSDgwaUNzamhTQTdLSkVUYjZraXFZanFFSzVzQVpodnotRGhURE5wQ0hOMHR2YmRFMC1INkZFWGkwQmw2ZEtkUGM3MHYxOWR4SFczLVhwMnlQdlhhUURGSHRoWWRjNEpkems3QTNYaDFYLXpHc1BV?oc=5",
+            "published_at": "2026-12-09T14:54:21.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -15372,22 +15396,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "The Elite Soldiers Hunting Down Mexico’s Most Dangerous Cartel Kingpins - WSJ",
-            "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZUZ6TVhBV3haWDNYX1M1M0xCcTdkZ2RmUURRZlowNjgydWdhbEhCSVh3MlVvODdaZHFfYUV1bno3S2EwX3BuRGR1bGtEeUdnY2xPQkVJWGJqSE9kTFlIMzN5bDY1TDBNaUE1MXNnYVFtSndENVhQNXVKeW9ITExZS2ZvVG94M2M2Z19pYUlDSXR4YWxLWDMtMWlzNUlmeGFrdjBMbkZ1SDVkVERuUUE?oc=5",
-            "published_at": "2026-12-03T01:00:00.000Z"
+            "title": "Thousands take to Mexico's streets to protest electoral rules - France 24",
+            "source": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3ptaXR3NzRpazJWVlVGQ21KX0pCbXRqaFhoR3R0THUtaHdNMDlHQ19MZDRPMnFtdXpRZGlXUFZ3Rk5UOHRlbXcwWGpnTzhiS0QyNUlFWlVsQUxrWFRTMkhkRGY0ZFpVbk43WmhVRDMzbllaQ2poOXY2Rkthd0gybEpiVldTaTdvcFBRd3F3VUNOb3V1MGZLT3h1aTdPZzYteGJtOFpDVy1tR0k?oc=5",
+            "published_at": "2026-12-06T20:35:09.000Z"
           },
           {
-            "title": "Mexico in talks with Russia over citizens recruited for Ukraine war, president says - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2dBdVZ2MlVUd0xTWkVnY1JCTWNOaklyVVJsTUxtY1pUT3c4VFJkM0IxLVRXUFQtcExDS3NOQWR4a1p4V1BNZGN2bmg5MG45UWFNbThYUGhvak5GX3JSNWp3YWp1bW1GcGNUQlZBX1ZmR3pkczRtTENNUDRDTFNKWG5EMTQzZzR6c3lfT0JJWk5KSHpWdW5NOUlTREpyZHJneWE1V1NBVXhFZ3JOTTVPOGJNTmtnR0p2cE1TQnB2UklNOVlT?oc=5",
-            "published_at": "2026-12-03T16:00:36.000Z"
+            "title": "U.S. temporarily halts avocado inspections in western Mexico over protests - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEhGRGV2T2Jpa08xSzFjVFRHbnlUbnB0NkstUE1oUkhEMUR6My05ZWcwSkRZblF2bDNBMjRCMkhKR3FESXl4WUpnZERFRnN6QnJZd2hmYzBWeG84c282RTMxU3FPRzBVaW1DdlJVZU8tNllZeVJMTlNsWXlDdlpwdkpYcGEyODZRbGl6TGttakJtZnR0V25Wa2h4SkZldmlKNHdfTUR1Y1pCNDQw?oc=5",
+            "published_at": "2026-12-07T22:18:03.000Z"
           },
           {
-            "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war - Al Jazeera",
+            "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDVSbTFCT3MyQjAyYjI3SjJtYlhtTEZ5d1EtYlhUVExwR0VqalVaMXQ0ampxZ0hEQmpxT3BQZndSR1h0VHNOckhPVGVldG9EZjdwdjRsWnVwSXdFb2pvMmdiZjlZZF8xWW5QTjZScV9hTzZxZURTNGt2N0VVcHplZXBxSXFlWjRPeG9Vd3FzWmVhVXNWQ0JIWVg0MG1RUGxVZVBPUlBBeDLSAa4BQVVfeXFMT054bWVVSUFtQm5nZXdTUkJRdGc0eDBnU1pFUXRqRUFnbWYyd0JiRzdqM1VrdDYxWFQtSEhkLXNsZmItMEtVbjhJeEpPYmZ6eThZb0lXNUNPOTRDT29zcjVORUtDMnpBY0UxOHZGQVBIa3FPOFdHY2xSeDlVdnR2cEM0YkxtTTRMTXp3eEFOeDVZZG9saVdxdTRKQk5aZjRCbjBVUWZMa0tXeXBudHp3?oc=5",
-            "published_at": "2026-12-02T01:55:14.000Z"
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNV9NVzhxV0R5QVp2cmNKaVN4V0paNG0xaUFzRlVTX2d5UGJSMjc4cENWUFhNNHYwN1lpc2U1ZWk2dTFFM0gyeURyMThPNlpkR1FDbnFmemNUVW9Qd0d6U2dCSjZxSHVjalM4ZHhoeFp0dDFmeDRmeFc4WGxQVHhPcnE3SVFreFNjeGFhbng0VS1LRU9iMUNUaUZuSjFrQXQyazZRN1V6RzA5VzAzR2VhMDRMNHV5a0luVDM0MHpZUdIBxAFBVV95cUxPOFFsMDZoSzkteUtadTBXLW5feVlaQTRRSXpiOEliVUdOd2g1ek9XUndPeF9kT2lacnpzbVg2c19aV1psWjZ1ckpqMFp4aTZGc1Ywa0dyV2FvUTZJUjdjYkFySjJrNllNemRlQ3FLbGpkNDBRSnlrUkdZTmllQ1JtRzBQMFVPUEtMNG5Mc3FJb1hzV2JFYm9QV0NIYzhmY21pWXRYQkRqTUwxQnpFUU1nN1dSQnhVR01YNHIwZzRfalVKWjA1?oc=5",
+            "published_at": "2026-12-07T21:54:38.000Z"
           }
         ],
         "marker-color": "#ff9f1c",

@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: France (FRA)
-**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
+**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for France (FRA) on 2026-12-07 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
+Daily multi-agent news scan for France (FRA) on 2026-12-12 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Paris Inter-Union Fiscal & Public Sector Mass Demonstration (Île-de-France (Paris)):** `protest` · Scale Tier 3 · Coverage 22 km (metro_zone) · Duration 5d (flash) — Coordinated labor and student protest marching from Place de la République to Place de la Nation over the 2027 austerity budget bill, with intermittent CRS riot police cordons.

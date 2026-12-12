@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Canada (CAN)
-**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
+**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Canada (CAN) on 2026-12-07 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Canada (CAN) on 2026-12-12 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Port of Montreal Maritime Logistics & Dockworker Strike (Quebec (Montreal)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 24d (acute) — Longshoremen union strike actions and urban student/labor marches in central Montreal.

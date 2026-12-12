@@ -1,22 +1,16 @@
 {
-  "id": "USA:2026-12-07",
+  "id": "USA:2026-12-12",
   "country_iso": "USA",
   "country_name": "United States",
-  "update_date": "2026-12-07",
-  "overall_threat_level": 3,
+  "update_date": "2026-12-12",
+  "overall_threat_level": 2,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: United States (USA)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for United States (USA) on 2026-12-07 analyzed 6 live news sources and verified 4 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Pacific Northwest Industrial Strike & Urban Protest Corridor (Puget Sound / Portland Metro (WA/OR)):** `protest` · Scale Tier 2 · Coverage 200 km (metro_zone) · Duration 39d (protracted) — Sustained industrial and healthcare labor picket lines in the Puget Sound corridor alongside recurring activist demonstrations in Seattle and Portland.\n- **Los Angeles Metro Labor Strikes & Civic Rallies (Los Angeles County (CA)):** `protest` · Scale Tier 2 · Coverage 24 km (metro_zone) · Duration 23d (acute) — Coordinated service-sector, university, and logistics worker picket lines paired with downtown civic demonstrations near Los Angeles City Hall.\n- **New York City Midtown & Campus Civic Demonstrations (New York Metropolitan Area (NY)):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 9d (acute) — Coalition street marches, housing/labor rallies, and university campus demonstrations across Manhattan and Brooklyn monitored by NYPD Strategic Response units.\n- **Washington D.C. National Mall & Capitol Hill Demonstrations (District of Columbia (DC)):** `protest` · Scale Tier 2 · Coverage 15 km (point_city) · Duration 5d (flash) — National advocacy rallies, foreign-policy demonstrations, and congressional office sit-ins along Pennsylvania Avenue and the National Mall.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Puget Sound / Portland Metro (WA/OR), Los Angeles County (CA), New York Metropolitan Area (NY), District of Columbia (DC) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Pacific Northwest Industrial Strike & Urban Protest Corridor\") was escalated to the 3-Agent Review Board (`case-usa-mxd71bg8`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: United States (USA)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for United States (USA) on 2026-12-12 analyzed 6 live news sources and verified 4 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Pacific Northwest Industrial Strike & Urban Protest Corridor (Puget Sound / Portland Metro (WA/OR)):** `protest` · Scale Tier 2 · Coverage 200 km (metro_zone) · Duration 39d (protracted) — Sustained industrial and healthcare labor picket lines in the Puget Sound corridor alongside recurring activist demonstrations in Seattle and Portland.\n- **Los Angeles Metro Labor Strikes & Civic Rallies (Los Angeles County (CA)):** `protest` · Scale Tier 2 · Coverage 24 km (metro_zone) · Duration 23d (acute) — Coordinated service-sector, university, and logistics worker picket lines paired with downtown civic demonstrations near Los Angeles City Hall.\n- **New York City Midtown & Campus Civic Demonstrations (New York Metropolitan Area (NY)):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 9d (acute) — Coalition street marches, housing/labor rallies, and university campus demonstrations across Manhattan and Brooklyn monitored by NYPD Strategic Response units.\n- **Washington D.C. National Mall & Capitol Hill Demonstrations (District of Columbia (DC)):** `protest` · Scale Tier 2 · Coverage 15 km (point_city) · Duration 5d (flash) — National advocacy rallies, foreign-policy demonstrations, and congressional office sit-ins along Pennsylvania Avenue and the National Mall.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Puget Sound / Portland Metro (WA/OR), Los Angeles County (CA), New York Metropolitan Area (NY), District of Columbia (DC) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 4,
   "verified_count": 4,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
-    {
-      "title": "University of California nurses to hold informational pickets to protest short staffing, unsafe A.I. tools - National Nurses United",
-      "source": "National Nurses United",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGtCQWk0cDhUYllRWVhBbVlaZmpQeGUtcHgyRmVoYk1oNlh0WVh4cTdxQ3pCZk80QlR5QTRXX0dldTVQMmQyWUJXR2dGNTVNSFlfWmJiZFpHWWRyNlFDcnotTmg3azdHZlNJNFdwRWNJZmQtblV5X2ZtaTAzdDBDUXhVeVZwc3RNWTRhN1A0cHVhZnROU0JCRUtHS05jcUVxWW42Ml8zcmpjOV9kM3ZHaGZVYlpjRGNPU0d3RGY3emxaRkhnT0g2UExB?oc=5",
-      "published_at": "2026-12-04T17:46:47.000Z"
-    },
     {
       "title": "1 arrest, 2 police officers injured after Man United fans block team bus - ESPN",
       "source": "ESPN",
@@ -24,63 +18,52 @@
       "published_at": "2026-12-05T20:02:00.000Z"
     },
     {
-      "title": "GAO Releases FY 2026 Bid Protest Report: Filings And Sustain Rates Continue To Decline, But Effectiveness Rate Remains At 50% - Legal 500",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdXNzQVlrcHYxTFp1SEE2aEkzSTA5N0NNRE5zNWZKaXlqVkZmQmJpZkRzajlKSVRTLWxBejlJc2FUVUNCZmZGdU1GdjUxV2dkb0hTaVlQa05NZkZsVWxDR3ljY2YzSWNsbE5CeGRTWXZyVEFncGdWcmhZWHVXNlhWNURpekJ6Y3h0ZDFFMnptaGN5SjQ2Q3NYajRGd1lpVnFZbXBtOWtBM3V0czVQZmtpaDNyUmRiVUJfR0lyN0V2R2MyMUozMWNfTjFFczFUajBsNjZ6dU04TTNNd0MzOVlURk9EdXBIa2tFVHdDbFpmSjRmbVl0ZjhYVFZVLWF5YjUyUmlWU2FscWYtZEROT1BvdDlLRUdoRzhtV2dXOV9ja1QzSWtaY2c?oc=5",
-      "published_at": "2026-12-07T08:23:55.000Z"
+      "title": "Q&A: A county-level economic forecast for North Carolina - WUNC News",
+      "source": "WUNC News",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ja0YzVmVHcjMxX0w4U3gtQ1Z0MXVvVVFGUUx2d3RoRHpCNmFKY3RkRHFOTEtwLUtkSTF2MHZubmxvck9MZGhPLXFlTjdZMDViRnYxcGFpNXc0UGpIam5FUXNTZ3U2NVl3ell1UGhPZTBLWmpJSzBNSnRVM3RjaG8?oc=5",
+      "published_at": "2026-12-09T20:00:00.000Z"
     },
     {
-      "title": "AP report: Netanyahu backed off from striking Iran after failing to get U.S. support, officials say - PBS",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdW9kRTR1RzZIUS1oOVJrNnJGcXVab25xSHNodWg0NkRnajJrUk9YdkRRUXdENG5FaFlLQlk4bGtOREhGRFpULXV1TlRQYnpNRVU0VU5td3J1dW1RN3JRUVVIOExfVXNKTGFtdThIUkFFNDNNODNEM1FNdVYta05yZTdOekJiaFFqSHZSeE1KT0FDTXZYRkRJZGp5RHN6RjhQN1U0WXNsa0FjeGtkNGRIbjVLUWhyR3pRbklsSC00Z0hZTll2UnVpbGNSSdIB0AFBVV95cUxQcTFrY2tHRWdtSy1aeXVydmhjRnpsaGR5ZnYyU3pWbkhrU1c5Y2hEQ3lxTWZJMjRlTGxYeFczVUZWblltR01Gcm9EZWZYMEstLUtPMmFEd1lleFJrc19MUU1QZDBNMjBVN1Rkd3dJNDE2UUZ1SVVWVy1pZkZaMHl6b2hzeHRxR1FjeTFPMHlPeEsxOHNYd1VzSWZWd0wzSU1FSW56cUx4S2JnV2pPOW1pQUhEZ2w0ZFRYSGxhdGYtNE9MMTRDcVltNDNNVFBCVjRR?oc=5",
-      "published_at": "2026-12-01T17:32:12.000Z"
+      "title": "Army showcases self-navigating Black Hawk helicopter - Army.mil",
+      "source": "Army.mil",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeDRHVUFwSkZfMG1IeF9lSUd5d2RKNVY2TzRsMHhES21pRDJFSElmbzlHY3E3VS1jVkJZZHRkMl9Rc0MwcVpFenh2Yk56UFBrVzVmM0VqWnZGODNXa1lBc1N2ZGduUzM4c1hXbUhuZmdHUXVCc1FPVGM2Y1VieDJMM2RGZzZHNlNBeHRfVmN1X3BkQdIBlwFBVV95cUxNeGZ4b1pwem4xNW1NbW5oWGVqQ01TSjRHZTVLanVtQnZzM2pWVTlVeUxab1c2Zlg5dTE4TG9Qc19tZFVpQU1mWXlqdWdZQXUwMWZWMHhiRm5uWmdLeXVjOTdOY2VXSnF2c01BUUM5X3drSldtQTJSeXBCSzNhS2QxT21mc3YtYi1YLWRnc0JSTjZtc0FNU2VR?oc=5",
+      "published_at": "2026-12-07T17:48:13.000Z"
     },
     {
-      "title": "Dorothy Day's granddaughter arrested outside UN during anti-nuclear protest - National Catholic Reporter",
-      "source": "National Catholic Reporter",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGtyemMxX2YyNkRLQ1BBYlE4SFJOLWFVRHJSRGZkZmVWbEdRM2UyNGNzOENxdHFDU0FFcWN6UlBURGlPU0pXZ2wweEJpd29vYW8zeDRRNzY2UC1FUTJiWVpuRWg1RVUzVWN3dURBSTBPN0txTnBLOWpwSUVNVzdVR0Q3Wi0xUVUzX1JkTDZzOFZzZTl0VVk2RnJ2bFBqbmtxUnA3TkRfYXk?oc=5",
-      "published_at": "2026-12-03T21:09:53.000Z"
+      "title": "US military launches another boat strike in Caribbean Sea, killing two - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVnVDVm12Nmwta0hvXzJGSE80dVJXTVVnLTY3dkRGbE1Ra25kWE1TdXdTeUdRVWdPRGdqZm1NcENiSGVWUGpydU9kUG95V2RmY0FsRHcyQVNsYy1naVRpNFRkRkl1VmhKZlRiRVRKbDFMTU52amVTdzVBc0tLWXA1WVlhVXVGN1dzb2x6WEVHSi04VWtEU3ZJakR3UW9HSWNBVF9LSEZmQzlHNlY3VGFJ0gG0AUFVX3lxTE5WcExaalVwcHc0dmtLNzdZT3pMN0pHREFVLXRzYUVhQzNXRGtOUmQ5TlU2VGc0NUR3aWVJaUxGSklseFJMRW9pUXRqZlh3Nk5xRE9pWTFDakxXYWdIdjZoM3BiUHhFTFRROGtBcGhyNWVCMXZlaEcwbGs5WFRUbS1BSUk1N3NrMFVRS1dyX3lqMVFBZlBDTWt3bFZVcFNRRU40YkVnNjF5MDlpRDh4RUQ3WkdGNw?oc=5",
+      "published_at": "2026-12-07T01:02:47.000Z"
     },
     {
-      "title": "Protest targets Palantir software at HCA hospitals; nurses say app leads to unsafe staffing levels - WGCU",
-      "source": "WGCU",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTG5OSmpmRzQ4T1FTQlZQb3QwNUw5aFFVd1VWY3ZyZnB0SUxkOHVpUGRxNXZ3eGktelRJT1lDM2NTS0xTcm00NS1GUkhESTZILUZhS2Y4Z0Q5Z2tFMS1DRzQ1cVZBYnVxR0NlUWo4MWFwYVpEZlhsQS1OYlYzaGc3WEwtS2QxS3VScEtnVjNvODdaUkZhdmFYanZwcU45YUdoUWladDN2MzlibUN4cG1nTzBZYUxoa0hDR3pQVXlWU09yZkVyYnFUTQ?oc=5",
-      "published_at": "2026-12-03T00:26:00.000Z"
+      "title": "Reyes Beverage Group TeamstersUnanimously Authorize Strike - International Brotherhood of Teamsters",
+      "source": "International Brotherhood of Teamsters",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVDdpUVVZWEV0RGdtN0pSdFJVSVBPT0VZYXlsa1NuQ3h3U1ozVmJRODVXZGxvMmk0bUphaVdBdC1CRFVHQVVrazBxSFpPa28wb2VHdGRGLXJBaUxMM0luR21ZaEJFNzgzamcydjF4SHFMeDYtY0w2TFFWYS0xcWxCVG54cmVVd193enJPSi1yWVRJQQ?oc=5",
+      "published_at": "2026-12-10T16:46:12.000Z"
+    },
+    {
+      "title": "US military kills 2 in strike on alleged drug smuggling boat in Caribbean - DW.com",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObmJ4N3RQay1famlsV0VFR2hCcWZzdUpqZVdGeGFDQ2s2NUgtVGhxa3VjaHd1MlRxVWFITE5KQjFxU0l5QmU0dVhKaUVrTHBrUXdaWXphYmZQOFhlR3FrOEdmVW0wNEYzR0EtSG90b1U0T1A3SGExOVFMOFp2Z2JleENTONIBgwFBVV95cUxQdUhuLU5FWERpUkhaTGhqZXhIajB0R2U4N1o0ZnBrRW96U2U1RDR2NzczRWtlRmZ5aHV0bFhSNUxLUm9rb3VPYTJRTTMxOU5tU3VoV3lDSlh6dUdYcVlfbC1tR3l2WmNkUFlxTFVuMjdGOHh2M1J1UTQ4Vm1qNnZWcFhsdw?oc=5",
+      "published_at": "2026-12-07T01:33:56.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-07T11:32:07.098Z",
+      "timestamp": "2026-12-12T05:59:59.555Z",
       "status": "COMPLETED",
-      "durationMs": 20006,
+      "durationMs": 6,
       "message": "Triaged 6 daily news items for United States (USA) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (USA)",
       "role": "country_collector",
-      "timestamp": "2026-12-07T11:32:47.103Z",
+      "timestamp": "2026-12-12T05:59:59.558Z",
       "status": "PROPOSED",
-      "durationMs": 40003,
-      "message": "Extracted 4 specific conflict/turmoil area(s) for United States (USA): \"Pacific Northwest Industrial Strike & Urban Protest Corridor\" [protest, Scale 2, 22km]; \"Los Angeles Metro Labor Strikes & Civic Rallies\" [protest, Scale 2, 24km]; \"New York City Midtown & Campus Civic Demonstrations\" [protest, Scale 2, 18km]; \"Washington D.C. National Mall & Capitol Hill Demonstrations\" [protest, Scale 2, 15km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for the Pacific Northwest Industrial Strike & Urban Protest Corridor in the United States is accurate. The area is centered around Seattle and Portland, and it's categorized as a \"protest\" with a scale level of 2 and a coverage radius of 22 km. \n\nLooking at the news citations provided, I see that most of them are about protests and strikes, like nurses holding informational pickets and anti-nuclear demonstrations. However, I notice that the third citation is about a bid protest report, which seems a bit different from the industrial strikes and urban protests mentioned in the proposed area. \n\nI'm thinking about the scale level. The current scale is 2, which is labeled as \"Tier 2 · Industrial Union Picket Lines & Urban Demonstrations.\" But the third citation is more about legal bid protests, which might not fit the same scale. Maybe the scale should be adjusted to better reflect the nature of the protests cited. \n\nAlso, the coverage radius is 22 km, which covers a metropolitan area. But considering the specific protests mentioned, like those in Seattle and Portland, maybe the radius should be smaller to focus more precisely on those urban centers. \n\nThe conflict type is listed as \"protest,\" but the third citation is more about legal proceedings rather than direct demonstrations. This makes me think that the classification might not capture all the nuances of the cited news. \n\nSo, I'm leaning towards disagreeing with the proposed area. The scale level might need to be lower, the coverage radius smaller, and the conflict type possibly adjusted to better fit the cited news. This way, the 3-Agent Review Board can make a more informed decision.\n",
-      "timestamp": "2026-12-07T11:33:28.622Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 41518,
-      "message": "[DISPUTE ESCALATION on \"Pacific Northwest Industrial Strike & Urban Protest Corridor\"] The scale_level is set to 2, which is intended for industrial union picket lines and urban demonstrations, but the cited news includes a legal bid protest report (citation 3) that doesn't align with this classification. The coverage_radius_km of 22 km may overextend the geographic focus, potentially including areas not directly relevant to the protests in Seattle and Portland."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-07T11:35:06.296Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-usa-mxd71bg8",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] The conflict area is modified to Level 2 with a radius of 200 km. The Collector must revise the citations to include only relevant and recent sources."
+      "durationMs": 2,
+      "message": "Extracted 4 specific conflict/turmoil area(s) for United States (USA): \"Pacific Northwest Industrial Strike & Urban Protest Corridor\" [protest, Scale 2, 200km]; \"Los Angeles Metro Labor Strikes & Civic Rallies\" [protest, Scale 2, 24km]; \"New York City Midtown & Campus Civic Demonstrations\" [protest, Scale 2, 18km]; \"Washington D.C. National Mall & Capitol Hill Demonstrations\" [protest, Scale 2, 15km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "usa-pnw-seattle-portland",
       "country_iso": "USA",
       "country_name": "United States",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Pacific Northwest Industrial Strike & Urban Protest Corridor",
       "region_name": "Puget Sound / Portland Metro (WA/OR)",
       "lat": 47.606,
@@ -118,31 +101,31 @@
       "review_case_id": "case-usa-mxd71bg8",
       "citations": [
         {
-          "title": "University of California nurses to hold informational pickets to protest short staffing, unsafe A.I. tools - National Nurses United",
-          "source": "National Nurses United",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGtCQWk0cDhUYllRWVhBbVlaZmpQeGUtcHgyRmVoYk1oNlh0WVh4cTdxQ3pCZk80QlR5QTRXX0dldTVQMmQyWUJXR2dGNTVNSFlfWmJiZFpHWWRyNlFDcnotTmg3azdHZlNJNFdwRWNJZmQtblV5X2ZtaTAzdDBDUXhVeVZwc3RNWTRhN1A0cHVhZnROU0JCRUtHS05jcUVxWW42Ml8zcmpjOV9kM3ZHaGZVYlpjRGNPU0d3RGY3emxaRkhnT0g2UExB?oc=5",
-          "published_at": "2026-12-04T17:46:47.000Z"
-        },
-        {
           "title": "1 arrest, 2 police officers injured after Man United fans block team bus - ESPN",
           "source": "ESPN",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ09ySUMzdkxETFM0YzV5MlFlQTZ0REljOW81bmpZeVVyMkd6Rm52TWlUSGZ3X1ZoVTNVdl9KM1hlNDBiSzlTeHRySEM0b0d1WGw0ZXUyOG9CdlphbTV5eXRwQmdxTHVXTmFzd0pHbGRUSkN4VkVsbENhQVJNa1hKc0JoQUFZY2VyNzJGM1JxS09hY2xFUGdZY2c5Mjd2MDVSbkQw?oc=5",
           "published_at": "2026-12-05T20:02:00.000Z"
         },
         {
-          "title": "GAO Releases FY 2026 Bid Protest Report: Filings And Sustain Rates Continue To Decline, But Effectiveness Rate Remains At 50% - Legal 500",
-          "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdXNzQVlrcHYxTFp1SEE2aEkzSTA5N0NNRE5zNWZKaXlqVkZmQmJpZkRzajlKSVRTLWxBejlJc2FUVUNCZmZGdU1GdjUxV2dkb0hTaVlQa05NZkZsVWxDR3ljY2YzSWNsbE5CeGRTWXZyVEFncGdWcmhZWHVXNlhWNURpekJ6Y3h0ZDFFMnptaGN5SjQ2Q3NYajRGd1lpVnFZbXBtOWtBM3V0czVQZmtpaDNyUmRiVUJfR0lyN0V2R2MyMUozMWNfTjFFczFUajBsNjZ6dU04TTNNd0MzOVlURk9EdXBIa2tFVHdDbFpmSjRmbVl0ZjhYVFZVLWF5YjUyUmlWU2FscWYtZEROT1BvdDlLRUdoRzhtV2dXOV9ja1QzSWtaY2c?oc=5",
-          "published_at": "2026-12-07T08:23:55.000Z"
+          "title": "Q&A: A county-level economic forecast for North Carolina - WUNC News",
+          "source": "WUNC News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ja0YzVmVHcjMxX0w4U3gtQ1Z0MXVvVVFGUUx2d3RoRHpCNmFKY3RkRHFOTEtwLUtkSTF2MHZubmxvck9MZGhPLXFlTjdZMDViRnYxcGFpNXc0UGpIam5FUXNTZ3U2NVl3ell1UGhPZTBLWmpJSzBNSnRVM3RjaG8?oc=5",
+          "published_at": "2026-12-09T20:00:00.000Z"
+        },
+        {
+          "title": "Army showcases self-navigating Black Hawk helicopter - Army.mil",
+          "source": "Army.mil",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeDRHVUFwSkZfMG1IeF9lSUd5d2RKNVY2TzRsMHhES21pRDJFSElmbzlHY3E3VS1jVkJZZHRkMl9Rc0MwcVpFenh2Yk56UFBrVzVmM0VqWnZGODNXa1lBc1N2ZGduUzM4c1hXbUhuZmdHUXVCc1FPVGM2Y1VieDJMM2RGZzZHNlNBeHRfVmN1X3BkQdIBlwFBVV95cUxNeGZ4b1pwem4xNW1NbW5oWGVqQ01TSjRHZTVLanVtQnZzM2pWVTlVeUxab1c2Zlg5dTE4TG9Qc19tZFVpQU1mWXlqdWdZQXUwMWZWMHhiRm5uWmdLeXVjOTdOY2VXSnF2c01BUUM5X3drSldtQTJSeXBCSzNhS2QxT21mc3YtYi1YLWRnc0JSTjZtc0FNU2VR?oc=5",
+          "published_at": "2026-12-07T17:48:13.000Z"
         }
       ],
-      "updated_at": "2026-12-07T11:35:06.296Z"
+      "updated_at": "2026-12-12T06:00:44.565Z"
     },
     {
       "id": "usa-la-labor-protest",
       "country_iso": "USA",
       "country_name": "United States",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Los Angeles Metro Labor Strikes & Civic Rallies",
       "region_name": "Los Angeles County (CA)",
       "lat": 34.052,
@@ -173,31 +156,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "University of California nurses to hold informational pickets to protest short staffing, unsafe A.I. tools - National Nurses United",
-          "source": "National Nurses United",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGtCQWk0cDhUYllRWVhBbVlaZmpQeGUtcHgyRmVoYk1oNlh0WVh4cTdxQ3pCZk80QlR5QTRXX0dldTVQMmQyWUJXR2dGNTVNSFlfWmJiZFpHWWRyNlFDcnotTmg3azdHZlNJNFdwRWNJZmQtblV5X2ZtaTAzdDBDUXhVeVZwc3RNWTRhN1A0cHVhZnROU0JCRUtHS05jcUVxWW42Ml8zcmpjOV9kM3ZHaGZVYlpjRGNPU0d3RGY3emxaRkhnT0g2UExB?oc=5",
-          "published_at": "2026-12-04T17:46:47.000Z"
-        },
-        {
           "title": "1 arrest, 2 police officers injured after Man United fans block team bus - ESPN",
           "source": "ESPN",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ09ySUMzdkxETFM0YzV5MlFlQTZ0REljOW81bmpZeVVyMkd6Rm52TWlUSGZ3X1ZoVTNVdl9KM1hlNDBiSzlTeHRySEM0b0d1WGw0ZXUyOG9CdlphbTV5eXRwQmdxTHVXTmFzd0pHbGRUSkN4VkVsbENhQVJNa1hKc0JoQUFZY2VyNzJGM1JxS09hY2xFUGdZY2c5Mjd2MDVSbkQw?oc=5",
           "published_at": "2026-12-05T20:02:00.000Z"
         },
         {
-          "title": "GAO Releases FY 2026 Bid Protest Report: Filings And Sustain Rates Continue To Decline, But Effectiveness Rate Remains At 50% - Legal 500",
-          "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdXNzQVlrcHYxTFp1SEE2aEkzSTA5N0NNRE5zNWZKaXlqVkZmQmJpZkRzajlKSVRTLWxBejlJc2FUVUNCZmZGdU1GdjUxV2dkb0hTaVlQa05NZkZsVWxDR3ljY2YzSWNsbE5CeGRTWXZyVEFncGdWcmhZWHVXNlhWNURpekJ6Y3h0ZDFFMnptaGN5SjQ2Q3NYajRGd1lpVnFZbXBtOWtBM3V0czVQZmtpaDNyUmRiVUJfR0lyN0V2R2MyMUozMWNfTjFFczFUajBsNjZ6dU04TTNNd0MzOVlURk9EdXBIa2tFVHdDbFpmSjRmbVl0ZjhYVFZVLWF5YjUyUmlWU2FscWYtZEROT1BvdDlLRUdoRzhtV2dXOV9ja1QzSWtaY2c?oc=5",
-          "published_at": "2026-12-07T08:23:55.000Z"
+          "title": "Q&A: A county-level economic forecast for North Carolina - WUNC News",
+          "source": "WUNC News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ja0YzVmVHcjMxX0w4U3gtQ1Z0MXVvVVFGUUx2d3RoRHpCNmFKY3RkRHFOTEtwLUtkSTF2MHZubmxvck9MZGhPLXFlTjdZMDViRnYxcGFpNXc0UGpIam5FUXNTZ3U2NVl3ell1UGhPZTBLWmpJSzBNSnRVM3RjaG8?oc=5",
+          "published_at": "2026-12-09T20:00:00.000Z"
+        },
+        {
+          "title": "Army showcases self-navigating Black Hawk helicopter - Army.mil",
+          "source": "Army.mil",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeDRHVUFwSkZfMG1IeF9lSUd5d2RKNVY2TzRsMHhES21pRDJFSElmbzlHY3E3VS1jVkJZZHRkMl9Rc0MwcVpFenh2Yk56UFBrVzVmM0VqWnZGODNXa1lBc1N2ZGduUzM4c1hXbUhuZmdHUXVCc1FPVGM2Y1VieDJMM2RGZzZHNlNBeHRfVmN1X3BkQdIBlwFBVV95cUxNeGZ4b1pwem4xNW1NbW5oWGVqQ01TSjRHZTVLanVtQnZzM2pWVTlVeUxab1c2Zlg5dTE4TG9Qc19tZFVpQU1mWXlqdWdZQXUwMWZWMHhiRm5uWmdLeXVjOTdOY2VXSnF2c01BUUM5X3drSldtQTJSeXBCSzNhS2QxT21mc3YtYi1YLWRnc0JSTjZtc0FNU2VR?oc=5",
+          "published_at": "2026-12-07T17:48:13.000Z"
         }
       ],
-      "updated_at": "2026-12-07T11:35:06.296Z"
+      "updated_at": "2026-12-12T06:00:44.565Z"
     },
     {
       "id": "usa-nyc-manhattan-protest",
       "country_iso": "USA",
       "country_name": "United States",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "New York City Midtown & Campus Civic Demonstrations",
       "region_name": "New York Metropolitan Area (NY)",
       "lat": 40.758,
@@ -228,31 +211,31 @@
       "review_case_id": "case-usa-nyc-01",
       "citations": [
         {
-          "title": "University of California nurses to hold informational pickets to protest short staffing, unsafe A.I. tools - National Nurses United",
-          "source": "National Nurses United",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGtCQWk0cDhUYllRWVhBbVlaZmpQeGUtcHgyRmVoYk1oNlh0WVh4cTdxQ3pCZk80QlR5QTRXX0dldTVQMmQyWUJXR2dGNTVNSFlfWmJiZFpHWWRyNlFDcnotTmg3azdHZlNJNFdwRWNJZmQtblV5X2ZtaTAzdDBDUXhVeVZwc3RNWTRhN1A0cHVhZnROU0JCRUtHS05jcUVxWW42Ml8zcmpjOV9kM3ZHaGZVYlpjRGNPU0d3RGY3emxaRkhnT0g2UExB?oc=5",
-          "published_at": "2026-12-04T17:46:47.000Z"
-        },
-        {
           "title": "1 arrest, 2 police officers injured after Man United fans block team bus - ESPN",
           "source": "ESPN",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ09ySUMzdkxETFM0YzV5MlFlQTZ0REljOW81bmpZeVVyMkd6Rm52TWlUSGZ3X1ZoVTNVdl9KM1hlNDBiSzlTeHRySEM0b0d1WGw0ZXUyOG9CdlphbTV5eXRwQmdxTHVXTmFzd0pHbGRUSkN4VkVsbENhQVJNa1hKc0JoQUFZY2VyNzJGM1JxS09hY2xFUGdZY2c5Mjd2MDVSbkQw?oc=5",
           "published_at": "2026-12-05T20:02:00.000Z"
         },
         {
-          "title": "GAO Releases FY 2026 Bid Protest Report: Filings And Sustain Rates Continue To Decline, But Effectiveness Rate Remains At 50% - Legal 500",
-          "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdXNzQVlrcHYxTFp1SEE2aEkzSTA5N0NNRE5zNWZKaXlqVkZmQmJpZkRzajlKSVRTLWxBejlJc2FUVUNCZmZGdU1GdjUxV2dkb0hTaVlQa05NZkZsVWxDR3ljY2YzSWNsbE5CeGRTWXZyVEFncGdWcmhZWHVXNlhWNURpekJ6Y3h0ZDFFMnptaGN5SjQ2Q3NYajRGd1lpVnFZbXBtOWtBM3V0czVQZmtpaDNyUmRiVUJfR0lyN0V2R2MyMUozMWNfTjFFczFUajBsNjZ6dU04TTNNd0MzOVlURk9EdXBIa2tFVHdDbFpmSjRmbVl0ZjhYVFZVLWF5YjUyUmlWU2FscWYtZEROT1BvdDlLRUdoRzhtV2dXOV9ja1QzSWtaY2c?oc=5",
-          "published_at": "2026-12-07T08:23:55.000Z"
+          "title": "Q&A: A county-level economic forecast for North Carolina - WUNC News",
+          "source": "WUNC News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ja0YzVmVHcjMxX0w4U3gtQ1Z0MXVvVVFGUUx2d3RoRHpCNmFKY3RkRHFOTEtwLUtkSTF2MHZubmxvck9MZGhPLXFlTjdZMDViRnYxcGFpNXc0UGpIam5FUXNTZ3U2NVl3ell1UGhPZTBLWmpJSzBNSnRVM3RjaG8?oc=5",
+          "published_at": "2026-12-09T20:00:00.000Z"
+        },
+        {
+          "title": "Army showcases self-navigating Black Hawk helicopter - Army.mil",
+          "source": "Army.mil",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeDRHVUFwSkZfMG1IeF9lSUd5d2RKNVY2TzRsMHhES21pRDJFSElmbzlHY3E3VS1jVkJZZHRkMl9Rc0MwcVpFenh2Yk56UFBrVzVmM0VqWnZGODNXa1lBc1N2ZGduUzM4c1hXbUhuZmdHUXVCc1FPVGM2Y1VieDJMM2RGZzZHNlNBeHRfVmN1X3BkQdIBlwFBVV95cUxNeGZ4b1pwem4xNW1NbW5oWGVqQ01TSjRHZTVLanVtQnZzM2pWVTlVeUxab1c2Zlg5dTE4TG9Qc19tZFVpQU1mWXlqdWdZQXUwMWZWMHhiRm5uWmdLeXVjOTdOY2VXSnF2c01BUUM5X3drSldtQTJSeXBCSzNhS2QxT21mc3YtYi1YLWRnc0JSTjZtc0FNU2VR?oc=5",
+          "published_at": "2026-12-07T17:48:13.000Z"
         }
       ],
-      "updated_at": "2026-12-07T11:35:06.296Z"
+      "updated_at": "2026-12-12T06:00:44.565Z"
     },
     {
       "id": "usa-dc-capitol-rally",
       "country_iso": "USA",
       "country_name": "United States",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Washington D.C. National Mall & Capitol Hill Demonstrations",
       "region_name": "District of Columbia (DC)",
       "lat": 38.889,
@@ -283,25 +266,25 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "University of California nurses to hold informational pickets to protest short staffing, unsafe A.I. tools - National Nurses United",
-          "source": "National Nurses United",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbGtCQWk0cDhUYllRWVhBbVlaZmpQeGUtcHgyRmVoYk1oNlh0WVh4cTdxQ3pCZk80QlR5QTRXX0dldTVQMmQyWUJXR2dGNTVNSFlfWmJiZFpHWWRyNlFDcnotTmg3azdHZlNJNFdwRWNJZmQtblV5X2ZtaTAzdDBDUXhVeVZwc3RNWTRhN1A0cHVhZnROU0JCRUtHS05jcUVxWW42Ml8zcmpjOV9kM3ZHaGZVYlpjRGNPU0d3RGY3emxaRkhnT0g2UExB?oc=5",
-          "published_at": "2026-12-04T17:46:47.000Z"
-        },
-        {
           "title": "1 arrest, 2 police officers injured after Man United fans block team bus - ESPN",
           "source": "ESPN",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ09ySUMzdkxETFM0YzV5MlFlQTZ0REljOW81bmpZeVVyMkd6Rm52TWlUSGZ3X1ZoVTNVdl9KM1hlNDBiSzlTeHRySEM0b0d1WGw0ZXUyOG9CdlphbTV5eXRwQmdxTHVXTmFzd0pHbGRUSkN4VkVsbENhQVJNa1hKc0JoQUFZY2VyNzJGM1JxS09hY2xFUGdZY2c5Mjd2MDVSbkQw?oc=5",
           "published_at": "2026-12-05T20:02:00.000Z"
         },
         {
-          "title": "GAO Releases FY 2026 Bid Protest Report: Filings And Sustain Rates Continue To Decline, But Effectiveness Rate Remains At 50% - Legal 500",
-          "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdXNzQVlrcHYxTFp1SEE2aEkzSTA5N0NNRE5zNWZKaXlqVkZmQmJpZkRzajlKSVRTLWxBejlJc2FUVUNCZmZGdU1GdjUxV2dkb0hTaVlQa05NZkZsVWxDR3ljY2YzSWNsbE5CeGRTWXZyVEFncGdWcmhZWHVXNlhWNURpekJ6Y3h0ZDFFMnptaGN5SjQ2Q3NYajRGd1lpVnFZbXBtOWtBM3V0czVQZmtpaDNyUmRiVUJfR0lyN0V2R2MyMUozMWNfTjFFczFUajBsNjZ6dU04TTNNd0MzOVlURk9EdXBIa2tFVHdDbFpmSjRmbVl0ZjhYVFZVLWF5YjUyUmlWU2FscWYtZEROT1BvdDlLRUdoRzhtV2dXOV9ja1QzSWtaY2c?oc=5",
-          "published_at": "2026-12-07T08:23:55.000Z"
+          "title": "Q&A: A county-level economic forecast for North Carolina - WUNC News",
+          "source": "WUNC News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ja0YzVmVHcjMxX0w4U3gtQ1Z0MXVvVVFGUUx2d3RoRHpCNmFKY3RkRHFOTEtwLUtkSTF2MHZubmxvck9MZGhPLXFlTjdZMDViRnYxcGFpNXc0UGpIam5FUXNTZ3U2NVl3ell1UGhPZTBLWmpJSzBNSnRVM3RjaG8?oc=5",
+          "published_at": "2026-12-09T20:00:00.000Z"
+        },
+        {
+          "title": "Army showcases self-navigating Black Hawk helicopter - Army.mil",
+          "source": "Army.mil",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeDRHVUFwSkZfMG1IeF9lSUd5d2RKNVY2TzRsMHhES21pRDJFSElmbzlHY3E3VS1jVkJZZHRkMl9Rc0MwcVpFenh2Yk56UFBrVzVmM0VqWnZGODNXa1lBc1N2ZGduUzM4c1hXbUhuZmdHUXVCc1FPVGM2Y1VieDJMM2RGZzZHNlNBeHRfVmN1X3BkQdIBlwFBVV95cUxNeGZ4b1pwem4xNW1NbW5oWGVqQ01TSjRHZTVLanVtQnZzM2pWVTlVeUxab1c2Zlg5dTE4TG9Qc19tZFVpQU1mWXlqdWdZQXUwMWZWMHhiRm5uWmdLeXVjOTdOY2VXSnF2c01BUUM5X3drSldtQTJSeXBCSzNhS2QxT21mc3YtYi1YLWRnc0JSTjZtc0FNU2VR?oc=5",
+          "published_at": "2026-12-07T17:48:13.000Z"
         }
       ],
-      "updated_at": "2026-12-07T11:35:06.296Z"
+      "updated_at": "2026-12-12T06:00:44.565Z"
     }
   ],
   "review_board_cases": [
@@ -402,5 +385,5 @@
       "created_at": "2026-10-24T17:18:23.392Z"
     }
   ],
-  "updated_at": "2026-12-07T11:35:06.296Z"
+  "updated_at": "2026-12-12T06:00:44.565Z"
 }

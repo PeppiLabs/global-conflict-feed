@@ -1,62 +1,69 @@
 {
-  "id": "GEO:2026-12-07",
+  "id": "GEO:2026-12-12",
   "country_iso": "GEO",
   "country_name": "Georgia",
-  "update_date": "2026-12-07",
-  "overall_threat_level": 3,
+  "update_date": "2026-12-12",
+  "overall_threat_level": 2,
   "dominant_type": "political_crisis",
   "dominant_type_label": "Political Turmoil / State Crisis",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Georgia (GEO)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Georgia (GEO) on 2026-12-07 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies (Tbilisi):** `political_crisis` · Scale Tier 2 · Coverage 10 km (point_city) · Duration 556d (entrenched) — Sustained mass civic rallies and opposition marches centered on Rustaveli Avenue and Freedom Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Tbilisi with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\") was escalated to the 3-Agent Review Board (`case-geo-mxcxebsf`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Georgia (GEO)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Georgia (GEO) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies (Tbilisi):** `political_crisis` · Scale Tier 2 · Coverage 10 km (point_city) · Duration 556d (entrenched) — Sustained mass civic rallies and opposition marches centered on Rustaveli Avenue and Freedom Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Tbilisi with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Georgia Conflict & Security Situation Update",
-      "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/updates?search=Georgia",
-      "published_at": "2026-12-07T07:01:53.971Z"
+      "title": "Georgia military school honors alumnus who died after Pearl Harbor attack - WRDW",
+      "source": "WRDW",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObG9HZGptZ2w5UVM0Y3IzT0tIWHdlcml6LTFFbk11Wm9BWG1Gd1k2ME1HVERPMlZWazBOVURfS0tSU3FFbV9pbkpSbnlQZ3ZiOG52UEYyQ0RrSmVwVXN5RVNYa0lNMlVSSXRQeXV6bkliYklhSm42VlRXMF81Rl9jb3ZRUmRoY0tkX3NPWXRlNHVlTG1TeHhjNTVZdWRDTmhHUlliRXFkbmdOZ9IBvgFBVV95cUxOY2xESG91QUhqR2hjRTF2aFBQcUFMZlZnSWFfeDRGYmpfZXBoWkRiS0kzMF9KWFFOWXQzdmo2TmNpR0Z0cmxjMkxxYjBLclNELUdwNFM0SWp2Q01QM3RnNnRaOU5pTzBrQjZ0cUFQRVBWdjVyb1JmeWRJckVHRERrZUhCa3Zpd3dMTHNvRGhub0NVVU5WZFo1TDIwMC05Ry1sME15N25OTWw2SjQ5WWx2aHo4cU9BcWctUDBkMzRR?oc=5",
+      "published_at": "2026-12-08T02:35:00.000Z"
     },
     {
-      "title": "Georgia Regional Protest & Armed Event Monitor",
-      "source": "ACLED Conflict Watchlist",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-07T07:01:53.971Z"
+      "title": "Thousands in Georgia protest bill making it easier to euthanise stray dogs - OC Media",
+      "source": "OC Media",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTFQc0hrYUxJQ3RxRVU3RVZLR0V3WkpOX254elRJUkhUTTNld3pOdHBMclNWc1lJQUdfR2ZvZWFoS0N6aHNHNHZRMjIzNFlwWnJQdGFLR0V3amE2dHowb2YtU243Nzd2bFdhX3I1bFBWNzJseU0xdjJNUzJaLWk5OW1KSGg0SG1YOEVaRlBSbXBMa3lEZGpBS0d3QmY?oc=5",
+      "published_at": "2026-12-08T13:58:40.000Z"
+    },
+    {
+      "title": "Georgian animal activists protest new legislation to control stray dogs - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckRFQ0ZkZVZsbWFZLWdRYzFQYUZJUm0wakZLLUU1ejJkWEJvYUlrZlBnY3N2VWEyclgxUWFRLThyMHBYdVlzMm9NVGdqQUVjMnoxekxMQVpObWJ4eWxXTWRWUnM0NC15Z2FheWNMRVQtbExRN2pWVFdVdEhOLTVITmVoZ3h4b3ZJWnc1Qmtmclo3SlUxRjZMWDF6MFR1SkdTYXRGM2xBaDdBMkgtYmpHdzZVd0JNRjJV0gG-AUFVX3lxTE5vaWtjMVBBM1dTY1ZieXp4R0JVUG1sMktISnIzaWtBcWtfazR3UzM4Ymw0N3VMY3pwcHlFc3dsdlUydjlmNkpxeUFSSmV4czM0WUFuSFFfRGItVnp0WnA4STFnNWo0X3dyRHRmeEl5U2k0LU0wU0ZVZ0g1S0UzME5ObHhyWnZIR05BdDJxQUtfSzE2cklDV0Rrd2NXZ0xGUUlSdnRYenhZWS1qdVZqb19fTU1RY1hxUml3QWtDbFE?oc=5",
+      "published_at": "2026-12-11T16:49:54.000Z"
+    },
+    {
+      "title": "Georgia man goes on hunger strike for AI safety - 11Alive.com",
+      "source": "11Alive.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXlmY3h3SDFzcDdhbjdBTlFORnBGRVdCU2lRSUtwRFFLQ0poZGx5WFBGNW9Ed00yWHRYbEZDZjcyUURqMjZGUE1KM05raHZ5NS1nbm9uOEtIamRmUFBiYkJiNDE2cHBpczQ2M3dIZzVhSC1pdzhvM096NEEzUUNvRjFEME1lbmdvSk5ybUhRbTFpdzhVOFk4NkJhNkpsQnNCd2Voa3QxTUVLRXFnOFBEdWloNzNCRmZ6LVNHdm9lSQ?oc=5",
+      "published_at": "2026-12-09T22:33:00.000Z"
+    },
+    {
+      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza - Georgia Public Broadcasting",
+      "source": "Georgia Public Broadcasting",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1YwaXFuUTBYYi1FWlEtOVVJa2VXajVlNk1EdVlTT2hqeDBrUkE4NlFjbnZGVHBDS3lHSXVyVXg3bWQzU0c1cTNEazJtZjlvb1hQV1FhMXR1d1RibHNhbjN6Wnc4eG9tb01LSTFaZFhDNmN0UnlMTlZKVFpsaEh2M0ltZ2ZtQWdQbkZyRlVvdVpSemZjcXB3VnhkYU52cDk3V041YXE0WHM?oc=5",
+      "published_at": "2026-12-09T08:35:01.000Z"
+    },
+    {
+      "title": "Georgian animal activists protest new legislation to control stray dogs - Idaho State Journal",
+      "source": "Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSmpSM3pUYWFhTGpDUW5IUi1rY3RlOHZnSE41bUFaYjNqc3FqLW94UjJRY3JNQkNNUFJLYWU0cmFseHRjVDV4OF9TNmkwMTcyQ3lKNVB1dHlveW5QY0lZTFBtZnhPcFNndW4yQ2U3Tmk4YW9HTUlkODhhUXgzSlFCWURmR3lDMmlqa2hFaUVJMFJhWW1WVDRtbVJQai1vLXBmdFhyQ3NIejBkX0E0azdMU0Z1Mnd1TFRyamx4OHZLaTYtS3RSTEZpUks4cVJiYTlyYUo0bUI1aVN6NFZ3dGliU09qSnFYTzNac0hpT1dFd3BQa2UyOGRXYldjMUY?oc=5",
+      "published_at": "2026-12-11T17:57:50.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-07T07:02:13.974Z",
+      "timestamp": "2026-12-12T12:29:59.405Z",
       "status": "COMPLETED",
-      "durationMs": 20003,
-      "message": "Triaged 2 daily news items for Georgia (GEO) covering armed clashes, protests, and regional security developments."
+      "durationMs": 6,
+      "message": "Triaged 6 daily news items for Georgia (GEO) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (GEO)",
       "role": "country_collector",
-      "timestamp": "2026-12-07T07:02:53.982Z",
+      "timestamp": "2026-12-12T12:29:59.407Z",
       "status": "PROPOSED",
-      "durationMs": 40002,
-      "message": "Extracted 1 specific conflict/turmoil area(s) for Georgia (GEO): \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" [political_crisis, Scale 3, 18km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Georgia is accurate. The proposed area is in Tbilisi, focusing on political turmoil, and it's categorized as a political crisis. The scale level is 3, which means it's a significant event with mass participation. The coverage radius is 18 km, which is quite large, and the duration is over a year, making it entrenched.\n\nLooking at the news citations, both are from 2026, which is a bit odd because the conflict in Georgia hasn't been that active recently. The UN OCHA report mentions general security concerns, but it doesn't specifically talk about mass protests or political crises in Tbilisi. The ACLED monitor also doesn't provide specific details about the events in Rustaveli Avenue or Freedom Square. This makes me think that the proposed area might be overestimated because the sources don't back up the specifics.\n\nI also notice that the scale level is set to 3, which implies a high level of impact, like mass demonstrations. However, the news doesn't mention anything about such large-scale events. The coverage radius of 18 km seems too broad for an urban center, as it would encompass a large area, but the description talks about point locations, so maybe the radius should be smaller.\n\nThe conflict type is listed as political crisis, but the events described are more like protests. Maybe it should be classified as protests instead. Also, the duration being over a year seems too long without specific evidence from the news sources.\n\nSo, I think the main issues are that the scale level is too high, the coverage radius is too large, and the conflict type might not be accurate. The news doesn't support the specifics of the proposed area, so these methodological points need to be adjusted.\n",
-      "timestamp": "2026-12-07T07:03:27.096Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 33114,
-      "message": "[DISPUTE ESCALATION on \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\"] The news citations do not specifically mention mass protests or political crises in Tbilisi. The scale_level of 3 and coverage_radius_km of 18 km are inconsistent with the cited sources, which lack detailed evidence of such events."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-07T07:05:17.103Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-geo-mxcxebsf",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" at Scale Tier 2 (10 km radius)."
+      "durationMs": 2,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Georgia (GEO): \"Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies\" [political_crisis, Scale 2, 10km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -64,7 +71,7 @@
       "id": "geo-tbilisi-rustaveli",
       "country_iso": "GEO",
       "country_name": "Georgia",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Tbilisi Rustaveli Avenue Parliamentary & Pro-EU Mass Rallies",
       "region_name": "Tbilisi",
       "lat": 41.697,
@@ -94,19 +101,25 @@
       "review_case_id": "case-geo-mxcxebsf",
       "citations": [
         {
-          "title": "Georgia Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Georgia",
-          "published_at": "2026-12-07T07:01:53.971Z"
+          "title": "Georgia military school honors alumnus who died after Pearl Harbor attack - WRDW",
+          "source": "WRDW",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObG9HZGptZ2w5UVM0Y3IzT0tIWHdlcml6LTFFbk11Wm9BWG1Gd1k2ME1HVERPMlZWazBOVURfS0tSU3FFbV9pbkpSbnlQZ3ZiOG52UEYyQ0RrSmVwVXN5RVNYa0lNMlVSSXRQeXV6bkliYklhSm42VlRXMF81Rl9jb3ZRUmRoY0tkX3NPWXRlNHVlTG1TeHhjNTVZdWRDTmhHUlliRXFkbmdOZ9IBvgFBVV95cUxOY2xESG91QUhqR2hjRTF2aFBQcUFMZlZnSWFfeDRGYmpfZXBoWkRiS0kzMF9KWFFOWXQzdmo2TmNpR0Z0cmxjMkxxYjBLclNELUdwNFM0SWp2Q01QM3RnNnRaOU5pTzBrQjZ0cUFQRVBWdjVyb1JmeWRJckVHRERrZUhCa3Zpd3dMTHNvRGhub0NVVU5WZFo1TDIwMC05Ry1sME15N25OTWw2SjQ5WWx2aHo4cU9BcWctUDBkMzRR?oc=5",
+          "published_at": "2026-12-08T02:35:00.000Z"
         },
         {
-          "title": "Georgia Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-07T07:01:53.971Z"
+          "title": "Thousands in Georgia protest bill making it easier to euthanise stray dogs - OC Media",
+          "source": "OC Media",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTFQc0hrYUxJQ3RxRVU3RVZLR0V3WkpOX254elRJUkhUTTNld3pOdHBMclNWc1lJQUdfR2ZvZWFoS0N6aHNHNHZRMjIzNFlwWnJQdGFLR0V3amE2dHowb2YtU243Nzd2bFdhX3I1bFBWNzJseU0xdjJNUzJaLWk5OW1KSGg0SG1YOEVaRlBSbXBMa3lEZGpBS0d3QmY?oc=5",
+          "published_at": "2026-12-08T13:58:40.000Z"
+        },
+        {
+          "title": "Georgian animal activists protest new legislation to control stray dogs - ABC News - Breaking News, Latest News and Videos",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckRFQ0ZkZVZsbWFZLWdRYzFQYUZJUm0wakZLLUU1ejJkWEJvYUlrZlBnY3N2VWEyclgxUWFRLThyMHBYdVlzMm9NVGdqQUVjMnoxekxMQVpObWJ4eWxXTWRWUnM0NC15Z2FheWNMRVQtbExRN2pWVFdVdEhOLTVITmVoZ3h4b3ZJWnc1Qmtmclo3SlUxRjZMWDF6MFR1SkdTYXRGM2xBaDdBMkgtYmpHdzZVd0JNRjJV0gG-AUFVX3lxTE5vaWtjMVBBM1dTY1ZieXp4R0JVUG1sMktISnIzaWtBcWtfazR3UzM4Ymw0N3VMY3pwcHlFc3dsdlUydjlmNkpxeUFSSmV4czM0WUFuSFFfRGItVnp0WnA4STFnNWo0X3dyRHRmeEl5U2k0LU0wU0ZVZ0g1S0UzME5ObHhyWnZIR05BdDJxQUtfSzE2cklDV0Rrd2NXZ0xGUUlSdnRYenhZWS1qdVZqb19fTU1RY1hxUml3QWtDbFE?oc=5",
+          "published_at": "2026-12-11T16:49:54.000Z"
         }
       ],
-      "updated_at": "2026-12-07T07:05:17.103Z"
+      "updated_at": "2026-12-12T12:30:44.411Z"
     }
   ],
   "review_board_cases": [
@@ -161,5 +174,5 @@
       "created_at": "2026-12-07T07:05:17.103Z"
     }
   ],
-  "updated_at": "2026-12-07T07:05:17.103Z"
+  "updated_at": "2026-12-12T12:30:44.411Z"
 }

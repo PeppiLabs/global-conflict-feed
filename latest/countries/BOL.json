@@ -1,69 +1,86 @@
 {
-  "id": "BOL:2026-12-07",
+  "id": "BOL:2026-12-12",
   "country_iso": "BOL",
   "country_name": "Bolivia",
-  "update_date": "2026-12-07",
-  "overall_threat_level": 3,
+  "update_date": "2026-12-12",
+  "overall_threat_level": 2,
   "dominant_type": "political_crisis",
   "dominant_type_label": "Political Turmoil / State Crisis",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bolivia (BOL)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Bolivia (BOL) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Cochabamba Department):** `political_crisis` · Scale Tier 3 · Coverage 45 km (provincial_corridor) · Duration 10d (acute) — Political faction supporters maintaining stone and earth blockades on Bolivia’s main east–west highway corridor.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Cochabamba Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bolivia (BOL)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Bolivia (BOL) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Cochabamba Department):** `political_crisis` · Scale Tier 2 · Coverage 30 km (provincial_corridor) · Duration 10d (acute) — Political faction supporters maintaining stone and earth blockades on Bolivia’s main east–west highway corridor.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Cochabamba Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\") was escalated to the 3-Agent Review Board (`case-bol-mxkd6i2m`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Bolivia deploys army nationwide amid strike over diesel price hike - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOam1GSEdLSm93a3BpcGY5dTVyalRzX2c2RGg4YjEyOHFVWUJzYmRkQU05ZGw2cVBBTHVxY0dwNkU2ZG9fOHg0VVFQVElxakhWNGxwVm1rQmZEem5NVzVMVmR0X1pZN2F3dGttWGpuUllSUDVpbTUwU1Fad2I4NXFJbzRXNlJUZ1BMS1VRWXN1bmxpQVNGWVdxemZ2NWhhMUlFUEF5X1hNNlY3Z2la0gGyAUFVX3lxTFAwS2lpWl9UTGNPd0lXMExWUmk2cXNmS3cwVjdRdnFSLVh6bkU5QXB1d0p2TFNCMmw3eTI4SC02eEtGZzdfTjFSUnpvclRVWnRoUnloZFFMYnVPVDJEVF9WNThHNUNPZk5fQnAzWXFTM21FQms0OWY2eDRzVlJ2RGRjM2JYZGhzR2FIVjQ4MTlwaHIxLXlGR05yV3ZuM01oaVRhOWl4WTR6ZVIzQ0hGeW1fZEE?oc=5",
-      "published_at": "2026-11-30T18:38:14.000Z"
+      "title": "A National Strike in Bolivia Revives the Specter of a New Popular Revolt - Left Voice",
+      "source": "Left Voice",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0dkaWR2bU5YWWx0ZGFibkVJUWNxQ3VWSFNKTWV2YnAtbmVMNzl0RTBsUlNpYklhTGpZUEgwMzBJR0tsYlBLQWN5LVpEM0gwXzhCX19wR1JZYmE2Q0Z1TENXRzF1bXBGdEc4UUR4dzZWaWNZb2p0VG5zOWJYdTQ0Q0hqaGhUTzNkWkxLNDA2cExHRk0wYlhKT3NLMmwxeTJ2?oc=5",
+      "published_at": "2026-12-09T21:06:56.000Z"
     },
     {
-      "title": "Bolivia orders military deployment as nationwide strikes kick off - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGwxY3hJT0xaZmphZEQyc1dFUUZtR1dBNjFHSWxobXQ1UkxhU1dvQmtzcTctWFlQeVA3X3lRbk5aS3JrQlgxSzlpQjF5YVc0eTFFREh4ZFNuc1ZyeUlGTUNiRVU2MTVDWlB2LU9ESThZS3VYdEpuMl9xVTg5a0V5N1c4c19JcU9yb3M1VzB2OFFyaFFWbGVxRUozNjhla3dZeHIyWl9hdDJuYVZROFpDbWtoVQ?oc=5",
-      "published_at": "2026-11-30T14:55:43.000Z"
+      "title": "Bolivia’s Flawed Security Equilibrium Is Breaking Down - Americas Quarterly",
+      "source": "Americas Quarterly",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY29meHJ5V0d0cnB0bVl0WHF3OUp4Y243T0NuNUJnTERJemotOG9lYk5FRXk4NXRBcFB3RF9fUlhQMDZoTGFWTnhPaW1TdUw3S0kzTWdYamowOVRJbE9pa3dNeWV6eFBCbF9ZaEJXOEhjT0ZsRlk4aW5OcE9nQ0pMdjhnbTc3Vy1tX0pYUHVwOHdIdFpudFJZ?oc=5",
+      "published_at": "2026-12-10T12:06:47.000Z"
     },
     {
-      "title": "Bolivia’s nationwide transport strike enters second day over diesel prices - Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2szYi1GekJOWGY2SkItNHd4cnQzVzZMdDhoanRGTVNKZUIydXVoLWQwa1FCamtqM3ZhYUZiaHNOcENsbC1iNmI3RXVmOE0tNWdVeUdLV2RNeDNJNm5oUU8weFhpNWlRZW5tMmhsTjhyQmZhSEFkY2VTX2p0RkFPdldrVzdGUXFsYm03Uk80X2FIU3IzeU5YME91SjVoQUh1emx3SzFQOURSQjN0T0JXZGtzdEhmUnM?oc=5",
-      "published_at": "2026-12-01T15:20:30.000Z"
-    },
-    {
-      "title": "Bolivian transport workers defy Army with strike against IMF austerity - World Socialist Web Site",
+      "title": "Miners protest in Peru and Bolivia: capitalist exploitation and the class struggle in South America - World Socialist Web Site",
       "source": "World Socialist Web Site",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wUFRrY1JTMHotZENiY2U1SjNtX1VCakNqd2JnbS0wckxWaVdmSUt2UVBJWVJiWlJibFNEZ0tENDFrSjJHX0NQZFVQS2lyRHJKdUR4cTVvUW9mSFBYRGRxbndydS0yRkVG?oc=5",
-      "published_at": "2026-12-04T02:27:13.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92Sl9iMTJJTjFTeWYzZk1HSTE4WmJFVVFKNVlHQXY5LTZUa3NXX3ZTOUliSHROWmVJOGN6Z3l4bktwcHlYLTFXRnA4Rm5qaWJna0dBZU1kRWJXdEtaS2JjY3Rhejk1ekht?oc=5",
+      "published_at": "2026-12-11T02:35:09.000Z"
     },
     {
-      "title": "Bolivia Orders Military Deployment as Nationwide Strikes Kick Off - U.S. News & World Report",
-      "source": "U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUVSY2RSR1RMc1VoNTRfZVk2ZkdET3FDNF82dWZMcS1qUnBfS19VZlpOTTNaakNPYWhNczZvSFBzTjhxRUkzbzJtTXJGTHo4OFpJVkFuNXBuQUdWU3VwRGxPTld6cWF6UEl1eUoyMUtlWjFSWTlUYkpSQWVVY3VGM1NXNVhyNUFWM3d6Vm93Q2s5aXVnTFYzdHJnMHJENV81YW9fVjYzX2RWbmJ6VWozSkpJSk1OT3pDTWhj?oc=5",
-      "published_at": "2026-11-30T14:54:00.000Z"
+      "title": "DW News. . Bolivia deports crime boss to Brazil after failed rescue attempt Teaser: Bolivian authorities have expelled Brazilian crime boss Engri Junior de Almeida, one day after dozens of armed men a",
+      "source": "Facebook",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjVUdTNnNDFVVmJIWXVqN2o2TVBFamZXbk1fcFY2VU1DeHpZcVVkVzdUbnJ1Vld3eE5NSGtyV01kZ1p1bmctamlwVVBrejRIS19iYTdseVc5ZFNyMkFuTmZKczNpM1Q5eTZvLS0tZW45TUxZcU9Idjh5UGhtTTNSUUZobmZZNURGSlZzZFYtLUxleEhTMEQ2cFBHWmxWMmNsZDd6Qk1DR3RfY0dvdUFIa0Mzd1I4UGU4Y0M2YUs2a2dPQXp0NmJCU1NmUGM?oc=5",
+      "published_at": "2026-12-10T03:00:19.000Z"
     },
     {
-      "title": "Bolivia Strike - WV News",
-      "source": "WV News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUlTUFI0elFmNXI3QS1WdkI0TXV1NTJtUmhKWkJFbmtPX0RxcGhScjhfd3B5UjBRamtwNHlzMVozU193Vnp3V2t4VDU1SWpEMjBCWEdMVTRQS1Z4SF9YMnJsQjV5ZGZBdWJRX01DRDJJLU9icl9uTVkyaHZFSHk4WGdnYUFwa295eURHYzQ4ams0amxDS1dHQlk2THRuZFN1Nnc?oc=5",
-      "published_at": "2026-11-30T16:59:09.000Z"
+      "title": "Bolivia - Andean, Spanish Colonization, Independence - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZFM3d0V0NVJjbnRlV1IwamEyOEpRY3dCSEJqQVcxcEw3el9DamR5aVRpUkkxRVpleXhPLWFiVFRhajFfMGJaS2Z1RHVMd2JlbGRuVXBBR0pKWFV0Wk1VWTRLb2J4R1NWVkI5a3R5dGNzNzZPckhnOHZxX1JaZ2RzU2pRWQ?oc=5",
+      "published_at": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "title": "Bolivian Drivers Demand a Formal Reply Today and Threaten a National Assembly Over Diesel - Latin Times",
+      "source": "Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWU9hdXI2NzEyWTdMbjN5Yklja2oxNG5wRl9oTFBxa2tVT0FzU3dLSUtMWWxDaHNZMmpCNzN1Q0FMNktuajdOV01xdFhOM3k0U2pmdjRpV1JZWGJkSnh6S3NuQzVNcVdfZlVRRDk4aFRaWWN0Z3JkYVlMc2VuTGRaNi0taWZaa0xGaUtmRTNZOTdzOFJfUlhiT1l6MXR6OEprTFIxdnNHRDIxeE5Kb2RkVXFqVHM5UQ?oc=5",
+      "published_at": "2026-12-07T15:01:04.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-07T06:02:07.026Z",
+      "timestamp": "2026-12-12T11:59:59.387Z",
       "status": "COMPLETED",
-      "durationMs": 20007,
+      "durationMs": 4,
       "message": "Triaged 6 daily news items for Bolivia (BOL) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (BOL)",
       "role": "country_collector",
-      "timestamp": "2026-12-07T06:02:47.027Z",
+      "timestamp": "2026-12-12T11:59:59.389Z",
       "status": "PROPOSED",
-      "durationMs": 40000,
+      "durationMs": 2,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Bolivia (BOL): \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" [political_crisis, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area in Bolivia is accurate. The proposed area is a blockade on the Cochabamba–Parotani highway, classified as a political crisis with a scale level of 3, a coverage radius of 45 km, and affecting an area of 6362 km². The duration is acute, lasting 10 days from October 14 to November 23, 2026.\n\nLooking at the news citations provided, I see that three of them mention protests and blockades in Bolivia. The first one talks about a national strike reviving a popular revolt, the second discusses the breakdown of security equilibrium, and the third is about miners protesting in both Peru and Bolivia. These all seem relevant to the proposed conflict area.\n\nHowever, I'm concerned about the scale level. The proposed area is labeled as Tier 3, which involves trunk highway blockades and police clashes. The coverage radius is 45 km, which seems a bit large for a single blockade event. Also, the duration is 10 days, which is acute but might not fully capture the broader impact of such blockades on the region.\n\nI think the scale level might be overestimated. Maybe it should be Tier 2 instead, which typically involves significant but not nationwide disruptions. The coverage radius could also be adjusted to a smaller area, say 30 km, to better reflect the localized impact of the blockades. Additionally, the conflict type is correctly identified as a political crisis, but I should double-check if there are any nuances in the news that might suggest a different classification, like protests or insurgency.\n\nOverall, while the proposed area is based on verified news, the scale and coverage might need adjustment to more accurately reflect the scope of the blockades.\n",
+      "timestamp": "2026-12-12T12:00:44.072Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 44683,
+      "message": "[DISPUTE ESCALATION on \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\"] The proposed scale_level of 3 (Trunk Highway Blockades & Police Clashes) and coverage_radius_km of 45 km may not accurately reflect the localized nature of the blockades. The news citations suggest significant but not nationwide disruptions, which might align more with a scale_level of 2 and a smaller coverage radius."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-12T12:01:29.086Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-bol-mxkd6i2m",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" at Scale Tier 2 (30 km radius)."
     }
   ],
   "conflict_areas": [
@@ -71,7 +88,7 @@
       "id": "bol-cochabamba-blockades",
       "country_iso": "BOL",
       "country_name": "Bolivia",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor",
       "region_name": "Cochabamba Department",
       "lat": -17.393,
@@ -79,13 +96,13 @@
       "conflict_type": "political_crisis",
       "conflict_type_label": "Political Turmoil / State Crisis",
       "color": "#00d4ff",
-      "scale_level": 3,
+      "scale_level": 2,
       "scale_label": "Tier 3 · Trunk Highway Blockades & Police Clashes",
       "estimated_impact": "Fuel & freight convoys stranded between La Paz, Cochabamba, and Santa Cruz",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 45,
-      "coverage_area_km2": 6362,
+      "coverage_radius_km": 30,
+      "coverage_area_km2": 2827,
       "start_date": "2026-10-14",
       "duration_days": 10,
       "duration_category": "acute",
@@ -96,32 +113,83 @@
         "MAS Political Factions",
         "Bolivian National Police"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-bol-mxkd6i2m",
       "citations": [
         {
-          "title": "Bolivia deploys army nationwide amid strike over diesel price hike - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOam1GSEdLSm93a3BpcGY5dTVyalRzX2c2RGg4YjEyOHFVWUJzYmRkQU05ZGw2cVBBTHVxY0dwNkU2ZG9fOHg0VVFQVElxakhWNGxwVm1rQmZEem5NVzVMVmR0X1pZN2F3dGttWGpuUllSUDVpbTUwU1Fad2I4NXFJbzRXNlJUZ1BMS1VRWXN1bmxpQVNGWVdxemZ2NWhhMUlFUEF5X1hNNlY3Z2la0gGyAUFVX3lxTFAwS2lpWl9UTGNPd0lXMExWUmk2cXNmS3cwVjdRdnFSLVh6bkU5QXB1d0p2TFNCMmw3eTI4SC02eEtGZzdfTjFSUnpvclRVWnRoUnloZFFMYnVPVDJEVF9WNThHNUNPZk5fQnAzWXFTM21FQms0OWY2eDRzVlJ2RGRjM2JYZGhzR2FIVjQ4MTlwaHIxLXlGR05yV3ZuM01oaVRhOWl4WTR6ZVIzQ0hGeW1fZEE?oc=5",
-          "published_at": "2026-11-30T18:38:14.000Z"
+          "title": "A National Strike in Bolivia Revives the Specter of a New Popular Revolt - Left Voice",
+          "source": "Left Voice",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0dkaWR2bU5YWWx0ZGFibkVJUWNxQ3VWSFNKTWV2YnAtbmVMNzl0RTBsUlNpYklhTGpZUEgwMzBJR0tsYlBLQWN5LVpEM0gwXzhCX19wR1JZYmE2Q0Z1TENXRzF1bXBGdEc4UUR4dzZWaWNZb2p0VG5zOWJYdTQ0Q0hqaGhUTzNkWkxLNDA2cExHRk0wYlhKT3NLMmwxeTJ2?oc=5",
+          "published_at": "2026-12-09T21:06:56.000Z"
         },
         {
-          "title": "Bolivia orders military deployment as nationwide strikes kick off - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOGwxY3hJT0xaZmphZEQyc1dFUUZtR1dBNjFHSWxobXQ1UkxhU1dvQmtzcTctWFlQeVA3X3lRbk5aS3JrQlgxSzlpQjF5YVc0eTFFREh4ZFNuc1ZyeUlGTUNiRVU2MTVDWlB2LU9ESThZS3VYdEpuMl9xVTg5a0V5N1c4c19JcU9yb3M1VzB2OFFyaFFWbGVxRUozNjhla3dZeHIyWl9hdDJuYVZROFpDbWtoVQ?oc=5",
-          "published_at": "2026-11-30T14:55:43.000Z"
+          "title": "Bolivia’s Flawed Security Equilibrium Is Breaking Down - Americas Quarterly",
+          "source": "Americas Quarterly",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY29meHJ5V0d0cnB0bVl0WHF3OUp4Y243T0NuNUJnTERJemotOG9lYk5FRXk4NXRBcFB3RF9fUlhQMDZoTGFWTnhPaW1TdUw3S0kzTWdYamowOVRJbE9pa3dNeWV6eFBCbF9ZaEJXOEhjT0ZsRlk4aW5OcE9nQ0pMdjhnbTc3Vy1tX0pYUHVwOHdIdFpudFJZ?oc=5",
+          "published_at": "2026-12-10T12:06:47.000Z"
         },
         {
-          "title": "Bolivia’s nationwide transport strike enters second day over diesel prices - Anadolu Ajansı",
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd2szYi1GekJOWGY2SkItNHd4cnQzVzZMdDhoanRGTVNKZUIydXVoLWQwa1FCamtqM3ZhYUZiaHNOcENsbC1iNmI3RXVmOE0tNWdVeUdLV2RNeDNJNm5oUU8weFhpNWlRZW5tMmhsTjhyQmZhSEFkY2VTX2p0RkFPdldrVzdGUXFsYm03Uk80X2FIU3IzeU5YME91SjVoQUh1emx3SzFQOURSQjN0T0JXZGtzdEhmUnM?oc=5",
-          "published_at": "2026-12-01T15:20:30.000Z"
+          "title": "Miners protest in Peru and Bolivia: capitalist exploitation and the class struggle in South America - World Socialist Web Site",
+          "source": "World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92Sl9iMTJJTjFTeWYzZk1HSTE4WmJFVVFKNVlHQXY5LTZUa3NXX3ZTOUliSHROWmVJOGN6Z3l4bktwcHlYLTFXRnA4Rm5qaWJna0dBZU1kRWJXdEtaS2JjY3Rhejk1ekht?oc=5",
+          "published_at": "2026-12-11T02:35:09.000Z"
         }
       ],
-      "updated_at": "2026-12-07T06:03:32.029Z"
+      "updated_at": "2026-12-12T12:01:29.086Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-12-07T06:03:32.029Z"
+  "review_board_cases": [
+    {
+      "id": "case-bol-mxkd6i2m",
+      "country_iso": "BOL",
+      "country_name": "Bolivia",
+      "conflict_area_id": "bol-cochabamba-blockades",
+      "conflict_title": "Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor",
+      "update_date": "2026-12-12",
+      "dispute_reason": "The scale_level and coverage_radius_km may be overestimated for the proposed conflict area.",
+      "collector_position": "Proposed \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" (political_crisis, Scale Tier 3, 45 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area in Bolivia is accurate. The proposed area is a blockade on the Cochabamba–Parotani highway, classified as a political crisis with a scale level of 3, a coverage radius of 45 km, and affecting an area of 6362 km². The duration is acute, lasting 10 days from October 14 to November 23, 2026.\n\nLooking at the news citations provided, I see that three of them mention protests and blockades in Bolivia. The first one talks about a national strike reviving a popular revolt, the second discusses the breakdown of security equilibrium, and the third is about miners protesting in both Peru and Bolivia. These all seem relevant to the proposed conflict area.\n\nHowever, I'm concerned about the scale level. The proposed area is labeled as Tier 3, which involves trunk highway blockades and police clashes. The coverage radius is 45 km, which seems a bit large for a single blockade event. Also, the duration is 10 days, which is acute but might not fully capture the broader impact of such blockades on the region.\n\nI think the scale level might be overestimated. Maybe it should be Tier 2 instead, which typically involves significant but not nationwide disruptions. The coverage radius could also be adjusted to a smaller area, say 30 km, to better reflect the localized impact of the blockades. Additionally, the conflict type is correctly identified as a political crisis, but I should double-check if there are any nuances in the news that might suggest a different classification, like protests or insurgency.\n\nOverall, while the proposed area is based on verified news, the scale and coverage might need adjustment to more accurately reflect the scope of the blockades.\n",
+      "verifier_objection": "The proposed scale_level of 3 (Trunk Highway Blockades & Police Clashes) and coverage_radius_km of 45 km may not accurately reflect the localized nature of the blockades. The news citations suggest significant but not nationwide disruptions, which might align more with a scale_level of 2 and a smaller coverage radius.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-12T12:01:29.086Z",
+          "message": "Audited 6 primary news URLs for \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-12T12:01:29.086Z",
+          "message": "Geospatial and scale check confirms Scale Tier 2 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-12T12:01:29.086Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" is verified at Scale Tier 2 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" at Scale Tier 2 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 45,
+          "to": 30
+        }
+      },
+      "created_at": "2026-12-12T12:01:29.086Z"
+    }
+  ],
+  "updated_at": "2026-12-12T12:01:29.086Z"
 }

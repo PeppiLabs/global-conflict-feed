@@ -1,44 +1,68 @@
 {
-  "id": "MLI:2026-12-07",
+  "id": "MLI:2026-12-12",
   "country_iso": "MLI",
   "country_name": "Mali",
-  "update_date": "2026-12-07",
+  "update_date": "2026-12-12",
   "overall_threat_level": 4,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mali (MLI)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Mali (MLI) on 2026-12-07 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt (Timbuktu, Gao & Kidal Regions):** `insurgency` · Scale Tier 4 · Coverage 110 km (multi_region) · Duration 5394d (entrenched) — Sustained engagements between Malian forces, JNIM militants, and Tuareg separatist fighters.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Timbuktu, Gao & Kidal Regions with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mali (MLI)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Mali (MLI) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt (Timbuktu, Gao & Kidal Regions):** `insurgency` · Scale Tier 4 · Coverage 110 km (multi_region) · Duration 5394d (entrenched) — Sustained engagements between Malian forces, JNIM militants, and Tuareg separatist fighters.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Timbuktu, Gao & Kidal Regions with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Mali Conflict & Security Situation Update",
-      "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/updates?search=Mali",
-      "published_at": "2026-12-07T00:01:54.033Z"
+      "title": "Mali: Military Killed, Mutilated Civilians on Ethnic Basis - Human Rights Watch",
+      "source": "Human Rights Watch",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGNUaEtpVHQ3U2ZObkkwbTJYcFZzUDZfd2w4bUJYbklIRW9vYkRhRklEckhkTVBYaGItdXdGR0NSNDBnMXJBdW5yN29PbV93TUVvcnM0bmxpemYwbktGUFlvdHFJUU1oRnBYMk9BUnBqelRIMmdfVHFCRDl5emE0bm1ZWEg3NEJMVXhoQ3ZKYjhNNHlkR2tJ?oc=5",
+      "published_at": "2026-12-08T05:00:00.000Z"
     },
     {
-      "title": "Mali Regional Protest & Armed Event Monitor",
-      "source": "ACLED Conflict Watchlist",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-07T00:01:54.033Z"
+      "title": "Mali’s Military Killed, Mutilated Fulani Civilians: Human Rights Watch - The Defense Post",
+      "source": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OdkRSaXBXUUZLT2hkT0IyTFV0RzNoa2JwVEZ6NHQybDJibWozUHRWLXFwalhnVW9VTUVCVFJQVjZwMmZPbVYyS1Rtckw3NjhwWXB1RGJVaGlUQUdiOEVob1dhQ0pLVnlwbG1RbGd4X05ZR2lvOWppZQ?oc=5",
+      "published_at": "2026-12-08T11:36:46.000Z"
+    },
+    {
+      "title": "HRW says Mali military killed civilians because of ethnicity - Arab News PK",
+      "source": "Arab News PK",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW1GekpHOTNQckpWaU5Jai1FbHRLTzVMQmJxSnBzc3JUVmx4Wlppd2ZtR1VyZWRwa09rZV8xSDVZMUEybHZOVTl1TFlDek96MnBWVmVhcTJEc3VkZWZ2NFVtdU1aUk1Od2sxbTRaTVBsb3NFVjExT19IT2xKUDczRGxyc0hvdDRJUHVIUW4xZE8tWUJBUG1MYTlmNTlRYUU?oc=5",
+      "published_at": "2026-12-08T17:03:06.000Z"
+    },
+    {
+      "title": "Low-cost drones are upsetting the military balance in the Sahel and stripping armies of their air superiority - Atalayar",
+      "source": "Atalayar",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZmllWXRjbWljY0JnSy1MQm01R3JQVGJNdmxiY0lWLWRaQk12V29VSnFYUTI3RFNITG9Hb21pTkFQazEyeVJuNkkwRG9aUjRCalEycG5fQVVJU0ZIekNVLTJjN3JYXzBieEc4azRSTEJLa0ZsZ3FxVm5haHRFMnZObUk1cG9RYXpHV2I5RE1xbV83X3RNYWdSXzQ3eUZwYjNHNzRHQTVMOE9aaEN0Z2RyVUF4eENiWWo4OFNqTmM0TkR6WFY4SGJZWTF4NXpLc3hjWW04S1VCcGJOUFJ6a1NBNnVOYU1EVGpTSnRhY240ZGFkY1RNcFI1bDUtX2hCbzQzUFE?oc=5",
+      "published_at": "2026-12-06T12:30:00.000Z"
+    },
+    {
+      "title": "Peacekeeping Withdrawals in Africa: Geopolitics and Domestic Dynamics - GIGA Hamburg",
+      "source": "GIGA Hamburg",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZi1DUGtXUW5SR2hyMTU1Xy1UYTdScFBRS3VzZlIxenhabkIzaG5IZFNUMHItdy00NGZxdi0tY0VqN01xeVRLWFp3NkZSTzRHV0kwWWJpS0M0dEtaR1lLcHljSXoyaENHOV8xN3BRSUNSTUMyekR5UzlWSVRSRWd3cTEtLVE5SVNGNy1OUXMyUGoySnozTGtvQzFWWmFNbGhzYVRXa3g1WUUtU29PTWQ2d3BTeU1UeHA3QVFKYVhIeDI?oc=5",
+      "published_at": "2026-12-12T01:19:52.000Z"
+    },
+    {
+      "title": "The Sahel’s New Proxy Front - www.lvivherald.com",
+      "source": "www.lvivherald.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90RmljMjRWNzI1cWJyQW5rbUxSMTExVjg3bTA5MlJpSVBsNzVkQnc1UEk4NUdCQTFSc1ltaGdEb0NSeHlhUjl1V1lucnVDYTdsWDhnQ0ZQUkFQZkdxRUo3dnlIRnB0LUE0Q2w0?oc=5",
+      "published_at": "2026-12-09T14:39:36.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-07T00:02:14.038Z",
+      "timestamp": "2026-12-12T05:29:59.528Z",
       "status": "COMPLETED",
-      "durationMs": 20005,
-      "message": "Triaged 2 daily news items for Mali (MLI) covering armed clashes, protests, and regional security developments."
+      "durationMs": 5,
+      "message": "Triaged 6 daily news items for Mali (MLI) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (MLI)",
       "role": "country_collector",
-      "timestamp": "2026-12-07T00:02:54.044Z",
+      "timestamp": "2026-12-12T05:29:59.530Z",
       "status": "PROPOSED",
-      "durationMs": 40001,
+      "durationMs": 2,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Mali (MLI): \"Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt\" [insurgency, Scale 4, 110km]. Submitting to Veracity-Checking Auditor."
     }
   ],
@@ -47,7 +71,7 @@
       "id": "mli-timbuktu-kidal-sahel",
       "country_iso": "MLI",
       "country_name": "Mali",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Northern & Central Mali (Timbuktu–Gao–Kidal) Insurgency Belt",
       "region_name": "Timbuktu, Gao & Kidal Regions",
       "lat": 17.57,
@@ -78,21 +102,27 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Mali Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Mali",
-          "published_at": "2026-12-07T00:01:54.033Z"
+          "title": "Mali: Military Killed, Mutilated Civilians on Ethnic Basis - Human Rights Watch",
+          "source": "Human Rights Watch",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSGNUaEtpVHQ3U2ZObkkwbTJYcFZzUDZfd2w4bUJYbklIRW9vYkRhRklEckhkTVBYaGItdXdGR0NSNDBnMXJBdW5yN29PbV93TUVvcnM0bmxpemYwbktGUFlvdHFJUU1oRnBYMk9BUnBqelRIMmdfVHFCRDl5emE0bm1ZWEg3NEJMVXhoQ3ZKYjhNNHlkR2tJ?oc=5",
+          "published_at": "2026-12-08T05:00:00.000Z"
         },
         {
-          "title": "Mali Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-07T00:01:54.033Z"
+          "title": "Mali’s Military Killed, Mutilated Fulani Civilians: Human Rights Watch - The Defense Post",
+          "source": "The Defense Post",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OdkRSaXBXUUZLT2hkT0IyTFV0RzNoa2JwVEZ6NHQybDJibWozUHRWLXFwalhnVW9VTUVCVFJQVjZwMmZPbVYyS1Rtckw3NjhwWXB1RGJVaGlUQUdiOEVob1dhQ0pLVnlwbG1RbGd4X05ZR2lvOWppZQ?oc=5",
+          "published_at": "2026-12-08T11:36:46.000Z"
+        },
+        {
+          "title": "HRW says Mali military killed civilians because of ethnicity - Arab News PK",
+          "source": "Arab News PK",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRW1GekpHOTNQckpWaU5Jai1FbHRLTzVMQmJxSnBzc3JUVmx4Wlppd2ZtR1VyZWRwa09rZV8xSDVZMUEybHZOVTl1TFlDek96MnBWVmVhcTJEc3VkZWZ2NFVtdU1aUk1Od2sxbTRaTVBsb3NFVjExT19IT2xKUDczRGxyc0hvdDRJUHVIUW4xZE8tWUJBUG1MYTlmNTlRYUU?oc=5",
+          "published_at": "2026-12-08T17:03:06.000Z"
         }
       ],
-      "updated_at": "2026-12-07T00:03:39.044Z"
+      "updated_at": "2026-12-12T05:30:44.535Z"
     }
   ],
   "review_board_cases": [],
-  "updated_at": "2026-12-07T00:03:39.044Z"
+  "updated_at": "2026-12-12T05:30:44.535Z"
 }

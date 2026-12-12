@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Nigeria (NGA)
-**Update Date:** 2026-12-06 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
+**Update Date:** 2026-12-11 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Nigeria (NGA) on 2026-12-06 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Nigeria (NGA) on 2026-12-11 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Borno & Lake Chad Basin ISWAP / Boko Haram Insurgency Zone (Borno State):** `insurgency` · Scale Tier 4 · Coverage 85 km (provincial_corridor) · Duration 6298d (entrenched) — Counter-insurgency operations by the Nigerian Military and Multinational Joint Task Force (MNJTF) against ISWAP and Boko Haram.

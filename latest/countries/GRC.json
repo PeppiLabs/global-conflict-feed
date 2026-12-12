@@ -1,15 +1,15 @@
 {
-  "id": "GRC:2026-12-07",
+  "id": "GRC:2026-12-12",
   "country_iso": "GRC",
   "country_name": "Greece",
-  "update_date": "2026-12-07",
-  "overall_threat_level": 3,
+  "update_date": "2026-12-12",
+  "overall_threat_level": 2,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Greece (GRC)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Greece (GRC) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Athens Syntagma Square & Piraeus Port Labor Strike (Attica (Athens)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 8d (acute) — Seamen’s federation (PNO) port strikes at Piraeus and public-sector marches at Syntagma Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Attica (Athens) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Athens Syntagma Square & Piraeus Port Labor Strike\") was escalated to the 3-Agent Review Board (`case-grc-mxdbbz6d`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Greece (GRC)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Greece (GRC) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Athens Syntagma Square & Piraeus Port Labor Strike (Attica (Athens)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 8d (acute) — Seamen’s federation (PNO) port strikes at Piraeus and public-sector marches at Syntagma Square.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Attica (Athens) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
       "title": "Why calls to ban police use of stun grenades in protests must be heeded - Amnesty International",
@@ -18,69 +18,52 @@
       "published_at": "2026-12-06T20:23:13.000Z"
     },
     {
-      "title": "Greece - Greece’s debt crisis - Britannica",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SYU05V055VFVCdUxFUFI4LVFNMDdpNmFWbnkwQWVFdGM0YU5FemVOdXkyYWxxeG5vSUJTT0Q1a2diRllybDBheF9sWmNrdmZvcFQxLVlhTWJQemFxTThUWXBBMW1OY1I3dEdn?oc=5",
-      "published_at": "2026-12-02T08:00:00.000Z"
+      "title": "Greece to halt contribution to NATO initiative buying arms for Ukraine - The Kyiv Independent",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbm0xZXdzbWhQek52OWYxN3FxbUJkdG1GeE1LQnI1TXhLNlF5SWFVZlp5azlIWldiS0JwTmhjdDNfaE4xcFA3X3o3dktwUTk3ZUw2emVCN3I4RGxNRTNtd2NfV1IwNllzVDlHYW9NcXNCN3ZYU2FYR0c2WEVXQjdSWXc2bHdPUG5YNnF6TkVvbkZSVzFpUG8ycW9XSkVjZVBX?oc=5",
+      "published_at": "2026-12-09T17:36:14.000Z"
     },
     {
-      "title": "Thousands of protesters will march through Athens, Greece, on December 6 at 6:00 PM; expect traffic disruptions. - SafeAbroad",
-      "source": "SafeAbroad",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU0dQNVFMU0NBUk5sa1c1UjViWXJGVkZTQlI1OVZUQWpLMUc0Mk9Lblg2WXF4TFhEZC1JY0NLamRnRjRkZHZxeXU4ZHhNdmkzTVUzdXowUFJqM1lnT0tkREJSZ3RENDFUYjVzOXpGeVBoZ0xEMWlGT28tT0s1Xy1LbmluYUp3RnktWl9BMFBEdE5iNkxPRXBWSW5YZHpyZUdPQUFROU1xZHFYbHFFdkFGblFiZng0MTNpMUk1YUw1d3ZadDNTYUZYbHNoSDRzUm1CVVVRQUh4X3VhZw?oc=5",
-      "published_at": "2026-12-03T20:17:53.000Z"
+      "title": "Europe wants Germany to step up, but not stand alone - Verian Group",
+      "source": "Verian Group",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRVVHYVFNV2ZCTzlhT21iT2dGWjdBc2lRWEFKc1NWbXd0S0stSkRTOExkb201elpSY2ppYmMteE8wNUpodS1SdXJBMlhiX083cV9fVmNzVEtaLWNPNWZ3RUhPbXVmR2ZzTmRjRUhFYjl2aHk1UndiZDFVRmZVZmtSX1Q4bXdJWEJzV1pZazc1eV93VjB5YzZ2TFgwOWlpU1dIZmY4LTRzMWJ1TmZTdlp0R2xlMGhad9IBtgFBVV95cUxPRVVHYVFNV2ZCTzlhT21iT2dGWjdBc2lRWEFKc1NWbXd0S0stSkRTOExkb201elpSY2ppYmMteE8wNUpodS1SdXJBMlhiX083cV9fVmNzVEtaLWNPNWZ3RUhPbXVmR2ZzTmRjRUhFYjl2aHk1UndiZDFVRmZVZmtSX1Q4bXdJWEJzV1pZazc1eV93VjB5YzZ2TFgwOWlpU1dIZmY4LTRzMWJ1TmZTdlp0R2xlMGhadw?oc=5",
+      "published_at": "2026-12-10T12:16:11.000Z"
     },
     {
-      "title": "Greece Military Drill - GazetteXtra",
-      "source": "GazetteXtra",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOelVPZnhuZWMxcGZ4NTJpTmJmT2RfYnh2ckxlZ2UyNjA1VDhxS0xDWHF4TEdBOHBFbmVpLXhiOXNqbDFPX240dDNxazYzVy14dzlvOGV3MTdzaFp6OS1TRlY4UW1ZWDBUbDVDVHhXejVreFFSblBEMFVWMW5Xa1g0NzRjNm5ZcDFWLTFmZ2RTUDlpcUI3NVFLajdzbzZnczEyZjQtRnluYWpUMXgzVTJ3NXNqcG5hQQ?oc=5",
-      "published_at": "2026-12-02T12:59:40.000Z"
+      "title": "Greece Signs $262 Million Deal to Upgrade Transport Aircraft - The Defense Post",
+      "source": "The Defense Post",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qQ3JINmZnMUFIcVVJM2RlYTJBTTNzZjk0NlpIcjl1YWprc3BENkhlYUlsQ29aLVFwMzQ0djVqcm5ZeE5rT20zTXV3ZlVUODI3YUNHMC1nZW9OVU5RcmVxTFVMQXg1UFI4MnctTjc0TmhWdkxTNHRrUEZicWs?oc=5",
+      "published_at": "2026-12-08T11:35:08.000Z"
     },
     {
-      "title": "Botsis Foundation honors Deutsche Welle’s Greek-language service - DW.com",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNME55Vk1kNUU2RWdnQ0RmNjVQZjdyWjVmQkxHV3BVQkd4SFluUHA3aDBBcnpSYnpGS2xzeDZ5eWV5czhCcGZkS3JiSU03UGhOZndKYmRUdEJGOGI1bmludDRCMWFodHlsV0otY25tTVJibC1UQnZZblFGcUVZR2NEcUpiVE10MmdnRTExSlFNS3JCYnlZTDg3OFlKSUdkNEFJcHlibw?oc=5",
-      "published_at": "2026-12-04T09:23:28.000Z"
-    },
-    {
-      "title": "The French Officer Who Established Greece's First Military Academy and an Artillery Tradition - GreekReporter.com",
+      "title": "Greece Creates Military Robotics Directorate in Major Defense Overhaul - GreekReporter.com",
       "source": "GreekReporter.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpSmpjc3VXSVRfQlZlbjdVTzVwT1lMdUl6N0tUUWtXRG1IU3NGTHpmZEstX0JuYkJnOUpDUk94cnp5U2hVWllKTnFKV0NmclZsdFJBcWl4cHBTUFdUMFZYdzBHcmFQTGZmbk84RUtVaGROb083RGJiT0dVNlVyQQ?oc=5",
-      "published_at": "2026-12-04T09:28:32.000Z"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvSjA2aUYxMGZ0clB6TjhaMXVwVFFEVXFJZG1ZNXRFREJDSkV2YTVxWGNpYjk1M1dvV2pNQ2tIMFBEX1gxSmRRUmVEd3RNQTM1eDN4TW9CR2ItUjE3bjRXMlRnZm9LaXlTVk5ESEpEalZ2dThqVWcxY1d6cEhOdTg?oc=5",
+      "published_at": "2026-12-11T12:24:40.000Z"
+    },
+    {
+      "title": "North Atlantic Treaty Organization (NATO) | Countries, Founders, Article 5, History, Headquarters, & Purpose - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ObVlYSXFkY05Fb29oVVk1SFNSVThsSHRSdVRkcWRVZ2laeTFwcHJkWThoT1J1enNSRXJrenRKaDB4UVNYd0x6eTd3b2lWbVE3LVVjbk5QN3B1WXdLZkpvbmxtZGE0dmZiVU5RRUNTWHU2QTNnd3c?oc=5",
+      "published_at": "2026-12-09T08:00:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-07T13:32:07.239Z",
+      "timestamp": "2026-12-12T13:29:59.652Z",
       "status": "COMPLETED",
-      "durationMs": 20005,
+      "durationMs": 5,
       "message": "Triaged 6 daily news items for Greece (GRC) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (GRC)",
       "role": "country_collector",
-      "timestamp": "2026-12-07T13:32:47.244Z",
+      "timestamp": "2026-12-12T13:29:59.654Z",
       "status": "PROPOSED",
-      "durationMs": 40002,
+      "durationMs": 2,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Greece (GRC): \"Athens Syntagma Square & Piraeus Port Labor Strike\" [protest, Scale 2, 16km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Greece is accurate. The proposed area is a labor strike in Athens and Piraeus Port, categorized as a protest. The agent has set the scale_level to 2, with a coverage radius of 16 km and a coverage area of 804 km². They've cited three news articles, but I need to check if these support the classification.\n\nFirst, looking at the news citations provided, I see that citation [3] from SafeAbroad mentions thousands of protesters marching in Athens on December 6th, which aligns with the strike event. However, the other citations don't directly relate to the labor strike. Citation [1] is about stun grenades in protests, which is a different issue. Citation [2] talks about Greece's debt crisis, which is a broader economic issue, not specifically the strike. The other citations [4], [5], and [6] are about military drills, honors, and historical military figures, which are unrelated to the labor strike.\n\nSo, the main issue is that only one out of the five citations directly supports the proposed conflict area. The others don't provide relevant context or evidence for the strike. This makes me think that the agent might have included irrelevant sources, which weakens the veracity of the proposed area.\n\nI also need to consider the scale_level, coverage_radius_km, and conflict_type. The scale_level is set to 2, which is labeled as a Tier 2 event. The coverage radius is 16 km, which is considered an urban center/point. The conflict_type is protest, which fits the labor strike.\n\nBut given that only one citation is relevant, I'm concerned about the agent's methodological approach. They might have included too many unrelated sources, which doesn't help in verifying the specific event. To improve this, the agent should focus on including only the most relevant citations that directly support the proposed conflict area.\n\nTherefore, I would suggest tightening the conflict_type classification by ensuring that all citations are directly related to the event. Additionally, the scale_level and coverage_radius_km might need to be adjusted if the event's impact is broader or more localized than currently assessed.\n",
-      "timestamp": "2026-12-07T13:33:32.062Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 44818,
-      "message": "[DISPUTE ESCALATION on \"Athens Syntagma Square & Piraeus Port Labor Strike\"] Only one of the five citations directly relates to the labor strike in Athens and Piraeus Port. The other citations discuss unrelated topics such as Greece's debt crisis, military drills, and honors, which do not support the proposed protest event. This raises concerns about the agent's methodological approach in selecting relevant news sources."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-07T13:35:22.069Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-grc-mxdbbz6d",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Athens Syntagma Square & Piraeus Port Labor Strike\" at Scale Tier 2 (16 km radius)."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "grc-athens-syntagma-strike",
       "country_iso": "GRC",
       "country_name": "Greece",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Athens Syntagma Square & Piraeus Port Labor Strike",
       "region_name": "Attica (Athens)",
       "lat": 37.975,
@@ -124,19 +107,19 @@
           "published_at": "2026-12-06T20:23:13.000Z"
         },
         {
-          "title": "Greece - Greece’s debt crisis - Britannica",
-          "source": "Britannica",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9SYU05V055VFVCdUxFUFI4LVFNMDdpNmFWbnkwQWVFdGM0YU5FemVOdXkyYWxxeG5vSUJTT0Q1a2diRllybDBheF9sWmNrdmZvcFQxLVlhTWJQemFxTThUWXBBMW1OY1I3dEdn?oc=5",
-          "published_at": "2026-12-02T08:00:00.000Z"
+          "title": "Greece to halt contribution to NATO initiative buying arms for Ukraine - The Kyiv Independent",
+          "source": "The Kyiv Independent",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbm0xZXdzbWhQek52OWYxN3FxbUJkdG1GeE1LQnI1TXhLNlF5SWFVZlp5azlIWldiS0JwTmhjdDNfaE4xcFA3X3o3dktwUTk3ZUw2emVCN3I4RGxNRTNtd2NfV1IwNllzVDlHYW9NcXNCN3ZYU2FYR0c2WEVXQjdSWXc2bHdPUG5YNnF6TkVvbkZSVzFpUG8ycW9XSkVjZVBX?oc=5",
+          "published_at": "2026-12-09T17:36:14.000Z"
         },
         {
-          "title": "Thousands of protesters will march through Athens, Greece, on December 6 at 6:00 PM; expect traffic disruptions. - SafeAbroad",
-          "source": "SafeAbroad",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU0dQNVFMU0NBUk5sa1c1UjViWXJGVkZTQlI1OVZUQWpLMUc0Mk9Lblg2WXF4TFhEZC1JY0NLamRnRjRkZHZxeXU4ZHhNdmkzTVUzdXowUFJqM1lnT0tkREJSZ3RENDFUYjVzOXpGeVBoZ0xEMWlGT28tT0s1Xy1LbmluYUp3RnktWl9BMFBEdE5iNkxPRXBWSW5YZHpyZUdPQUFROU1xZHFYbHFFdkFGblFiZng0MTNpMUk1YUw1d3ZadDNTYUZYbHNoSDRzUm1CVVVRQUh4X3VhZw?oc=5",
-          "published_at": "2026-12-03T20:17:53.000Z"
+          "title": "Europe wants Germany to step up, but not stand alone - Verian Group",
+          "source": "Verian Group",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRVVHYVFNV2ZCTzlhT21iT2dGWjdBc2lRWEFKc1NWbXd0S0stSkRTOExkb201elpSY2ppYmMteE8wNUpodS1SdXJBMlhiX083cV9fVmNzVEtaLWNPNWZ3RUhPbXVmR2ZzTmRjRUhFYjl2aHk1UndiZDFVRmZVZmtSX1Q4bXdJWEJzV1pZazc1eV93VjB5YzZ2TFgwOWlpU1dIZmY4LTRzMWJ1TmZTdlp0R2xlMGhad9IBtgFBVV95cUxPRVVHYVFNV2ZCTzlhT21iT2dGWjdBc2lRWEFKc1NWbXd0S0stSkRTOExkb201elpSY2ppYmMteE8wNUpodS1SdXJBMlhiX083cV9fVmNzVEtaLWNPNWZ3RUhPbXVmR2ZzTmRjRUhFYjl2aHk1UndiZDFVRmZVZmtSX1Q4bXdJWEJzV1pZazc1eV93VjB5YzZ2TFgwOWlpU1dIZmY4LTRzMWJ1TmZTdlp0R2xlMGhadw?oc=5",
+          "published_at": "2026-12-10T12:16:11.000Z"
         }
       ],
-      "updated_at": "2026-12-07T13:35:22.069Z"
+      "updated_at": "2026-12-12T13:30:44.658Z"
     }
   ],
   "review_board_cases": [
@@ -191,5 +174,5 @@
       "created_at": "2026-12-07T13:35:22.069Z"
     }
   ],
-  "updated_at": "2026-12-07T13:35:22.069Z"
+  "updated_at": "2026-12-12T13:30:44.658Z"
 }

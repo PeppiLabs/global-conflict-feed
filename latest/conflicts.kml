@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Global Unrest — Daily Batch (2026-12-11)</name>
+    <name>Global Unrest — Daily Batch (2026-12-12)</name>
     
     <Style id="style-armed_conflict-outer">
       <LineStyle><color>eb4224ff</color><width>2.2</width></LineStyle>
@@ -183,41 +183,6 @@
           <LinearRing>
             <tessellate>1</tessellate>
             <coordinates>25.349,14.02,0 25.428,14.0124,0 25.504,13.99,0 25.574,13.9537,0 25.6353,13.9047,0 25.6855,13.8451,0 25.7228,13.7771,0 25.7457,13.7034,0 25.7534,13.6267,0 25.7455,13.55,0 25.7224,13.4763,0 25.6849,13.4084,0 25.6346,13.3489,0 25.5734,13.3001,0 25.5035,13.2639,0 25.4278,13.2415,0 25.349,13.234,0 25.2702,13.2415,0 25.1945,13.2639,0 25.1246,13.3001,0 25.0634,13.3489,0 25.0131,13.4084,0 24.9756,13.4763,0 24.9525,13.55,0 24.9446,13.6267,0 24.9523,13.7034,0 24.9752,13.7771,0 25.0125,13.8451,0 25.0627,13.9047,0 25.124,13.9537,0 25.194,13.99,0 25.27,14.0124,0 25.349,14.02,0</coordinates>
-          </LinearRing>
-        </outerBoundaryIs>
-      </Polygon>
-    </Placemark>
-
-    <Placemark>
-      <name>Kursk–Belgorod Cross-Border Mechanized &amp; UAV Sector [RUS · S5 · 75km]</name>
-      <styleUrl>#style-armed_conflict-outer</styleUrl>
-      <MultiGeometry>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>35.271,51.191,0</coordinates>
-        </Point>
-        <Polygon>
-          <tessellate>1</tessellate>
-          <altitudeMode>clampToGround</altitudeMode>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>35.271,51.8655,0 35.4418,51.8571,0 35.6083,51.832,0 35.7661,51.7909,0 35.9112,51.7349,0 36.0399,51.6654,0 36.1492,51.5842,0 36.2363,51.4933,0 36.2991,51.3949,0 36.3363,51.2917,0 36.3471,51.1861,0 36.3315,51.0807,0 36.2899,50.9781,0 36.2235,50.8809,0 36.1342,50.7913,0 36.0242,50.7116,0 35.8962,50.6436,0 35.7533,50.589,0 35.599,50.5491,0 35.437,50.5247,0 35.271,50.5165,0 35.105,50.5247,0 34.943,50.5491,0 34.7887,50.589,0 34.6458,50.6436,0 34.5178,50.7116,0 34.4078,50.7913,0 34.3185,50.8809,0 34.2521,50.9781,0 34.2105,51.0807,0 34.1949,51.1861,0 34.2057,51.2917,0 34.2429,51.3949,0 34.3057,51.4933,0 34.3928,51.5842,0 34.5021,51.6654,0 34.6308,51.7349,0 34.7759,51.7909,0 34.9337,51.832,0 35.1002,51.8571,0 35.271,51.8655,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </MultiGeometry>
-    </Placemark>
-    <Placemark>
-      <name>Kursk–Belgorod Cross-Border Mechanized &amp; UAV Sector (Core)</name>
-      <styleUrl>#style-armed_conflict-core</styleUrl>
-      <Polygon>
-        <tessellate>1</tessellate>
-        <altitudeMode>clampToGround</altitudeMode>
-        <outerBoundaryIs>
-          <LinearRing>
-            <tessellate>1</tessellate>
-            <coordinates>35.271,51.4473,0 35.3512,51.4424,0 35.4283,51.4277,0 35.4993,51.4039,0 35.5613,51.3719,0 35.6121,51.3329,0 35.6496,51.2885,0 35.6725,51.2403,0 35.68,51.1903,0 35.6717,51.1403,0 35.648,51.0923,0 35.61,51.0481,0 35.559,51.0094,0 35.4972,50.9777,0 35.4267,50.9541,0 35.3504,50.9396,0 35.271,50.9347,0 35.1916,50.9396,0 35.1153,50.9541,0 35.0448,50.9777,0 34.983,51.0094,0 34.932,51.0481,0 34.894,51.0923,0 34.8703,51.1403,0 34.862,51.1903,0 34.8695,51.2403,0 34.8924,51.2885,0 34.9299,51.3329,0 34.9807,51.3719,0 35.0427,51.4039,0 35.1137,51.4277,0 35.1908,51.4424,0 35.271,51.4473,0</coordinates>
           </LinearRing>
         </outerBoundaryIs>
       </Polygon>
@@ -819,6 +784,76 @@
     </Placemark>
 
     <Placemark>
+      <name>Dhaka Shahbagh &amp; Gazipur Garment Belt Labor &amp; Student Rallies [BGD · S4 · 50km]</name>
+      <styleUrl>#style-protest-outer</styleUrl>
+      <MultiGeometry>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>90.412,23.81,0</coordinates>
+        </Point>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>90.412,24.2597,0 90.4892,24.2541,0 90.5644,24.2376,0 90.6358,24.2105,0 90.7017,24.1735,0 90.7604,24.1276,0 90.8104,24.0738,0 90.8506,24.0135,0 90.8799,23.9482,0 90.8977,23.8796,0 90.9035,23.8092,0 90.8972,23.7389,0 90.8789,23.6703,0 90.8492,23.6052,0 90.8088,23.5452,0 90.7587,23.4917,0 90.7001,23.4459,0 90.6344,23.4092,0 90.5634,23.3823,0 90.4886,23.3659,0 90.412,23.3603,0 90.3354,23.3659,0 90.2606,23.3823,0 90.1896,23.4092,0 90.1239,23.4459,0 90.0653,23.4917,0 90.0152,23.5452,0 89.9748,23.6052,0 89.9451,23.6703,0 89.9268,23.7389,0 89.9205,23.8092,0 89.9263,23.8796,0 89.9441,23.9482,0 89.9734,24.0135,0 90.0136,24.0738,0 90.0636,24.1276,0 90.1223,24.1735,0 90.1882,24.2105,0 90.2596,24.2376,0 90.3348,24.2541,0 90.412,24.2597,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name>Dhaka Shahbagh &amp; Gazipur Garment Belt Labor &amp; Student Rallies (Core)</name>
+      <styleUrl>#style-protest-core</styleUrl>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>90.412,23.9809,0 90.4485,23.9776,0 90.4836,23.9678,0 90.5159,23.952,0 90.5442,23.9308,0 90.5674,23.9049,0 90.5846,23.8753,0 90.5952,23.8432,0 90.5988,23.8099,0 90.5951,23.7766,0 90.5845,23.7445,0 90.5672,23.715,0 90.5439,23.6891,0 90.5156,23.6679,0 90.4834,23.6521,0 90.4484,23.6424,0 90.412,23.6391,0 90.3756,23.6424,0 90.3406,23.6521,0 90.3084,23.6679,0 90.2801,23.6891,0 90.2568,23.715,0 90.2395,23.7445,0 90.2289,23.7766,0 90.2252,23.8099,0 90.2288,23.8432,0 90.2394,23.8753,0 90.2566,23.9049,0 90.2798,23.9308,0 90.3081,23.952,0 90.3404,23.9678,0 90.3755,23.9776,0 90.412,23.9809,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
+      <name>Kursk–Belgorod Cross-Border Mechanized &amp; UAV Sector [RUS · S4 · 30km]</name>
+      <styleUrl>#style-armed_conflict-outer</styleUrl>
+      <MultiGeometry>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>35.271,51.191,0</coordinates>
+        </Point>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>35.271,51.4608,0 35.3387,51.4575,0 35.4048,51.4475,0 35.4675,51.4312,0 35.5252,51.409,0 35.5767,51.3814,0 35.6205,51.3491,0 35.6556,51.3129,0 35.6812,51.2737,0 35.6966,51.2324,0 35.7015,51.1902,0 35.6958,51.148,0 35.6797,51.1069,0 35.6535,51.0679,0 35.6181,51.0319,0 35.5741,50.9998,0 35.5228,50.9725,0 35.4654,50.9504,0 35.4033,50.9343,0 35.338,50.9245,0 35.271,50.9212,0 35.204,50.9245,0 35.1387,50.9343,0 35.0766,50.9504,0 35.0192,50.9725,0 34.9679,50.9998,0 34.9239,51.0319,0 34.8885,51.0679,0 34.8623,51.1069,0 34.8462,51.148,0 34.8405,51.1902,0 34.8454,51.2324,0 34.8608,51.2737,0 34.8864,51.3129,0 34.9215,51.3491,0 34.9653,51.3814,0 35.0168,51.409,0 35.0745,51.4312,0 35.1372,51.4475,0 35.2033,51.4575,0 35.271,51.4608,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name>Kursk–Belgorod Cross-Border Mechanized &amp; UAV Sector (Core)</name>
+      <styleUrl>#style-armed_conflict-core</styleUrl>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>35.271,51.2935,0 35.303,51.2915,0 35.3337,51.2857,0 35.3621,51.2762,0 35.3869,51.2634,0 35.4072,51.2479,0 35.4223,51.2301,0 35.4315,51.2109,0 35.4346,51.1909,0 35.4314,51.1709,0 35.422,51.1517,0 35.4068,51.134,0 35.3865,51.1184,0 35.3617,51.1057,0 35.3335,51.0963,0 35.3028,51.0904,0 35.271,51.0885,0 35.2392,51.0904,0 35.2085,51.0963,0 35.1803,51.1057,0 35.1555,51.1184,0 35.1352,51.134,0 35.12,51.1517,0 35.1106,51.1709,0 35.1074,51.1909,0 35.1105,51.2109,0 35.1197,51.2301,0 35.1348,51.2479,0 35.1551,51.2634,0 35.1799,51.2762,0 35.2083,51.2857,0 35.239,51.2915,0 35.271,51.2935,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
       <name>Culiacán &amp; Central Sinaloa Cartel Intra-Faction Clashes [MEX · S4 · 58km]</name>
       <styleUrl>#style-insurgency-outer</styleUrl>
       <MultiGeometry>
@@ -1379,76 +1414,6 @@
     </Placemark>
 
     <Placemark>
-      <name>Buenos Aires Plaza del Congreso Austerity &amp; University Protests [ARG · S3 · 10km]</name>
-      <styleUrl>#style-protest-outer</styleUrl>
-      <MultiGeometry>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>-58.392,-34.609,0</coordinates>
-        </Point>
-        <Polygon>
-          <tessellate>1</tessellate>
-          <altitudeMode>clampToGround</altitudeMode>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>-58.392,-34.5191,0 -58.3749,-34.5202,0 -58.3583,-34.5235,0 -58.3424,-34.5289,0 -58.3278,-34.5362,0 -58.3148,-34.5454,0 -58.3037,-34.5561,0 -58.2947,-34.5681,0 -58.2881,-34.5812,0 -58.2841,-34.5949,0 -58.2827,-34.609,0 -58.2841,-34.623,0 -58.288,-34.6367,0 -58.2946,-34.6498,0 -58.3035,-34.6618,0 -58.3147,-34.6726,0 -58.3277,-34.6817,0 -58.3423,-34.6891,0 -58.3582,-34.6945,0 -58.3749,-34.6978,0 -58.392,-34.6989,0 -58.4091,-34.6978,0 -58.4258,-34.6945,0 -58.4417,-34.6891,0 -58.4563,-34.6817,0 -58.4693,-34.6726,0 -58.4805,-34.6618,0 -58.4894,-34.6498,0 -58.496,-34.6367,0 -58.4999,-34.623,0 -58.5013,-34.609,0 -58.4999,-34.5949,0 -58.4959,-34.5812,0 -58.4893,-34.5681,0 -58.4803,-34.5561,0 -58.4692,-34.5454,0 -58.4562,-34.5362,0 -58.4416,-34.5289,0 -58.4257,-34.5235,0 -58.4091,-34.5202,0 -58.392,-34.5191,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </MultiGeometry>
-    </Placemark>
-    <Placemark>
-      <name>Buenos Aires Plaza del Congreso Austerity &amp; University Protests (Core)</name>
-      <styleUrl>#style-protest-core</styleUrl>
-      <Polygon>
-        <tessellate>1</tessellate>
-        <altitudeMode>clampToGround</altitudeMode>
-        <outerBoundaryIs>
-          <LinearRing>
-            <tessellate>1</tessellate>
-            <coordinates>-58.392,-34.573,0 -58.3835,-34.5737,0 -58.3753,-34.5758,0 -58.3677,-34.5791,0 -58.3611,-34.5836,0 -58.3557,-34.589,0 -58.3516,-34.5952,0 -58.3491,-34.602,0 -58.3483,-34.609,0 -58.3491,-34.616,0 -58.3516,-34.6228,0 -58.3557,-34.629,0 -58.3611,-34.6344,0 -58.3677,-34.6389,0 -58.3753,-34.6422,0 -58.3835,-34.6443,0 -58.392,-34.645,0 -58.4005,-34.6443,0 -58.4087,-34.6422,0 -58.4163,-34.6389,0 -58.4229,-34.6344,0 -58.4283,-34.629,0 -58.4324,-34.6228,0 -58.4349,-34.616,0 -58.4357,-34.609,0 -58.4349,-34.602,0 -58.4324,-34.5952,0 -58.4283,-34.589,0 -58.4229,-34.5836,0 -58.4163,-34.5791,0 -58.4087,-34.5758,0 -58.4005,-34.5737,0 -58.392,-34.573,0</coordinates>
-          </LinearRing>
-        </outerBoundaryIs>
-      </Polygon>
-    </Placemark>
-
-    <Placemark>
-      <name>Dhaka Shahbagh &amp; Gazipur Garment Belt Labor &amp; Student Rallies [BGD · S3 · 28km]</name>
-      <styleUrl>#style-protest-outer</styleUrl>
-      <MultiGeometry>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>90.412,23.81,0</coordinates>
-        </Point>
-        <Polygon>
-          <tessellate>1</tessellate>
-          <altitudeMode>clampToGround</altitudeMode>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>90.412,24.0618,0 90.4551,24.0587,0 90.4972,24.0495,0 90.5372,24.0343,0 90.574,24.0136,0 90.6069,23.9879,0 90.6349,23.9578,0 90.6575,23.9241,0 90.6739,23.8876,0 90.6839,23.8492,0 90.6872,23.8098,0 90.6838,23.7704,0 90.6736,23.732,0 90.657,23.6955,0 90.6344,23.6618,0 90.6064,23.6318,0 90.5735,23.6062,0 90.5367,23.5856,0 90.4969,23.5705,0 90.455,23.5613,0 90.412,23.5582,0 90.369,23.5613,0 90.3271,23.5705,0 90.2873,23.5856,0 90.2505,23.6062,0 90.2176,23.6318,0 90.1896,23.6618,0 90.167,23.6955,0 90.1504,23.732,0 90.1402,23.7704,0 90.1368,23.8098,0 90.1401,23.8492,0 90.1501,23.8876,0 90.1665,23.9241,0 90.1891,23.9578,0 90.2171,23.9879,0 90.25,24.0136,0 90.2868,24.0343,0 90.3268,24.0495,0 90.3689,24.0587,0 90.412,24.0618,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </MultiGeometry>
-    </Placemark>
-    <Placemark>
-      <name>Dhaka Shahbagh &amp; Gazipur Garment Belt Labor &amp; Student Rallies (Core)</name>
-      <styleUrl>#style-protest-core</styleUrl>
-      <Polygon>
-        <tessellate>1</tessellate>
-        <altitudeMode>clampToGround</altitudeMode>
-        <outerBoundaryIs>
-          <LinearRing>
-            <tessellate>1</tessellate>
-            <coordinates>90.412,23.9057,0 90.4324,23.9038,0 90.4521,23.8984,0 90.4701,23.8896,0 90.486,23.8776,0 90.499,23.8631,0 90.5087,23.8466,0 90.5146,23.8286,0 90.5166,23.81,0 90.5146,23.7913,0 90.5086,23.7734,0 90.4989,23.7568,0 90.4859,23.7423,0 90.4701,23.7304,0 90.452,23.7216,0 90.4324,23.7161,0 90.412,23.7143,0 90.3916,23.7161,0 90.372,23.7216,0 90.3539,23.7304,0 90.3381,23.7423,0 90.3251,23.7568,0 90.3154,23.7734,0 90.3094,23.7913,0 90.3074,23.81,0 90.3094,23.8286,0 90.3153,23.8466,0 90.325,23.8631,0 90.338,23.8776,0 90.3539,23.8896,0 90.3719,23.8984,0 90.3916,23.9038,0 90.412,23.9057,0</coordinates>
-          </LinearRing>
-        </outerBoundaryIs>
-      </Polygon>
-    </Placemark>
-
-    <Placemark>
       <name>Caracas Metropolitan Political Turmoil &amp; Civic Assemblies [VEN · S3 · 50km]</name>
       <styleUrl>#style-political_crisis-outer</styleUrl>
       <MultiGeometry>
@@ -1589,41 +1554,6 @@
     </Placemark>
 
     <Placemark>
-      <name>Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor [BOL · S3 · 45km]</name>
-      <styleUrl>#style-political_crisis-outer</styleUrl>
-      <MultiGeometry>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>-66.157,-17.393,0</coordinates>
-        </Point>
-        <Polygon>
-          <tessellate>1</tessellate>
-          <altitudeMode>clampToGround</altitudeMode>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>-66.157,-16.9883,0 -66.0908,-16.9933,0 -66.0262,-17.0081,0 -65.9648,-17.0323,0 -65.9082,-17.0654,0 -65.8576,-17.1066,0 -65.8144,-17.1548,0 -65.7795,-17.2089,0 -65.7539,-17.2675,0 -65.7383,-17.3293,0 -65.7329,-17.3926,0 -65.738,-17.4559,0 -65.7534,-17.5177,0 -65.7788,-17.5764,0 -65.8135,-17.6306,0 -65.8567,-17.6789,0 -65.9073,-17.7202,0 -65.9641,-17.7535,0 -66.0257,-17.7778,0 -66.0905,-17.7927,0 -66.157,-17.7977,0 -66.2235,-17.7927,0 -66.2883,-17.7778,0 -66.3499,-17.7535,0 -66.4067,-17.7202,0 -66.4573,-17.6789,0 -66.5005,-17.6306,0 -66.5352,-17.5764,0 -66.5606,-17.5177,0 -66.576,-17.4559,0 -66.5811,-17.3926,0 -66.5757,-17.3293,0 -66.5601,-17.2675,0 -66.5345,-17.2089,0 -66.4996,-17.1548,0 -66.4564,-17.1066,0 -66.4058,-17.0654,0 -66.3492,-17.0323,0 -66.2878,-17.0081,0 -66.2232,-16.9933,0 -66.157,-16.9883,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </MultiGeometry>
-    </Placemark>
-    <Placemark>
-      <name>Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Core)</name>
-      <styleUrl>#style-political_crisis-core</styleUrl>
-      <Polygon>
-        <tessellate>1</tessellate>
-        <altitudeMode>clampToGround</altitudeMode>
-        <outerBoundaryIs>
-          <LinearRing>
-            <tessellate>1</tessellate>
-            <coordinates>-66.157,-17.2392,0 -66.1256,-17.2422,0 -66.0954,-17.2509,0 -66.0675,-17.2651,0 -66.0431,-17.2842,0 -66.0231,-17.3075,0 -66.0082,-17.3341,0 -65.999,-17.3629,0 -65.9958,-17.3929,0 -65.9989,-17.4229,0 -66.0081,-17.4518,0 -66.0229,-17.4784,0 -66.043,-17.5017,0 -66.0674,-17.5208,0 -66.0953,-17.5351,0 -66.1255,-17.5438,0 -66.157,-17.5468,0 -66.1885,-17.5438,0 -66.2187,-17.5351,0 -66.2466,-17.5208,0 -66.271,-17.5017,0 -66.2911,-17.4784,0 -66.3059,-17.4518,0 -66.3151,-17.4229,0 -66.3182,-17.3929,0 -66.315,-17.3629,0 -66.3058,-17.3341,0 -66.2909,-17.3075,0 -66.2709,-17.2842,0 -66.2465,-17.2651,0 -66.2186,-17.2509,0 -66.1884,-17.2422,0 -66.157,-17.2392,0</coordinates>
-          </LinearRing>
-        </outerBoundaryIs>
-      </Polygon>
-    </Placemark>
-
-    <Placemark>
       <name>Islamabad–Rawalpindi Constitutional &amp; Political Demonstrations [PAK · S3 · 25km]</name>
       <styleUrl>#style-protest-outer</styleUrl>
       <MultiGeometry>
@@ -1653,6 +1583,41 @@
           <LinearRing>
             <tessellate>1</tessellate>
             <coordinates>73.047,33.7694,0 73.0671,33.7678,0 73.0863,33.7629,0 73.1041,33.755,0 73.1197,33.7444,0 73.1324,33.7314,0 73.1419,33.7167,0 73.1477,33.7006,0 73.1497,33.684,0 73.1477,33.6673,0 73.1418,33.6513,0 73.1323,33.6365,0 73.1196,33.6236,0 73.104,33.6129,0 73.0863,33.6051,0 73.067,33.6002,0 73.047,33.5986,0 73.027,33.6002,0 73.0077,33.6051,0 72.99,33.6129,0 72.9744,33.6236,0 72.9617,33.6365,0 72.9522,33.6513,0 72.9463,33.6673,0 72.9443,33.684,0 72.9463,33.7006,0 72.9521,33.7167,0 72.9616,33.7314,0 72.9743,33.7444,0 72.9899,33.755,0 73.0077,33.7629,0 73.0269,33.7678,0 73.047,33.7694,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
+      <name>Rome National Automotive &amp; Public Transport Union Strike [ITA · S3 · 50km]</name>
+      <styleUrl>#style-protest-outer</styleUrl>
+      <MultiGeometry>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>12.496,41.902,0</coordinates>
+        </Point>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>12.496,42.3517,0 12.5912,42.3461,0 12.684,42.3295,0 12.772,42.3023,0 12.8531,42.2652,0 12.9253,42.2192,0 12.9868,42.1653,0 13.036,42.1049,0 13.0718,42.0395,0 13.0934,41.9708,0 13.1001,41.9004,0 13.092,41.8301,0 13.0693,41.7616,0 13.0326,41.6966,0 12.9828,41.6367,0 12.9211,41.5833,0 12.8491,41.5377,0 12.7686,41.501,0 12.6815,41.4742,0 12.5899,41.4578,0 12.496,41.4523,0 12.4021,41.4578,0 12.3105,41.4742,0 12.2234,41.501,0 12.1429,41.5377,0 12.0709,41.5833,0 12.0092,41.6367,0 11.9594,41.6966,0 11.9227,41.7616,0 11.9,41.8301,0 11.8919,41.9004,0 11.8986,41.9708,0 11.9202,42.0395,0 11.956,42.1049,0 12.0052,42.1653,0 12.0667,42.2192,0 12.1389,42.2652,0 12.22,42.3023,0 12.308,42.3295,0 12.4008,42.3461,0 12.496,42.3517,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name>Rome National Automotive &amp; Public Transport Union Strike (Core)</name>
+      <styleUrl>#style-protest-core</styleUrl>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>12.496,42.0729,0 12.5409,42.0696,0 12.5841,42.0598,0 12.6238,42.044,0 12.6586,42.0227,0 12.6872,41.9968,0 12.7083,41.9672,0 12.7213,41.9351,0 12.7256,41.9018,0 12.721,41.8684,0 12.7079,41.8364,0 12.6866,41.8069,0 12.658,41.7811,0 12.6233,41.7599,0 12.5836,41.7441,0 12.5407,41.7344,0 12.496,41.7311,0 12.4513,41.7344,0 12.4084,41.7441,0 12.3687,41.7599,0 12.334,41.7811,0 12.3054,41.8069,0 12.2841,41.8364,0 12.271,41.8684,0 12.2664,41.9018,0 12.2707,41.9351,0 12.2837,41.9672,0 12.3048,41.9968,0 12.3334,42.0227,0 12.3682,42.044,0 12.4079,42.0598,0 12.4511,42.0696,0 12.496,42.0729,0</coordinates>
           </LinearRing>
         </outerBoundaryIs>
       </Polygon>
@@ -1828,6 +1793,41 @@
           <LinearRing>
             <tessellate>1</tessellate>
             <coordinates>44.392,34.9875,0 44.4164,34.9856,0 44.4399,34.9797,0 44.4615,34.9702,0 44.4805,34.9575,0 44.496,34.9419,0 44.5075,34.9242,0 44.5146,34.9049,0 44.517,34.8849,0 44.5146,34.8649,0 44.5074,34.8457,0 44.4958,34.828,0 44.4803,34.8125,0 44.4614,34.7997,0 44.4398,34.7903,0 44.4164,34.7844,0 44.392,34.7825,0 44.3676,34.7844,0 44.3442,34.7903,0 44.3226,34.7997,0 44.3037,34.8125,0 44.2882,34.828,0 44.2766,34.8457,0 44.2694,34.8649,0 44.267,34.8849,0 44.2694,34.9049,0 44.2765,34.9242,0 44.288,34.9419,0 44.3035,34.9575,0 44.3225,34.9702,0 44.3441,34.9797,0 44.3676,34.9856,0 44.392,34.9875,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
+      <name>Buenos Aires Plaza del Congreso Austerity &amp; University Protests [ARG · S2 · 30km]</name>
+      <styleUrl>#style-protest-outer</styleUrl>
+      <MultiGeometry>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-58.392,-34.609,0</coordinates>
+        </Point>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>-58.392,-34.3392,0 -58.3409,-34.3425,0 -58.291,-34.3524,0 -58.2436,-34.3685,0 -58.1998,-34.3906,0 -58.1607,-34.418,0 -58.1273,-34.4501,0 -58.1004,-34.4862,0 -58.0806,-34.5252,0 -58.0684,-34.5664,0 -58.0642,-34.6086,0 -58.0681,-34.6508,0 -58.0799,-34.692,0 -58.0995,-34.7311,0 -58.1263,-34.7673,0 -58.1597,-34.7996,0 -58.1988,-34.8271,0 -58.2427,-34.8493,0 -58.2904,-34.8655,0 -58.3406,-34.8755,0 -58.392,-34.8788,0 -58.4434,-34.8755,0 -58.4936,-34.8655,0 -58.5413,-34.8493,0 -58.5852,-34.8271,0 -58.6243,-34.7996,0 -58.6577,-34.7673,0 -58.6845,-34.7311,0 -58.7041,-34.692,0 -58.7159,-34.6508,0 -58.7198,-34.6086,0 -58.7156,-34.5664,0 -58.7034,-34.5252,0 -58.6836,-34.4862,0 -58.6567,-34.4501,0 -58.6233,-34.418,0 -58.5842,-34.3906,0 -58.5404,-34.3685,0 -58.493,-34.3524,0 -58.4431,-34.3425,0 -58.392,-34.3392,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name>Buenos Aires Plaza del Congreso Austerity &amp; University Protests (Core)</name>
+      <styleUrl>#style-protest-core</styleUrl>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>-58.392,-34.5065,0 -58.3677,-34.5084,0 -58.3444,-34.5143,0 -58.3229,-34.5237,0 -58.304,-34.5365,0 -58.2885,-34.552,0 -58.277,-34.5697,0 -58.2699,-34.5889,0 -58.2674,-34.6089,0 -58.2698,-34.6289,0 -58.2769,-34.6482,0 -58.2884,-34.6659,0 -58.3038,-34.6815,0 -58.3227,-34.6942,0 -58.3443,-34.7037,0 -58.3677,-34.7096,0 -58.392,-34.7115,0 -58.4163,-34.7096,0 -58.4397,-34.7037,0 -58.4613,-34.6942,0 -58.4802,-34.6815,0 -58.4956,-34.6659,0 -58.5071,-34.6482,0 -58.5142,-34.6289,0 -58.5166,-34.6089,0 -58.5141,-34.5889,0 -58.507,-34.5697,0 -58.4955,-34.552,0 -58.48,-34.5365,0 -58.4611,-34.5237,0 -58.4396,-34.5143,0 -58.4163,-34.5084,0 -58.392,-34.5065,0</coordinates>
           </LinearRing>
         </outerBoundaryIs>
       </Polygon>
@@ -2394,6 +2394,41 @@
     </Placemark>
 
     <Placemark>
+      <name>Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor [BOL · S2 · 30km]</name>
+      <styleUrl>#style-political_crisis-outer</styleUrl>
+      <MultiGeometry>
+        <Point>
+          <altitudeMode>clampToGround</altitudeMode>
+          <coordinates>-66.157,-17.393,0</coordinates>
+        </Point>
+        <Polygon>
+          <tessellate>1</tessellate>
+          <altitudeMode>clampToGround</altitudeMode>
+          <outerBoundaryIs>
+            <LinearRing>
+              <tessellate>1</tessellate>
+              <coordinates>-66.157,-17.1232,0 -66.1128,-17.1265,0 -66.0698,-17.1364,0 -66.0288,-17.1526,0 -65.991,-17.1747,0 -65.9573,-17.2021,0 -65.9285,-17.2343,0 -65.9053,-17.2704,0 -65.8882,-17.3094,0 -65.8778,-17.3506,0 -65.8743,-17.3928,0 -65.8777,-17.435,0 -65.888,-17.4762,0 -65.9049,-17.5153,0 -65.9281,-17.5515,0 -65.9569,-17.5837,0 -65.9906,-17.6112,0 -66.0285,-17.6333,0 -66.0695,-17.6496,0 -66.1127,-17.6595,0 -66.157,-17.6628,0 -66.2013,-17.6595,0 -66.2445,-17.6496,0 -66.2855,-17.6333,0 -66.3234,-17.6112,0 -66.3571,-17.5837,0 -66.3859,-17.5515,0 -66.4091,-17.5153,0 -66.426,-17.4762,0 -66.4363,-17.435,0 -66.4397,-17.3928,0 -66.4362,-17.3506,0 -66.4258,-17.3094,0 -66.4087,-17.2704,0 -66.3855,-17.2343,0 -66.3567,-17.2021,0 -66.323,-17.1747,0 -66.2852,-17.1526,0 -66.2442,-17.1364,0 -66.2012,-17.1265,0 -66.157,-17.1232,0</coordinates>
+            </LinearRing>
+          </outerBoundaryIs>
+        </Polygon>
+      </MultiGeometry>
+    </Placemark>
+    <Placemark>
+      <name>Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Core)</name>
+      <styleUrl>#style-political_crisis-core</styleUrl>
+      <Polygon>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>-66.157,-17.2905,0 -66.1361,-17.2924,0 -66.1159,-17.2983,0 -66.0973,-17.3077,0 -66.0811,-17.3205,0 -66.0677,-17.336,0 -66.0578,-17.3537,0 -66.0516,-17.373,0 -66.0496,-17.393,0 -66.0516,-17.413,0 -66.0577,-17.4322,0 -66.0676,-17.4499,0 -66.081,-17.4655,0 -66.0973,-17.4782,0 -66.1159,-17.4877,0 -66.136,-17.4936,0 -66.157,-17.4955,0 -66.178,-17.4936,0 -66.1981,-17.4877,0 -66.2167,-17.4782,0 -66.233,-17.4655,0 -66.2464,-17.4499,0 -66.2563,-17.4322,0 -66.2624,-17.413,0 -66.2644,-17.393,0 -66.2624,-17.373,0 -66.2562,-17.3537,0 -66.2463,-17.336,0 -66.2329,-17.3205,0 -66.2167,-17.3077,0 -66.1981,-17.2983,0 -66.1779,-17.2924,0 -66.157,-17.2905,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+    <Placemark>
       <name>Ottawa Parliament Hill &amp; Wellington Street Civic Demonstrations [CAN · S2 · 14km]</name>
       <styleUrl>#style-protest-outer</styleUrl>
       <MultiGeometry>
@@ -2563,41 +2598,6 @@
           <LinearRing>
             <tessellate>1</tessellate>
             <coordinates>23.734,38.0297,0 23.7475,38.0286,0 23.7606,38.0255,0 23.7726,38.0205,0 23.7831,38.0137,0 23.7917,38.0054,0 23.7981,37.9959,0 23.802,37.9856,0 23.8034,37.975,0 23.802,37.9643,0 23.7981,37.9541,0 23.7917,37.9446,0 23.783,37.9363,0 23.7725,37.9295,0 23.7605,37.9245,0 23.7475,37.9214,0 23.734,37.9203,0 23.7205,37.9214,0 23.7075,37.9245,0 23.6955,37.9295,0 23.685,37.9363,0 23.6763,37.9446,0 23.6699,37.9541,0 23.666,37.9643,0 23.6646,37.975,0 23.666,37.9856,0 23.6699,37.9959,0 23.6763,38.0054,0 23.6849,38.0137,0 23.6954,38.0205,0 23.7074,38.0255,0 23.7205,38.0286,0 23.734,38.0297,0</coordinates>
-          </LinearRing>
-        </outerBoundaryIs>
-      </Polygon>
-    </Placemark>
-
-    <Placemark>
-      <name>Rome National Automotive &amp; Public Transport Union Strike [ITA · S2 · 16km]</name>
-      <styleUrl>#style-protest-outer</styleUrl>
-      <MultiGeometry>
-        <Point>
-          <altitudeMode>clampToGround</altitudeMode>
-          <coordinates>12.496,41.902,0</coordinates>
-        </Point>
-        <Polygon>
-          <tessellate>1</tessellate>
-          <altitudeMode>clampToGround</altitudeMode>
-          <outerBoundaryIs>
-            <LinearRing>
-              <tessellate>1</tessellate>
-              <coordinates>12.496,42.0459,0 12.5263,42.0441,0 12.5559,42.0388,0 12.5839,42.0302,0 12.6098,42.0184,0 12.6329,42.0037,0 12.6526,41.9865,0 12.6684,41.9672,0 12.68,41.9463,0 12.687,41.9244,0 12.6893,41.9018,0 12.6869,41.8793,0 12.6797,41.8574,0 12.6681,41.8365,0 12.6522,41.8173,0 12.6325,41.8002,0 12.6094,41.7855,0 12.5836,41.7738,0 12.5556,41.7651,0 12.5262,41.7599,0 12.496,41.7581,0 12.4658,41.7599,0 12.4364,41.7651,0 12.4084,41.7738,0 12.3826,41.7855,0 12.3595,41.8002,0 12.3398,41.8173,0 12.3239,41.8365,0 12.3123,41.8574,0 12.3051,41.8793,0 12.3027,41.9018,0 12.305,41.9244,0 12.312,41.9463,0 12.3236,41.9672,0 12.3394,41.9865,0 12.3591,42.0037,0 12.3822,42.0184,0 12.4081,42.0302,0 12.4361,42.0388,0 12.4657,42.0441,0 12.496,42.0459,0</coordinates>
-            </LinearRing>
-          </outerBoundaryIs>
-        </Polygon>
-      </MultiGeometry>
-    </Placemark>
-    <Placemark>
-      <name>Rome National Automotive &amp; Public Transport Union Strike (Core)</name>
-      <styleUrl>#style-protest-core</styleUrl>
-      <Polygon>
-        <tessellate>1</tessellate>
-        <altitudeMode>clampToGround</altitudeMode>
-        <outerBoundaryIs>
-          <LinearRing>
-            <tessellate>1</tessellate>
-            <coordinates>12.496,41.9567,0 12.5103,41.9556,0 12.5241,41.9525,0 12.5368,41.9475,0 12.548,41.9407,0 12.5571,41.9324,0 12.5639,41.9229,0 12.5681,41.9126,0 12.5695,41.902,0 12.568,41.8913,0 12.5639,41.8811,0 12.5571,41.8716,0 12.5479,41.8633,0 12.5368,41.8565,0 12.5241,41.8515,0 12.5103,41.8484,0 12.496,41.8473,0 12.4817,41.8484,0 12.4679,41.8515,0 12.4552,41.8565,0 12.4441,41.8633,0 12.4349,41.8716,0 12.4281,41.8811,0 12.424,41.8913,0 12.4225,41.902,0 12.4239,41.9126,0 12.4281,41.9229,0 12.4349,41.9324,0 12.444,41.9407,0 12.4552,41.9475,0 12.4679,41.9525,0 12.4817,41.9556,0 12.496,41.9567,0</coordinates>
           </LinearRing>
         </outerBoundaryIs>
       </Polygon>
