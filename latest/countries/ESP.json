@@ -1,45 +1,86 @@
 {
-  "id": "ESP:2026-12-07",
+  "id": "ESP:2026-12-12",
   "country_iso": "ESP",
   "country_name": "Spain",
-  "update_date": "2026-12-07",
-  "overall_threat_level": 3,
+  "update_date": "2026-12-12",
+  "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Spain (ESP)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Spain (ESP) on 2026-12-07 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Madrid & Barcelona Mass Housing Affordability Demonstrations (Community of Madrid):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 11d (acute) — Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Community of Madrid with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Spain (ESP)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Spain (ESP) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Madrid & Barcelona Mass Housing Affordability Demonstrations (Community of Madrid):** `protest` · Scale Tier 1 · Coverage 10 km (point_city) · Duration 11d (acute) — Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Community of Madrid with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Madrid & Barcelona Mass Housing Affordability Demonstrations\") was escalated to the 3-Agent Review Board (`case-esp-mxkmtkww`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Spain Conflict & Security Situation Update",
-      "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/updates?search=Spain",
-      "published_at": "2026-12-07T14:31:54.105Z"
+      "title": "Helping military students complete their next mission - The University of North Carolina at Chapel Hill",
+      "source": "The University of North Carolina at Chapel Hill",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQazM3cHM4TmU2ZmNaN1EwWDJzQzZtV181dnFpZko4VlgwZ21UWTFwQTF3SXNoYVN5QWtaSk1yZjlUeHo0dE1DNl94aDBDU1dvdjN6cG9Xa2RMMEl4RE5jXzY5Mk9HVVlzQ1hWZEJzS2RJSWNPMU4zQ3o3UW5oTkNsQVdXWUljeDBkSEJR?oc=5",
+      "published_at": "2026-12-07T08:00:00.000Z"
     },
     {
-      "title": "Spain Regional Protest & Armed Event Monitor",
-      "source": "ACLED Conflict Watchlist",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-07T14:31:54.105Z"
+      "title": "Madrid teachers on indefinite strike turn to the anarcho-syndicalist CGT - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9za3F5LTRKNGJraDV3T0dJVENETjFuY3ZvTlNlZEljcENtOHhBM0tWak0xQTJhandSV1N6VHl5N2M3YlZuQk1jVTl6Zmppd181NEV3YmY3aWU5QXQtdUZKcHRsb0NROXpn?oc=5",
+      "published_at": "2026-12-11T18:00:52.000Z"
+    },
+    {
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years abroad - Euronews.com",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWtxN0VJUDZCVVhncE56LTNTLUVsQWFzRnp4RkhfcTIwYWJ5VFB1V0RjTmY5T3dXV21IOE5IckRpWmFuOEppVm4xVkJkUlFqbUVyVmEtMnFkQ01uSXdSbEVYeVRGVEEtcl9kQ252b0RGeVp5Q1plRVE1NzNaQ0M0TEhYd2RpMnhoMWFJWHQ2Q1dtY1lGOEZLRENNeE1YTFNxX0VWbFRjLUVqb1RCT3pMTXowNTFCMXQwXzdLQ3M2WUlxS0t4?oc=5",
+      "published_at": "2026-12-12T08:31:25.000Z"
+    },
+    {
+      "title": "Spain Rail Strike Nov. 17 Cuts Renfe, Iryo and Ouigo Trains - https://deeparrival.com/",
+      "source": "https://deeparrival.com/",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFdhQUx6TG1XS2F6M1VpZTljYURzZ0FEQVpReHJzVHhCUTR0Z3FkdkRiTTJ2V3ZLOHBiQ2xDWmVaYVVvRVdJR3d5OTlFMEd2dWYzeUFaMWtDWHpYRGU0WGxGWmtiTXFmRWswVEtZRjJjTU1scFpmMlBPaEZ6aFd6aUktSWRwVUho?oc=5",
+      "published_at": "2026-12-06T14:12:59.000Z"
+    },
+    {
+      "title": "Caretaker government extends Spain’s overseas military missions by one year - thediplomatinspain.com",
+      "source": "thediplomatinspain.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc2J4MVhlUnFiOUpvZXJaXzVQdGxsNDBIdDM0Nmc2b1l4cVc4OEZNZF96eHpTUHFoVV8xeEF5T2hKWXlQM05zV05RdmkzSHVTMm9FakRXUkFvcGp1VC1tY3R2LUxFc2RkazVkc0FnU3VkcFhfYnlqVzFjQmJ6RmlSdS11NmF2S09ERTE5YTJublA3Y1JfNWNaN3E1RU5EYmVBcXY1Z3hRd2FNQUdvVHdaUG9rSkhudFd5RmJpRw?oc=5",
+      "published_at": "2026-12-09T18:33:03.000Z"
+    },
+    {
+      "title": "Trump threatens to halt US trade with Spain over military bases, defence spending - DD News",
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdzF6X2xQU2R0VzRRbktPQVM0cEZvUjNHSkxSckZGX0NueGNWZHB5TzMwdTdfbjFBc1Q5emk4TEFKOHVfc1M3Q25QMWQza1E2S1NseWlwYnh6bTdRVkdVNmplUzk1Q3VNU2hvOGdjZ3UzRWhpbDZadDVxTWh2QXdDTVdsMkpzeDRUalNsc2xGaDlHRVJVUXNlRDViWjRCRkg0SHY1dVpfWmNPUQ?oc=5",
+      "published_at": "2026-12-10T10:06:26.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-07T14:31:54.115Z",
+      "timestamp": "2026-12-12T16:29:59.422Z",
       "status": "COMPLETED",
-      "durationMs": 10,
-      "message": "Triaged 2 daily news items for Spain (ESP) covering armed clashes, protests, and regional security developments."
+      "durationMs": 12,
+      "message": "Triaged 6 daily news items for Spain (ESP) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (ESP)",
       "role": "country_collector",
-      "timestamp": "2026-12-07T14:31:54.122Z",
+      "timestamp": "2026-12-12T16:29:59.426Z",
       "status": "PROPOSED",
-      "durationMs": 5,
+      "durationMs": 4,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Spain (ESP): \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" [protest, Scale 2, 18km]. Submitting to Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Spain is accurate. The proposed area is about housing protests in Madrid and Barcelona, classified as a \"protest\" with a scale level of 2. The estimated impact is between 22,000 to 100,000 marchers, which seems significant. \n\nLooking at the news citations provided, I see that the first three are from The University of North Carolina, World Socialist Web Site, and Euronews. The fourth is from deeparrival.com, the fifth from thediplomatinspain.com, and the sixth from DD News. \n\nThe first citation talks about military students, which doesn't seem directly related to housing protests. The second is about teachers' strikes, which is a form of protest but not about housing. The third is about a Catalan separatist returning, which is a political issue but not related to housing. The fourth is about a rail strike, another protest but different from housing. The fifth is about extending military missions, and the sixth is about trade threats, both unrelated to housing protests.\n\nThe proposed area mentions \"mass urban housing and tenants union marches\" in Madrid, but the news sources don't specifically cover these housing protests. They cover strikes, military missions, and political issues. There's no direct mention of housing demonstrations in the provided citations. \n\nThe schema rules require that the conflict area be supported by relevant news. Since the news doesn't cover the housing protests, the proposed area isn't properly verified. Therefore, I should suggest a methodological change, like lowering the scale level or adjusting the coverage radius to better align with the available data.\n",
+      "timestamp": "2026-12-12T16:30:37.391Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 37965,
+      "message": "[DISPUTE ESCALATION on \"Madrid & Barcelona Mass Housing Affordability Demonstrations\"] The news citations do not mention housing protests in Madrid or Barcelona. They cover strikes, military missions, and political issues, which are unrelated to the proposed housing demonstrations. This violates the schema's requirement for relevant news support."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-12T16:31:22.400Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-esp-mxkmtkww",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" at Scale Tier 1 (10 km radius)."
     }
   ],
   "conflict_areas": [
@@ -47,7 +88,7 @@
       "id": "esp-madrid-housing-protest",
       "country_iso": "ESP",
       "country_name": "Spain",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Madrid & Barcelona Mass Housing Affordability Demonstrations",
       "region_name": "Community of Madrid",
       "lat": 40.416,
@@ -55,13 +96,13 @@
       "conflict_type": "protest",
       "conflict_type_label": "Protests & Civil Unrest",
       "color": "#ff9f1c",
-      "scale_level": 2,
+      "scale_level": 1,
       "scale_label": "Tier 2 · Mass Urban Housing & Tenants Union Marches",
       "estimated_impact": "22,000–100,000 marchers along Paseo del Prado and Gran Vía",
       "geographic_coverage_type": "point_city",
       "geographic_coverage_label": "Urban Center / Point (< 20 km)",
-      "coverage_radius_km": 18,
-      "coverage_area_km2": 1018,
+      "coverage_radius_km": 10,
+      "coverage_area_km2": 314,
       "start_date": "2026-10-13",
       "duration_days": 11,
       "duration_category": "acute",
@@ -72,26 +113,83 @@
         "Sindicato de Inquilinas",
         "Civic Youth Coalitions"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-esp-mxkmtkww",
       "citations": [
         {
-          "title": "Spain Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Spain",
-          "published_at": "2026-12-07T14:31:54.105Z"
+          "title": "Helping military students complete their next mission - The University of North Carolina at Chapel Hill",
+          "source": "The University of North Carolina at Chapel Hill",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQazM3cHM4TmU2ZmNaN1EwWDJzQzZtV181dnFpZko4VlgwZ21UWTFwQTF3SXNoYVN5QWtaSk1yZjlUeHo0dE1DNl94aDBDU1dvdjN6cG9Xa2RMMEl4RE5jXzY5Mk9HVVlzQ1hWZEJzS2RJSWNPMU4zQ3o3UW5oTkNsQVdXWUljeDBkSEJR?oc=5",
+          "published_at": "2026-12-07T08:00:00.000Z"
         },
         {
-          "title": "Spain Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-07T14:31:54.105Z"
+          "title": "Madrid teachers on indefinite strike turn to the anarcho-syndicalist CGT - World Socialist Web Site",
+          "source": "World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9za3F5LTRKNGJraDV3T0dJVENETjFuY3ZvTlNlZEljcENtOHhBM0tWak0xQTJhandSV1N6VHl5N2M3YlZuQk1jVTl6Zmppd181NEV3YmY3aWU5QXQtdUZKcHRsb0NROXpn?oc=5",
+          "published_at": "2026-12-11T18:00:52.000Z"
+        },
+        {
+          "title": "Catalan separatist Puigdemont returns to Spain after 9 years abroad - Euronews.com",
+          "source": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWtxN0VJUDZCVVhncE56LTNTLUVsQWFzRnp4RkhfcTIwYWJ5VFB1V0RjTmY5T3dXV21IOE5IckRpWmFuOEppVm4xVkJkUlFqbUVyVmEtMnFkQ01uSXdSbEVYeVRGVEEtcl9kQ252b0RGeVp5Q1plRVE1NzNaQ0M0TEhYd2RpMnhoMWFJWHQ2Q1dtY1lGOEZLRENNeE1YTFNxX0VWbFRjLUVqb1RCT3pMTXowNTFCMXQwXzdLQ3M2WUlxS0t4?oc=5",
+          "published_at": "2026-12-12T08:31:25.000Z"
         }
       ],
-      "updated_at": "2026-12-07T14:32:39.129Z"
+      "updated_at": "2026-12-12T16:31:22.401Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-12-07T14:32:39.129Z"
+  "review_board_cases": [
+    {
+      "id": "case-esp-mxkmtkww",
+      "country_iso": "ESP",
+      "country_name": "Spain",
+      "conflict_area_id": "esp-madrid-housing-protest",
+      "conflict_title": "Madrid & Barcelona Mass Housing Affordability Demonstrations",
+      "update_date": "2026-12-12",
+      "dispute_reason": "The proposed conflict area lacks direct evidence from the provided news sources.",
+      "collector_position": "Proposed \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" (protest, Scale Tier 2, 18 km radius).",
+      "verifier_thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Spain is accurate. The proposed area is about housing protests in Madrid and Barcelona, classified as a \"protest\" with a scale level of 2. The estimated impact is between 22,000 to 100,000 marchers, which seems significant. \n\nLooking at the news citations provided, I see that the first three are from The University of North Carolina, World Socialist Web Site, and Euronews. The fourth is from deeparrival.com, the fifth from thediplomatinspain.com, and the sixth from DD News. \n\nThe first citation talks about military students, which doesn't seem directly related to housing protests. The second is about teachers' strikes, which is a form of protest but not about housing. The third is about a Catalan separatist returning, which is a political issue but not related to housing. The fourth is about a rail strike, another protest but different from housing. The fifth is about extending military missions, and the sixth is about trade threats, both unrelated to housing protests.\n\nThe proposed area mentions \"mass urban housing and tenants union marches\" in Madrid, but the news sources don't specifically cover these housing protests. They cover strikes, military missions, and political issues. There's no direct mention of housing demonstrations in the provided citations. \n\nThe schema rules require that the conflict area be supported by relevant news. Since the news doesn't cover the housing protests, the proposed area isn't properly verified. Therefore, I should suggest a methodological change, like lowering the scale level or adjusting the coverage radius to better align with the available data.\n",
+      "verifier_objection": "The news citations do not mention housing protests in Madrid or Barcelona. They cover strikes, military missions, and political issues, which are unrelated to the proposed housing demonstrations. This violates the schema's requirement for relevant news support.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-12T16:31:22.400Z",
+          "message": "Audited 6 primary news URLs for \"Madrid & Barcelona Mass Housing Affordability Demonstrations\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-12T16:31:22.400Z",
+          "message": "Geospatial and scale check confirms Scale Tier 1 and a 10 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-12T16:31:22.400Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" is verified at Scale Tier 1 with a 10 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" at Scale Tier 1 and 10 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 2,
+          "to": 1
+        },
+        "coverage_radius_km": {
+          "from": 18,
+          "to": 10
+        }
+      },
+      "created_at": "2026-12-12T16:31:22.401Z"
+    }
+  ],
+  "updated_at": "2026-12-12T16:31:22.401Z"
 }

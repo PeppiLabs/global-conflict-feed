@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Algeria (DZA)
-**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)
+**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)
 
 ### 1. Executive Situational Overview
-Daily OSINT and wire scan for **Algeria (DZA)** on 2026-12-07 detected **0 active Tier 2–5 armed conflicts, insurgencies, or emergency civil crises**. Normal peacetime baseline monitoring continues.
+Daily OSINT and wire scan for Algeria (DZA) on 2026-12-12 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Algeria.
@@ -11,4 +11,4 @@ Daily OSINT and wire scan for **Algeria (DZA)** on 2026-12-07 detected **0 activ
 No conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Algeria.
 
 ### 4. Veracity & Multi-Agent Audit Notes
-Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.
+Audited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.

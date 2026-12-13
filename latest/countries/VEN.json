@@ -1,86 +1,69 @@
 {
-  "id": "VEN:2026-12-07",
+  "id": "VEN:2026-12-12",
   "country_iso": "VEN",
   "country_name": "Venezuela",
-  "update_date": "2026-12-07",
+  "update_date": "2026-12-12",
   "overall_threat_level": 3,
   "dominant_type": "political_crisis",
   "dominant_type_label": "Political Turmoil / State Crisis",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Venezuela (VEN)\n**Update Date:** 2026-12-07 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Venezuela (VEN) on 2026-12-07 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Caracas Metropolitan Political Turmoil & Civic Assemblies (Capital District / Miranda):** `political_crisis` · Scale Tier 3 · Coverage 50 km (metro_zone) · Duration 817d (entrenched) — Ongoing political standoff, judicial/electoral disputes, and civic rallies by university students, human rights groups, and public-sector unions in Caracas.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Capital District / Miranda with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Caracas Metropolitan Political Turmoil & Civic Assemblies\") was escalated to the 3-Agent Review Board (`case-ven-mxd5yt2u`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Venezuela (VEN)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Venezuela (VEN) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Caracas Metropolitan Political Turmoil & Civic Assemblies (Capital District / Miranda):** `political_crisis` · Scale Tier 3 · Coverage 50 km (metro_zone) · Duration 817d (entrenched) — Ongoing political standoff, judicial/electoral disputes, and civic rallies by university students, human rights groups, and public-sector unions in Caracas.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Capital District / Miranda with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Political conflict mars Venezuelan pilgrimage - EWTN News",
-      "source": "EWTN News",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSnhZSDl6bnpxbFJpUHZHWE15OENtZlVEN2lwVUxjU2VNZTV0N2tjQTFZRXY1VEVhdFZOUzBfQ3hLTnZyakdHUjdYSzVESE9Hd3lBZFp2NlFqbGVKaVp3MWNJckVvVDlmb080Ylhuek5BOWt2X2dCY0tVRDZWU2ZEQWFHbXhJOXlTX0FRWlRR?oc=5",
-      "published_at": "2026-12-06T20:34:00.000Z"
+      "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5",
+      "published_at": "2026-12-11T10:02:13.000Z"
     },
     {
-      "title": "2025 U.S. strikes on Venezuelan vessels: When Washington’s War on Drugs reaches Venezuela’s shores - Britannica",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SVUppYlR2dzdMYmh3TXVFSGVtZmRXSnp5RXFDZGZzRkJOX0RjNUNXMHBhYS11bm1KR0xiZnhhNnUtYjl6cm1Rd1lPWUZFR3Q0ejVyTXZWbEFCcXZvWVdta3BlRDduWVFtbWpTYmZ0ZHdtWDdHZzlob1Vn?oc=5",
-      "published_at": "2026-12-03T08:00:00.000Z"
+      "title": "Venezuelans protest starvation wages, low pensions - DW.com",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd0t1NWlRZmstZzhNYnVoS3prOV8xUU5tMlRPeHNzdk5PX2tyQnBoXzZzRndDQUN5d1AzQXk1THNXS2VFTXBYMVFldWJjT1JtWmJTSnowSlQ4OVpxVWJpZEhyOHduMThzMl9sTlg2eW9IV0xBWXhOSlRNTXZRdWNSOFI5ZVpXWGtHakE?oc=5",
+      "published_at": "2026-12-12T00:33:10.000Z"
     },
     {
-      "title": "Venezuela’s acting president announces December pardons for opposition protest participants - Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVFHUWJJeXZvYm5sWEhoMnU5cnZEdkJNOWZ5UFp6MmNEY2tWOWFQVTNnMTIxN3M1ZlFiX0FkV3NjbHhhQTluVGV3bHB5d09vZ0lxN2RjUXdzVnktaGJEc2w0WXIyMlZRME1FWExpanBTX2Q0QWpROEpLenc4ekZ2QW9Ld2RFaE9tTXd0VmlnQlRjMjZyOXBjUjVidk4xU1FfZ2JOcWNyTW95LVJrSEk2REo5UlNYVHZKS1dGRkNJUWFTeVdoVHZMRlhkb0x1dw?oc=5",
-      "published_at": "2026-12-02T04:22:17.000Z"
+      "title": "Clashes erupt at Venezuela pilgrimage as Machado convoy is attacked - Angelus News",
+      "source": "Angelus News",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBakNsYTNWTDljSmNxLWlVaURmci1taF9NYTIzLV9zeVNIcjktYWt0SHpUMG1ncHZNaEZGOUwxRWlrQXo4VUpCUVZuVnFFVE13OGVrMVJlNkNNd3R2M0E0NEM5NDBPV01j?oc=5",
+      "published_at": "2026-12-07T13:50:00.000Z"
     },
     {
-      "title": "Venezuela’s interim president announces pardons for jailed protesters - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOExHT25QUjhkMWxTWkhkVkppS3pPdzM0NWhsTDhEZWNTYWJZQ0tDRDJOdmlGQzZHX1hIYVZ4ZXQzR2JOMGFSNkJGYVdnZndGX3VXTTI1dXpzTE9yZ2JFVFBlRkZSOHEwMTZnUDlobzNFZlMzYXZOZFFDNm9CdjdLeHJmZGJDZjFYVVlQOXVRVW83WU1VMFVpekRKMFlUakh3VjBUbnBzYVJENHR6TVHSAbMBQVVfeXFMUG5Galk0N095MHgyb1B3eHlyQ05JQnItMTZGdnFFUTFqQW5pYWlMTVBYTmM3WU1STllFMjdmSGVMOEZqMVNyOERTa1l1ZW0zaUlJVDBrNVQ1dk1sSFF3c1QtVUFETTZ0NGx0eHp4Q0E4dGxDV2Y3S2QtRUdncEJ3Qk5BVHd4QllyRU5wM3ozanNwNWUxeEcybE9JZlBHdFdJeGRfMG5HVGtUWXhfT3R1X2RiSW8?oc=5",
-      "published_at": "2026-12-02T01:35:43.000Z"
+      "title": "Soldier accused of profiting from bet on Nicolás Maduro's removal goes on trial - NPR",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU0Z3NXZfQXBYbmh6Nml5NVhfODd2dXNycVNwanR1aEp5eFVkRmlYY2dvTzlXMi0zMWFxVU9kV3R5Q1hxWDBvSjVTeVVmMzM5RzMtU2dnYWZCRDRHTGgyTEdRa29OQzVvNGtLSldDelFWYnEwT1B1bFVfQXRGaDhvS2RVUU1oVy15WUh0R2tzWUk4aUFKdzFzb1NBQ2l1T0xYMk5GSXlpUUJrQ1RtNEtrUk9JLUN1MFFtRWNYRFRES1E?oc=5",
+      "published_at": "2026-12-07T09:44:58.000Z"
     },
     {
-      "title": "Trump Allies Mas, Hamm Strike Major Deals with Venezuelan Gov’t - Venezuelanalysis",
-      "source": "Venezuelanalysis",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZXhZR0hkampSaWo2VlUtU0h3eHJXVUlUMGRyamVqMjJJdlpvYXNiME1ya1lfQWlBMGFTWUNlR1ZXY1FLRU1UbVVkNFFNSkJvQWRlYlp4TDVMNUJJNk04VEo2TUhUTGxnWGNYa3NXMnZzMkVNZ3JEcHNuZVctS2ZTdnFnbERLcDhiUnQzbjlGWDdBQXBqcVZGbURxb3g?oc=5",
-      "published_at": "2026-12-04T20:01:00.000Z"
+      "title": "Political conflict mars Venezuelan pilgrimage - Catholic World Report",
+      "source": "Catholic World Report",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPczVncDJwLUFjSDZVU195RGZxNWpNejNNREFDTXNxZWMzU2RTOEFEVWs3RU1laURkQjQ1eG8wdnpvS1ZGbnNMSVN4S29UdUVHdWFwSHc4S1gyVE5HM0ltdGpnUTdCYXEwVmZhblZEeUJ0LTd2dU44X2pEOUhWa0RtdXA1aWxjanJtNjNyNUV3MXo1dWt2YzgyMQ?oc=5",
+      "published_at": "2026-12-06T22:02:24.000Z"
     },
     {
-      "title": "DOJ arrests soldier who made $400,000 betting on Maduro's removal - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTk1fM2t3N3M2NmpDZmtRejI3RDBmcThDenVjOVRDUGkwa0pRUkVTclB2SnZlYnZoME0xTzl0R1RHZTdKRWNWNHBRdWx0UzFSU0RSeEFuUnlfUnRDQzdQQ0I3ZGFfLUhkTmpTU1NjdXIwbkV5Q01wWHF5WEptTGcxMm1WZVNsUDZaSExuZGt0aWV0b0U0RkZDcVdPUlV2QdIBowFBVV95cUxNLTRlOV9KZDBhY0xsLXJCdm1tMFRfY3VFamhWSUdRbjlNTGpaTUJWZFI4WS03NUh4VE1TY2F2dkUtV2FiS2RTXzdkczM1amcxSGFHSk9JQnF3V3doR05IRkEtX2ZyN20wbC1oQi1uYmYtRFFfcUNxVGxmdWJyR3FiR3VKaG8wQllIYVRlbUNGTURfQlZQZEdSdl9QYjkxa1pGM2Vj?oc=5",
-      "published_at": "2026-12-05T23:42:49.000Z"
+      "title": "A Cuban Coup for the Holidays - The Atlantic",
+      "source": "The Atlantic",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORElWVllNWEVrQlBlYldTSldMOHdoMGZSZUtXd1duajlQcjNJSllac3dxal9RNWZla0JUcEw2Zkl5Z0s0YU8xWm1NdGxpbHVSdEdIN3VaRHNnQ2Q0SFV1c1QtZ0JCN2lJLV9jSkNmaDNFbThIc1FWVldQejVmYlZldHUydWRLcHZJLWlSVHlLcDUtU28?oc=5",
+      "published_at": "2026-12-11T21:49:25.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-07T11:02:07.051Z",
+      "timestamp": "2026-12-12T18:29:59.344Z",
       "status": "COMPLETED",
-      "durationMs": 20008,
+      "durationMs": 5,
       "message": "Triaged 6 daily news items for Venezuela (VEN) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (VEN)",
       "role": "country_collector",
-      "timestamp": "2026-12-07T11:02:47.056Z",
+      "timestamp": "2026-12-12T18:29:59.346Z",
       "status": "PROPOSED",
-      "durationMs": 40002,
-      "message": "Extracted 1 specific conflict/turmoil area(s) for Venezuela (VEN): \"Caracas Metropolitan Political Turmoil & Civic Assemblies\" [political_crisis, Scale 3, 35km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I need to audit the Country Collector Agent's proposed conflict area for Venezuela. The proposed area is about the political turmoil in Caracas, and it's categorized as a political crisis with a scale level of 3. The coverage radius is 35 km, and it's been ongoing for over a year. The key actors include the Venezuelan Opposition Coalition, the Bolivarian National Guard, and Foro Penal.\n\nLooking at the news citations provided, I see that there are five articles listed. The first one talks about political conflict during a pilgrimage, the second about U.S. strikes on Venezuelan vessels, the third and fourth about pardons for opposition protesters, and the fifth about Trump allies making deals with the Venezuelan government.\n\nI need to check if these news articles support the proposed conflict area. The proposed area is in the Capital District/Miranda region, and the news mentions events in Caracas, which aligns. However, the scale level is 3, which is \"Institutional Crisis & Security Crackdown.\" The news articles don't specifically mention a security crackdown or institutional crisis beyond the pardons and political tensions. \n\nThe coverage radius is 35 km, which is for a metropolitan zone. But the news doesn't specify if the conflict is limited to the metro area or extends further. Also, the conflict type is \"political_crisis,\" but the news mentions protests and pardons, which might fit more under \"protest\" rather than a broader political crisis.\n\nI think the scale level might be too high. The events described don't indicate a full institutional crisis but rather ongoing political tensions and protests. So, maybe the scale should be lower, like 2. Also, the conflict type might be better classified as \"protest\" since the news focuses on opposition activities and pardons related to protests.\n\nTherefore, I would suggest lowering the scale level to 2 and changing the conflict type to \"protest.\" This better reflects the nature of the events described in the news.\n",
-      "timestamp": "2026-12-07T11:03:27.387Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 40331,
-      "message": "[DISPUTE ESCALATION on \"Caracas Metropolitan Political Turmoil & Civic Assemblies\"] The news articles focus on protests and political pardons, not a full institutional crisis. The scale_level should be 2, and conflict_type should be 'protest'."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-07T11:05:09.558Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-ven-mxd5yt2u",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] The item is modified to accurately reflect the scale and type of conflict based on the cited news. The scale_level is adjusted to 3, and the radius is set to 50 km."
+      "durationMs": 2,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Venezuela (VEN): \"Caracas Metropolitan Political Turmoil & Civic Assemblies\" [political_crisis, Scale 3, 50km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "ven-caracas-crisis",
       "country_iso": "VEN",
       "country_name": "Venezuela",
-      "update_date": "2026-12-07",
+      "update_date": "2026-12-12",
       "title": "Caracas Metropolitan Political Turmoil & Civic Assemblies",
       "region_name": "Capital District / Miranda",
       "lat": 10.481,
@@ -119,25 +102,25 @@
       "review_case_id": "case-ven-mxd5yt2u",
       "citations": [
         {
-          "title": "Political conflict mars Venezuelan pilgrimage - EWTN News",
-          "source": "EWTN News",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSnhZSDl6bnpxbFJpUHZHWE15OENtZlVEN2lwVUxjU2VNZTV0N2tjQTFZRXY1VEVhdFZOUzBfQ3hLTnZyakdHUjdYSzVESE9Hd3lBZFp2NlFqbGVKaVp3MWNJckVvVDlmb080Ylhuek5BOWt2X2dCY0tVRDZWU2ZEQWFHbXhJOXlTX0FRWlRR?oc=5",
-          "published_at": "2026-12-06T20:34:00.000Z"
+          "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile - The New York Times",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa0hJRU9iWXRJUmkza0pVbXVkSENaWW0wWmlJcHFTal9wMWRUZXprcmVybGNCbTBOeG1heFpZbS1keGZwQk13cXFuM2RJWDYxamd5cm1ERjdlR0tkRmZiUk82Ry1xM1U1OHphVnlMTWZ6elhZMEd3Q3drN0xVeTlpM0Zn?oc=5",
+          "published_at": "2026-12-11T10:02:13.000Z"
         },
         {
-          "title": "2025 U.S. strikes on Venezuelan vessels: When Washington’s War on Drugs reaches Venezuela’s shores - Britannica",
-          "source": "Britannica",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SVUppYlR2dzdMYmh3TXVFSGVtZmRXSnp5RXFDZGZzRkJOX0RjNUNXMHBhYS11bm1KR0xiZnhhNnUtYjl6cm1Rd1lPWUZFR3Q0ejVyTXZWbEFCcXZvWVdta3BlRDduWVFtbWpTYmZ0ZHdtWDdHZzlob1Vn?oc=5",
-          "published_at": "2026-12-03T08:00:00.000Z"
+          "title": "Venezuelans protest starvation wages, low pensions - DW.com",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd0t1NWlRZmstZzhNYnVoS3prOV8xUU5tMlRPeHNzdk5PX2tyQnBoXzZzRndDQUN5d1AzQXk1THNXS2VFTXBYMVFldWJjT1JtWmJTSnowSlQ4OVpxVWJpZEhyOHduMThzMl9sTlg2eW9IV0xBWXhOSlRNTXZRdWNSOFI5ZVpXWGtHakE?oc=5",
+          "published_at": "2026-12-12T00:33:10.000Z"
         },
         {
-          "title": "Venezuela’s acting president announces December pardons for opposition protest participants - Anadolu Ajansı",
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMVFHUWJJeXZvYm5sWEhoMnU5cnZEdkJNOWZ5UFp6MmNEY2tWOWFQVTNnMTIxN3M1ZlFiX0FkV3NjbHhhQTluVGV3bHB5d09vZ0lxN2RjUXdzVnktaGJEc2w0WXIyMlZRME1FWExpanBTX2Q0QWpROEpLenc4ekZ2QW9Ld2RFaE9tTXd0VmlnQlRjMjZyOXBjUjVidk4xU1FfZ2JOcWNyTW95LVJrSEk2REo5UlNYVHZKS1dGRkNJUWFTeVdoVHZMRlhkb0x1dw?oc=5",
-          "published_at": "2026-12-02T04:22:17.000Z"
+          "title": "Clashes erupt at Venezuela pilgrimage as Machado convoy is attacked - Angelus News",
+          "source": "Angelus News",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBakNsYTNWTDljSmNxLWlVaURmci1taF9NYTIzLV9zeVNIcjktYWt0SHpUMG1ncHZNaEZGOUwxRWlrQXo4VUpCUVZuVnFFVE13OGVrMVJlNkNNd3R2M0E0NEM5NDBPV01j?oc=5",
+          "published_at": "2026-12-07T13:50:00.000Z"
         }
       ],
-      "updated_at": "2026-12-07T11:05:09.559Z"
+      "updated_at": "2026-12-12T18:30:44.353Z"
     }
   ],
   "review_board_cases": [
@@ -233,5 +216,5 @@
       "created_at": "2026-10-24T17:18:23.392Z"
     }
   ],
-  "updated_at": "2026-12-07T11:05:09.559Z"
+  "updated_at": "2026-12-12T18:30:44.353Z"
 }
