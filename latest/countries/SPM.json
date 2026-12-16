@@ -1,12 +1,12 @@
 {
-  "id": "SPM:2026-12-10",
+  "id": "SPM:2026-12-15",
   "country_iso": "SPM",
   "country_name": "Saint Pierre and Miquelon",
-  "update_date": "2026-12-10",
+  "update_date": "2026-12-15",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Saint Pierre and Miquelon (SPM)\n**Update Date:** 2026-12-10 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Saint Pierre and Miquelon (SPM) on 2026-12-10 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Saint Pierre and Miquelon.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Saint Pierre and Miquelon.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Saint Pierre and Miquelon (SPM)\n**Update Date:** 2026-12-15 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Saint Pierre and Miquelon (SPM) on 2026-12-15 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Saint Pierre and Miquelon.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Saint Pierre and Miquelon.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
@@ -15,36 +15,36 @@
       "title": "Saint Pierre and Miquelon Conflict & Security Situation Update",
       "source": "UN OCHA ReliefWeb",
       "url": "https://reliefweb.int/updates?search=Saint%20Pierre%20and%20Miquelon",
-      "published_at": "2026-12-10T18:30:07.275Z"
+      "published_at": "2026-12-15T21:30:04.101Z"
     },
     {
       "title": "Saint Pierre and Miquelon Regional Protest & Armed Event Monitor",
       "source": "ACLED Conflict Watchlist",
       "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-10T18:30:07.275Z"
+      "published_at": "2026-12-15T21:30:04.101Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-10T18:30:07.288Z",
+      "timestamp": "2026-12-15T21:30:04.112Z",
       "status": "COMPLETED",
-      "durationMs": 13,
+      "durationMs": 11,
       "message": "Triaged 2 daily news items for Saint Pierre and Miquelon (SPM) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (SPM)",
       "role": "country_collector",
-      "timestamp": "2026-12-10T18:30:07.294Z",
+      "timestamp": "2026-12-15T21:30:04.117Z",
       "status": "BASELINE_PEACEFUL",
-      "durationMs": 4,
+      "durationMs": 5,
       "message": "Daily OSINT sweep for Saint Pierre and Miquelon (SPM) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-10T18:30:07.294Z",
+      "timestamp": "2026-12-15T21:30:04.117Z",
       "status": "VERIFIED_PEACEFUL",
       "message": "Confirmed baseline peaceful status for Saint Pierre and Miquelon (SPM) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
