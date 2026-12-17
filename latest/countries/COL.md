@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Colombia (COL)
-**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
+**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Colombia (COL) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Colombia (COL) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Cauca & Micay Canyon Armed Group Counter-Offensive (Cauca Department):** `insurgency` · Scale Tier 4 · Coverage 50 km (provincial_corridor) · Duration 742d (entrenched) — Colombian Armed Forces armored and air-mobile operations contesting EMC dissident strongholds in the Micay Canyon corridor.

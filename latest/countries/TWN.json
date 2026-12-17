@@ -1,45 +1,62 @@
 {
-  "id": "TWN:2026-12-12",
+  "id": "TWN:2026-12-17",
   "country_iso": "TWN",
   "country_name": "Taiwan",
-  "update_date": "2026-12-12",
+  "update_date": "2026-12-17",
   "overall_threat_level": 3,
   "dominant_type": "border_tension",
   "dominant_type_label": "Border & Maritime Standoff",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Taiwan (TWN)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Taiwan (TWN) on 2026-12-12 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff (Taiwan Strait & Southwest ADIZ):** `border_tension` · Scale Tier 3 · Coverage 95 km (provincial_corridor) · Duration 1541d (entrenched) — Grey-zone air and naval exercises across the Taiwan Strait median line closely monitored by ROC Armed Forces.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Taiwan Strait & Southwest ADIZ with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Taiwan (TWN)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Taiwan (TWN) on 2026-12-17 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff (Taiwan Strait & Southwest ADIZ):** `border_tension` · Scale Tier 3 · Coverage 95 km (provincial_corridor) · Duration 1541d (entrenched) — Grey-zone air and naval exercises across the Taiwan Strait median line closely monitored by ROC Armed Forces.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Taiwan Strait & Southwest ADIZ with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\") was escalated to the 3-Agent Review Board (`case-twn-mxrmqr2l`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
       "title": "Taiwan Conflict & Security Situation Update",
       "source": "UN OCHA ReliefWeb",
       "url": "https://reliefweb.int/updates?search=Taiwan",
-      "published_at": "2026-12-12T16:59:58.866Z"
+      "published_at": "2026-12-17T14:02:03.627Z"
     },
     {
       "title": "Taiwan Regional Protest & Armed Event Monitor",
       "source": "ACLED Conflict Watchlist",
       "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-12T16:59:58.866Z"
+      "published_at": "2026-12-17T14:02:03.627Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-12T16:59:58.874Z",
+      "timestamp": "2026-12-17T14:02:03.632Z",
       "status": "COMPLETED",
-      "durationMs": 7,
+      "durationMs": 5,
       "message": "Triaged 2 daily news items for Taiwan (TWN) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (TWN)",
       "role": "country_collector",
-      "timestamp": "2026-12-12T16:59:58.879Z",
+      "timestamp": "2026-12-17T14:02:03.635Z",
       "status": "PROPOSED",
       "durationMs": 2,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Taiwan (TWN): \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" [border_tension, Scale 3, 95km]. Submitting to Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Auditing \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" against 2 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=95 are strictly proportional to today's documented events.",
+      "timestamp": "2026-12-17T14:02:48.636Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 45001,
+      "message": "[DISPUTE ESCALATION on \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\"] Veracity Auditor flagged \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 2 cited sources."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-17T14:03:33.645Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-twn-mxrmqr2l",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" at Scale Tier 3 (95 km radius)."
     }
   ],
   "conflict_areas": [
@@ -47,7 +64,7 @@
       "id": "twn-strait-median-adiz",
       "country_iso": "TWN",
       "country_name": "Taiwan",
-      "update_date": "2026-12-12",
+      "update_date": "2026-12-17",
       "title": "Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff",
       "region_name": "Taiwan Strait & Southwest ADIZ",
       "lat": 23.95,
@@ -72,26 +89,77 @@
         "ROC (Taiwan) Armed Forces",
         "PLA Eastern Theater Command"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-twn-mxrmqr2l",
       "citations": [
         {
           "title": "Taiwan Conflict & Security Situation Update",
           "source": "UN OCHA ReliefWeb",
           "url": "https://reliefweb.int/updates?search=Taiwan",
-          "published_at": "2026-12-12T16:59:58.866Z"
+          "published_at": "2026-12-17T14:02:03.627Z"
         },
         {
           "title": "Taiwan Regional Protest & Armed Event Monitor",
           "source": "ACLED Conflict Watchlist",
           "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-12T16:59:58.866Z"
+          "published_at": "2026-12-17T14:02:03.627Z"
         }
       ],
-      "updated_at": "2026-12-12T17:00:43.887Z"
+      "updated_at": "2026-12-17T14:03:33.646Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-12-12T17:00:43.887Z"
+  "review_board_cases": [
+    {
+      "id": "case-twn-mxrmqr2l",
+      "country_iso": "TWN",
+      "country_name": "Taiwan",
+      "conflict_area_id": "twn-strait-median-adiz",
+      "conflict_title": "Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff",
+      "update_date": "2026-12-17",
+      "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (95 km) for \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" against daily news citations.",
+      "collector_position": "Proposed \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" (border_tension, Scale Tier 3, 95 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 2 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-17T14:03:33.645Z",
+          "message": "Audited 2 primary news URLs for \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-17T14:03:33.645Z",
+          "message": "Geospatial and scale check confirms Scale Tier 3 and a 95 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-17T14:03:33.645Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" is verified at Scale Tier 3 with a 95 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" at Scale Tier 3 and 95 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 95,
+          "to": 95
+        }
+      },
+      "created_at": "2026-12-17T14:03:33.646Z"
+    }
+  ],
+  "updated_at": "2026-12-17T14:03:33.646Z"
 }

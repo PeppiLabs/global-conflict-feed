@@ -1,86 +1,69 @@
 {
-  "id": "BGD:2026-12-12",
+  "id": "BGD:2026-12-17",
   "country_iso": "BGD",
   "country_name": "Bangladesh",
-  "update_date": "2026-12-12",
+  "update_date": "2026-12-17",
   "overall_threat_level": 4,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bangladesh (BGD)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Bangladesh (BGD) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Dhaka Shahbagh & Gazipur Garment Belt Labor & Student Rallies (Dhaka Division):** `protest` · Scale Tier 4 · Coverage 50 km (metro_zone) · Duration 830d (entrenched) — Garment sector wage protests in Gazipur/Ashulia and student/civic reform rallies in central Dhaka.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Dhaka Division with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Dhaka Shahbagh & Gazipur Garment Belt Labor & Student Rallies\") was escalated to the 3-Agent Review Board (`case-bgd-mxkc3utc`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bangladesh (BGD)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Bangladesh (BGD) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Dhaka Shahbagh & Gazipur Garment Belt Labor & Student Rallies (Dhaka Division):** `protest` · Scale Tier 4 · Coverage 50 km (metro_zone) · Duration 830d (entrenched) — Garment sector wage protests in Gazipur/Ashulia and student/civic reform rallies in central Dhaka.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Dhaka Division with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Bangladesh garment factories fire, suspend workers after wage protests - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXpPRXRIWkdWM1RoM1hBenJFckpCUGNIMDFRakhxOVZrbm9SbXY4Vm5nRk1xWENfa2NneFJnOUQxQjVBQTZVbTRMM3VaZUdlSVExSHZkSUgtWHM5UUhkczhjTG5sdGFEQlN6OUdIUHBCRmp3ZzN3akQ0dWh1WC1wTWV1VXAtRnNqQ3pRbHhEWFNTRnVuQk5WcTNnVV96ajhSTjZhc1JqSVhGcUdpcEhhZVk0Zk1NNzd3X2hkSU9CdGhFUQ?oc=5",
-      "published_at": "2026-12-08T21:06:00.000Z"
+      "title": "Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback - International Crisis Group",
+      "source": "International Crisis Group",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXRuR3NWVjBhcUxpWk5NQ2RXVDEyX2NncVpNUmR3MldtM2dybFJ6ZlZwcUJRT2d4OGZfb1R1Q29PeklSelNQOTVlTFhESURvOEI2SEZwQlRHWG9qX2hRbnozZ3ZJdGh6SF9YM05wSkl1UjROSkZhcW9mUmFCQ0xmQ1gxSk1OVVlLamFkU3puNERsZU9CYjZVV1JwUWtqYzJ4a1F3Mm44LUpHT2ZtMml1cHRoTFBBcndUSDNPODFn?oc=5",
+      "published_at": "2026-12-10T23:00:00.000Z"
     },
     {
-      "title": "Sheikh Hasina’s planned return to Bangladesh has upended the country’s return to normalcy - Chatham House",
-      "source": "Chatham House",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFdWWDB6ZUNiV1p4UlN4MFdzcDNjaDFHcnlSTWhDcFFLdGNBVVJ2V0ZxQUJQRGJtOU1aaHAzdGlxeFFqcUxaa3FVaDNvd3dWRnhyRHQ2TVA3dXNyTUI2NkctSzRLLTJFdTFJSTBmS0RIZ0FvcUFWRTJlc0JtMnIwZzdoR1QtdTJJM3ZrOGVqTjN0ZU9abHFQVWt6RF80WVctaXVLVmR0akhxb2Q2VXN6U0NRazg?oc=5",
-      "published_at": "2026-12-08T17:17:24.000Z"
+      "title": "Bangladesh protest clip falsely linked to India's disputed religious site - AFP Fact Check",
+      "source": "AFP Fact Check",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ROWdubzItZkUtVWRoWmJJMHVhVFVNQlp2VUQyTk5pTDREc2N1V2lxdUswQzJla2YxYlZfaThwN2llQ1lWZ3hzeEN3M3FOdWZHdDhxMnZiMU0?oc=5",
+      "published_at": "2026-12-16T07:30:28.000Z"
     },
     {
-      "title": "Bangladesh: Social unrest and political violence add to the energy shock in clouding the economic outlook - Credendo",
-      "source": "Credendo",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnN4VVFPcGtreC1JaVJzSFJkRVJfT1FOaDlEajZhLTJOdG4ybW1aLVBfelZfdEM4ME5pVDBSdUxoV0JmbkhiZkRXM2xBU2Z5T3ZYUVVOYmRpNlo4cHdDZ2MyQnIzRDZMQzBuNl9pdjZBSm5SSXAyWTB4MXJHLUptOGZJRExyRDVaQ3Nsbl9sdk5FWi1xcGtENGZFQ2NnRjlwNnJDSExGNUkzMjVvV0wyNGpXWlM3SVpRTWpXSQ?oc=5",
-      "published_at": "2026-12-08T08:08:05.000Z"
+      "title": "Bishops join protest against Bangladesh government’s controversial Islamic directive - Crux: Covering all things Catholic",
+      "source": "Crux: Covering all things Catholic",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRHhnMi1TLVNEdFFPVHpqVi02REhIM3NFNEFQOWdrcENCMzBTeERDcXVLeU9DbDhmakhrcWd5aGZsSlRkQlpIc2toa2NybzBuWkpjczVvVVhGTEF3RFNJZjZYRllnd2tBWHVxVlllZmlIelFneFBGaFNfTFF1VGo4NHQwWDZmNmp5SDJkd0YzemUycE5ySTZZR2N1NmpHR1JJUEEzZ00yQXQ1RnlYeTVPYkY3NlZ3UVVxMFBYTFlBa09DNmFKRVpBOVB6TlZNOS05SHVKZm9n?oc=5",
+      "published_at": "2026-12-13T14:56:19.000Z"
     },
     {
-      "title": "Indian drones or birds: What’s ruffling Bangladesh’s feathers now? - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNjJCQ3RpR0tYdkZ4T1oxRnVveW95dEk3OGNvY28tMnJLOVBaOW83eVFOQ1k5Y0UyaHlsOUpFS0dNMFVzNFd3REdLcWxGRzE2UEtBQmFPdGdmc29wQ215LWY2NTNyT3JxeU1jMEstS3A2UFZINnZBNDVrZVpLUjZmV2pSQ2pVTDR4UjNtN1RJY0Z4RmlyVmtfbkVhM0Jnd9IBowFBVV95cUxPdVZLRndCNkpkLXprd0RuT2lRT0RucXNhbnNzTEcwUUVueTZMTTdPOVRlQXBIUFh5YUNtZkstNExnU2U0TGdrazV3Vl9FcEpQbWRTZjRkLUViTkdHQkM3OEVqcng0a3h0dHBQckkzaW14OFpLUXlISXh0YTVMcVN2XzZudjIwbE1zZ0VkTGdyb3AtMV9RZWtUd1ctNVhKWXdkY0Zj?oc=5",
-      "published_at": "2026-12-09T13:10:15.000Z"
+      "title": "Bangladesh Unrest Deepens: Hasina’s Return Fuels Opposition to BNP Government - Savage Minds | Substack",
+      "source": "Savage Minds | Substack",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51c25POG8yNTI0QW9QTzd2Qk1nQWNLQk1YMDhzSGhiODZBQTU1SUNIcHo0OEZJWmVFcDdmUFJiNkJFeHl5SUFLSjRNSFFVQmNER1lOSzhKWDVITWdJTGpoTk9paVo?oc=5",
+      "published_at": "2026-12-15T04:01:00.000Z"
     },
     {
-      "title": "Will Bangladesh join the Mecca defense alliance? - DW.com",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVVjUEpwaGl5dW1la1ZtTzhGTXVUZVZYZGlJUTNvcmFiajU3dVF5QS03aThjREhmckNGd1hGMHhFX3RiNWRjU19faXprX2NlajAyZ3JvbDd2cUQzNzE5MnNJODJvRmFoeTNqYk1tb1Yya09qOGNkU0drSjhWUExkYjFUbkhrV0HSAYcBQVVfeXFMTVVrRzU1OE53UG1lcTZRZFRDem5BRUVoQXROb29pSnllUnl3Nk0yVHlkYjhRSV9OYUVra1FBRU5rRUlLRjZCbUxWVnNlNnVzQlJ4WHlHQzdYcTZjRWdCaVFVSWdhZGpuQ2pYMzZkam9WRW42WGs5c2VUeGR2c3E2VDBPZldvNXJB?oc=5",
-      "published_at": "2026-12-12T01:39:21.000Z"
+      "title": "Sheikh Hasina’s ‘sabotage’ claim points to Bangladesh return she may never make - SCMP",
+      "source": "SCMP",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1AtM2VvRGoybEhvVC1zdE1SYmJhSTZZbEpXeW5TMzhEaFZuT1FERkFNbzJlM1pZa3h3b2lxTjIzODI1TzExRUo5OVM1OUxMeGJrVnZqZGp3RVpCTEl6bnZWbFZETDlqX0xpYUhMMFRjaUhQeUZ2b0ZGWlU0blp4UmZ4LVZqUE1wRUtES1lXVy11cjFZYjFrVVVqS3RvUWlDdU1NVXVoTEViaEVBXzZXemlCbW1yaTlYVldrVk1KQ0VXNGZJenVWNdIByAFBVV95cUxQZm13YWxEakE5S0lKSTlUOEtxT3AtMnJpQmVydDhOVGZjNlpwR01YQzFQeHFvYmtrcERmUDdyMkZsSmF2MGJ2SDVQclJZZk44X2NsbjR0cWl4ZjlZdFlPLXgtdXBfbU9OZm1wY3FyUmt5UmFxMmpJZlpxR0NicVBnNk9jRTU1NXVoNGt3TU5WMFYyd0VHZjhmT3BPM3Rxb0hUSlRGa0tsMG9WbmR4WURjNS1VR09HbFlONEVjVEdCS3hUQXk0alg2cw?oc=5",
+      "published_at": "2026-12-10T09:00:13.000Z"
     },
     {
-      "title": "1971 India-Pakistan War - Britannica",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuM3RrTG80cTFZN1Rtc28wWk14aUNoMEdnRDM5UEs1N3Q0Y21WdExON3lBX0lpMnU5RG5aTHF1ZlU0TmhUMEVpUnhsNEhQZFlvb3h4NmVYQ0RndGpIZG9GZEUwb0tqdWs?oc=5",
-      "published_at": "2026-12-09T08:00:00.000Z"
+      "title": "Why Does Bangladesh Train Palestinian Officers but Bar Christian Pilgrims? - The Times of Israel",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeE9ZRWJfRmg2UnR6UDlybnA5dmc1a2tKc3hBelBHVUhxLXZTeXpCYXltaUs5RG1IUXhKcmZxc0JkN0p2aWFUMS0xZ0N5emlTWnFlTlpVOGE4aVVtWV9ZN3dLNEFpdWVZUm1qUFJNSlBTWkFkVXh0RFlkbGptUDZRUU1RN3hwR2JONEFxVkVfbEhvcllpLTR3UnpIcHZRY0p0RnFOMUU1M1ROdw?oc=5",
+      "published_at": "2026-12-15T08:27:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-12T11:29:59.515Z",
+      "timestamp": "2026-12-17T04:29:56.064Z",
       "status": "COMPLETED",
-      "durationMs": 18,
+      "durationMs": 5,
       "message": "Triaged 6 daily news items for Bangladesh (BGD) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (BGD)",
       "role": "country_collector",
-      "timestamp": "2026-12-12T11:29:59.519Z",
+      "timestamp": "2026-12-17T04:29:56.067Z",
       "status": "PROPOSED",
-      "durationMs": 3,
-      "message": "Extracted 1 specific conflict/turmoil area(s) for Bangladesh (BGD): \"Dhaka Shahbagh & Gazipur Garment Belt Labor & Student Rallies\" [protest, Scale 3, 28km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for Bangladesh is accurate. The proposed area is about labor and student unrest in Dhaka and Gazipur, classified as a protest with a scale level of 3 and a coverage radius of 28 km. The news citations include Reuters, Chatham House, and Credendo, among others.\n\nFirst, I need to check if the scale level is correctly set. Scale level 3 is labeled as \"Industrial Garment Wage Protests & Student Assemblies.\" The duration is over a year, which is considered \"entrenched.\" The geographic coverage is a metropolitan zone, 20-60 km radius, which matches the 28 km specified.\n\nLooking at the news, Reuters reports garment factory fires and worker suspensions due to wage protests. Credendo mentions social unrest and political violence affecting the economy. Chatham House talks about Sheikh Hasina's return disrupting normalcy, which might relate to broader political issues.\n\nI'm wondering if the scale level should be higher. The unrest seems significant enough to impact the economy and involve political factors, which might push it beyond a local protest. Maybe it's more of a political crisis or insurgency. Also, the coverage radius might need adjustment if the impact is widespread beyond the initial area.\n\nThe conflict type is listed as \"protest,\" but considering the political dimensions and economic impact, it might be better classified as \"political_crisis.\" This would align with the broader implications mentioned in the news, such as the return of a political figure and economic instability.\n\nSo, I think the scale level should be increased to 4, the coverage radius expanded to 50 km, and the conflict type changed to \"political_crisis.\" This would better capture the scope and impact described in the news.\n",
-      "timestamp": "2026-12-12T11:30:41.004Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 41485,
-      "message": "[DISPUTE ESCALATION on \"Dhaka Shahbagh & Gazipur Garment Belt Labor & Student Rallies\"] The proposed scale_level of 3 and conflict_type of 'protest' underrepresent the broader political and economic dimensions highlighted in the news citations, such as Sheikh Hasina's return and economic instability. The unrest extends beyond local protests, affecting the national economy and political landscape."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-12T11:31:26.016Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-bgd-mxkc3utc",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Dhaka Shahbagh & Gazipur Garment Belt Labor & Student Rallies\" at Scale Tier 4 (50 km radius)."
+      "durationMs": 2,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Bangladesh (BGD): \"Dhaka Shahbagh & Gazipur Garment Belt Labor & Student Rallies\" [protest, Scale 4, 50km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "bgd-dhaka-gazipur-unrest",
       "country_iso": "BGD",
       "country_name": "Bangladesh",
-      "update_date": "2026-12-12",
+      "update_date": "2026-12-17",
       "title": "Dhaka Shahbagh & Gazipur Garment Belt Labor & Student Rallies",
       "region_name": "Dhaka Division",
       "lat": 23.81,
@@ -119,25 +102,25 @@
       "review_case_id": "case-bgd-mxkc3utc",
       "citations": [
         {
-          "title": "Bangladesh garment factories fire, suspend workers after wage protests - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMXpPRXRIWkdWM1RoM1hBenJFckpCUGNIMDFRakhxOVZrbm9SbXY4Vm5nRk1xWENfa2NneFJnOUQxQjVBQTZVbTRMM3VaZUdlSVExSHZkSUgtWHM5UUhkczhjTG5sdGFEQlN6OUdIUHBCRmp3ZzN3akQ0dWh1WC1wTWV1VXAtRnNqQ3pRbHhEWFNTRnVuQk5WcTNnVV96ajhSTjZhc1JqSVhGcUdpcEhhZVk0Zk1NNzd3X2hkSU9CdGhFUQ?oc=5",
-          "published_at": "2026-12-08T21:06:00.000Z"
+          "title": "Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback - International Crisis Group",
+          "source": "International Crisis Group",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXRuR3NWVjBhcUxpWk5NQ2RXVDEyX2NncVpNUmR3MldtM2dybFJ6ZlZwcUJRT2d4OGZfb1R1Q29PeklSelNQOTVlTFhESURvOEI2SEZwQlRHWG9qX2hRbnozZ3ZJdGh6SF9YM05wSkl1UjROSkZhcW9mUmFCQ0xmQ1gxSk1OVVlLamFkU3puNERsZU9CYjZVV1JwUWtqYzJ4a1F3Mm44LUpHT2ZtMml1cHRoTFBBcndUSDNPODFn?oc=5",
+          "published_at": "2026-12-10T23:00:00.000Z"
         },
         {
-          "title": "Sheikh Hasina’s planned return to Bangladesh has upended the country’s return to normalcy - Chatham House",
-          "source": "Chatham House",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFdWWDB6ZUNiV1p4UlN4MFdzcDNjaDFHcnlSTWhDcFFLdGNBVVJ2V0ZxQUJQRGJtOU1aaHAzdGlxeFFqcUxaa3FVaDNvd3dWRnhyRHQ2TVA3dXNyTUI2NkctSzRLLTJFdTFJSTBmS0RIZ0FvcUFWRTJlc0JtMnIwZzdoR1QtdTJJM3ZrOGVqTjN0ZU9abHFQVWt6RF80WVctaXVLVmR0akhxb2Q2VXN6U0NRazg?oc=5",
-          "published_at": "2026-12-08T17:17:24.000Z"
+          "title": "Bangladesh protest clip falsely linked to India's disputed religious site - AFP Fact Check",
+          "source": "AFP Fact Check",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ROWdubzItZkUtVWRoWmJJMHVhVFVNQlp2VUQyTk5pTDREc2N1V2lxdUswQzJla2YxYlZfaThwN2llQ1lWZ3hzeEN3M3FOdWZHdDhxMnZiMU0?oc=5",
+          "published_at": "2026-12-16T07:30:28.000Z"
         },
         {
-          "title": "Bangladesh: Social unrest and political violence add to the energy shock in clouding the economic outlook - Credendo",
-          "source": "Credendo",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnN4VVFPcGtreC1JaVJzSFJkRVJfT1FOaDlEajZhLTJOdG4ybW1aLVBfelZfdEM4ME5pVDBSdUxoV0JmbkhiZkRXM2xBU2Z5T3ZYUVVOYmRpNlo4cHdDZ2MyQnIzRDZMQzBuNl9pdjZBSm5SSXAyWTB4MXJHLUptOGZJRExyRDVaQ3Nsbl9sdk5FWi1xcGtENGZFQ2NnRjlwNnJDSExGNUkzMjVvV0wyNGpXWlM3SVpRTWpXSQ?oc=5",
-          "published_at": "2026-12-08T08:08:05.000Z"
+          "title": "Bishops join protest against Bangladesh government’s controversial Islamic directive - Crux: Covering all things Catholic",
+          "source": "Crux: Covering all things Catholic",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRHhnMi1TLVNEdFFPVHpqVi02REhIM3NFNEFQOWdrcENCMzBTeERDcXVLeU9DbDhmakhrcWd5aGZsSlRkQlpIc2toa2NybzBuWkpjczVvVVhGTEF3RFNJZjZYRllnd2tBWHVxVlllZmlIelFneFBGaFNfTFF1VGo4NHQwWDZmNmp5SDJkd0YzemUycE5ySTZZR2N1NmpHR1JJUEEzZ00yQXQ1RnlYeTVPYkY3NlZ3UVVxMFBYTFlBa09DNmFKRVpBOVB6TlZNOS05SHVKZm9n?oc=5",
+          "published_at": "2026-12-13T14:56:19.000Z"
         }
       ],
-      "updated_at": "2026-12-12T11:31:26.017Z"
+      "updated_at": "2026-12-17T04:30:41.072Z"
     }
   ],
   "review_board_cases": [
@@ -192,5 +175,5 @@
       "created_at": "2026-12-12T11:31:26.017Z"
     }
   ],
-  "updated_at": "2026-12-12T11:31:26.017Z"
+  "updated_at": "2026-12-17T04:30:41.072Z"
 }

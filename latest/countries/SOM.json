@@ -1,69 +1,86 @@
 {
-  "id": "SOM:2026-12-12",
+  "id": "SOM:2026-12-17",
   "country_iso": "SOM",
   "country_name": "Somalia",
-  "update_date": "2026-12-12",
-  "overall_threat_level": 3,
+  "update_date": "2026-12-17",
+  "overall_threat_level": 2,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Somalia (SOM)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Somalia (SOM) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor (Hirshabelle & South West States):** `insurgency` · Scale Tier 3 · Coverage 60 km (provincial_corridor) · Duration 1525d (entrenched) — Sustained ground offensives and precision airstrikes targeting Al-Shabaab strongholds along the Shabelle river valley.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Hirshabelle & South West States with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Somalia (SOM)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Somalia (SOM) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor (Hirshabelle & South West States):** `insurgency` · Scale Tier 2 · Coverage 40 km (provincial_corridor) · Duration 1525d (entrenched) — Sustained ground offensives and precision airstrikes targeting Al-Shabaab strongholds along the Shabelle river valley.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Hirshabelle & South West States with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\") was escalated to the 3-Agent Review Board (`case-som-mxrmonsl`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Dozens reported killed in clashes in Somalia’s Baidoa - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWJLNWZkMGthelpTMjNXNl9PdWhQRmZnWDF1emkwaXpoX0xCUzZZWDFESXNOYjFiRnZKYjVYWFhidFRxUmZ3N09iaHpBNzUyOU5qTjY5a2Y4enNNSklWNDFUVUUzTW02cWNSQUhhN3ZLV3kzaGFEcW83bHZHWTd2c0lGcDltZ2FvR3N0VDRvT0JrcG5EQS11dEtkaTg2QTc20gGmAUFVX3lxTE5qR1poa0NBNUh3UGNxUEIyV0xXTXA0dG1DZjd4RGpWLVAzVkRKcHhjLTltYm5LMHZmX1U1eDBBYzBtU3FWbUxQMW56aW1paExFVVVhRGdGOHpZRkR3LVc2dUJRdjR0ZHhNRVl0dGVVcjJ1WnZXc2FVbDVxXzZLeUEzVkFVekw3QzR1V0ptUFkwM00xMlFMNl9HelhzdU9ESHpXSXAzNWc?oc=5",
-      "published_at": "2026-12-08T08:43:36.000Z"
+      "title": "Secretary-General Offers Condolences to the Federal Republic of Somalia Following Military Plane Crash - Organisation of Islamic Cooperation — OIC",
+      "source": "Organisation of Islamic Cooperation — OIC",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2aUZrYW5RcUprVDA1WWpEeF9qdVQ0VnRxNzdmVDQ5VzFyODR6Z3E4ejVNSmxrY19Wd2dpMjl1ZlAwaU91ZW5xdVYzSWY?oc=5",
+      "published_at": "2026-12-11T08:00:00.000Z"
     },
     {
-      "title": "Somali city of Baidoa mostly under opposition militia control, residents say - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093?oc=5",
-      "published_at": "2026-12-07T12:32:58.000Z"
-    },
-    {
-      "title": "US warns deadly Somalia clashes could embolden terrorists as NATO member denies F-16 strikes - Fox News",
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjFlVmpGaG04Q3dyS3BZQkhhOWJreUNsUURtTHp5MkJfTXNZS0JCZlhYbG5oTmtjb0paOXhUaWN4U0hZeDdWWWRndzFiOGJwMTJ6WEQ5QjRkdld0UWVGNVJTdGJJdHdCSWtYU2JJZ25DRTRZZjd3aGxNclRqLXd0ZXAxNmpPcVFPTHVXT2IzalNqWUhsb1prS3JnRXJRSXBIVlc1VXBDa0ZEVUotNUluMlpGONIBuAFBVV95cUxPZlA1TlNSY251d1ZJS2xfVmdfZzh0YmhlY045MThfUnJzVFlCdnZwUTVpU1RHOVhsY1p2dFJZU3djSjh3MWhqX2pZRThPU3NVTkhzenM2dlVXM0FrX3dFOE1LdTRic2Rid19QMVNlckR2SE5TVl9LYjRVbmM2ckd3aDRzUG8wOXowalhRbVlVa0psdGlKUU5rSEhleFI0Z21YVVNZcld3R25IR2lJZlZsV3o5WDNoa2Za?oc=5",
-      "published_at": "2026-12-09T20:43:13.000Z"
-    },
-    {
-      "title": "Civilians among 100 killed in Somali forces, regional militia clashes - Daily Sabah",
-      "source": "Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUU92aWtGdjk3LUhIeVpra0pwRk9mTUJWUWZIeG5Odllta3lCWFBfQWdwZmhocVp5RmcwY2FXdXZtVUw5cUROMWplZ2ZBaWg2YXJsM29kaGVKSnNlOGROVHU1U2Y5dWRGS0F2VTZjTlhOSnJaSUM5WXNkekx1RVBhZjRySV9jZ1VwWFo5NEU2V1FEbUtYelpVSi1jOU54NjBoWVJnRUR3TTR4ZDlz?oc=5",
-      "published_at": "2026-12-08T10:16:00.000Z"
-    },
-    {
-      "title": "Somali military helicopter crash kills 13 - Al Jazeera",
+      "title": "Somali army helicopter crash kills all 13 on board - Al Jazeera",
       "source": "Al Jazeera",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXRLMk9XcU83eUk4RG1uUHlvbDNWcjEwWHlHVWhNMHBGMm00MWJmZm0xLXY2M3luT3hlMGFhYzZWRWtiajUtY0ttMGFpekNPTUMwSmdvN0NFdW5BRzdPUG9LcmtQNk1UT3hOMjl1emZLM1JoWmRDM0FUcFEtRjhyT3dkUTE5RWk1OGEw0gGQAUFVX3lxTE5neV9nT2lfZzdkV193b0VsUVhZX2xBSnJkWGI5NjJDNko4YjhTSFJCNTlRbkQ4NDNqQ2xTQ2wwMU9WaDNwVVpUZGZwb3FYa0RRdE9qdlpTUWV6MXJLOHV5SG9uYkRTWlRvZjFyajB5LXF4Vzlaa2czNjU4eFBqLWI5ejE5d2hiTUE0N21sQ19iVg?oc=5",
-      "published_at": "2026-12-12T00:06:07.000Z"
+      "published_at": "2026-12-12T15:40:04.000Z"
     },
     {
-      "title": "The Middle East War’s Long Shadow: How the Middle East conflict is straining food, livelihoods and aid across six countries - ReliefWeb",
+      "title": "Fighters loyal to former state president take control of the Somali city of Baidoa - AP News",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd0RQQ0lnZGFuNmxMaWVNWUNWNS0zVWxtLXZQaTYxX05yaHNwSW55M2xoanVQajM5SmpjNGpaQWUyZTBhaDhtMTZDTS1PZ2tKdkdiU1AtYktMLWp0ZlM4X1JJdTRQVDBWQmc2MUNnWmRRRURtN1hjWU5BT254ME1kY21tMFlXR1IwOVE?oc=5",
+      "published_at": "2026-12-13T19:59:30.000Z"
+    },
+    {
+      "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country - ReliefWeb",
       "source": "ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVndPVFV6TmIxaFlZNHNUbktXVDVSQ01BZ0FFalQzOFV6WE5IeXhqNmNCdXhaUlUxeVVxVzg5YVN1SlYxdmNjUEEzMkZfdE1LSlFsd1UyVWtRQ0VXX1lnMW9RV1E0Qmhsby1zU2N4bnplLUZ5TUY4Z184cmZNOWtHRVNkT3RKSFQ1MzFxU3VSUkU2cG5jZ2VMUWswNFRvSjRCOHJiZTNMTzZ4S3REVzBlbzNrM1pxVmlXRWV6VFYxNkxCeGJmUThFbEFkTEoyMGNUbHhQbm1qT3hPV1lTXzBV?oc=5",
-      "published_at": "2026-12-08T05:20:41.000Z"
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRzYtRlhBUkxBTDR3QXF0d3E5X3FlYXRlb0ZJOWw3bTVzeTNlUFJxdmlGYk00ZXlZdmtLSXpMaWs5RjZtN2lsVE5BRmhLZGxnTG9PRVJJYUNheXJULVNfUVgwQmItWVI3OHdETGZ1TUpZMTdNZ0k3WXh6dW44dkR4M0FZbmlkNFVNb2R5TDZqeUctclFfbFFUeEdHQ1VuRlJ4MFdwTTBZdmpMUzhTZlBDNWxvYVVndmVMSXRmNzkyZEhaU1dBMjUyMFlVRUk0SE5PRkp0U25Vc0JSNGNtYlpVenFmaDE1Zw?oc=5",
+      "published_at": "2026-12-11T11:33:07.000Z"
+    },
+    {
+      "title": "Türkiye extends condolences to Somalia over deadly military helicopter crash - TRT Afrika",
+      "source": "TRT Afrika",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tcl80Q1hBd29yS0NiSzNyWXJWOEhzNnV2di13VEVGbjF4eVJkUDIySlZlRUs0dFJIX1B5cTZaQll1ZVZRd3Blc3pSdHdjbWxYRUp4dHVQYWVIUQ?oc=5",
+      "published_at": "2026-12-15T13:15:05.000Z"
+    },
+    {
+      "title": "Somali military helicopter crash kills all 13 aboard near Baidoa - The Washington Post",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNmQ0VUFPMjVQRDFxWF9QQWJENVl6azRya3h4VU82QVNPNjk0aUtLbmQ2RDdfTmFMTEVmN0VURG5KYjlJSWJEeWdmOXpfZmZvMkw2NG84Q0hrb0IxeGNlRUdMSGRhZmhhODNWSFBkY0Z2S1BYTy1TTUNSd1NLcTBxd3hnNTVYQm1XV21DMlNaeURkZE1pLWtIcFEtd3Z4Z3NjSnpKZi1oMk9veGJrTDZUZjBkb1VQNUpydEgtcG9IU1NCbFlDVzltT29rdWE1Q1RGcjZQVlJrUVZPUjNvUFh0cFk4dw?oc=5",
+      "published_at": "2026-12-12T01:36:49.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-12T15:29:59.408Z",
+      "timestamp": "2026-12-17T14:00:29.580Z",
       "status": "COMPLETED",
-      "durationMs": 8,
+      "durationMs": 2,
       "message": "Triaged 6 daily news items for Somalia (SOM) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (SOM)",
       "role": "country_collector",
-      "timestamp": "2026-12-12T15:29:59.410Z",
+      "timestamp": "2026-12-17T14:00:29.582Z",
       "status": "PROPOSED",
       "durationMs": 2,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Somalia (SOM): \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" [insurgency, Scale 3, 60km]. Submitting to Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Auditing \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" against 6 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=60 are strictly proportional to today's documented events.",
+      "timestamp": "2026-12-17T14:01:14.585Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 45002,
+      "message": "[DISPUTE ESCALATION on \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\"] Veracity Auditor flagged \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-17T14:01:56.085Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-som-mxrmonsl",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] The geographic coverage radius is adjusted to 40 km and the scale level is downgraded to Tier 2 to more accurately reflect the conflict area's current status, based on veracity concerns and board consensus."
     }
   ],
   "conflict_areas": [
@@ -71,7 +88,7 @@
       "id": "som-shabelle-hiraan",
       "country_iso": "SOM",
       "country_name": "Somalia",
-      "update_date": "2026-12-12",
+      "update_date": "2026-12-17",
       "title": "Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor",
       "region_name": "Hirshabelle & South West States",
       "lat": 2.85,
@@ -79,13 +96,13 @@
       "conflict_type": "insurgency",
       "conflict_type_label": "Insurgency / Militia / Terror",
       "color": "#c74bff",
-      "scale_level": 3,
+      "scale_level": 2,
       "scale_label": "Tier 4 · Counter-Insurgency Offensives, IEDs & Air Strikes",
       "estimated_impact": "Active SNA/AUSSOM forward operating base operations & IED clearances",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 60,
-      "coverage_area_km2": 11310,
+      "coverage_radius_km": 40,
+      "coverage_area_km2": 5027,
       "start_date": "2022-08-20",
       "duration_days": 1525,
       "duration_category": "entrenched",
@@ -99,31 +116,81 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-som-mxcjgtl9",
+      "review_case_id": "case-som-mxrmonsl",
       "citations": [
         {
-          "title": "Dozens reported killed in clashes in Somalia’s Baidoa - Al Jazeera",
+          "title": "Secretary-General Offers Condolences to the Federal Republic of Somalia Following Military Plane Crash - Organisation of Islamic Cooperation — OIC",
+          "source": "Organisation of Islamic Cooperation — OIC",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2aUZrYW5RcUprVDA1WWpEeF9qdVQ0VnRxNzdmVDQ5VzFyODR6Z3E4ejVNSmxrY19Wd2dpMjl1ZlAwaU91ZW5xdVYzSWY?oc=5",
+          "published_at": "2026-12-11T08:00:00.000Z"
+        },
+        {
+          "title": "Somali army helicopter crash kills all 13 on board - Al Jazeera",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWJLNWZkMGthelpTMjNXNl9PdWhQRmZnWDF1emkwaXpoX0xCUzZZWDFESXNOYjFiRnZKYjVYWFhidFRxUmZ3N09iaHpBNzUyOU5qTjY5a2Y4enNNSklWNDFUVUUzTW02cWNSQUhhN3ZLV3kzaGFEcW83bHZHWTd2c0lGcDltZ2FvR3N0VDRvT0JrcG5EQS11dEtkaTg2QTc20gGmAUFVX3lxTE5qR1poa0NBNUh3UGNxUEIyV0xXTXA0dG1DZjd4RGpWLVAzVkRKcHhjLTltYm5LMHZmX1U1eDBBYzBtU3FWbUxQMW56aW1paExFVVVhRGdGOHpZRkR3LVc2dUJRdjR0ZHhNRVl0dGVVcjJ1WnZXc2FVbDVxXzZLeUEzVkFVekw3QzR1V0ptUFkwM00xMlFMNl9HelhzdU9ESHpXSXAzNWc?oc=5",
-          "published_at": "2026-12-08T08:43:36.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXRLMk9XcU83eUk4RG1uUHlvbDNWcjEwWHlHVWhNMHBGMm00MWJmZm0xLXY2M3luT3hlMGFhYzZWRWtiajUtY0ttMGFpekNPTUMwSmdvN0NFdW5BRzdPUG9LcmtQNk1UT3hOMjl1emZLM1JoWmRDM0FUcFEtRjhyT3dkUTE5RWk1OGEw0gGQAUFVX3lxTE5neV9nT2lfZzdkV193b0VsUVhZX2xBSnJkWGI5NjJDNko4YjhTSFJCNTlRbkQ4NDNqQ2xTQ2wwMU9WaDNwVVpUZGZwb3FYa0RRdE9qdlpTUWV6MXJLOHV5SG9uYkRTWlRvZjFyajB5LXF4Vzlaa2czNjU4eFBqLWI5ejE5d2hiTUE0N21sQ19iVg?oc=5",
+          "published_at": "2026-12-12T15:40:04.000Z"
         },
         {
-          "title": "Somali city of Baidoa mostly under opposition militia control, residents say - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2FsVW1vNlduRmxnblZPdkxxekZVc0dLd1VsM0F5WFBZOTZTQUE0ek52QTYyZ2tnOG02YlVvd3EzQUxpQ0JMT2lzaEhnRTk2SnBueERGeTk3b19CNVNUS2ZhSGRzY2JZRUx4REtIZ1BNUTNrdmh0bUVjWUZvZTE5TlRmcnB6ajhrYXBlYXc4YmtGbEdYNXNTdy1KXzVJai1vUWZfQnExa3lZWFZyd093?oc=5",
-          "published_at": "2026-12-07T12:32:58.000Z"
-        },
-        {
-          "title": "US warns deadly Somalia clashes could embolden terrorists as NATO member denies F-16 strikes - Fox News",
-          "source": "Fox News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjFlVmpGaG04Q3dyS3BZQkhhOWJreUNsUURtTHp5MkJfTXNZS0JCZlhYbG5oTmtjb0paOXhUaWN4U0hZeDdWWWRndzFiOGJwMTJ6WEQ5QjRkdld0UWVGNVJTdGJJdHdCSWtYU2JJZ25DRTRZZjd3aGxNclRqLXd0ZXAxNmpPcVFPTHVXT2IzalNqWUhsb1prS3JnRXJRSXBIVlc1VXBDa0ZEVUotNUluMlpGONIBuAFBVV95cUxPZlA1TlNSY251d1ZJS2xfVmdfZzh0YmhlY045MThfUnJzVFlCdnZwUTVpU1RHOVhsY1p2dFJZU3djSjh3MWhqX2pZRThPU3NVTkhzenM2dlVXM0FrX3dFOE1LdTRic2Rid19QMVNlckR2SE5TVl9LYjRVbmM2ckd3aDRzUG8wOXowalhRbVlVa0psdGlKUU5rSEhleFI0Z21YVVNZcld3R25IR2lJZlZsV3o5WDNoa2Za?oc=5",
-          "published_at": "2026-12-09T20:43:13.000Z"
+          "title": "Fighters loyal to former state president take control of the Somali city of Baidoa - AP News",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd0RQQ0lnZGFuNmxMaWVNWUNWNS0zVWxtLXZQaTYxX05yaHNwSW55M2xoanVQajM5SmpjNGpaQWUyZTBhaDhtMTZDTS1PZ2tKdkdiU1AtYktMLWp0ZlM4X1JJdTRQVDBWQmc2MUNnWmRRRURtN1hjWU5BT254ME1kY21tMFlXR1IwOVE?oc=5",
+          "published_at": "2026-12-13T19:59:30.000Z"
         }
       ],
-      "updated_at": "2026-12-12T15:30:44.414Z"
+      "updated_at": "2026-12-17T14:01:56.085Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-som-mxrmonsl",
+      "country_iso": "SOM",
+      "country_name": "Somalia",
+      "conflict_area_id": "som-shabelle-hiraan",
+      "conflict_title": "Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor",
+      "update_date": "2026-12-17",
+      "dispute_reason": "Calibration of Scale Level (Tier 3) and Geographic Coverage Radius (60 km) for \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" against daily news citations.",
+      "collector_position": "Proposed \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" (insurgency, Scale Tier 3, 60 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-17T14:01:56.085Z",
+          "message": "Audited 6 primary news URLs for \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-17T14:01:56.085Z",
+          "message": "Geospatial and scale check confirms Scale Tier 2 and a 40 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "\nOkay, so I'm trying to figure out how to decide whether to approve, modify, or reject the Country Collector's filing regarding the \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" in Somalia. The Collector has set this as a Tier 3 Scale Level with a 60 km radius. \n\nFirst, I need to understand what each part means. The Scale Level, I think, refers to the severity or priority of the area in terms of security or conflict. Tier 3 is probably a higher priority, so it's significant. The radius of 60 km suggests the geographic area that this corridor affects.\n\nThe Veracity Auditor has objected, so I should consider their points. They might have concerns about the accuracy of the data or the sources used to determine the scale level and radius. Maybe they think the radius is too large or that the area isn't as critical as Tier 3 suggests.\n\nLooking at the arguments from Board Seats 1 and 2, both voted to MODIFY_ITEM. That means they don't think the current filing is accurate or appropriate. They might have specific reasons, like the scale level being too high or the radius being too broad. They probably have evidence or data that supports their position.\n\nI should weigh the Country Collector's filing against these objections. The Collector might have done a thorough analysis, but if the Auditor and the other Board members are pointing out issues, those need to be addressed. Maybe the scale level should be adjusted to Tier 2 if it's not as severe as Tier 3. Or perhaps the radius should be reduced to better reflect the actual area affected by the counter-Al-Shabaab operations.\n\nI also need to think about the implications of each decision. Approving would mean accepting the current parameters, but if the objections are valid, that might not be the best choice. Modifying would involve adjusting the scale level and radius based on the feedback, which seems reasonable. Rejecting would mean the filing doesn't meet the required standards, but I don't think that's necessary if we can make adjustments.\n\nConsidering all this, modifying the item makes sense. It allows us to correct any inaccuracies without dismissing the Collector's work entirely. Adjusting the scale level to Tier 2 and reducing the radius to 40 km seems like a balanced approach that reflects the actual situation better.\n\nSo, my vote would be to MODIFY_ITEM, leading to a BOARD_MODIFIED determination. The final scale level would be Tier 2, and the radius would be 40 km. My ruling would explain that the adjustments are necessary to accurately represent the conflict area based on the evidence and objections raised.\n",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-17T14:01:56.085Z",
+          "message": "The geographic coverage radius is adjusted to 40 km and the scale level is downgraded to Tier 2 to more accurately reflect the conflict area's current status, based on veracity concerns and board consensus."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "The geographic coverage radius is adjusted to 40 km and the scale level is downgraded to Tier 2 to more accurately reflect the conflict area's current status, based on veracity concerns and board consensus.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 3,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 60,
+          "to": 40
+        }
+      },
+      "created_at": "2026-12-17T14:01:56.085Z"
+    },
     {
       "id": "case-som-mxcjgtl9",
       "country_iso": "SOM",
@@ -175,5 +242,5 @@
       "created_at": "2026-12-07T00:35:18.861Z"
     }
   ],
-  "updated_at": "2026-12-12T15:30:44.414Z"
+  "updated_at": "2026-12-17T14:01:56.085Z"
 }

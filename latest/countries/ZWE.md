@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Zimbabwe (ZWE)
-**Update Date:** 2026-12-11 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)
+**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)
 
 ### 1. Executive Situational Overview
-Daily OSINT and wire scan for Zimbabwe (ZWE) on 2026-12-11 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.
+Daily OSINT and wire scan for Zimbabwe (ZWE) on 2026-12-17 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Zimbabwe.
