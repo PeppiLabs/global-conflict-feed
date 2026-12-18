@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Greece (GRC)
-**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2
+**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Greece (GRC) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Greece (GRC) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Athens Syntagma Square & Piraeus Port Labor Strike (Attica (Athens)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 8d (acute) — Seamen’s federation (PNO) port strikes at Piraeus and public-sector marches at Syntagma Square.

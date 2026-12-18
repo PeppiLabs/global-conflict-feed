@@ -1,86 +1,69 @@
 {
-  "id": "BOL:2026-12-12",
+  "id": "BOL:2026-12-17",
   "country_iso": "BOL",
   "country_name": "Bolivia",
-  "update_date": "2026-12-12",
+  "update_date": "2026-12-17",
   "overall_threat_level": 2,
   "dominant_type": "political_crisis",
   "dominant_type_label": "Political Turmoil / State Crisis",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bolivia (BOL)\n**Update Date:** 2026-12-12 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Bolivia (BOL) on 2026-12-12 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Cochabamba Department):** `political_crisis` · Scale Tier 2 · Coverage 30 km (provincial_corridor) · Duration 10d (acute) — Political faction supporters maintaining stone and earth blockades on Bolivia’s main east–west highway corridor.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Cochabamba Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\") was escalated to the 3-Agent Review Board (`case-bol-mxkd6i2m`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bolivia (BOL)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Bolivia (BOL) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor (Cochabamba Department):** `political_crisis` · Scale Tier 2 · Coverage 30 km (provincial_corridor) · Duration 10d (acute) — Political faction supporters maintaining stone and earth blockades on Bolivia’s main east–west highway corridor.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Cochabamba Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "A National Strike in Bolivia Revives the Specter of a New Popular Revolt - Left Voice",
-      "source": "Left Voice",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0dkaWR2bU5YWWx0ZGFibkVJUWNxQ3VWSFNKTWV2YnAtbmVMNzl0RTBsUlNpYklhTGpZUEgwMzBJR0tsYlBLQWN5LVpEM0gwXzhCX19wR1JZYmE2Q0Z1TENXRzF1bXBGdEc4UUR4dzZWaWNZb2p0VG5zOWJYdTQ0Q0hqaGhUTzNkWkxLNDA2cExHRk0wYlhKT3NLMmwxeTJ2?oc=5",
-      "published_at": "2026-12-09T21:06:56.000Z"
+      "title": "Bolivian President Rodrigo Paz turns to the military against mounting class struggle - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TS1NaeGN1N2hYWWdwY25JQk1sX04wV2pzd3Bya0gxdnZmZFQyOV8tR0d1OFVlN1l4NkQyTmJUQmRzWUViTExDeFhXZnhQT2FvUVcxQWhjWUdvTmRONVNDaExQUzM2cmY1?oc=5",
+      "published_at": "2026-12-14T01:56:19.000Z"
     },
     {
-      "title": "Bolivia’s Flawed Security Equilibrium Is Breaking Down - Americas Quarterly",
-      "source": "Americas Quarterly",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY29meHJ5V0d0cnB0bVl0WHF3OUp4Y243T0NuNUJnTERJemotOG9lYk5FRXk4NXRBcFB3RF9fUlhQMDZoTGFWTnhPaW1TdUw3S0kzTWdYamowOVRJbE9pa3dNeWV6eFBCbF9ZaEJXOEhjT0ZsRlk4aW5OcE9nQ0pMdjhnbTc3Vy1tX0pYUHVwOHdIdFpudFJZ?oc=5",
-      "published_at": "2026-12-10T12:06:47.000Z"
+      "title": "Bolivia Sends Troops and Armored Vehicles Into the Streets After Two Armed Attacks in 24 Hours - Latin Times",
+      "source": "Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenRZMUE1MThfSWRyQkotdHNnTlp3NkZ6Q2FrNng1T3paZVFjY3hXSFRwSmpxZ1VfaVk3Tm05UHEzeWxuQWFqbXA2Qy1hSDdjN3NLMloyNVV1STV4dkZFWEN5VnRxQTd4ekZQQUo2dTkxalRwME96QW5yM25jRkhwczlmV1JKUFFRUnpMSTBYOHZuMzZJb01XLTFXUFBQdHZYWVRVU29veVI0YmEyejAxZGln?oc=5",
+      "published_at": "2026-12-16T15:39:10.000Z"
     },
     {
       "title": "Miners protest in Peru and Bolivia: capitalist exploitation and the class struggle in South America - World Socialist Web Site",
       "source": "World Socialist Web Site",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92Sl9iMTJJTjFTeWYzZk1HSTE4WmJFVVFKNVlHQXY5LTZUa3NXX3ZTOUliSHROWmVJOGN6Z3l4bktwcHlYLTFXRnA4Rm5qaWJna0dBZU1kRWJXdEtaS2JjY3Rhejk1ekht?oc=5",
-      "published_at": "2026-12-11T02:35:09.000Z"
+      "published_at": "2026-12-11T01:27:07.000Z"
     },
     {
-      "title": "DW News. . Bolivia deports crime boss to Brazil after failed rescue attempt Teaser: Bolivian authorities have expelled Brazilian crime boss Engri Junior de Almeida, one day after dozens of armed men a",
-      "source": "Facebook",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjVUdTNnNDFVVmJIWXVqN2o2TVBFamZXbk1fcFY2VU1DeHpZcVVkVzdUbnJ1Vld3eE5NSGtyV01kZ1p1bmctamlwVVBrejRIS19iYTdseVc5ZFNyMkFuTmZKczNpM1Q5eTZvLS0tZW45TUxZcU9Idjh5UGhtTTNSUUZobmZZNURGSlZzZFYtLUxleEhTMEQ2cFBHWmxWMmNsZDd6Qk1DR3RfY0dvdUFIa0Mzd1I4UGU4Y0M2YUs2a2dPQXp0NmJCU1NmUGM?oc=5",
-      "published_at": "2026-12-10T03:00:19.000Z"
-    },
-    {
-      "title": "Bolivia - Andean, Spanish Colonization, Independence - Britannica",
+      "title": "The Congo, Bolivia, and death of Che Guevara - Britannica",
       "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZFM3d0V0NVJjbnRlV1IwamEyOEpRY3dCSEJqQVcxcEw3el9DamR5aVRpUkkxRVpleXhPLWFiVFRhajFfMGJaS2Z1RHVMd2JlbGRuVXBBR0pKWFV0Wk1VWTRLb2J4R1NWVkI5a3R5dGNzNzZPckhnOHZxX1JaZ2RzU2pRWQ?oc=5",
-      "published_at": "2026-12-07T08:00:00.000Z"
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0N3dldweDVwN0VxSFVqQjl0dHIybnpSdUZYQWMxUU03NzdOLWlGUHpCWTdyQkVIbU1MWnl0WjkzdmpQNE1PY1U3cW4tOW5odmpkNkVZQmNqZ0x4X1FRWkp5RkprZTNneVlBd2NNOFZfSXJtbjJJQzBaU2JjcmFtTVJ3?oc=5",
+      "published_at": "2026-12-13T08:00:00.000Z"
     },
     {
-      "title": "Bolivian Drivers Demand a Formal Reply Today and Threaten a National Assembly Over Diesel - Latin Times",
-      "source": "Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWU9hdXI2NzEyWTdMbjN5Yklja2oxNG5wRl9oTFBxa2tVT0FzU3dLSUtMWWxDaHNZMmpCNzN1Q0FMNktuajdOV01xdFhOM3k0U2pmdjRpV1JZWGJkSnh6S3NuQzVNcVdfZlVRRDk4aFRaWWN0Z3JkYVlMc2VuTGRaNi0taWZaa0xGaUtmRTNZOTdzOFJfUlhiT1l6MXR6OEprTFIxdnNHRDIxeE5Kb2RkVXFqVHM5UQ?oc=5",
-      "published_at": "2026-12-07T15:01:04.000Z"
+      "title": "Trump’s Imperialist Fantasy for Latin America Is Already Failing - Foreign Policy in Focus",
+      "source": "Foreign Policy in Focus",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQel9yUDN2YjFsZGdzc2FobTl6Y1RoeXZmWTRXQ1czTnlhWFVLRmRJUmFtTHg1aTV0WGdabkVkckhPRHdwaEdLbllHTjhjZlB2aF9YMTVVN3VJam5lX2tBS1RWczlWRXBUOXM2ZVdsLVFlbzF4bER1RmhfTUZDNjVGaTcwWmhyYjlZ?oc=5",
+      "published_at": "2026-12-15T19:20:30.000Z"
+    },
+    {
+      "title": "Seven years later, Bolivia's torture victims still await justice - FUF.se",
+      "source": "FUF.se",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS2hhT281Rm9rdU4zd1NqQWo0eHVLT0l3eDFJTzNzNUw3cTJha1ljMUtyb0I3NWhGNlBFdU9hTW96eTBSRUlUbTNDS3lad0k1eGhYODgzMkpxczA4S2hRN3J5QlR6VG0ybHpwd0xtSG5qcmxzZXZ6T0h6RGFhZVBMVnJkak1wNTBFQW1PWEJNbWNfLU9Ydm9j?oc=5",
+      "published_at": "2026-12-16T10:56:51.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-12T11:59:59.387Z",
+      "timestamp": "2026-12-17T16:59:55.574Z",
       "status": "COMPLETED",
-      "durationMs": 4,
+      "durationMs": 7,
       "message": "Triaged 6 daily news items for Bolivia (BOL) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (BOL)",
       "role": "country_collector",
-      "timestamp": "2026-12-12T11:59:59.389Z",
+      "timestamp": "2026-12-17T16:59:55.577Z",
       "status": "PROPOSED",
       "durationMs": 2,
-      "message": "Extracted 1 specific conflict/turmoil area(s) for Bolivia (BOL): \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" [political_crisis, Scale 3, 45km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area in Bolivia is accurate. The proposed area is a blockade on the Cochabamba–Parotani highway, classified as a political crisis with a scale level of 3, a coverage radius of 45 km, and affecting an area of 6362 km². The duration is acute, lasting 10 days from October 14 to November 23, 2026.\n\nLooking at the news citations provided, I see that three of them mention protests and blockades in Bolivia. The first one talks about a national strike reviving a popular revolt, the second discusses the breakdown of security equilibrium, and the third is about miners protesting in both Peru and Bolivia. These all seem relevant to the proposed conflict area.\n\nHowever, I'm concerned about the scale level. The proposed area is labeled as Tier 3, which involves trunk highway blockades and police clashes. The coverage radius is 45 km, which seems a bit large for a single blockade event. Also, the duration is 10 days, which is acute but might not fully capture the broader impact of such blockades on the region.\n\nI think the scale level might be overestimated. Maybe it should be Tier 2 instead, which typically involves significant but not nationwide disruptions. The coverage radius could also be adjusted to a smaller area, say 30 km, to better reflect the localized impact of the blockades. Additionally, the conflict type is correctly identified as a political crisis, but I should double-check if there are any nuances in the news that might suggest a different classification, like protests or insurgency.\n\nOverall, while the proposed area is based on verified news, the scale and coverage might need adjustment to more accurately reflect the scope of the blockades.\n",
-      "timestamp": "2026-12-12T12:00:44.072Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 44683,
-      "message": "[DISPUTE ESCALATION on \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\"] The proposed scale_level of 3 (Trunk Highway Blockades & Police Clashes) and coverage_radius_km of 45 km may not accurately reflect the localized nature of the blockades. The news citations suggest significant but not nationwide disruptions, which might align more with a scale_level of 2 and a smaller coverage radius."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-12T12:01:29.086Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-bol-mxkd6i2m",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" at Scale Tier 2 (30 km radius)."
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Bolivia (BOL): \"Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor\" [political_crisis, Scale 2, 30km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "bol-cochabamba-blockades",
       "country_iso": "BOL",
       "country_name": "Bolivia",
-      "update_date": "2026-12-12",
+      "update_date": "2026-12-17",
       "title": "Cochabamba–Parotani Inter-Departmental Highway Blockade Corridor",
       "region_name": "Cochabamba Department",
       "lat": -17.393,
@@ -118,25 +101,25 @@
       "review_case_id": "case-bol-mxkd6i2m",
       "citations": [
         {
-          "title": "A National Strike in Bolivia Revives the Specter of a New Popular Revolt - Left Voice",
-          "source": "Left Voice",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0dkaWR2bU5YWWx0ZGFibkVJUWNxQ3VWSFNKTWV2YnAtbmVMNzl0RTBsUlNpYklhTGpZUEgwMzBJR0tsYlBLQWN5LVpEM0gwXzhCX19wR1JZYmE2Q0Z1TENXRzF1bXBGdEc4UUR4dzZWaWNZb2p0VG5zOWJYdTQ0Q0hqaGhUTzNkWkxLNDA2cExHRk0wYlhKT3NLMmwxeTJ2?oc=5",
-          "published_at": "2026-12-09T21:06:56.000Z"
+          "title": "Bolivian President Rodrigo Paz turns to the military against mounting class struggle - World Socialist Web Site",
+          "source": "World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TS1NaeGN1N2hYWWdwY25JQk1sX04wV2pzd3Bya0gxdnZmZFQyOV8tR0d1OFVlN1l4NkQyTmJUQmRzWUViTExDeFhXZnhQT2FvUVcxQWhjWUdvTmRONVNDaExQUzM2cmY1?oc=5",
+          "published_at": "2026-12-14T01:56:19.000Z"
         },
         {
-          "title": "Bolivia’s Flawed Security Equilibrium Is Breaking Down - Americas Quarterly",
-          "source": "Americas Quarterly",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY29meHJ5V0d0cnB0bVl0WHF3OUp4Y243T0NuNUJnTERJemotOG9lYk5FRXk4NXRBcFB3RF9fUlhQMDZoTGFWTnhPaW1TdUw3S0kzTWdYamowOVRJbE9pa3dNeWV6eFBCbF9ZaEJXOEhjT0ZsRlk4aW5OcE9nQ0pMdjhnbTc3Vy1tX0pYUHVwOHdIdFpudFJZ?oc=5",
-          "published_at": "2026-12-10T12:06:47.000Z"
+          "title": "Bolivia Sends Troops and Armored Vehicles Into the Streets After Two Armed Attacks in 24 Hours - Latin Times",
+          "source": "Latin Times",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenRZMUE1MThfSWRyQkotdHNnTlp3NkZ6Q2FrNng1T3paZVFjY3hXSFRwSmpxZ1VfaVk3Tm05UHEzeWxuQWFqbXA2Qy1hSDdjN3NLMloyNVV1STV4dkZFWEN5VnRxQTd4ekZQQUo2dTkxalRwME96QW5yM25jRkhwczlmV1JKUFFRUnpMSTBYOHZuMzZJb01XLTFXUFBQdHZYWVRVU29veVI0YmEyejAxZGln?oc=5",
+          "published_at": "2026-12-16T15:39:10.000Z"
         },
         {
           "title": "Miners protest in Peru and Bolivia: capitalist exploitation and the class struggle in South America - World Socialist Web Site",
           "source": "World Socialist Web Site",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92Sl9iMTJJTjFTeWYzZk1HSTE4WmJFVVFKNVlHQXY5LTZUa3NXX3ZTOUliSHROWmVJOGN6Z3l4bktwcHlYLTFXRnA4Rm5qaWJna0dBZU1kRWJXdEtaS2JjY3Rhejk1ekht?oc=5",
-          "published_at": "2026-12-11T02:35:09.000Z"
+          "published_at": "2026-12-11T01:27:07.000Z"
         }
       ],
-      "updated_at": "2026-12-12T12:01:29.086Z"
+      "updated_at": "2026-12-17T17:00:40.584Z"
     }
   ],
   "review_board_cases": [
@@ -191,5 +174,5 @@
       "created_at": "2026-12-12T12:01:29.086Z"
     }
   ],
-  "updated_at": "2026-12-12T12:01:29.086Z"
+  "updated_at": "2026-12-17T17:00:40.584Z"
 }

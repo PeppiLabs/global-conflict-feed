@@ -1,42 +1,48 @@
 {
-  "id": "ABW:2026-12-13",
+  "id": "ABW:2026-12-18",
   "country_iso": "ABW",
   "country_name": "Aruba",
-  "update_date": "2026-12-13",
+  "update_date": "2026-12-18",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Aruba (ABW)\n**Update Date:** 2026-12-13 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Aruba (ABW) on 2026-12-13 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Aruba.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Aruba.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Aruba (ABW)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Aruba (ABW) on 2026-12-18 analyzed 3 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Aruba.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Aruba.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Aruba Conflict & Security Situation Update",
-      "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/updates?search=Aruba",
-      "published_at": "2026-12-13T00:30:06.102Z"
+      "title": "What Porter Pilots' 72-Hour Strike Notice Means for Holiday Travelers - Around Prague",
+      "source": "Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQejV0eHV4UDhOcVZHaFYyM2haNUFDR2o5UnBlYXd1TDdsaEd0R2Q3bGdVdHlnU2tvNjJ1aXFkdWVmRl9ISWtKZldvUnlCZTNHMFA5STVBOVF0SzJ1dG5jUVdGSFVWWEcyTmV5cUtFWEE5QUQwZVp0Z3NZaWxsckhFTk9jUVlLUnRQZE1zOUJjTEZ0VkRKYV95SG96NS16Wks0M1pDdnhza3RxUQ?oc=5",
+      "published_at": "2026-12-15T06:53:45.000Z"
     },
     {
-      "title": "Aruba Regional Protest & Armed Event Monitor",
-      "source": "ACLED Conflict Watchlist",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-13T00:30:06.102Z"
+      "title": "Air Transat Adds 10 Winter Routes as Capacity Faces Cuts - cwibc.co.id",
+      "source": "cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rU3UyMWo5QWZnalRuQVg2ZjAyYkpvLW4wWkFaMHp5blp0TEtDdldka0hqSTh4d0JsemRrdkNmbGpoc0RkcnlHalpCX1c3NjRwbEZQTUFzQWRzOFpWelB4dlkxN1lnTlFO?oc=5",
+      "published_at": "2026-12-17T14:59:07.000Z"
+    },
+    {
+      "title": "Porter Airlines Christmas Strike Averted After Pilots Reach Agreement - Rus Tourism News",
+      "source": "Rus Tourism News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRk02LVBCcW1KVHpsQm1EeWdmdzdkX0Q3V2FINjkxekpnSWlqcnh3TG9vN2UtWDNBRFZXMGNRcFNPeTJJMVlQdjJiNUVFVE5DeVRRNjRpMTJGaU5zMndLX244eGtzb2h3OHM0bmhZak5vN09KdHY0MGJfUGNRSGJpdFlscDRSaDRVSjQ2TVpaRm5tMmM4ejMwc0ZqdlhyRzRmdTZkRlFxQzBlNFBTeC1GUWR3?oc=5",
+      "published_at": "2026-12-17T13:09:33.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-13T00:30:06.107Z",
+      "timestamp": "2026-12-18T03:30:02.269Z",
       "status": "COMPLETED",
-      "durationMs": 5,
-      "message": "Triaged 2 daily news items for Aruba (ABW) covering armed clashes, protests, and regional security developments."
+      "durationMs": 6,
+      "message": "Triaged 3 daily news items for Aruba (ABW) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (ABW)",
       "role": "country_collector",
-      "timestamp": "2026-12-13T00:30:06.110Z",
+      "timestamp": "2026-12-18T03:30:02.272Z",
       "status": "BASELINE_PEACEFUL",
       "durationMs": 2,
       "message": "Daily OSINT sweep for Aruba (ABW) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
@@ -44,9 +50,9 @@
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-13T00:30:06.110Z",
+      "timestamp": "2026-12-18T03:30:02.272Z",
       "status": "VERIFIED_PEACEFUL",
-      "message": "Confirmed baseline peaceful status for Aruba (ABW) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
+      "message": "Confirmed baseline peaceful status for Aruba (ABW) across 3 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

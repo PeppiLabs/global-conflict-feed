@@ -8,13 +8,13 @@ This repository contains the daily verified snapshot of global armed conflicts, 
 
 ## Latest Daily Batch Snapshot
 
-- **Batch Date**: `2026-12-17`
-- **Generated At**: `2026-12-17T14:05:03.131Z`
+- **Batch Date**: `2026-12-18`
+- **Generated At**: `2026-12-18T14:00:34.264Z`
 - **Total Countries & Territories Monitored**: **260**
 - **Countries with Active Unrest / Conflict**: **49**
 - **Baseline Peaceful / Stable Countries**: **211**
 - **Active Geocoded Conflict & Unrest Zones**: **77**
-- **3-Agent Review Board Rulings**: **1131**
+- **3-Agent Review Board Rulings**: **1133**
 
 ---
 
@@ -43,7 +43,7 @@ Each daily batch is produced by a three-tier verification workflow:
 
 ---
 
-## Active Country Dossiers (2026-12-17)
+## Active Country Dossiers (2026-12-18)
 
 | Country | Threat Level | Dominant Unrest Type | Active Zones | Verified / Board-Reviewed | Dossier Files |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -77,25 +77,25 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Taiwan** (`TWN`) | Tier 3 | Border & Maritime Standoff | 1 | 1 / 1 | [JSON](latest/countries/TWN.json) · [1-Page Brief](latest/countries/TWN.md) |
 | **Turkey** (`TUR`) | Tier 3 | Insurgency / Militia / Terror | 1 | 1 / 1 | [JSON](latest/countries/TUR.json) · [1-Page Brief](latest/countries/TUR.md) |
 | **Venezuela** (`VEN`) | Tier 3 | Political Turmoil / State Crisis | 1 | 1 / 0 | [JSON](latest/countries/VEN.json) · [1-Page Brief](latest/countries/VEN.md) |
-| **United States** (`USA`) | Tier 2 | Protests & Civil Unrest | 4 | 4 / 0 | [JSON](latest/countries/USA.json) · [1-Page Brief](latest/countries/USA.md) |
+| **United States** (`USA`) | Tier 2 | Protests & Civil Unrest | 4 | 4 / 1 | [JSON](latest/countries/USA.json) · [1-Page Brief](latest/countries/USA.md) |
 | **Brazil** (`BRA`) | Tier 2 | Insurgency / Militia / Terror | 2 | 2 / 1 | [JSON](latest/countries/BRA.json) · [1-Page Brief](latest/countries/BRA.md) |
 | **Canada** (`CAN`) | Tier 2 | Protests & Civil Unrest | 2 | 2 / 0 | [JSON](latest/countries/CAN.json) · [1-Page Brief](latest/countries/CAN.md) |
 | **France** (`FRA`) | Tier 2 | Protests & Civil Unrest | 2 | 2 / 1 | [JSON](latest/countries/FRA.json) · [1-Page Brief](latest/countries/FRA.md) |
 | **South Korea** (`KOR`) | Tier 2 | Border & Maritime Standoff | 2 | 2 / 1 | [JSON](latest/countries/KOR.json) · [1-Page Brief](latest/countries/KOR.md) |
-| **Argentina** (`ARG`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 1 | [JSON](latest/countries/ARG.json) · [1-Page Brief](latest/countries/ARG.md) |
+| **Argentina** (`ARG`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/ARG.json) · [1-Page Brief](latest/countries/ARG.md) |
 | **Australia** (`AUS`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/AUS.json) · [1-Page Brief](latest/countries/AUS.md) |
-| **Bolivia** (`BOL`) | Tier 2 | Political Turmoil / State Crisis | 1 | 1 / 1 | [JSON](latest/countries/BOL.json) · [1-Page Brief](latest/countries/BOL.md) |
-| **Georgia** (`GEO`) | Tier 2 | Political Turmoil / State Crisis | 1 | 1 / 0 | [JSON](latest/countries/GEO.json) · [1-Page Brief](latest/countries/GEO.md) |
+| **Bolivia** (`BOL`) | Tier 2 | Political Turmoil / State Crisis | 1 | 1 / 0 | [JSON](latest/countries/BOL.json) · [1-Page Brief](latest/countries/BOL.md) |
 | **Germany** (`DEU`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/DEU.json) · [1-Page Brief](latest/countries/DEU.md) |
 | **Greece** (`GRC`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/GRC.json) · [1-Page Brief](latest/countries/GRC.md) |
-| **Iraq** (`IRQ`) | Tier 2 | Insurgency / Militia / Terror | 1 | 1 / 1 | [JSON](latest/countries/IRQ.json) · [1-Page Brief](latest/countries/IRQ.md) |
+| **Iraq** (`IRQ`) | Tier 2 | Insurgency / Militia / Terror | 1 | 1 / 0 | [JSON](latest/countries/IRQ.json) · [1-Page Brief](latest/countries/IRQ.md) |
 | **Italy** (`ITA`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 1 | [JSON](latest/countries/ITA.json) · [1-Page Brief](latest/countries/ITA.md) |
-| **Peru** (`PER`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 1 | [JSON](latest/countries/PER.json) · [1-Page Brief](latest/countries/PER.md) |
+| **Peru** (`PER`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/PER.json) · [1-Page Brief](latest/countries/PER.md) |
 | **Serbia** (`SRB`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/SRB.json) · [1-Page Brief](latest/countries/SRB.md) |
 | **Somalia** (`SOM`) | Tier 2 | Insurgency / Militia / Terror | 1 | 1 / 1 | [JSON](latest/countries/SOM.json) · [1-Page Brief](latest/countries/SOM.md) |
 | **South Africa** (`ZAF`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/ZAF.json) · [1-Page Brief](latest/countries/ZAF.md) |
 | **United Kingdom** (`GBR`) | Tier 2 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/GBR.json) · [1-Page Brief](latest/countries/GBR.md) |
-| **Spain** (`ESP`) | Tier 1 | Protests & Civil Unrest | 1 | 1 / 1 | [JSON](latest/countries/ESP.json) · [1-Page Brief](latest/countries/ESP.md) |
+| **Georgia** (`GEO`) | Tier 1 | Political Turmoil / State Crisis | 1 | 1 / 1 | [JSON](latest/countries/GEO.json) · [1-Page Brief](latest/countries/GEO.md) |
+| **Spain** (`ESP`) | Tier 1 | Protests & Civil Unrest | 1 | 1 / 0 | [JSON](latest/countries/ESP.json) · [1-Page Brief](latest/countries/ESP.md) |
 
 *(All remaining 211 monitored countries and territories have baseline dossiers available under [`latest/countries/`](latest/countries/).)*
 
