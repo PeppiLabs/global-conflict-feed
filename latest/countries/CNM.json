@@ -1,12 +1,12 @@
 {
-  "id": "CNM:2026-12-13",
+  "id": "CNM:2026-12-18",
   "country_iso": "CNM",
   "country_name": "Cyprus No Mans Area",
-  "update_date": "2026-12-13",
+  "update_date": "2026-12-18",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Cyprus No Mans Area (CNM)\n**Update Date:** 2026-12-13 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Cyprus No Mans Area (CNM) on 2026-12-13 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Cyprus No Mans Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Cyprus No Mans Area.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Cyprus No Mans Area (CNM)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Cyprus No Mans Area (CNM) on 2026-12-18 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Cyprus No Mans Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Cyprus No Mans Area.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
@@ -15,20 +15,20 @@
       "title": "Cyprus No Mans Area Conflict & Security Situation Update",
       "source": "UN OCHA ReliefWeb",
       "url": "https://reliefweb.int/updates?search=Cyprus%20No%20Mans%20Area",
-      "published_at": "2026-12-13T18:30:05.659Z"
+      "published_at": "2026-12-18T21:30:01.772Z"
     },
     {
       "title": "Cyprus No Mans Area Regional Protest & Armed Event Monitor",
       "source": "ACLED Conflict Watchlist",
       "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-13T18:30:05.659Z"
+      "published_at": "2026-12-18T21:30:01.772Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-13T18:30:05.664Z",
+      "timestamp": "2026-12-18T21:30:01.777Z",
       "status": "COMPLETED",
       "durationMs": 5,
       "message": "Triaged 2 daily news items for Cyprus No Mans Area (CNM) covering armed clashes, protests, and regional security developments."
@@ -36,15 +36,15 @@
     {
       "speaker": "Country Collector Agent (CNM)",
       "role": "country_collector",
-      "timestamp": "2026-12-13T18:30:05.666Z",
+      "timestamp": "2026-12-18T21:30:01.780Z",
       "status": "BASELINE_PEACEFUL",
-      "durationMs": 1,
+      "durationMs": 2,
       "message": "Daily OSINT sweep for Cyprus No Mans Area (CNM) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-13T18:30:05.666Z",
+      "timestamp": "2026-12-18T21:30:01.780Z",
       "status": "VERIFIED_PEACEFUL",
       "message": "Confirmed baseline peaceful status for Cyprus No Mans Area (CNM) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }

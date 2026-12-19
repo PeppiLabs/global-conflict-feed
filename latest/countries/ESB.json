@@ -1,44 +1,44 @@
 {
-  "id": "ESB:2026-12-13",
+  "id": "ESB:2026-12-18",
   "country_iso": "ESB",
   "country_name": "Dhekelia Sovereign Base Area",
-  "update_date": "2026-12-13",
+  "update_date": "2026-12-18",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Dhekelia Sovereign Base Area (ESB)\n**Update Date:** 2026-12-13 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Dhekelia Sovereign Base Area (ESB) on 2026-12-13 analyzed 1 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Dhekelia Sovereign Base Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Dhekelia Sovereign Base Area.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Dhekelia Sovereign Base Area (ESB)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Dhekelia Sovereign Base Area (ESB) on 2026-12-18 analyzed 1 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Dhekelia Sovereign Base Area.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Dhekelia Sovereign Base Area.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Akrotiri - Britannica",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtWWNCQU1lcFRwVjJCVWRIRmg4aVhTS1Bhc3pIYV9TLVRrNkFnYVZPNFMwdjdsMnRkNTllUk9ya2NvYUZzN1A1bWVXcHRjaU9rT1g3LVhGa0JoN3dEXzh5ZTY3MU96Wk9sRk9IT2lJNDJXMFVyOXN0RjJ1a3ZzUQ?oc=5",
-      "published_at": "2026-12-08T08:00:00.000Z"
+      "title": "Cyprus 2026: Is It Safe for a Beach Holiday? - Pixidia",
+      "source": "Pixidia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSGtWenJZd2JYUnYtTzI2b0FsYXVqWlBUSUhGWHVlcVNaZUtDZS00TDQ5R2UzQ1B2SDRSNXRoeG56TzVkTFIzbGd1YzZlTUpDV29BQTRQZ3NIY281cnBvWUthb2lITWR3dUNxaXJMTWFWSC12?oc=5",
+      "published_at": "2026-12-12T08:00:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-13T20:00:05.492Z",
+      "timestamp": "2026-12-18T23:00:01.570Z",
       "status": "COMPLETED",
-      "durationMs": 7,
+      "durationMs": 6,
       "message": "Triaged 1 daily news items for Dhekelia Sovereign Base Area (ESB) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (ESB)",
       "role": "country_collector",
-      "timestamp": "2026-12-13T20:00:05.499Z",
+      "timestamp": "2026-12-18T23:00:01.573Z",
       "status": "BASELINE_PEACEFUL",
-      "durationMs": 6,
+      "durationMs": 3,
       "message": "Daily OSINT sweep for Dhekelia Sovereign Base Area (ESB) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-13T20:00:05.499Z",
+      "timestamp": "2026-12-18T23:00:01.573Z",
       "status": "VERIFIED_PEACEFUL",
       "message": "Confirmed baseline peaceful status for Dhekelia Sovereign Base Area (ESB) across 1 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
