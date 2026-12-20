@@ -1,12 +1,12 @@
 {
-  "id": "KIR:2026-12-14",
+  "id": "KIR:2026-12-19",
   "country_iso": "KIR",
   "country_name": "Kiribati",
-  "update_date": "2026-12-14",
+  "update_date": "2026-12-19",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Kiribati (KIR)\n**Update Date:** 2026-12-14 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Kiribati (KIR) on 2026-12-14 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Kiribati.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Kiribati.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Kiribati (KIR)\n**Update Date:** 2026-12-19 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Kiribati (KIR) on 2026-12-19 analyzed 1 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Kiribati.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Kiribati.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
@@ -16,27 +16,21 @@
       "source": "Artsy",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwbHVERmF0Q2ZDaTFaVkJlaDZfb09fN0thTmhVLUVhSHFZeEtZbjdLYllMZ3Nibmd3ZHhzT29CNjlXMHhYSHlBX1F2RnpEZjlKaWxZT0JlLWlweEFqUzFYek9Uc0Z5Sk0tNHhaLTlLc2pwUlpvQ1E?oc=5",
       "published_at": "2026-12-13T12:04:20.000Z"
-    },
-    {
-      "title": "Chinese-Built Military Facility Could Fall Into an Adversary’s Hands — Will Fiji Follow Wheelus or Cam Ranh? - EurAsian Times",
-      "source": "EurAsian Times",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTUV1Uzd1WDYxMy1KU2JDVV9wa2xFdm9QZFpfMVppcXRkMU1VMXVNMU43dGhGMnE2TU1Xal95ZHluMW1ZR09pX19VNEpRMVFKY2t5SWRLeTllT1hPMlA1T0NHTVBfdDJLOVhuUlNHLWxzLUpqLW12dW0wUEtmQ3M0S0dfX2IzRG43bWdJeUlRQzh2MWpHZVdPMlp2MWNVNmVQcTgwM0w5RGtFTHQ4MjVmTGdEUXMtSDF3UHk3d2ZpZGxtU2NHdUI3RG5fX1N2UTJF0gHQAUFVX3lxTE9NRXVTN3VYNjEzLUpTYkNVX3BrbEV2b1BkWl8xWmlxdGQxTVUxdU0xTjd0aEYycTZNTVdqX3lkeW4xbVlHT2lfX1U0SlExUUpja3lJZEt5OWVPWE8yUDVPQ0dNUF90Mks5WG5SU0ctbHMtSmotbXZ1bTBQS2ZDczRLR19fYjNEbjdtZ0l5SVFDOHYxakdlV08yWnYxY1U2ZVBxODAzTDlEa0VMdDgyNWZMZ0RRcy1IMXdQeTd3ZmlkbG1TY0d1QjdEbl9fU3ZRMkU?oc=5",
-      "published_at": "2026-12-07T18:00:10.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-14T16:30:05.220Z",
+      "timestamp": "2026-12-19T19:30:01.109Z",
       "status": "COMPLETED",
-      "durationMs": 9,
-      "message": "Triaged 2 daily news items for Kiribati (KIR) covering armed clashes, protests, and regional security developments."
+      "durationMs": 7,
+      "message": "Triaged 1 daily news items for Kiribati (KIR) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (KIR)",
       "role": "country_collector",
-      "timestamp": "2026-12-14T16:30:05.223Z",
+      "timestamp": "2026-12-19T19:30:01.113Z",
       "status": "BASELINE_PEACEFUL",
       "durationMs": 3,
       "message": "Daily OSINT sweep for Kiribati (KIR) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
@@ -44,9 +38,9 @@
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-14T16:30:05.223Z",
+      "timestamp": "2026-12-19T19:30:01.113Z",
       "status": "VERIFIED_PEACEFUL",
-      "message": "Confirmed baseline peaceful status for Kiribati (KIR) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
+      "message": "Confirmed baseline peaceful status for Kiribati (KIR) across 1 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

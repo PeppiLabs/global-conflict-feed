@@ -1,48 +1,42 @@
 {
-  "id": "NFK:2026-12-15",
+  "id": "NFK:2026-12-20",
   "country_iso": "NFK",
   "country_name": "Norfolk Island",
-  "update_date": "2026-12-15",
+  "update_date": "2026-12-20",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Norfolk Island (NFK)\n**Update Date:** 2026-12-15 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Norfolk Island (NFK) on 2026-12-15 analyzed 3 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Norfolk Island.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Norfolk Island.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Norfolk Island (NFK)\n**Update Date:** 2026-12-20 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Norfolk Island (NFK) on 2026-12-20 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Norfolk Island.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Norfolk Island.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Here Are Your BAH Rates for 2027 - Military.com",
-      "source": "Military.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb044YXZ5MldQR25NYUszalc4TU1yaHNBRW5VUk11ZDVkSm5WcUdPejdqZ3hMNEJKejFtOGl3eGhFX1BDcnhhVnNPSENGU3VpT1ZzMUtXMWR6SnM0emhpb0FZWFhzYkVZNEZFOUllRWN1QmxLSXZONXprTTN1cEZQRVZtRVQ4eDg1ajBuLTlhMWV3V2R1bDlsQm1tM0tYcDU3UU9XZk8yRWVOWkxFVVY4U0VFQQ?oc=5",
-      "published_at": "2026-12-10T19:24:29.000Z"
+      "title": "Norfolk Island Conflict & Security Situation Update",
+      "source": "UN OCHA ReliefWeb",
+      "url": "https://reliefweb.int/updates?search=Norfolk%20Island",
+      "published_at": "2026-12-20T13:00:00.724Z"
     },
     {
-      "title": "Albania opens Sazan military island as tourist attraction - IntelliNews",
-      "source": "IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUo4OTNmRjRWSUlPUEpSdmlQZG5WVWVwVFJvX2hGUkJ2Vm1CbXQxRmYwZHVIRS1LckJQWldMNEdOcDRxWkQtYW9GejBWZ2VjMUc5ai1OLVdRU1VnbTZyYU9HU2s3d2cwYmVEYmU2d3RjYnNXSjFESXhabWhJM0ppek1WbTRFTmxwZmxyRjF1cnpONy1kZkxyMw?oc=5",
-      "published_at": "2026-12-12T10:52:34.000Z"
-    },
-    {
-      "title": "Norfolk council leader clashes with Greens over 'ridiculous' Tommy Robinson question - Diss Mercury",
-      "source": "Diss Mercury",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDZNNWlwcGVtQWxNQ3BraHJITGx2b0p4R1Mzc1lmd3QwU3RScFZyU3ZwV1djM2NuM0k2Q0E1UEs4REg0bkNwMnI4ZVllWm5sNEdFdVdhQ0lSc2pZQkE5TW12TWt1Q1FveVNmWlIxcjBMamIwVnhhM2hITFdfb20tdWFGdkJqOG5ZZnFyeFdSRGlRVjZjeUNsNkJrUQ?oc=5",
-      "published_at": "2026-12-11T15:24:00.000Z"
+      "title": "Norfolk Island Regional Protest & Armed Event Monitor",
+      "source": "ACLED Conflict Watchlist",
+      "url": "https://acleddata.com/conflict-watchlist/",
+      "published_at": "2026-12-20T13:00:00.724Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-15T10:00:04.358Z",
+      "timestamp": "2026-12-20T13:00:00.735Z",
       "status": "COMPLETED",
-      "durationMs": 18,
-      "message": "Triaged 3 daily news items for Norfolk Island (NFK) covering armed clashes, protests, and regional security developments."
+      "durationMs": 11,
+      "message": "Triaged 2 daily news items for Norfolk Island (NFK) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (NFK)",
       "role": "country_collector",
-      "timestamp": "2026-12-15T10:00:04.363Z",
+      "timestamp": "2026-12-20T13:00:00.741Z",
       "status": "BASELINE_PEACEFUL",
       "durationMs": 5,
       "message": "Daily OSINT sweep for Norfolk Island (NFK) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
@@ -50,9 +44,9 @@
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-15T10:00:04.363Z",
+      "timestamp": "2026-12-20T13:00:00.741Z",
       "status": "VERIFIED_PEACEFUL",
-      "message": "Confirmed baseline peaceful status for Norfolk Island (NFK) across 3 daily source check(s) with 0 active Tier 2–5 conflict zones."
+      "message": "Confirmed baseline peaceful status for Norfolk Island (NFK) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

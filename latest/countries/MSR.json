@@ -1,46 +1,52 @@
 {
-  "id": "MSR:2026-12-15",
+  "id": "MSR:2026-12-20",
   "country_iso": "MSR",
   "country_name": "Montserrat",
-  "update_date": "2026-12-15",
+  "update_date": "2026-12-20",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Montserrat (MSR)\n**Update Date:** 2026-12-15 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Montserrat (MSR) on 2026-12-15 analyzed 1 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Montserrat.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Montserrat.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Montserrat (MSR)\n**Update Date:** 2026-12-20 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Montserrat (MSR) on 2026-12-20 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Montserrat.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Montserrat.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "12th OECS Council of Ministers: Health and 39th PPS Policy Board Convene in Montserrat to Transform Regional Healthcare Delivery - WINNFM 98.9",
-      "source": "WINNFM 98.9",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOS2tUYjJiTmlaUkpuNTNFdUlQQ1Vua2c1WlZNYnk5WkRNcktIWlEyZ1dJaHlack5OclZIdHhseWVGNFFuWlQ0aDlRTWVEaE8zODRiUkd6bXE3eHZLSk5ROFN2eGs2cFZxUTZTMWpEa1d0MWxfU0g2U1ZzN1ZPRjV6VlZpU2liTXVTMDM1UFI3SUVmTHphdm9mRUR0UWtPQlliOGpYNGVqWHZzUU9ucGJVaWZER2FNYmxBYU00WmhwSjRWYzA2a2NJdXkxRTV6V2pDeDdhcWhmQWRIeERNR25vcHo3cExnZnRoLWlDeWtB?oc=5",
-      "published_at": "2026-12-12T19:55:56.000Z"
+      "title": "Montserrat Conflict & Security Situation Update",
+      "source": "UN OCHA ReliefWeb",
+      "url": "https://reliefweb.int/updates?search=Montserrat",
+      "published_at": "2026-12-20T07:30:00.811Z"
+    },
+    {
+      "title": "Montserrat Regional Protest & Armed Event Monitor",
+      "source": "ACLED Conflict Watchlist",
+      "url": "https://acleddata.com/conflict-watchlist/",
+      "published_at": "2026-12-20T07:30:00.811Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-15T04:30:04.565Z",
+      "timestamp": "2026-12-20T07:30:00.815Z",
       "status": "COMPLETED",
-      "durationMs": 13,
-      "message": "Triaged 1 daily news items for Montserrat (MSR) covering armed clashes, protests, and regional security developments."
+      "durationMs": 4,
+      "message": "Triaged 2 daily news items for Montserrat (MSR) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (MSR)",
       "role": "country_collector",
-      "timestamp": "2026-12-15T04:30:04.570Z",
+      "timestamp": "2026-12-20T07:30:00.817Z",
       "status": "BASELINE_PEACEFUL",
-      "durationMs": 4,
+      "durationMs": 1,
       "message": "Daily OSINT sweep for Montserrat (MSR) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-15T04:30:04.570Z",
+      "timestamp": "2026-12-20T07:30:00.817Z",
       "status": "VERIFIED_PEACEFUL",
-      "message": "Confirmed baseline peaceful status for Montserrat (MSR) across 1 daily source check(s) with 0 active Tier 2–5 conflict zones."
+      "message": "Confirmed baseline peaceful status for Montserrat (MSR) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

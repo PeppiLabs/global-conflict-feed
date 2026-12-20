@@ -1,16 +1,22 @@
 {
-  "id": "NIU:2026-12-15",
+  "id": "NIU:2026-12-20",
   "country_iso": "NIU",
   "country_name": "Niue",
-  "update_date": "2026-12-15",
+  "update_date": "2026-12-20",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Niue (NIU)\n**Update Date:** 2026-12-15 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Niue (NIU) on 2026-12-15 analyzed 1 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Niue.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Niue.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Niue (NIU)\n**Update Date:** 2026-12-20 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Niue (NIU) on 2026-12-20 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Niue.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Niue.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
+    {
+      "title": "Humanitarian Action for Children 2027 - Asia and the Pacific Region - ReliefWeb",
+      "source": "ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0gzUWpJQVVYdzZHWTNQejB6VUxfM2ZTUVlnbExDMVNvUU1XZFVlU2ZRRHV6Tl9CWHRUbU1zREVETlBsd0NSc0VOdUsyY2UtWXQySTJ4aWdDTzZQY1R5cEJzdjdLcWtpNmZJaE1sTDNjTFJ3QllQVXE0eGVoU01NS3FQUTlPdFo1dEFMQkhNSDNlSk5vbEViVEthbU9DWTQ?oc=5",
+      "published_at": "2026-12-17T03:28:55.000Z"
+    },
     {
       "title": "Revised Fiji Constitution Bill to face parliamentary vote this week - ABC News & Headlines – Australian Broadcasting Corporation",
       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
@@ -22,25 +28,25 @@
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-15T09:30:04.375Z",
+      "timestamp": "2026-12-20T12:30:00.735Z",
       "status": "COMPLETED",
-      "durationMs": 6,
-      "message": "Triaged 1 daily news items for Niue (NIU) covering armed clashes, protests, and regional security developments."
+      "durationMs": 8,
+      "message": "Triaged 2 daily news items for Niue (NIU) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (NIU)",
       "role": "country_collector",
-      "timestamp": "2026-12-15T09:30:04.378Z",
+      "timestamp": "2026-12-20T12:30:00.742Z",
       "status": "BASELINE_PEACEFUL",
-      "durationMs": 2,
+      "durationMs": 6,
       "message": "Daily OSINT sweep for Niue (NIU) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-15T09:30:04.378Z",
+      "timestamp": "2026-12-20T12:30:00.742Z",
       "status": "VERIFIED_PEACEFUL",
-      "message": "Confirmed baseline peaceful status for Niue (NIU) across 1 daily source check(s) with 0 active Tier 2–5 conflict zones."
+      "message": "Confirmed baseline peaceful status for Niue (NIU) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []
