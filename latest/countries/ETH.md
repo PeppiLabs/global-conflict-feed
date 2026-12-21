@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Ethiopia (ETH)
-**Update Date:** 2026-12-16 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
+**Update Date:** 2026-12-21 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Ethiopia (ETH) on 2026-12-16 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Ethiopia (ETH) on 2026-12-21 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Amhara Region (Gondar–Gojjam–Shewa) ENDF–Fano Conflict (Amhara Region):** `insurgency` · Scale Tier 4 · Coverage 95 km (multi_region) · Duration 1176d (entrenched) — Widespread armed clashes between federal ENDF troops and decentralized Fano militia formations across Amhara towns and rural highways.

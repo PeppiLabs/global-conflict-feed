@@ -8,8 +8,8 @@ This repository contains the daily verified snapshot of global armed conflicts, 
 
 ## Latest Daily Batch Snapshot
 
-- **Batch Date**: `2026-12-20`
-- **Generated At**: `2026-12-20T14:00:33.697Z`
+- **Batch Date**: `2026-12-21`
+- **Generated At**: `2026-12-21T14:00:50.582Z`
 - **Total Countries & Territories Monitored**: **260**
 - **Countries with Active Unrest / Conflict**: **49**
 - **Baseline Peaceful / Stable Countries**: **211**
@@ -43,7 +43,7 @@ Each daily batch is produced by a three-tier verification workflow:
 
 ---
 
-## Active Country Dossiers (2026-12-20)
+## Active Country Dossiers (2026-12-21)
 
 | Country | Threat Level | Dominant Unrest Type | Active Zones | Verified / Board-Reviewed | Dossier Files |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -54,7 +54,7 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Libya** (`LBY`) | Tier 5 | Political Turmoil / State Crisis | 1 | 1 / 1 | [JSON](latest/countries/LBY.json) · [1-Page Brief](latest/countries/LBY.md) |
 | **Ethiopia** (`ETH`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/ETH.json) · [1-Page Brief](latest/countries/ETH.md) |
 | **Haiti** (`HTI`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/HTI.json) · [1-Page Brief](latest/countries/HTI.md) |
-| **Mexico** (`MEX`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 1 | [JSON](latest/countries/MEX.json) · [1-Page Brief](latest/countries/MEX.md) |
+| **Mexico** (`MEX`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/MEX.json) · [1-Page Brief](latest/countries/MEX.md) |
 | **Nigeria** (`NGA`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/NGA.json) · [1-Page Brief](latest/countries/NGA.md) |
 | **Pakistan** (`PAK`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/PAK.json) · [1-Page Brief](latest/countries/PAK.md) |
 | **Syria** (`SYR`) | Tier 4 | Insurgency / Militia / Terror | 2 | 2 / 0 | [JSON](latest/countries/SYR.json) · [1-Page Brief](latest/countries/SYR.md) |
@@ -73,7 +73,7 @@ Each daily batch is produced by a three-tier verification workflow:
 | **Burkina Faso** (`BFA`) | Tier 3 | Insurgency / Militia / Terror | 1 | 1 / 0 | [JSON](latest/countries/BFA.json) · [1-Page Brief](latest/countries/BFA.md) |
 | **Ecuador** (`ECU`) | Tier 3 | Insurgency / Militia / Terror | 1 | 1 / 0 | [JSON](latest/countries/ECU.json) · [1-Page Brief](latest/countries/ECU.md) |
 | **Philippines** (`PHL`) | Tier 3 | Border & Maritime Standoff | 1 | 1 / 0 | [JSON](latest/countries/PHL.json) · [1-Page Brief](latest/countries/PHL.md) |
-| **Russia** (`RUS`) | Tier 3 | Armed Conflict / War | 1 | 1 / 1 | [JSON](latest/countries/RUS.json) · [1-Page Brief](latest/countries/RUS.md) |
+| **Russia** (`RUS`) | Tier 3 | Armed Conflict / War | 1 | 1 / 0 | [JSON](latest/countries/RUS.json) · [1-Page Brief](latest/countries/RUS.md) |
 | **Taiwan** (`TWN`) | Tier 3 | Border & Maritime Standoff | 1 | 1 / 1 | [JSON](latest/countries/TWN.json) · [1-Page Brief](latest/countries/TWN.md) |
 | **Turkey** (`TUR`) | Tier 3 | Insurgency / Militia / Terror | 1 | 1 / 1 | [JSON](latest/countries/TUR.json) · [1-Page Brief](latest/countries/TUR.md) |
 | **Venezuela** (`VEN`) | Tier 3 | Political Turmoil / State Crisis | 1 | 1 / 0 | [JSON](latest/countries/VEN.json) · [1-Page Brief](latest/countries/VEN.md) |

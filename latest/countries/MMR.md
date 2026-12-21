@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Myanmar (MMR)
-**Update Date:** 2026-12-16 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5
+**Update Date:** 2026-12-21 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Myanmar (MMR) on 2026-12-16 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Myanmar (MMR) on 2026-12-21 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Northern Shan–Mandalay Corridor (Pyin Oo Lwin Axis) (Mandalay / Northern Shan State):** `armed_conflict` · Scale Tier 5 · Coverage 110 km (provincial_corridor) · Duration 1092d (entrenched) — Post-Operation 1027 Phase II clashes along the Mandalay–Lashio trade corridor with SAC airstrikes targeting TNLA and MDY-PDF positions.

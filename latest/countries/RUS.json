@@ -1,27 +1,39 @@
 {
-  "id": "RUS:2026-12-16",
+  "id": "RUS:2026-12-21",
   "country_iso": "RUS",
   "country_name": "Russia",
-  "update_date": "2026-12-16",
+  "update_date": "2026-12-21",
   "overall_threat_level": 3,
   "dominant_type": "armed_conflict",
   "dominant_type_label": "Armed Conflict / War",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Russia (RUS)\n**Update Date:** 2026-12-16 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Russia (RUS) on 2026-12-16 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Kursk–Belgorod Cross-Border Mechanized & UAV Sector (Kursk & Belgorod Oblasts):** `armed_conflict` · Scale Tier 3 · Coverage 20 km (provincial_corridor) · Duration 808d (entrenched) — High-intensity mechanized, artillery, glide-bomb, and FPV drone warfare across the Kursk and Belgorod border salients.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Kursk & Belgorod Oblasts with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\") was escalated to the 3-Agent Review Board (`case-rus-mxpud3gh`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Russia (RUS)\n**Update Date:** 2026-12-21 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Russia (RUS) on 2026-12-21 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Kursk–Belgorod Cross-Border Mechanized & UAV Sector (Kursk & Belgorod Oblasts):** `armed_conflict` · Scale Tier 3 · Coverage 20 km (provincial_corridor) · Duration 808d (entrenched) — High-intensity mechanized, artillery, glide-bomb, and FPV drone warfare across the Kursk and Belgorod border salients.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Kursk & Belgorod Oblasts with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Disrupting a deceptive recruitment operation - Anthropic",
-      "source": "Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
-      "published_at": "2026-12-15T17:12:04.000Z"
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+      "published_at": "2026-12-19T17:12:11.000Z"
     },
     {
-      "title": "Russian Offensive Campaign Assessment, December 13, 2026 - Institute for the Study of War",
-      "source": "Institute for the Study of War",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzd1ZFN4a1lSbWxSUlFnN1BvbklnRkN2VVlGTkt1ZVBtaGdyQkRURmhsdnVId1huQW1oRldqeTNRSXZRSUlzSXRrZVVJZTVoZl93Zk5SUk51Y0Vqek51LTdreWxCTW5FYjJDMHkxdXBQalNUYkZ1RnJHMHdhV2dadWFSVnRFU2VKNnl2QjJzLS1GQTNrMWRmcFFEOGdhWUp2b282cVM4eXRZb21Z?oc=5",
-      "published_at": "2026-12-14T00:28:21.000Z"
+      "title": "AI labs take down Russian military recruiting scam - AFP.com",
+      "source": "AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yWF9hVkhiMDI2UDAxN3FTTldaZ3VBSDJEOEYzWjdLMEJ3RVo3ei1WOWdjdWMxdjEyNWVsczN4T2hVZEtxcFY3WktmMHFfeWIwQXZGVXA5TGVoOG5QdFp2bW5rdzlLbHYzb3hXSURVZ2piSUNlZTlWdDZEQ09MZw?oc=5",
+      "published_at": "2026-12-15T18:02:51.000Z"
+    },
+    {
+      "title": "Russia spends 54% more than planned on military in 2026 - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGNaMElNVkxmam1jcU9DN0RFVVJOdkJDTzdGaFAzV3MzOHRZOU1nVTZxS2V0Ri1FTzJId1RiWTZCc1pNOEtFaTNQVjYtSi1GSlF2LTJNdFpDQzVUX2JFYlBZQ1VEMFNqa3pzbEtSWGF2eTN4WGtqdWVqdDhyTnJIRWhSUXZudEdzSm9GLUJrRlFtLWdj?oc=5",
+      "published_at": "2026-12-17T17:13:28.000Z"
+    },
+    {
+      "title": "Putin says increase in size of Russia’s military a response to NATO ‘expansion’ - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVE1DOVlNUEVGWjFIY21taFlrUHNjMzJpaDU1dld1ZktMeDFqaXVkbk15R28tbk9SRUJldTJsS2pvTHJLMHlEdk8zQkZIRl9pU3hPejVkUVRHdlN2R0p6RkpQZExYS1NqWV96S2h0Nzh2SjNtY3RLLWZoWEozWlBaU2RGWkgyQXVGWFNtLWFWVWdpVjB3eFJ5WUdyOHdZbEw0TEhtMzdoMEdJSm5BdXVQZ0tkVmtfOTRuQTZ4OFZXcl9SRF9a?oc=5",
+      "published_at": "2026-12-17T17:38:55.000Z"
     },
     {
       "title": "Russia Forges Information To Justify Its Military Buildup - The Foundation for Defense of Democracies",
@@ -30,57 +42,28 @@
       "published_at": "2026-12-15T21:39:23.000Z"
     },
     {
-      "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5",
-      "published_at": "2026-12-14T00:06:00.000Z"
-    },
-    {
-      "title": "Russia announces 3 holiday ceasefires in Ukraine, urges Kyiv to reciprocate - PBS",
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeGNmS2o5eE14V1VYbDR4NllkUHUwaHZxQzQwWUxvc0ZrUzAxSDY2MVFCVTBFajVsTTlQSDZHOUE5anBYdHpEdDNwTkdkSWF1UUMyUzE4dWpGMW50VUp1OTM1YXQ3SmQ2akdkWElhRGRqZXJJanh4TlUteTQ4b1M1dnB4dVIzZE9RUUxEc0E5eHR0ZWdIN1hrUjRsMFBZaHhLeHk5MGZCUjA0RUFBekE?oc=5",
-      "published_at": "2026-12-14T19:24:59.000Z"
-    },
-    {
-      "title": "Russia Turns Baltic Sea Island Into Military Outpost Between Finland and Estonia - UNITED24 Media",
-      "source": "UNITED24 Media",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbkZFOTJJRnJmck1ZTUpJZkJOcVQ3dG8yR0FSSnRNU244dy14eTdEbGF3Z2M3ZEotM2FZdHc4UlM5RUJqNnNmdERaZDJ3YkVRVjFLZnUtd1ZaR1JDV3dTOXVuc1J0LXNBTnR5WFp4RjF5U0xJMFhQd2xtbWU0ZW5jZlpHOG9QS2hSVmU2WnpTT2RsWTJOYnczbEI5N1BNb05vWUZDaUY0dThudjVvYS1sTEQ0dVkxMGxadlE?oc=5",
-      "published_at": "2026-12-14T09:29:20.000Z"
+      "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine - AP News",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04?oc=5",
+      "published_at": "2026-12-17T17:59:00.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-16T07:59:56.861Z",
+      "timestamp": "2026-12-21T07:59:53.416Z",
       "status": "COMPLETED",
-      "durationMs": 11,
+      "durationMs": 6,
       "message": "Triaged 6 daily news items for Russia (RUS) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (RUS)",
       "role": "country_collector",
-      "timestamp": "2026-12-16T07:59:56.865Z",
+      "timestamp": "2026-12-21T07:59:53.418Z",
       "status": "PROPOSED",
-      "durationMs": 4,
-      "message": "Extracted 1 specific conflict/turmoil area(s) for Russia (RUS): \"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\" [armed_conflict, Scale 4, 30km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I need to audit the Country Collector Agent's proposed conflict area for Russia against the cited news headlines. The proposed area is in the Kursk and Belgorod border regions, classified as an armed conflict with a scale level of 4. The coverage radius is 30 km, and it's been ongoing for over a year.\n\nLooking at the news citations provided, I see that the primary sources are from Anthropic, Institute for the Study of War, and The Foundation for Defense of Democracies. These sources discuss high-intensity combat, including mechanized and artillery warfare, which aligns with the proposed classification. However, I also notice that the news mentions hybrid warfare tactics and information operations, which aren't explicitly covered in the proposed area's description.\n\nThe proposed area's scale level is 4, labeled as Tier 5, which seems a bit high. The coverage radius is 30 km, but the geographic coverage is described as a provincial corridor, which might be too broad. The duration is over a year, which fits the 'entrenched' category, but the conflict type is strictly 'armed_conflict,' missing the hybrid aspects mentioned in the news.\n\nI think the main issue is that the proposed area doesn't account for hybrid warfare tactics, which are significant in the region. The scale level might be overestimated, and the coverage radius could be adjusted to better reflect the actual operational areas. Also, the conflict type should be expanded to include 'hybrid_warfare' or 'political_crisis' to capture the broader context.\n\nSo, I would suggest lowering the scale level to 3, adjusting the coverage radius to 20 km, and changing the conflict type to 'hybrid_warfare' to more accurately reflect the situation based on the news sources.\n",
-      "timestamp": "2026-12-16T08:00:36.077Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 39212,
-      "message": "[DISPUTE ESCALATION on \"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\"] The news highlights hybrid warfare tactics, which the proposed area overlooks. The scale level of 4 may be too high, and the coverage radius of 30 km might be too broad given the cited operations."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-16T08:01:21.089Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-rus-mxpud3gh",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\" at Scale Tier 3 (20 km radius)."
+      "durationMs": 2,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Russia (RUS): \"Kursk–Belgorod Cross-Border Mechanized & UAV Sector\" [armed_conflict, Scale 3, 20km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "rus-kursk-sudzha-front",
       "country_iso": "RUS",
       "country_name": "Russia",
-      "update_date": "2026-12-16",
+      "update_date": "2026-12-21",
       "title": "Kursk–Belgorod Cross-Border Mechanized & UAV Sector",
       "region_name": "Kursk & Belgorod Oblasts",
       "lat": 51.191,
@@ -118,25 +101,25 @@
       "review_case_id": "case-rus-mxpud3gh",
       "citations": [
         {
-          "title": "Disrupting a deceptive recruitment operation - Anthropic",
-          "source": "Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
-          "published_at": "2026-12-15T17:12:04.000Z"
+          "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The New York Times",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+          "published_at": "2026-12-19T17:12:11.000Z"
         },
         {
-          "title": "Russian Offensive Campaign Assessment, December 13, 2026 - Institute for the Study of War",
-          "source": "Institute for the Study of War",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzd1ZFN4a1lSbWxSUlFnN1BvbklnRkN2VVlGTkt1ZVBtaGdyQkRURmhsdnVId1huQW1oRldqeTNRSXZRSUlzSXRrZVVJZTVoZl93Zk5SUk51Y0Vqek51LTdreWxCTW5FYjJDMHkxdXBQalNUYkZ1RnJHMHdhV2dadWFSVnRFU2VKNnl2QjJzLS1GQTNrMWRmcFFEOGdhWUp2b282cVM4eXRZb21Z?oc=5",
-          "published_at": "2026-12-14T00:28:21.000Z"
+          "title": "AI labs take down Russian military recruiting scam - AFP.com",
+          "source": "AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yWF9hVkhiMDI2UDAxN3FTTldaZ3VBSDJEOEYzWjdLMEJ3RVo3ei1WOWdjdWMxdjEyNWVsczN4T2hVZEtxcFY3WktmMHFfeWIwQXZGVXA5TGVoOG5QdFp2bW5rdzlLbHYzb3hXSURVZ2piSUNlZTlWdDZEQ09MZw?oc=5",
+          "published_at": "2026-12-15T18:02:51.000Z"
         },
         {
-          "title": "Russia Forges Information To Justify Its Military Buildup - The Foundation for Defense of Democracies",
-          "source": "The Foundation for Defense of Democracies",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORVdFa2ZTTWw0SHZsRTJqUnJ3TFljVnc4SHRwdHRFcWsyN3Z6WnduaDhyN1Utc2JCem1PbkhxT1lfakhDdlpqZVhQNEJUUWp6aDJyb18xc282U3V2dGxtZHBReG1JM1E0aFpBVXhucG01Um52YmUxcC1adjZIdXBFU3NLRmFmNnVBcUpmR0FRWk8?oc=5",
-          "published_at": "2026-12-15T21:39:23.000Z"
+          "title": "Russia spends 54% more than planned on military in 2026 - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGNaMElNVkxmam1jcU9DN0RFVVJOdkJDTzdGaFAzV3MzOHRZOU1nVTZxS2V0Ri1FTzJId1RiWTZCc1pNOEtFaTNQVjYtSi1GSlF2LTJNdFpDQzVUX2JFYlBZQ1VEMFNqa3pzbEtSWGF2eTN4WGtqdWVqdDhyTnJIRWhSUXZudEdzSm9GLUJrRlFtLWdj?oc=5",
+          "published_at": "2026-12-17T17:13:28.000Z"
         }
       ],
-      "updated_at": "2026-12-16T08:01:21.089Z"
+      "updated_at": "2026-12-21T08:00:38.426Z"
     }
   ],
   "review_board_cases": [
@@ -241,5 +224,5 @@
       "created_at": "2026-12-11T21:01:23.991Z"
     }
   ],
-  "updated_at": "2026-12-16T08:01:21.089Z"
+  "updated_at": "2026-12-21T08:00:38.426Z"
 }

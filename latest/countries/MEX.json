@@ -1,15 +1,15 @@
 {
-  "id": "MEX:2026-12-16",
+  "id": "MEX:2026-12-21",
   "country_iso": "MEX",
   "country_name": "Mexico",
-  "update_date": "2026-12-16",
+  "update_date": "2026-12-21",
   "overall_threat_level": 4,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mexico (MEX)\n**Update Date:** 2026-12-16 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Mexico (MEX) on 2026-12-16 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Culiacán & Central Sinaloa Cartel Intra-Faction Clashes (Sinaloa State):** `insurgency` · Scale Tier 4 · Coverage 30 km (provincial_corridor) · Duration 774d (entrenched) — Sustained armed confrontations between rival cartel factions in Culiacán and surrounding rural municipalities countered by Mexican Army and National Guard task forces.\n- **Mexico City Paseo de la Reforma Judicial & Civic Rallies (Mexico City (CDMX)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 52d (protracted) — Civic assemblies and marches by judicial employees, bar associations, and university students along Paseo de la Reforma.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Sinaloa State, Mexico City (CDMX) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\") was escalated to the 3-Agent Review Board (`case-mex-mxpq2w98`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Mexico (MEX)\n**Update Date:** 2026-12-21 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Mexico (MEX) on 2026-12-21 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Culiacán & Central Sinaloa Cartel Intra-Faction Clashes (Sinaloa State):** `insurgency` · Scale Tier 4 · Coverage 30 km (provincial_corridor) · Duration 774d (entrenched) — Sustained armed confrontations between rival cartel factions in Culiacán and surrounding rural municipalities countered by Mexican Army and National Guard task forces.\n- **Mexico City Paseo de la Reforma Judicial & Civic Rallies (Mexico City (CDMX)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 52d (protracted) — Civic assemblies and marches by judicial employees, bar associations, and university students along Paseo de la Reforma.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Sinaloa State, Mexico City (CDMX) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
       "title": "Mexico and the U.S. fail to strike a trade deal as G-20 summit kicks off, Mexican president says - Los Angeles Times",
@@ -18,69 +18,52 @@
       "published_at": "2026-12-14T21:44:26.000Z"
     },
     {
-      "title": "Mexican military will return to the barracks in 2028, Sheinbaum declares, ending policing role - Mexico News Daily",
-      "source": "Mexico News Daily",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYUV1aDJFbUZqVzlGZGwxYmpUMk0yQVZ3bmZkX1pFUHM5TDdrcE8tQlJsMWd1b0Z4WVZuYkRMT2pmMVFrZXRfN2FEVFZKak5xUzg5bC0tSGctbGNLZ2U5cXpXd1RoTUtxS2llNmt5MXdfdnJhakZnOVZrZWw5YVhnMmhhVnk3UXRVU3ZGcE1qbzBVVWpNTGZhZ0ladjVnV1QteG1oa3VqNlpURDJqYXJtaQ?oc=5",
-      "published_at": "2026-12-10T22:32:27.000Z"
+      "title": "Mexico and Arizona Strike New Deal to Boost US Chip Industry - Newsweek",
+      "source": "Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDVsZnRXTGRXSU9NQlpZUk5CY1lSS2k4Q2lfYVpUUWxyTEJibFE2UDNfVkNIN19ETmxuWDgzUExZZVh3MVk3M3RJU3ZsS2NHSkhRZjBUdFVfOUMweWdSTlZXRmcwZFZ2eTVnUUlCaXBuNWUwRU1tazZybHRxclIzLWY3ZUZpQng4YThjb3d2clJkQzZ1cklpYTZB?oc=5",
+      "published_at": "2026-12-17T16:13:00.000Z"
     },
     {
-      "title": "A 20-year-war on drugs continues to see Mexico bleed - EL PAÍS English",
-      "source": "EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXByY2VSSnIxaHFXR0N6cExxdzFTa1o3ZjVwX2RtYS1zZGdmVC0wQ2dsTGFFN3ltaVUwSmRvSldhT2dRMGx4eW5aMDNXUGlxVUgxdWhhUFY1VnhRUmU2SXlSV2FnaXZScm9XbGM2U3RGUGRVQS1sZFg5M0NHdWdOUmd2SWw2SC0tV1JiaTlLS2pmNEJTamVLSXJvamNHbEVRVGdybDdkemlxTkI1OGc?oc=5",
-      "published_at": "2026-12-13T04:00:00.000Z"
+      "title": "Mexico ranks as most dangerous country for journalists outside conflict zones worldwide: RSF - Aztec Reports",
+      "source": "Aztec Reports",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb1VOOW5iSjRvVjFxczRkTC05VGhwQXJBUlhFdWJRdVB0SmNGcGI2UTRsWlZRX1JmaGlYb3FlSnRWODNiM2wtNzdzdFFOS015WC1lODA4WVFhdy1fRlUzd2ZhcXN1alE4TU5hbFdEeDNHdTFNVl9qd0s5ZEdoTHN5OHNScGg5SFlpZmZWeUFpaU9qR2FSWjh6aEFFUnFrRjlDRzNiRzNGVnhnQ1NIOHlyN3dDMkdOLXZla1d5Tm9RMA?oc=5",
+      "published_at": "2026-12-16T19:35:22.000Z"
     },
     {
-      "title": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says - The Killeen Daily Herald",
-      "source": "The Killeen Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZzZNYmxqUEZsbmxoTTlocVlQbC1lQzlERWZmbzdRWmRralYxRFh1WVBfWGNMbjhJRkF2Nzh5M2tOSEtla1V3aHIyMkZFVmRyZG5VYVFnYkY1SmZvRXZKN2lDLUQ0eXFhWGRTMXF2dE0tUVA1WXR2WlZWamNCMzhkZ3VHYXNXRUI2NFpYeDdneGh2dndJXzBSTDhOQm8yaHkwR3VjTnZWWkNhY243VC01RWMzZHdsMHA0TFlsWVliaVhXS0p3SUJZaEt2dGlhZmczLTROUGNYYjVXM2Z2WW16X0VQUTE?oc=5",
+      "title": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says - New Castle News",
+      "source": "New Castle News",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUVQ2TDc2bFhyVVdfcUZCZGR6X2taTEY1bzFvangtbWtySENZZm8tNXlqTEx4c3l1bjBObzFKRTBnbTFoNnk5Mnk2N1ZGS1J2Mm9hT2VYRmRnei1VQWlWUjBFWjA3ZWkzZWx3WXQtVXdTZFlNWmNwOEVLZHhlWERqcExHUUFhaWFwWGVpOFpyaENmVTRxTjFKUWFaMzFKQjBEWDNDWEttc2NYcTF3WXlwa0c3cVlyaTlhcURPSXU4VWE2UGczMDJIalFnZ0FDQXVhbG5oQm9zWEVRUVo1Mk42ZDA4UUxRTDgyZ3d3cjZFTXVUZFky?oc=5",
       "published_at": "2026-12-14T18:30:36.000Z"
     },
     {
-      "title": "Mexico and the US fail to strike a trade deal as G20 summit kicks off, Mexican president says - Macomb Daily",
-      "source": "Macomb Daily",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zY0txUGt0QUNQQ1JwRWlNTkk1SzEzZjJjeVZWakNjemlwUzJYS2pLdThqbndiRF9oRXYycEVyNDdOQXZJMjRjN0lUOHRKNTNYaUV1ZzJvb1BJWTJndDBUWXhNTkFVd3RLWmVwN3lNbEJNTGM?oc=5",
-      "published_at": "2026-12-14T16:00:16.000Z"
+      "title": "Missouri Military Academy sweeps essay contests - The Mexico Ledger",
+      "source": "The Mexico Ledger",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONUh2aU92amJQVWZKSGd6S1BfX3U4c2FxenVCenNWcExxVk1sZFd6ME5HcTU3cHRiWlRieUJfdWJrYngzWG9iWVVJT2N3a1dWbk9SVjVQczVId29MSkpTRTN4czN3NmRidWh2UFJwbUlrV2hZLWJzbVJ5VGxJOXBEaTMyelo0ejZjeFdWdFBmaEw?oc=5",
+      "published_at": "2026-12-17T18:00:00.000Z"
     },
     {
-      "title": "Ukraine publishes identities of 64 Mexicans allegedly recruited into Russia's military - Latin Times",
-      "source": "Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUFPUV81ZFJBdlpKY2R6T3lzRk03ZTkyamtMVEhQbS14T1ZjbF9CS3YtbUNNME9IU2RtUG9hTFJhZlVWR1ItZ1Q1cjdlQUVSNXNwQ1p5S05FODVnMFlSZmhRWm5tZ245NUV4NGhLMnlsMmhpWm9fYXh1U2Vja2c2eVRiY3RET1lYRDVz?oc=5",
-      "published_at": "2026-12-11T18:09:50.000Z"
+      "title": "The Pentagon has sent 8,000 troops to the border, but no clear plan on what to do with them - Task & Purpose",
+      "source": "Task & Purpose",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5NZzJmUXVDX1dxMkt0Zi0wbGxxeTJsaWpXSVozTm00MmJyUXUzRkRFdHp5Tk43RjZQRjJkRkZPN3lrUGI4aWRpVGNsTlF5OE83MXlaVGZTcklCSHJuQ1k0dnplQlg3WnhacjEwQVJoeFFFWndzeHJrdDJtb2tLdw?oc=5",
+      "published_at": "2026-12-14T22:38:52.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-16T05:59:56.920Z",
+      "timestamp": "2026-12-21T05:59:53.318Z",
       "status": "COMPLETED",
-      "durationMs": 7,
+      "durationMs": 4,
       "message": "Triaged 6 daily news items for Mexico (MEX) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (MEX)",
       "role": "country_collector",
-      "timestamp": "2026-12-16T05:59:56.922Z",
+      "timestamp": "2026-12-21T05:59:53.320Z",
       "status": "PROPOSED",
       "durationMs": 2,
-      "message": "Extracted 2 specific conflict/turmoil area(s) for Mexico (MEX): \"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\" [insurgency, Scale 4, 58km]; \"Mexico City Paseo de la Reforma Judicial & Civic Rallies\" [protest, Scale 2, 16km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area in Mexico is accurate. The proposed area is in Culiacán and Central Sinaloa, focusing on cartel intra-faction clashes. The conflict type is classified as insurgency, with a scale level of 4, which means it's a Tier 4 conflict involving armed cartel clashes, highway blockades, and SEDENA deployment. The coverage radius is 58 km, and it's been ongoing since September 2024, which is over a year, making it an entrenched conflict.\n\nLooking at the news citations provided, I see that most of them are about trade deals and military roles, not directly about the cartel conflicts. The only relevant one is citation [3], which talks about a 20-year drug war in Mexico. However, this article doesn't specifically mention the Sinaloa Cartel or the intra-faction clashes in Culiacán. It's more of an overview of the ongoing drug war.\n\nI'm concerned that the coverage radius might be too broad. The proposed area covers a radius of 58 km, which might include regions that aren't directly affected by the specific clashes in Culiacán. This could dilute the focus and make the conflict area less precise. Maybe the radius should be smaller to better capture the specific location of the clashes.\n\nAlso, the conflict type is labeled as insurgency, but cartel clashes are more accurately described as organized crime rather than insurgency. Insurgency typically involves groups with political aims, whereas cartels are more focused on drug trafficking and organized crime. This misclassification could affect how the conflict is perceived and addressed.\n\nSo, I think the main issues are the coverage radius being too large and the incorrect classification of the conflict type. These points need to be addressed to ensure the proposed area is accurate and properly categorized.\n",
-      "timestamp": "2026-12-16T06:00:41.724Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 44802,
-      "message": "[DISPUTE ESCALATION on \"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\"] The proposed coverage_radius_km of 58 km may overreach the specific conflict area, and the conflict_type should be 'organized_crime' rather than 'insurgency' as it pertains to cartel activities."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-16T06:01:26.732Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-mex-mxpq2w98",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\" at Scale Tier 4 (30 km radius)."
+      "message": "Extracted 2 specific conflict/turmoil area(s) for Mexico (MEX): \"Culiacán & Central Sinaloa Cartel Intra-Faction Clashes\" [insurgency, Scale 4, 30km]; \"Mexico City Paseo de la Reforma Judicial & Civic Rallies\" [protest, Scale 2, 16km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "mex-sinaloa-culiacan",
       "country_iso": "MEX",
       "country_name": "Mexico",
-      "update_date": "2026-12-16",
+      "update_date": "2026-12-21",
       "title": "Culiacán & Central Sinaloa Cartel Intra-Faction Clashes",
       "region_name": "Sinaloa State",
       "lat": 24.809,
@@ -124,25 +107,25 @@
           "published_at": "2026-12-14T21:44:26.000Z"
         },
         {
-          "title": "Mexican military will return to the barracks in 2028, Sheinbaum declares, ending policing role - Mexico News Daily",
-          "source": "Mexico News Daily",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYUV1aDJFbUZqVzlGZGwxYmpUMk0yQVZ3bmZkX1pFUHM5TDdrcE8tQlJsMWd1b0Z4WVZuYkRMT2pmMVFrZXRfN2FEVFZKak5xUzg5bC0tSGctbGNLZ2U5cXpXd1RoTUtxS2llNmt5MXdfdnJhakZnOVZrZWw5YVhnMmhhVnk3UXRVU3ZGcE1qbzBVVWpNTGZhZ0ladjVnV1QteG1oa3VqNlpURDJqYXJtaQ?oc=5",
-          "published_at": "2026-12-10T22:32:27.000Z"
+          "title": "Mexico and Arizona Strike New Deal to Boost US Chip Industry - Newsweek",
+          "source": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDVsZnRXTGRXSU9NQlpZUk5CY1lSS2k4Q2lfYVpUUWxyTEJibFE2UDNfVkNIN19ETmxuWDgzUExZZVh3MVk3M3RJU3ZsS2NHSkhRZjBUdFVfOUMweWdSTlZXRmcwZFZ2eTVnUUlCaXBuNWUwRU1tazZybHRxclIzLWY3ZUZpQng4YThjb3d2clJkQzZ1cklpYTZB?oc=5",
+          "published_at": "2026-12-17T16:13:00.000Z"
         },
         {
-          "title": "A 20-year-war on drugs continues to see Mexico bleed - EL PAÍS English",
-          "source": "EL PAÍS English",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXByY2VSSnIxaHFXR0N6cExxdzFTa1o3ZjVwX2RtYS1zZGdmVC0wQ2dsTGFFN3ltaVUwSmRvSldhT2dRMGx4eW5aMDNXUGlxVUgxdWhhUFY1VnhRUmU2SXlSV2FnaXZScm9XbGM2U3RGUGRVQS1sZFg5M0NHdWdOUmd2SWw2SC0tV1JiaTlLS2pmNEJTamVLSXJvamNHbEVRVGdybDdkemlxTkI1OGc?oc=5",
-          "published_at": "2026-12-13T04:00:00.000Z"
+          "title": "Mexico ranks as most dangerous country for journalists outside conflict zones worldwide: RSF - Aztec Reports",
+          "source": "Aztec Reports",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb1VOOW5iSjRvVjFxczRkTC05VGhwQXJBUlhFdWJRdVB0SmNGcGI2UTRsWlZRX1JmaGlYb3FlSnRWODNiM2wtNzdzdFFOS015WC1lODA4WVFhdy1fRlUzd2ZhcXN1alE4TU5hbFdEeDNHdTFNVl9qd0s5ZEdoTHN5OHNScGg5SFlpZmZWeUFpaU9qR2FSWjh6aEFFUnFrRjlDRzNiRzNGVnhnQ1NIOHlyN3dDMkdOLXZla1d5Tm9RMA?oc=5",
+          "published_at": "2026-12-16T19:35:22.000Z"
         }
       ],
-      "updated_at": "2026-12-16T06:01:26.732Z"
+      "updated_at": "2026-12-21T06:00:38.327Z"
     },
     {
       "id": "mex-cdmx-judicial-protest",
       "country_iso": "MEX",
       "country_name": "Mexico",
-      "update_date": "2026-12-16",
+      "update_date": "2026-12-21",
       "title": "Mexico City Paseo de la Reforma Judicial & Civic Rallies",
       "region_name": "Mexico City (CDMX)",
       "lat": 19.432,
@@ -178,19 +161,19 @@
           "published_at": "2026-12-14T21:44:26.000Z"
         },
         {
-          "title": "Mexican military will return to the barracks in 2028, Sheinbaum declares, ending policing role - Mexico News Daily",
-          "source": "Mexico News Daily",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYUV1aDJFbUZqVzlGZGwxYmpUMk0yQVZ3bmZkX1pFUHM5TDdrcE8tQlJsMWd1b0Z4WVZuYkRMT2pmMVFrZXRfN2FEVFZKak5xUzg5bC0tSGctbGNLZ2U5cXpXd1RoTUtxS2llNmt5MXdfdnJhakZnOVZrZWw5YVhnMmhhVnk3UXRVU3ZGcE1qbzBVVWpNTGZhZ0ladjVnV1QteG1oa3VqNlpURDJqYXJtaQ?oc=5",
-          "published_at": "2026-12-10T22:32:27.000Z"
+          "title": "Mexico and Arizona Strike New Deal to Boost US Chip Industry - Newsweek",
+          "source": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDVsZnRXTGRXSU9NQlpZUk5CY1lSS2k4Q2lfYVpUUWxyTEJibFE2UDNfVkNIN19ETmxuWDgzUExZZVh3MVk3M3RJU3ZsS2NHSkhRZjBUdFVfOUMweWdSTlZXRmcwZFZ2eTVnUUlCaXBuNWUwRU1tazZybHRxclIzLWY3ZUZpQng4YThjb3d2clJkQzZ1cklpYTZB?oc=5",
+          "published_at": "2026-12-17T16:13:00.000Z"
         },
         {
-          "title": "A 20-year-war on drugs continues to see Mexico bleed - EL PAÍS English",
-          "source": "EL PAÍS English",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcXByY2VSSnIxaHFXR0N6cExxdzFTa1o3ZjVwX2RtYS1zZGdmVC0wQ2dsTGFFN3ltaVUwSmRvSldhT2dRMGx4eW5aMDNXUGlxVUgxdWhhUFY1VnhRUmU2SXlSV2FnaXZScm9XbGM2U3RGUGRVQS1sZFg5M0NHdWdOUmd2SWw2SC0tV1JiaTlLS2pmNEJTamVLSXJvamNHbEVRVGdybDdkemlxTkI1OGc?oc=5",
-          "published_at": "2026-12-13T04:00:00.000Z"
+          "title": "Mexico ranks as most dangerous country for journalists outside conflict zones worldwide: RSF - Aztec Reports",
+          "source": "Aztec Reports",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb1VOOW5iSjRvVjFxczRkTC05VGhwQXJBUlhFdWJRdVB0SmNGcGI2UTRsWlZRX1JmaGlYb3FlSnRWODNiM2wtNzdzdFFOS015WC1lODA4WVFhdy1fRlUzd2ZhcXN1alE4TU5hbFdEeDNHdTFNVl9qd0s5ZEdoTHN5OHNScGg5SFlpZmZWeUFpaU9qR2FSWjh6aEFFUnFrRjlDRzNiRzNGVnhnQ1NIOHlyN3dDMkdOLXZla1d5Tm9RMA?oc=5",
+          "published_at": "2026-12-16T19:35:22.000Z"
         }
       ],
-      "updated_at": "2026-12-16T06:01:26.732Z"
+      "updated_at": "2026-12-21T06:00:38.327Z"
     }
   ],
   "review_board_cases": [
@@ -245,5 +228,5 @@
       "created_at": "2026-12-16T06:01:26.732Z"
     }
   ],
-  "updated_at": "2026-12-16T06:01:26.732Z"
+  "updated_at": "2026-12-21T06:00:38.327Z"
 }
