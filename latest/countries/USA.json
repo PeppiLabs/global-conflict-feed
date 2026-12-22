@@ -1,86 +1,69 @@
 {
-  "id": "USA:2026-12-17",
+  "id": "USA:2026-12-22",
   "country_iso": "USA",
   "country_name": "United States",
-  "update_date": "2026-12-17",
+  "update_date": "2026-12-22",
   "overall_threat_level": 2,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: United States (USA)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for United States (USA) on 2026-12-17 analyzed 6 live news sources and verified 4 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Pacific Northwest Industrial Strike & Urban Protest Corridor (Puget Sound / Portland Metro (WA/OR)):** `protest` · Scale Tier 1 · Coverage 50 km (metro_zone) · Duration 39d (protracted) — Sustained industrial and healthcare labor picket lines in the Puget Sound corridor alongside recurring activist demonstrations in Seattle and Portland.\n- **Los Angeles Metro Labor Strikes & Civic Rallies (Los Angeles County (CA)):** `protest` · Scale Tier 2 · Coverage 24 km (metro_zone) · Duration 23d (acute) — Coordinated service-sector, university, and logistics worker picket lines paired with downtown civic demonstrations near Los Angeles City Hall.\n- **New York City Midtown & Campus Civic Demonstrations (New York Metropolitan Area (NY)):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 9d (acute) — Coalition street marches, housing/labor rallies, and university campus demonstrations across Manhattan and Brooklyn monitored by NYPD Strategic Response units.\n- **Washington D.C. National Mall & Capitol Hill Demonstrations (District of Columbia (DC)):** `protest` · Scale Tier 2 · Coverage 15 km (point_city) · Duration 5d (flash) — National advocacy rallies, foreign-policy demonstrations, and congressional office sit-ins along Pennsylvania Avenue and the National Mall.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Puget Sound / Portland Metro (WA/OR), Los Angeles County (CA), New York Metropolitan Area (NY), District of Columbia (DC) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Pacific Northwest Industrial Strike & Urban Protest Corridor\") was escalated to the 3-Agent Review Board (`case-usa-mxrot60p`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: United States (USA)\n**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for United States (USA) on 2026-12-22 analyzed 6 live news sources and verified 4 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Los Angeles Metro Labor Strikes & Civic Rallies (Los Angeles County (CA)):** `protest` · Scale Tier 2 · Coverage 24 km (metro_zone) · Duration 23d (acute) — Coordinated service-sector, university, and logistics worker picket lines paired with downtown civic demonstrations near Los Angeles City Hall.\n- **New York City Midtown & Campus Civic Demonstrations (New York Metropolitan Area (NY)):** `protest` · Scale Tier 2 · Coverage 18 km (point_city) · Duration 9d (acute) — Coalition street marches, housing/labor rallies, and university campus demonstrations across Manhattan and Brooklyn monitored by NYPD Strategic Response units.\n- **Washington D.C. National Mall & Capitol Hill Demonstrations (District of Columbia (DC)):** `protest` · Scale Tier 2 · Coverage 15 km (point_city) · Duration 5d (flash) — National advocacy rallies, foreign-policy demonstrations, and congressional office sit-ins along Pennsylvania Avenue and the National Mall.\n- **Pacific Northwest Industrial Strike & Urban Protest Corridor (Puget Sound / Portland Metro (WA/OR)):** `protest` · Scale Tier 1 · Coverage 50 km (metro_zone) · Duration 39d (protracted) — Sustained industrial and healthcare labor picket lines in the Puget Sound corridor alongside recurring activist demonstrations in Seattle and Portland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Los Angeles County (CA), New York Metropolitan Area (NY), District of Columbia (DC), Puget Sound / Portland Metro (WA/OR) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 4,
   "verified_count": 4,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Protesters in the United States denounce Trump, ICE, and data centers - ACLED",
-      "source": "ACLED",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDZQbGtyaTd3OWFNX1BaM3dZNXRHQmlwZUhqQmY2YS14NlF1UFJSSzlKMmh4dVZteWJxM05JZWhzNzRZQ1Q0QlFEQTVIT3BOR0JlMkdkZ1hMdnBrczdjSkJVSjRUN1MtUEw4S2pUV1BHTHRqSEMzVjIwdVVIV3Q3NUdTRUd6dFlwVGVQLTBPYXlBSHc?oc=5",
-      "published_at": "2026-12-14T00:36:11.000Z"
-    },
-    {
-      "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera - navy.mil",
-      "source": "navy.mil",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-      "published_at": "2026-12-16T02:13:53.000Z"
-    },
-    {
-      "title": "September 2019 Bid-Protest Roundup - Legal 500",
+      "title": "Annual GAO Bid Protest Statistics: Filings Down, But Relief Rate Steady - Legal 500",
       "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFmTXViQVc3VFppX2VXTW8yNGZIWU9BRjROOWlKUWYtT0l4Q3pDQi1TQ3VLdUN4X1RlcDFrYjIwWl9zTGpwNXE3bENxdW5NUGlLV2tpbHVQMUlVZk5yWlhUaEF6bUtYZktXRDlCYThSblZJa25WMTdJTWlxZEY0akZMQzRCaFU1aGd0dWg5QTA5M3pKZnpTbjZmVVM1ZU82R3FXRXhudC1Xd3paTkpRTg?oc=5",
-      "published_at": "2026-12-13T20:14:29.000Z"
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHZHdWkzTW1hcXA0V1p0TDktVi1BS00yOUpxd1lqcXRBcU5Gem5JTWVhbjJOd2FSYU5CYkwyM2MtU1F0TnVfc3kwTExwVkRHTUpkZVYwc0IwQ2haWVFsRk9BMWctZEtldktoZVhRRzZZY29LZmM5MTlsTU9BWEhhNHVhWkN5VGRvUTgzenNDTWlPQjVoODlIU19MMWtPRV9VeTd5UFJxYThDaG5SMzBHemxodjB0X1djaV9rdGF1aUE2Y19zNExQY0kzSlpUUXBhYU9vTnJkTXBNTEV0N0tr?oc=5",
+      "published_at": "2026-12-18T11:18:38.000Z"
     },
     {
-      "title": "Reyes Beverage Group TeamstersUnanimously Authorize Strike - International Brotherhood of Teamsters",
-      "source": "International Brotherhood of Teamsters",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVDdpUVVZWEV0RGdtN0pSdFJVSVBPT0VZYXlsa1NuQ3h3U1ozVmJRODVXZGxvMmk0bUphaVdBdC1CRFVHQVVrazBxSFpPa28wb2VHdGRGLXJBaUxMM0luR21ZaEJFNzgzamcydjF4SHFMeDYtY0w2TFFWYS0xcWxCVG54cmVVd193enJPSi1yWVRJQQ?oc=5",
-      "published_at": "2026-12-10T16:46:12.000Z"
+      "title": "How did the PATCO strike affect labor relations in the United States? - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTFkSWlraVdPbXpEX2tuTGVpdm5yOFFiX2Y4WWNOb0UtLXZZSDdxcUIzWFBERFpzUWFOeXozY2dYdzg4RVZsd1lkeTNPQzRrbE1DWTFIcjAtQU9DZ2VnWHVmVlp5VUI4eGdwSGZ4MWs0d0lhRGl3QmpsYnppYXhZcUJERTVHOS00UGR6TUhjWHNpY2YyY0JfZXhPSTk3eVNqS2hneXhQdDE?oc=5",
+      "published_at": "2026-12-19T15:58:14.000Z"
     },
     {
-      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway - NPR",
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRmdCLU1ZQm83WW02UGN5Y0JDT09QNjR5UDk2ZVBUaU91Rk9tZ1JYLV8zNFUzVVVwNkFuVC1pLS03cFFZWDBoaHhVQ0stQ2VlNk5oWmVuUDV6Ty1GdDVYSmRTRWlTLTd2S1lsOWRvZTJlN1dzejFB?oc=5",
-      "published_at": "2026-12-12T18:21:24.000Z"
+      "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
+      "published_at": "2026-12-18T07:36:55.000Z"
     },
     {
-      "title": "Civil Unrest Index - ACLED",
-      "source": "ACLED",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYllPaW96dVlnaHgyeENpN014ZkVjQjdzc3MxUmM2MlJPTWdIS3p0X3NSdGI2Wk5jUDRqOVZ1cjhBQ0Q0NGpqUlhEYzBCX2MxY3U4TEVTZWNhOHc?oc=5",
-      "published_at": "2026-12-14T00:14:57.000Z"
+      "title": "Latin America’s strike wave and the record fortunes of the billionaires - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KMEtXb2ZZTjY4RlpNRnNsTHZSQnRvbzdvUDk2VHRFNkR1ZHplcHNiN1RUN3lrYjM3S29GVTRtNmJXWUZ4ZV90b09oX0tFMlZZcWd0OThfRkFmb1cxM0NaREw4UDJfTVhD?oc=5",
+      "published_at": "2026-12-16T04:22:38.000Z"
+    },
+    {
+      "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+      "published_at": "2026-12-22T07:20:54.000Z"
+    },
+    {
+      "title": "Nike France employees plan to strike again on Saturday - FashionNetwork France",
+      "source": "FashionNetwork France",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmhpRWpXc1IyZnhkREtBWDJ5aGZCbkptUnJDTFNWeTQteGRUUmZreG5KbkJ6NnF1VVgzUHRWZG1HUW5mU3pMQlBPQXV3UlFOYno5XzVhZTBIdzN0MkVMSWFSNWM0MkZhQmdxYVVma0NjS2Uwd2FGUVFtQnlIT2xVMDJ2Z21PRkQ5Z2Y0R3pLdS1sb2MxaUJxQzJmRHJDS2Zuc19qcw?oc=5",
+      "published_at": "2026-12-17T23:06:04.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-17T14:59:55.810Z",
+      "timestamp": "2026-12-22T13:29:52.522Z",
       "status": "COMPLETED",
-      "durationMs": 11,
+      "durationMs": 5,
       "message": "Triaged 6 daily news items for United States (USA) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (USA)",
       "role": "country_collector",
-      "timestamp": "2026-12-17T14:59:55.816Z",
+      "timestamp": "2026-12-22T13:29:52.524Z",
       "status": "PROPOSED",
-      "durationMs": 4,
-      "message": "Extracted 4 specific conflict/turmoil area(s) for United States (USA): \"Pacific Northwest Industrial Strike & Urban Protest Corridor\" [protest, Scale 2, 200km]; \"Los Angeles Metro Labor Strikes & Civic Rallies\" [protest, Scale 2, 24km]; \"New York City Midtown & Campus Civic Demonstrations\" [protest, Scale 2, 18km]; \"Washington D.C. National Mall & Capitol Hill Demonstrations\" [protest, Scale 2, 15km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for the Pacific Northwest in the United States is accurate. The proposed area is labeled as a \"protest\" type conflict with a scale level of 2, covering a metropolitan zone with a radius of 200 km. The duration is listed as protracted, lasting 39 days. The key actors are industrial and healthcare labor unions, along with activist coalitions.\n\nLooking at the news citations provided, I see that citation [4] mentions the Teamsters authorizing a strike, which aligns with the proposed area's focus on labor unions. However, the other citations don't seem to directly support the protest aspect in the same region. For example, citation [2] is about a naval strike group returning, which is a military action, not a protest. Citation [3] talks about bid-protests in 2019, which is a different context and not the same as the current situation. Citation [5] is about honoring a chef killed in NYC, which doesn't relate to the Pacific Northwest protests.\n\nI'm concerned that the proposed area might be conflating different types of conflicts. The Teamsters strike is a labor issue, but the other news doesn't back up the broader protest activity in the same region. This makes me think that the scale level might be too high. Scale level 2 is for industrial union picket lines and urban demonstrations, but if the evidence doesn't show widespread protests, maybe it should be scaled down.\n\nAlso, the coverage radius of 200 km seems too large for a metropolitan zone. Typically, a metropolitan area might be covered within a smaller radius, say 50 km, to accurately capture the local protests and strikes without including unrelated areas.\n\nSo, I think the main issues are the scale level being too high and the coverage radius being too broad. These factors might be leading to overestimating the conflict area. The conflict type should probably remain as \"protest,\" but the scale and geographic coverage need adjustment to better reflect the actual events supported by the news citations.\n",
-      "timestamp": "2026-12-17T15:00:40.552Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 44736,
-      "message": "[DISPUTE ESCALATION on \"Pacific Northwest Industrial Strike & Urban Protest Corridor\"] The news citations primarily reference labor strikes and unrelated military actions, not widespread protests in the specified region. The scale_level of 2 and coverage_radius_km of 200 km may overstate the conflict's scope, as supported evidence does not indicate such extensive protest activity."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-17T15:01:25.561Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-usa-mxrot60p",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Pacific Northwest Industrial Strike & Urban Protest Corridor\" at Scale Tier 1 (50 km radius)."
+      "durationMs": 2,
+      "message": "Extracted 4 specific conflict/turmoil area(s) for United States (USA): \"Los Angeles Metro Labor Strikes & Civic Rallies\" [protest, Scale 2, 24km]; \"New York City Midtown & Campus Civic Demonstrations\" [protest, Scale 2, 18km]; \"Washington D.C. National Mall & Capitol Hill Demonstrations\" [protest, Scale 2, 15km]; \"Pacific Northwest Industrial Strike & Urban Protest Corridor\" [protest, Scale 1, 50km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "usa-la-labor-protest",
       "country_iso": "USA",
       "country_name": "United States",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Los Angeles Metro Labor Strikes & Civic Rallies",
       "region_name": "Los Angeles County (CA)",
       "lat": 34.052,
@@ -119,31 +102,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Protesters in the United States denounce Trump, ICE, and data centers - ACLED",
-          "source": "ACLED",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDZQbGtyaTd3OWFNX1BaM3dZNXRHQmlwZUhqQmY2YS14NlF1UFJSSzlKMmh4dVZteWJxM05JZWhzNzRZQ1Q0QlFEQTVIT3BOR0JlMkdkZ1hMdnBrczdjSkJVSjRUN1MtUEw4S2pUV1BHTHRqSEMzVjIwdVVIV3Q3NUdTRUd6dFlwVGVQLTBPYXlBSHc?oc=5",
-          "published_at": "2026-12-14T00:36:11.000Z"
-        },
-        {
-          "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera - navy.mil",
-          "source": "navy.mil",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-          "published_at": "2026-12-16T02:13:53.000Z"
-        },
-        {
-          "title": "September 2019 Bid-Protest Roundup - Legal 500",
+          "title": "Annual GAO Bid Protest Statistics: Filings Down, But Relief Rate Steady - Legal 500",
           "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFmTXViQVc3VFppX2VXTW8yNGZIWU9BRjROOWlKUWYtT0l4Q3pDQi1TQ3VLdUN4X1RlcDFrYjIwWl9zTGpwNXE3bENxdW5NUGlLV2tpbHVQMUlVZk5yWlhUaEF6bUtYZktXRDlCYThSblZJa25WMTdJTWlxZEY0akZMQzRCaFU1aGd0dWg5QTA5M3pKZnpTbjZmVVM1ZU82R3FXRXhudC1Xd3paTkpRTg?oc=5",
-          "published_at": "2026-12-13T20:14:29.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHZHdWkzTW1hcXA0V1p0TDktVi1BS00yOUpxd1lqcXRBcU5Gem5JTWVhbjJOd2FSYU5CYkwyM2MtU1F0TnVfc3kwTExwVkRHTUpkZVYwc0IwQ2haWVFsRk9BMWctZEtldktoZVhRRzZZY29LZmM5MTlsTU9BWEhhNHVhWkN5VGRvUTgzenNDTWlPQjVoODlIU19MMWtPRV9VeTd5UFJxYThDaG5SMzBHemxodjB0X1djaV9rdGF1aUE2Y19zNExQY0kzSlpUUXBhYU9vTnJkTXBNTEV0N0tr?oc=5",
+          "published_at": "2026-12-18T11:18:38.000Z"
+        },
+        {
+          "title": "How did the PATCO strike affect labor relations in the United States? - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTFkSWlraVdPbXpEX2tuTGVpdm5yOFFiX2Y4WWNOb0UtLXZZSDdxcUIzWFBERFpzUWFOeXozY2dYdzg4RVZsd1lkeTNPQzRrbE1DWTFIcjAtQU9DZ2VnWHVmVlp5VUI4eGdwSGZ4MWs0d0lhRGl3QmpsYnppYXhZcUJERTVHOS00UGR6TUhjWHNpY2YyY0JfZXhPSTk3eVNqS2hneXhQdDE?oc=5",
+          "published_at": "2026-12-19T15:58:14.000Z"
+        },
+        {
+          "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
+          "published_at": "2026-12-18T07:36:55.000Z"
         }
       ],
-      "updated_at": "2026-12-17T15:01:25.562Z"
+      "updated_at": "2026-12-22T13:30:37.534Z"
     },
     {
       "id": "usa-nyc-manhattan-protest",
       "country_iso": "USA",
       "country_name": "United States",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "New York City Midtown & Campus Civic Demonstrations",
       "region_name": "New York Metropolitan Area (NY)",
       "lat": 40.758,
@@ -174,31 +157,31 @@
       "review_case_id": "case-usa-nyc-01",
       "citations": [
         {
-          "title": "Protesters in the United States denounce Trump, ICE, and data centers - ACLED",
-          "source": "ACLED",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDZQbGtyaTd3OWFNX1BaM3dZNXRHQmlwZUhqQmY2YS14NlF1UFJSSzlKMmh4dVZteWJxM05JZWhzNzRZQ1Q0QlFEQTVIT3BOR0JlMkdkZ1hMdnBrczdjSkJVSjRUN1MtUEw4S2pUV1BHTHRqSEMzVjIwdVVIV3Q3NUdTRUd6dFlwVGVQLTBPYXlBSHc?oc=5",
-          "published_at": "2026-12-14T00:36:11.000Z"
-        },
-        {
-          "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera - navy.mil",
-          "source": "navy.mil",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-          "published_at": "2026-12-16T02:13:53.000Z"
-        },
-        {
-          "title": "September 2019 Bid-Protest Roundup - Legal 500",
+          "title": "Annual GAO Bid Protest Statistics: Filings Down, But Relief Rate Steady - Legal 500",
           "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFmTXViQVc3VFppX2VXTW8yNGZIWU9BRjROOWlKUWYtT0l4Q3pDQi1TQ3VLdUN4X1RlcDFrYjIwWl9zTGpwNXE3bENxdW5NUGlLV2tpbHVQMUlVZk5yWlhUaEF6bUtYZktXRDlCYThSblZJa25WMTdJTWlxZEY0akZMQzRCaFU1aGd0dWg5QTA5M3pKZnpTbjZmVVM1ZU82R3FXRXhudC1Xd3paTkpRTg?oc=5",
-          "published_at": "2026-12-13T20:14:29.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHZHdWkzTW1hcXA0V1p0TDktVi1BS00yOUpxd1lqcXRBcU5Gem5JTWVhbjJOd2FSYU5CYkwyM2MtU1F0TnVfc3kwTExwVkRHTUpkZVYwc0IwQ2haWVFsRk9BMWctZEtldktoZVhRRzZZY29LZmM5MTlsTU9BWEhhNHVhWkN5VGRvUTgzenNDTWlPQjVoODlIU19MMWtPRV9VeTd5UFJxYThDaG5SMzBHemxodjB0X1djaV9rdGF1aUE2Y19zNExQY0kzSlpUUXBhYU9vTnJkTXBNTEV0N0tr?oc=5",
+          "published_at": "2026-12-18T11:18:38.000Z"
+        },
+        {
+          "title": "How did the PATCO strike affect labor relations in the United States? - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTFkSWlraVdPbXpEX2tuTGVpdm5yOFFiX2Y4WWNOb0UtLXZZSDdxcUIzWFBERFpzUWFOeXozY2dYdzg4RVZsd1lkeTNPQzRrbE1DWTFIcjAtQU9DZ2VnWHVmVlp5VUI4eGdwSGZ4MWs0d0lhRGl3QmpsYnppYXhZcUJERTVHOS00UGR6TUhjWHNpY2YyY0JfZXhPSTk3eVNqS2hneXhQdDE?oc=5",
+          "published_at": "2026-12-19T15:58:14.000Z"
+        },
+        {
+          "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
+          "published_at": "2026-12-18T07:36:55.000Z"
         }
       ],
-      "updated_at": "2026-12-17T15:01:25.562Z"
+      "updated_at": "2026-12-22T13:30:37.534Z"
     },
     {
       "id": "usa-dc-capitol-rally",
       "country_iso": "USA",
       "country_name": "United States",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Washington D.C. National Mall & Capitol Hill Demonstrations",
       "region_name": "District of Columbia (DC)",
       "lat": 38.889,
@@ -229,31 +212,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "Protesters in the United States denounce Trump, ICE, and data centers - ACLED",
-          "source": "ACLED",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDZQbGtyaTd3OWFNX1BaM3dZNXRHQmlwZUhqQmY2YS14NlF1UFJSSzlKMmh4dVZteWJxM05JZWhzNzRZQ1Q0QlFEQTVIT3BOR0JlMkdkZ1hMdnBrczdjSkJVSjRUN1MtUEw4S2pUV1BHTHRqSEMzVjIwdVVIV3Q3NUdTRUd6dFlwVGVQLTBPYXlBSHc?oc=5",
-          "published_at": "2026-12-14T00:36:11.000Z"
-        },
-        {
-          "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera - navy.mil",
-          "source": "navy.mil",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-          "published_at": "2026-12-16T02:13:53.000Z"
-        },
-        {
-          "title": "September 2019 Bid-Protest Roundup - Legal 500",
+          "title": "Annual GAO Bid Protest Statistics: Filings Down, But Relief Rate Steady - Legal 500",
           "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFmTXViQVc3VFppX2VXTW8yNGZIWU9BRjROOWlKUWYtT0l4Q3pDQi1TQ3VLdUN4X1RlcDFrYjIwWl9zTGpwNXE3bENxdW5NUGlLV2tpbHVQMUlVZk5yWlhUaEF6bUtYZktXRDlCYThSblZJa25WMTdJTWlxZEY0akZMQzRCaFU1aGd0dWg5QTA5M3pKZnpTbjZmVVM1ZU82R3FXRXhudC1Xd3paTkpRTg?oc=5",
-          "published_at": "2026-12-13T20:14:29.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHZHdWkzTW1hcXA0V1p0TDktVi1BS00yOUpxd1lqcXRBcU5Gem5JTWVhbjJOd2FSYU5CYkwyM2MtU1F0TnVfc3kwTExwVkRHTUpkZVYwc0IwQ2haWVFsRk9BMWctZEtldktoZVhRRzZZY29LZmM5MTlsTU9BWEhhNHVhWkN5VGRvUTgzenNDTWlPQjVoODlIU19MMWtPRV9VeTd5UFJxYThDaG5SMzBHemxodjB0X1djaV9rdGF1aUE2Y19zNExQY0kzSlpUUXBhYU9vTnJkTXBNTEV0N0tr?oc=5",
+          "published_at": "2026-12-18T11:18:38.000Z"
+        },
+        {
+          "title": "How did the PATCO strike affect labor relations in the United States? - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTFkSWlraVdPbXpEX2tuTGVpdm5yOFFiX2Y4WWNOb0UtLXZZSDdxcUIzWFBERFpzUWFOeXozY2dYdzg4RVZsd1lkeTNPQzRrbE1DWTFIcjAtQU9DZ2VnWHVmVlp5VUI4eGdwSGZ4MWs0d0lhRGl3QmpsYnppYXhZcUJERTVHOS00UGR6TUhjWHNpY2YyY0JfZXhPSTk3eVNqS2hneXhQdDE?oc=5",
+          "published_at": "2026-12-19T15:58:14.000Z"
+        },
+        {
+          "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
+          "published_at": "2026-12-18T07:36:55.000Z"
         }
       ],
-      "updated_at": "2026-12-17T15:01:25.562Z"
+      "updated_at": "2026-12-22T13:30:37.534Z"
     },
     {
       "id": "usa-pnw-seattle-portland",
       "country_iso": "USA",
       "country_name": "United States",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Pacific Northwest Industrial Strike & Urban Protest Corridor",
       "region_name": "Puget Sound / Portland Metro (WA/OR)",
       "lat": 47.606,
@@ -278,30 +261,30 @@
         "Industrial & Healthcare Labor Unions",
         "Pacific Northwest Activist Coalitions"
       ],
-      "verification_status": "BOARD_MODIFIED",
-      "veracity_score": 0.94,
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
       "review_case_id": "case-usa-mxrot60p",
       "citations": [
         {
-          "title": "Protesters in the United States denounce Trump, ICE, and data centers - ACLED",
-          "source": "ACLED",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDZQbGtyaTd3OWFNX1BaM3dZNXRHQmlwZUhqQmY2YS14NlF1UFJSSzlKMmh4dVZteWJxM05JZWhzNzRZQ1Q0QlFEQTVIT3BOR0JlMkdkZ1hMdnBrczdjSkJVSjRUN1MtUEw4S2pUV1BHTHRqSEMzVjIwdVVIV3Q3NUdTRUd6dFlwVGVQLTBPYXlBSHc?oc=5",
-          "published_at": "2026-12-14T00:36:11.000Z"
-        },
-        {
-          "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera - navy.mil",
-          "source": "navy.mil",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-          "published_at": "2026-12-16T02:13:53.000Z"
-        },
-        {
-          "title": "September 2019 Bid-Protest Roundup - Legal 500",
+          "title": "Annual GAO Bid Protest Statistics: Filings Down, But Relief Rate Steady - Legal 500",
           "source": "Legal 500",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFmTXViQVc3VFppX2VXTW8yNGZIWU9BRjROOWlKUWYtT0l4Q3pDQi1TQ3VLdUN4X1RlcDFrYjIwWl9zTGpwNXE3bENxdW5NUGlLV2tpbHVQMUlVZk5yWlhUaEF6bUtYZktXRDlCYThSblZJa25WMTdJTWlxZEY0akZMQzRCaFU1aGd0dWg5QTA5M3pKZnpTbjZmVVM1ZU82R3FXRXhudC1Xd3paTkpRTg?oc=5",
-          "published_at": "2026-12-13T20:14:29.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHZHdWkzTW1hcXA0V1p0TDktVi1BS00yOUpxd1lqcXRBcU5Gem5JTWVhbjJOd2FSYU5CYkwyM2MtU1F0TnVfc3kwTExwVkRHTUpkZVYwc0IwQ2haWVFsRk9BMWctZEtldktoZVhRRzZZY29LZmM5MTlsTU9BWEhhNHVhWkN5VGRvUTgzenNDTWlPQjVoODlIU19MMWtPRV9VeTd5UFJxYThDaG5SMzBHemxodjB0X1djaV9rdGF1aUE2Y19zNExQY0kzSlpUUXBhYU9vTnJkTXBNTEV0N0tr?oc=5",
+          "published_at": "2026-12-18T11:18:38.000Z"
+        },
+        {
+          "title": "How did the PATCO strike affect labor relations in the United States? - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTFkSWlraVdPbXpEX2tuTGVpdm5yOFFiX2Y4WWNOb0UtLXZZSDdxcUIzWFBERFpzUWFOeXozY2dYdzg4RVZsd1lkeTNPQzRrbE1DWTFIcjAtQU9DZ2VnWHVmVlp5VUI4eGdwSGZ4MWs0d0lhRGl3QmpsYnppYXhZcUJERTVHOS00UGR6TUhjWHNpY2YyY0JfZXhPSTk3eVNqS2hneXhQdDE?oc=5",
+          "published_at": "2026-12-19T15:58:14.000Z"
+        },
+        {
+          "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
+          "published_at": "2026-12-18T07:36:55.000Z"
         }
       ],
-      "updated_at": "2026-12-17T15:01:25.562Z"
+      "updated_at": "2026-12-22T13:30:37.534Z"
     }
   ],
   "review_board_cases": [
@@ -452,5 +435,5 @@
       "created_at": "2026-10-24T17:18:23.392Z"
     }
   ],
-  "updated_at": "2026-12-17T15:01:25.562Z"
+  "updated_at": "2026-12-22T13:30:37.534Z"
 }

@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Israel & Palestinian Territories (ISR)
-**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
+**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Israel & Palestinian Territories (ISR) on 2026-12-17 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Israel & Palestinian Territories (ISR) on 2026-12-22 analyzed 6 live news sources and verified 3 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Humanitarian Crisis in Gaza (Gaza Strip):** `armed_conflict` · Scale Tier 3 · Coverage 200 km (provincial_corridor) · Duration 5d (acute) — The humanitarian crisis in Gaza has worsened, with the deaths of humanitarian workers and the toxic waste crisis threatening the health and survival of its inhabitants.

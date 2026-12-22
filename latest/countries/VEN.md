@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Venezuela (VEN)
-**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
+**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Venezuela (VEN) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Venezuela (VEN) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Caracas Metropolitan Political Turmoil & Civic Assemblies (Capital District / Miranda):** `political_crisis` · Scale Tier 3 · Coverage 50 km (metro_zone) · Duration 817d (entrenched) — Ongoing political standoff, judicial/electoral disputes, and civic rallies by university students, human rights groups, and public-sector unions in Caracas.

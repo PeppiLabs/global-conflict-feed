@@ -1,62 +1,69 @@
 {
-  "id": "TWN:2026-12-17",
+  "id": "TWN:2026-12-22",
   "country_iso": "TWN",
   "country_name": "Taiwan",
-  "update_date": "2026-12-17",
+  "update_date": "2026-12-22",
   "overall_threat_level": 3,
   "dominant_type": "border_tension",
   "dominant_type_label": "Border & Maritime Standoff",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Taiwan (TWN)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Taiwan (TWN) on 2026-12-17 analyzed 2 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff (Taiwan Strait & Southwest ADIZ):** `border_tension` · Scale Tier 3 · Coverage 95 km (provincial_corridor) · Duration 1541d (entrenched) — Grey-zone air and naval exercises across the Taiwan Strait median line closely monitored by ROC Armed Forces.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Taiwan Strait & Southwest ADIZ with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\") was escalated to the 3-Agent Review Board (`case-twn-mxrmqr2l`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Taiwan (TWN)\n**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Taiwan (TWN) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff (Taiwan Strait & Southwest ADIZ):** `border_tension` · Scale Tier 3 · Coverage 95 km (provincial_corridor) · Duration 1541d (entrenched) — Grey-zone air and naval exercises across the Taiwan Strait median line closely monitored by ROC Armed Forces.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Taiwan Strait & Southwest ADIZ with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Taiwan Conflict & Security Situation Update",
-      "source": "UN OCHA ReliefWeb",
-      "url": "https://reliefweb.int/updates?search=Taiwan",
-      "published_at": "2026-12-17T14:02:03.627Z"
+      "title": "US bid to deny Beijing element of surprise in Taiwan conflict stalls in Congress - South China Morning Post",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNS10TlpyMmdHYnhWVURZT0JHNXFFbXM3bGg3UF9GdDJWSHNfcmVUU0ZTZ0RLMjZQRTN3UEVnRjFUTVhLa2NFR3VIQ1JVZ09MS1pxRTQxNTFBQTNZbmlERWpJaEduSE5YRHM5Q0g4MEdhSWI2U3VKR2x2TUt2TmNSMFVRUXc3Y3diODczcGJvTGZlNHduLVFpbHNfZnFzLVZyMkp1UjB2cGtmWGs2QVRGWmx1U09FMVBDWmNqMnIxc0JIbGfSAcMBQVVfeXFMT3pLeWdGOXFNZXJVMGZITnZjQ0hRQjRGZXBOT1JYTm1NU25VdEVIRHVra2tOalFVdW5VbEpmb1UyeVFSM1R3UThnZGZxVlhUa1pSd1RQaVRzRFpoQWtzaHJ6ZWhzVDlPSHlFU0xhQk9tTEtFN1pGaGJrZ1pMZnMweEFFYjJTMEpBS292MVRZbWhWdm50VkJ3R0tfenlRZzY5c3hVWE9NM1pXWHZvWnV2TUpkTnJhWnRGZ2NFXzBuV01DdWln?oc=5",
+      "published_at": "2026-12-17T08:56:10.000Z"
     },
     {
-      "title": "Taiwan Regional Protest & Armed Event Monitor",
-      "source": "ACLED Conflict Watchlist",
-      "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-17T14:02:03.627Z"
+      "title": "In a Taiwan War, Would China Strike First in Space? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa3BrcHpsZUp6QjVzZFhTU0ZrdmJ2QXllLTUzYzZKWW9SY3JTMk1PWmNjRWtQRnp5ZUtTS2dqSmxZYXdBVm9Xdm1NR1E2Smk2R0U3Mm5iRlFLQW9QOVRTOFdWNnVaa1l6Znpad2ZDOTBmekJlUzlJUnVGWkpXVkdXT0FybVAyN2JjNWc?oc=5",
+      "published_at": "2026-12-15T15:45:49.000Z"
+    },
+    {
+      "title": "Religious Communities and Civil Defense in Taiwan - Council on Foreign Relations",
+      "source": "Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnVaclJTSUY5X2tKeUtaQV8xZTZyTTNWMGU1SVlTWlprVlFQMDNraWpDU1NxM0tlLUlMSzlvLXo0SU0yelhMNmRfV1Qyb2ZKdHhxcG8tZnhGR1VLSzl1QklScUVxd0haclNwcXQzQ0tlNjFtNW5haFUzTmg3MUx6NQ?oc=5",
+      "published_at": "2026-12-16T21:40:20.000Z"
+    },
+    {
+      "title": "China lodges protest over signing of Japan-Taiwan economic framework agreement - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZDEzWkJTVmFFcjY4RmFrdjlTbDJlMzItcXRFNnNwN0tFQXU1RE41ZU5mR1NRUlpuRkY1SUpMTFN2b1U5ZlJad1AyTVQyM0tQOXl6Y3NENThUZFg0cXZ2UlkydmtGb2I1Y3IxeHpqeEp5OWtGU0pWYnplQUNtQzcwdkc1UmVSOG04WklYU0VyZ19KdVVlcm1rRjR5RV9mM0R5bll0b3NTMTVDZG4xZGdvdnZ3YVlkbWpMazZqME9zbTFGQQ?oc=5",
+      "published_at": "2026-12-17T12:37:22.000Z"
+    },
+    {
+      "title": "Taiwan monitors over 630 businesses near military bases amid spy risks - Focus Taiwan",
+      "source": "Focus Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NSDlublhkUXRlV1Y5U0cwanV3V0lhSzVaT2lLdVlnMkYyeHRDY3ZKRTA1OG1nZnBVZEUxaEhVbXY2OWg0LURmcDRBcWdJZ2FoR0xjeU1jQQ?oc=5",
+      "published_at": "2026-12-16T10:30:00.000Z"
+    },
+    {
+      "title": "Taiwan receives 3 more delayed US fighter jets - ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVlNnSzJXNk1jWTlTczZLMVZFazUybzZtejdOaV9sT0QwYjIzQ1AyS242cmxBb25MV3BCRjlsUDlHa0tfYXBNQURzYU1PeUhxYjd6Z1dacDlkeFdGQzI3SUR0ODJfMmFNLTQ4dW5qcUIwZlNXWUhORDlLUzRyb2RlVktKOGdqVVJzbWx5RURCQmU4ckZ2aGJPd2szTdIBoAFBVV95cUxPb3FLY1ItcWl5QW1WV1ZsamZvRjBlUzZSQWdDUUt1bi1qRjBJcUs1RFI2RFU4TlI4cGVHa29Sd0RETjZ2cFhpT1lZcThzSDdVOWRZMUVmM2s2VnA3MFJZSzFFYk5JcDBWVDdpdFh5aWFLT25yWDY1U0syTmk1MkZaNnhNNUhtakRxX2dnam5sMHVJQVg0ZXo0NWtnSlhmRFFQ?oc=5",
+      "published_at": "2026-12-18T10:33:47.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-17T14:02:03.632Z",
+      "timestamp": "2026-12-22T11:59:52.495Z",
       "status": "COMPLETED",
       "durationMs": 5,
-      "message": "Triaged 2 daily news items for Taiwan (TWN) covering armed clashes, protests, and regional security developments."
+      "message": "Triaged 6 daily news items for Taiwan (TWN) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (TWN)",
       "role": "country_collector",
-      "timestamp": "2026-12-17T14:02:03.635Z",
+      "timestamp": "2026-12-22T11:59:52.497Z",
       "status": "PROPOSED",
       "durationMs": 2,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Taiwan (TWN): \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" [border_tension, Scale 3, 95km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Auditing \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" against 2 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=95 are strictly proportional to today's documented events.",
-      "timestamp": "2026-12-17T14:02:48.636Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 45001,
-      "message": "[DISPUTE ESCALATION on \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\"] Veracity Auditor flagged \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 2 cited sources."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-17T14:03:33.645Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-twn-mxrmqr2l",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff\" at Scale Tier 3 (95 km radius)."
     }
   ],
   "conflict_areas": [
@@ -64,7 +71,7 @@
       "id": "twn-strait-median-adiz",
       "country_iso": "TWN",
       "country_name": "Taiwan",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Taiwan Strait Median Line & Southwestern ADIZ Naval/Air Standoff",
       "region_name": "Taiwan Strait & Southwest ADIZ",
       "lat": 23.95,
@@ -94,19 +101,25 @@
       "review_case_id": "case-twn-mxrmqr2l",
       "citations": [
         {
-          "title": "Taiwan Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Taiwan",
-          "published_at": "2026-12-17T14:02:03.627Z"
+          "title": "US bid to deny Beijing element of surprise in Taiwan conflict stalls in Congress - South China Morning Post",
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNS10TlpyMmdHYnhWVURZT0JHNXFFbXM3bGg3UF9GdDJWSHNfcmVUU0ZTZ0RLMjZQRTN3UEVnRjFUTVhLa2NFR3VIQ1JVZ09MS1pxRTQxNTFBQTNZbmlERWpJaEduSE5YRHM5Q0g4MEdhSWI2U3VKR2x2TUt2TmNSMFVRUXc3Y3diODczcGJvTGZlNHduLVFpbHNfZnFzLVZyMkp1UjB2cGtmWGs2QVRGWmx1U09FMVBDWmNqMnIxc0JIbGfSAcMBQVVfeXFMT3pLeWdGOXFNZXJVMGZITnZjQ0hRQjRGZXBOT1JYTm1NU25VdEVIRHVra2tOalFVdW5VbEpmb1UyeVFSM1R3UThnZGZxVlhUa1pSd1RQaVRzRFpoQWtzaHJ6ZWhzVDlPSHlFU0xhQk9tTEtFN1pGaGJrZ1pMZnMweEFFYjJTMEpBS292MVRZbWhWdm50VkJ3R0tfenlRZzY5c3hVWE9NM1pXWHZvWnV2TUpkTnJhWnRGZ2NFXzBuV01DdWln?oc=5",
+          "published_at": "2026-12-17T08:56:10.000Z"
         },
         {
-          "title": "Taiwan Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-17T14:02:03.627Z"
+          "title": "In a Taiwan War, Would China Strike First in Space? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa3BrcHpsZUp6QjVzZFhTU0ZrdmJ2QXllLTUzYzZKWW9SY3JTMk1PWmNjRWtQRnp5ZUtTS2dqSmxZYXdBVm9Xdm1NR1E2Smk2R0U3Mm5iRlFLQW9QOVRTOFdWNnVaa1l6Znpad2ZDOTBmekJlUzlJUnVGWkpXVkdXT0FybVAyN2JjNWc?oc=5",
+          "published_at": "2026-12-15T15:45:49.000Z"
+        },
+        {
+          "title": "Religious Communities and Civil Defense in Taiwan - Council on Foreign Relations",
+          "source": "Council on Foreign Relations",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnVaclJTSUY5X2tKeUtaQV8xZTZyTTNWMGU1SVlTWlprVlFQMDNraWpDU1NxM0tlLUlMSzlvLXo0SU0yelhMNmRfV1Qyb2ZKdHhxcG8tZnhGR1VLSzl1QklScUVxd0haclNwcXQzQ0tlNjFtNW5haFUzTmg3MUx6NQ?oc=5",
+          "published_at": "2026-12-16T21:40:20.000Z"
         }
       ],
-      "updated_at": "2026-12-17T14:03:33.646Z"
+      "updated_at": "2026-12-22T12:00:37.502Z"
     }
   ],
   "review_board_cases": [
@@ -161,5 +174,5 @@
       "created_at": "2026-12-17T14:03:33.646Z"
     }
   ],
-  "updated_at": "2026-12-17T14:03:33.646Z"
+  "updated_at": "2026-12-22T12:00:37.502Z"
 }

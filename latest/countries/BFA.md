@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Burkina Faso (BFA)
-**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
+**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Burkina Faso (BFA) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Burkina Faso (BFA) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Dori–Kaya–Djibo Northern Sahel Insurgency Corridor (Sahel & Centre-Nord Regions):** `insurgency` · Scale Tier 3 · Coverage 50 km (multi_region) · Duration 3934d (entrenched) — Heavy clashes between Burkinabè military/VDP units and JNIM/ISSP insurgents across northern and eastern Burkina Faso.

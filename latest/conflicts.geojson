@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-12-21T14:00:50.584Z",
+    "generated_at": "2026-12-22T14:05:03.731Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 77,
     "total_features": 154,
@@ -378,280 +378,6 @@
           }
         ],
         "marker-color": "#ff2442",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lby-tripoli-zawiya-militia-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              13.191,
-              34.6856
-            ],
-            [
-              13.5022,
-              34.667
-            ],
-            [
-              13.8066,
-              34.6113
-            ],
-            [
-              14.0977,
-              34.5198
-            ],
-            [
-              14.3693,
-              34.3946
-            ],
-            [
-              14.6157,
-              34.2383
-            ],
-            [
-              14.8316,
-              34.0542
-            ],
-            [
-              15.0129,
-              33.8462
-            ],
-            [
-              15.1558,
-              33.6188
-            ],
-            [
-              15.2577,
-              33.3768
-            ],
-            [
-              15.317,
-              33.125
-            ],
-            [
-              15.3326,
-              32.8687
-            ],
-            [
-              15.3047,
-              32.6132
-            ],
-            [
-              15.2343,
-              32.3636
-            ],
-            [
-              15.1229,
-              32.1249
-            ],
-            [
-              14.9733,
-              31.9019
-            ],
-            [
-              14.7886,
-              31.699
-            ],
-            [
-              14.5726,
-              31.5201
-            ],
-            [
-              14.3298,
-              31.3687
-            ],
-            [
-              14.0649,
-              31.2478
-            ],
-            [
-              13.7831,
-              31.1598
-            ],
-            [
-              13.4899,
-              31.1063
-            ],
-            [
-              13.191,
-              31.0884
-            ],
-            [
-              12.8921,
-              31.1063
-            ],
-            [
-              12.5989,
-              31.1598
-            ],
-            [
-              12.3171,
-              31.2478
-            ],
-            [
-              12.0522,
-              31.3687
-            ],
-            [
-              11.8094,
-              31.5201
-            ],
-            [
-              11.5934,
-              31.699
-            ],
-            [
-              11.4087,
-              31.9019
-            ],
-            [
-              11.2591,
-              32.1249
-            ],
-            [
-              11.1477,
-              32.3636
-            ],
-            [
-              11.0773,
-              32.6132
-            ],
-            [
-              11.0494,
-              32.8687
-            ],
-            [
-              11.065,
-              33.125
-            ],
-            [
-              11.1243,
-              33.3768
-            ],
-            [
-              11.2262,
-              33.6188
-            ],
-            [
-              11.3691,
-              33.8462
-            ],
-            [
-              11.5504,
-              34.0542
-            ],
-            [
-              11.7663,
-              34.2383
-            ],
-            [
-              12.0127,
-              34.3946
-            ],
-            [
-              12.2843,
-              34.5198
-            ],
-            [
-              12.5754,
-              34.6113
-            ],
-            [
-              12.8798,
-              34.667
-            ],
-            [
-              13.191,
-              34.6856
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Tripoli–Zawiya Coastal Militia Standoff & Security Cordons [S5 · 200km]",
-        "id": "lby-tripoli-zawiya-militia",
-        "feature_role": "footprint_polygon",
-        "country_iso": "LBY",
-        "country_name": "Libya",
-        "region_name": "Tripolitania",
-        "conflict_type": "political_crisis",
-        "conflict_type_label": "Political Turmoil / State Crisis",
-        "scale_level": 5,
-        "scale_label": "Tier 3 · Rival Armed Brigade Mobilizations & Checkpoints",
-        "estimated_impact": "Intermittent coastal road closures between Tripoli and Zawiya",
-        "coverage_radius_km": 200,
-        "duration_days": 1518,
-        "duration_category": "entrenched",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#00e5ff",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#00e5ff",
-        "fill-opacity": 0.48000000000000004
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "lby-tripoli-zawiya-militia-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          13.191,
-          32.887
-        ]
-      },
-      "properties": {
-        "name": "Tripoli–Zawiya Coastal Militia Standoff & Security Cordons (LBY · S5)",
-        "id": "lby-tripoli-zawiya-militia",
-        "feature_role": "epicenter_point",
-        "country_iso": "LBY",
-        "country_name": "Libya",
-        "region_name": "Tripolitania",
-        "conflict_type": "political_crisis",
-        "conflict_type_label": "Political Turmoil / State Crisis",
-        "scale_level": 5,
-        "scale_label": "Tier 3 · Rival Armed Brigade Mobilizations & Checkpoints",
-        "estimated_impact": "Intermittent coastal road closures between Tripoli and Zawiya",
-        "geographic_coverage_type": "metro_zone",
-        "coverage_radius_km": 200,
-        "coverage_area_km2": 125664,
-        "start_date": "2022-08-27",
-        "duration_days": 1518,
-        "duration_category": "entrenched",
-        "description": "Periodic armed standoffs and skirmishes among rival western Libyan brigades in greater Tripoli and Zawiya.",
-        "key_actors": [
-          "GNU Affiliated Brigades",
-          "Rival Western Armed Groups"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-lby-mxr6l5iy",
-        "citations": [
-          {
-            "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’ - UN News",
-            "source": "UN News",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxYlJOZzZsNUFBT09aSlRWQ0tGd0I0RzZWUjhnVE44QVg2ZVZIYkduR0FmMHNrZFI2ZzIxcHNCZjZxM2F4ekxEa3NoYWpMVHhYbS1jSWZHZw?oc=5",
-            "published_at": "2026-12-15T16:17:52.000Z"
-          },
-          {
-            "title": "Trump is proposing a military aircraft sale to Libya. Russian troops on the ground raise red flags, congressional sources say - CNN",
-            "source": "CNN",
-            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
-            "published_at": "2026-12-16T05:01:21.000Z"
-          },
-          {
-            "title": "Massad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report - Middle East Eye",
-            "source": "Middle East Eye",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZHI3cG9Jay1YUmhDS203YnIyb2lncXdLZlozb0pUNWhjT1RTbm9LSXRJQmY1ZGwxU3dEZWlYVll3WS15Q1RXc1lFQjcwaVlpM0JxNEpaOFlETXV4eFlJcDE5MTJnUGVKcElMWnUtXzVXN1dWX2thR1EwRjlJNzZoWnEtSGJzdnhBeWRDUUFsMEluaEU0bWVldmVxSW1IV2lWMEM0Tk9GUENzTnBXUW5Kdks4UzBkR3NMVVN5TDdsMGZwYXVn?oc=5",
-            "published_at": "2026-12-16T20:24:00.000Z"
-          }
-        ],
-        "marker-color": "#00e5ff",
         "marker-size": "large"
       }
     },
@@ -1732,22 +1458,22 @@
         "review_case_id": "case-ken-mxcotld7",
         "citations": [
           {
-            "title": "Kenya Military Academy Cadets Strengthen Field Training and Leadership Skills - AfricaBrief",
-            "source": "AfricaBrief",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3p1UWhLNWtDOFdtMm94ek9HNWxHQ3NwV1ZVbFlEQXF2a0pQa2FaTjZGNWZQWFg2QkQtQkxxMG9OOGZwcjF3b21QZm5USkpyOHdkLUxJY19YMmdUWW1lcjNvV19KdVNDOXMybkFXRkdsWHJRVWJoS0RpNTlwTm1UbQ?oc=5",
-            "published_at": "2026-12-16T09:09:39.000Z"
+            "title": "Kenya aviation workers threaten strike from December 23 - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMUx2emg4OFg0b21IUVA5al9RY3JCNUVOS1BZMzdXbXUtajN6Nmc5SVNDQVQ2R2hSeV9EUkdIOXl6NkZ5ZzZRMEFlWmMyVVNEenBBMkExU29lZjF0UmxyOG5iQUhQeUU5TTZyMlFFZkVVTjgwaG80NFd3VTlRQndhczVkbDB4T09MaEtTMHZvQ2gxeTVWb09ZQk9VaVZNTVE4bi1NMXAtQnBOZTYzc3c?oc=5",
+            "published_at": "2026-12-17T07:33:00.000Z"
           },
           {
-            "title": "Families fleeing conflict in Ethiopia find refuge in Kenya as humanitarian needs grow - UNHCR - The UN Refugee Agency",
-            "source": "UNHCR - The UN Refugee Agency",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM1BzdS1WUl9WMWw1eTJweUhjb2F1a0FGMVlJNUNrUlR4dlU1OXJqdmlVMmdwamhtc1RTQzd6T3BYeTAtdjYyRFAwU1Znb1JSY0NfR09lOEhNUERQZTRtUmMxbVZSUzUycW1yQS1XWnU5NFlvVDE0RlgwWUl0V2JvWC04SDhETExkZHlwSTQ0UmZ3R3N6bWpjSThKMlZwSGI5TnQ3YnE2cjYtdnVfdDl2VFh3bW0?oc=5",
-            "published_at": "2026-12-14T12:08:24.000Z"
+            "title": "Kenya aviation workers suspend strike threat until January 8 - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2Nrc18zQWFzSlZ1NS01X1VBSmpIR2VsOENYajZMblZxbVVvNUhLS1NNQk90UDdSV2tjQzRqLTVJYnBqWjdvTmZOYm5CQW5BUnJ0ZW52UWFsZURvVXZoNF90Zm5wdXFycklZODI4NFdfcDYwSExNZHc0cmFfcnN4Y3l6c2k5dl92TlotZUE4YS1OZXZnLW1iQ0tGaUVxNzJxeHpUcUdLbXJITmdHMU9RemdXTW9YYUtmOHBF?oc=5",
+            "published_at": "2026-12-21T06:55:55.000Z"
           },
           {
-            "title": "Kenya Air Force Jamhuri Day Display: Rain Grounds 44 Aircraft - MiGFlug",
-            "source": "MiGFlug",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWM1R3NlZWE3blpfVlZkWlRHQUswRy1CU0N2WEk0Y2hoMnRreERERGZ6bTNaaFk1RUVkMG5YLVNmVmZPVEtoNkc4UTJEaDNjdGdiaVpRbHlScFVPQUp4SWxwaXgtaWxaU1pCdWpDcTNvaXhub21ORFNpS2kwaDM0TUV1YVFsbDJuMG1qalJFSDlfVUk5ZFNZMUlBMzNrZ2NVd2c?oc=5",
-            "published_at": "2026-12-13T12:13:21.000Z"
+            "title": "Kenya aviation workers suspend strike threat until January 8 - CNBC Africa",
+            "source": "CNBC Africa",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNmpPbkFDaV8xNC1OX2tfQldxdUZaVVg4MmxCVndKODNIOEhPb2pPaG1uZUVVdlNxcVZPOFBDVXowS2o3U3MweHFROXh2MFBkczlyZllad0ltNngwUm5ZZmVwWWM5MjBLNnZreWt3OGxsNFEyYVF6NDkwcms4NWtMQ3dvYXVteWtTM25SNzJXTkpfWmFrMG5z?oc=5",
+            "published_at": "2026-12-21T17:23:00.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -2282,22 +2008,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Kidal Changes Hands Again as Malian Forces Retake Town - Africa Defense Forum",
-            "source": "Africa Defense Forum",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXBTNFQ4Y3l0QUp2bDhaQW5OckR1Wnc2ZEpwM29IZnF0d0h5SmJZTTR2QW9icjBVSzBpZnBtblBCUzFYRkMxRklCMFJNYlFTMk9jOHlCcVA5S2U4ai0zTXVnNkJpbWYzbE1CekxoN0x4cS05NlFEbzVGVHc0dXdHQkhfeUhCYWJycU5ENm96a0F5Zw?oc=5",
-            "published_at": "2026-12-15T18:30:18.000Z"
+            "title": "Mali - Tuareg Rebellion, Islamist Insurgency, Sahel Conflict - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yNFBhSzFxNjhNN19GdHJRaDlkQUJxZ2tDdzZDeFdBTDNIVGlEWUl1M1RDb2dWQjduX0dvYW00REgtWm1QMngweDJKdUlRVUl1UGVRRVMyTzR4akNEZ2FERUpYY2tBUVBLSUpZNFRuRnhwNFhjU3I4dV9rX0U?oc=5",
+            "published_at": "2026-12-15T08:00:00.000Z"
           },
           {
-            "title": "The Sahel is locked in a war that neither the jihadists nor the military juntas can win - EL PAÍS English",
-            "source": "EL PAÍS English",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYWdLbElnOFVpX0txQmxodHhHUGE3XzY3emM5S1YxeEI0b0w2SDQ3TW1ma1pldzJUVWJrNThLX3dxaTFHVGNMOXUtangwbDdtR1ozS3Y1N0VRM1FnQkVpaDJDN19OYVJxVE9vSVF6N1ZsQ2FoS0NGaWtOSGlXYnlpMmNXbVp6cXVZREdsb0xwYzJyTmJhWEdaU1VZSk9KeGFSdkRhNG05OGRTeElZb2NIQjJfU3ZJNGh5bnhQenVrOWgxSmptNjZwelFLamJUSUhMMVg1ZnBrUmNVMFVW0gHwAUFVX3lxTFBzQ1ZkanlTSDhkTVBnNElMR0dBVXlTdWdwbGVOQUtZd2t5QUh5Z1FjZ1NnNWptTWlNXzJsOTEzTy1VSmh0RHRRN3dxcmJrd3E3Skc1anZFREdVV2pNUV9RRFNIWm1kVzlSMzRPaVhIMlNqRXF2eUVqVWZfSlFPUHJhWlRfX3VBdTI0bGwtQzliOG9FZDRPSEphVloweTNMellGM1gwc3FHNlJLcW5idFh4blR0REhWUTNPWjYtdER6OWpsYkhsenBXSWd3aW5HZHQydnBEdFNfckJyU05jb3ByZlJESDl3Ql84U0gzcnJzNw?oc=5",
-            "published_at": "2026-12-16T09:50:15.000Z"
+            "title": "Ukraine unnerves backers by aiding al-Qaeda-linked rebels to target Russians - The Washington Post",
+            "source": "The Washington Post",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUU3OWVUSXFaVHppdXJjQ0Z1V3VmREF5NnViQUpKLWJXUzd6UkowcWZ4dkpMSThJcHNqcThqTHVrRHpGemNoRkF4YlZFVXE5Zk5wNUwxRU5TTVJPdm5tSS1iUzFiVUh5cDdiVEhtRng2UzZLald3NFZsNjJYS1o1LWlZeUJkTk1XanRkdGxUYWtWSDJDSENna0JKVFk?oc=5",
+            "published_at": "2026-12-21T18:00:00.000Z"
           },
           {
-            "title": "On Our Radar - International Crisis Group",
-            "source": "International Crisis Group",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TTTkyVGppeko1WEFvMmEzamUxWU9rVzBaOEh6MklzRUhjRUVaWkJidHEweHFXTDcyT2dERWt4ZDV6bG9hSVdvVWtrTXpLcVRqZjhBVUVNZ2hqdkct?oc=5",
-            "published_at": "2026-12-11T08:00:00.000Z"
+            "title": "Mali military drone strike kills 10 civilians, including 7 children | Daily Sabah - Daily Sabah",
+            "source": "Daily Sabah",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXp1VnYtUTdWOV9RZjgyYVBzMUFQRjJNRE15cm5VdWRIRERXNEhoU09YMFl1UC1zZGgtUmhzZXlZUjFQWmlaUnphMmRGUHZuS0t1ZkJLRVBORVI4Z21yZVM3NHI0VG0yV0RHOE5walVoX0pOeWxmcmliV1lrLTZSZ0lMNFhvdFhtUVNPci1hV2p3LVFBb2VrcGp2OWg4QjB1dDB4aTVPTVN5QdIBrwFBVV95cUxNTHB3OUNUbGRxLU9zUHZ0c1loUWVDY3A5bl9NaFd4VnVFanhwQzM4Rko0Z0h2WW84N1lydU9tcW5YQjFmamRBTFkwZFRBR3I2azdMQ1pnT2xOZERIYi1IOU92WERNY1VSdmR1WWRoeDFxYjJwU1NDVWtOaXNwd3pJWlVHWDRUQ1hMNUQ4c1BleGJEeGVsY3FVVmdhQU5zV2JubHhJWml0dFJwbzlaVHg4?oc=5",
+            "published_at": "2026-12-20T16:00:00.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -2830,22 +2556,22 @@
         "review_case_id": "case-idn-mxcygzzw",
         "citations": [
           {
-            "title": "Hundreds of Papuans protest in Indonesia, call for independence referendum - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZ0ZqRXBmOGh3aGNDX1F3Qk9RMWFtSUNneTBFNnA5UjhBRDBZUUVMQUd2bTJ6THBVQVlhNkdRQnhkMFlZM1I3SGpnLVFCampteDc1MkJsNzhaaDFSWGg3dWVSNm5EeS0tZWxvMGMxdERNRWNqQkVDQkJfMzBKbUZwcTkwRHRyQldYQWhoc3dKN0kzbnNiS29JalZvbHNTM3FBTDRrekpITWpOQmFTdnRFMHN4eUF1QdIBuwFBVV95cUxNMmU3QzEwTGFVTlJFM0JFa1JIX3RoX25RNnZxSG9pN2pRRGp0NHJfTnM4a25uVnd2bDVEVmxBdUNIN1lCTmd6U242QWRhZzNDb2ppRTU5YUY4X2VkT2NUQUJhTUdCRlhTSm1IWC01UGlfYmt3OWQtRk9UQzcyNjdqNUJiWnhna2I1bUFpYWRIbTNKZW9na2t4ckl4Q0dNM1dRUDdPVHh2ZjRoem52Z2tqbld0TVJ5a1UwOC04?oc=5",
-            "published_at": "2026-12-10T19:18:11.000Z"
+            "title": "Violence in Indonesia’s Papua Provinces Sparks Unrest - Human Rights Watch",
+            "source": "Human Rights Watch",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObnZYNlM5bU16czVNbkY2QXZYYURuM3VnSFJYbHFQS3lSRDBvQm1lck5fMWF5emNaNV9JRmNJbjJhYm5qU2VwVUZBOThGWGNjQ3BVVUtvWVRlMC1jVFVzT0lzc3B6ZWRNNExoclhBcEVKQWRCaDRqUXA1Ym8zYmhNZHRseE1TWF9ZbHdBemRzZWZXZw?oc=5",
+            "published_at": "2026-12-17T19:40:44.000Z"
           },
           {
-            "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation - Mongabay",
-            "source": "Mongabay",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2lLYUtnSFNhcmJad2dWVHNOX1VwcHViN1g5M1ZkWU8zQXR6SUZSQ05FVm8wY2hXQVpPY3FYYm0wYTctVG5QRDg2YnlGSmJoZWY3MF9tYkc0TEUwYTNQRzIxWXJhZGR1V2V1S0FTQ2RGWXNoVUwxNzYwenZuZnBrbUIxUHEyUk1IdWd3TDZOYUNQSUhFR1psV01VZFZWNGQ4ZjE2ZzlrOGxOTVpKcUJBalZFbEN6alpLRnVJ0gHAAUFVX3lxTE0yUlB3SkhIdUNDYmstYnByRmMwNDBjWFVrcW9nODdxeVhfVVlSd0t3VTlsU0tXVVFZNC1PQVI4cjk3bXJ0NmRES1F1QmlPa2swRjdzVnNsWFQ3U2xvc1kwQzRrbkUxbW8xTnVlb2JHYTZ4V0dGenotRzRPeVlZNkRhaXVSSXhWakQxVjVlRkszTU5ET0lhSHJfVGRUUl9oaFJyOW43RWdxckJBYVc5SEdNeXBnR0s1d05SbEs3eE0tSg?oc=5",
-            "published_at": "2026-12-16T01:11:45.000Z"
+            "title": "What a viral protest over Papua postings reveals about Indonesia’s military - South China Morning Post",
+            "source": "South China Morning Post",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa1R1YVdjTnpYMDZQdE1ra0F0R3hfaUY1LS0zUU9VdmJLNWlVRnVuei13a05QaURFWGx3ZEZvYm5JQXMxOHNTOGQyWDJoSUxvSVB6S3FYaEhOU0NkbzdydW16NDRPY0JDWC02NThmMjVwN2N6REFXNFJQMGJCZkhKQzNiSnFPYWlXQmlYNlhhb2x4R1d2TkgxYjc1bGZtcUl6LUFWcjN0YWN3TjhUWFhySUNYaTh4TlctM2h3OHNiMi1ORldZeUFz0gHHAUFVX3lxTE5oenBwYm00MGY4NHVadm9OLXl1WVFMd0Z3MVlBUDJudXpWSGk1SGpiMVM4cVdBMkZuZEI4Yl9rUjRHNlZPTEJsRDY5b295bW9Rbmx4VTdJT245WUwwTEYtZlFRRndUdmY2NzkwcXZoWnQtU2RXSFRRRHpVNlNvdWQ3dURIc1NjS2VVMHZWQTgyTXR6TXNWT3hhXzNOcUxMZ0dXaGkzY3JjMlFmclhoQ3dxYVJYQlVEX2ZqMEpKa2pDdC1VQzE3cEk?oc=5",
+            "published_at": "2026-12-21T08:00:11.000Z"
           },
           {
-            "title": "How and why fake news sparked deadly unrest in Indonesia’s Papua region - AP News",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNXhpMHlWX25LMlBydzVNZWh5cXNsaGlLQW5paUJyWUZrUjBaT3hrY3lfWVVjRlI0YTVEWm5NS2duQ3ZCMlRHSFJaNVBoRTlzR1JoWFlhM1VtbkRQWVE2UWM1ckFsZVdrMzl3b1ZIVEZDNW82cFJLaXpFRWdBSmpld09OQXNPODBadzE5V3UzMEY1Z0RtY3BRUU9NZUY1NXZjbkdSLXlrazhzdnJNSnMtVFlYczVjUWhQY0lLbWVzQXN4Z28?oc=5",
-            "published_at": "2026-12-10T11:54:00.000Z"
+            "title": "U.S., Indonesian Army instructors lay groundwork for common air assault standards [Image 6 of 19] - DVIDS",
+            "source": "DVIDS",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaXpIcnRKam1UM2FBY0NiWjFFbGF6YmJ6TFpPYjZLZ2ZILWsyQllzMGFuV0YwYmVoaXYzMmREM3FlQ0RWN2NrR05LaWxxMUdYYTVSUElzMDlpZ3lkdFQzbWFyd3lQYnQ1a242OGlKMXZtbGNPVnB0NGZSZFhfSUFIUldnMzhCekVha2trRzVib1hDdlNDcDBESXoxTzNLalE5OENQQWhDQmxBTkpSV2VMcWx1bzA?oc=5",
+            "published_at": "2026-12-15T10:34:00.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -4751,22 +4477,22 @@
         "review_case_id": "case-lbn-mxc7oi9k",
         "citations": [
           {
-            "title": "Why Lebanon's government and Hezbollah are in an intensifying power struggle - PBS",
-            "source": "PBS",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUnU1dEMzQmk1X2ZwMmpDMDU3eVJ2TDdORmlMdVA0cHNFXzBVbnl5Q0puTU1xRU5EWkRGdXpjblhlMGZLM051UEhNcWdOX0U5N1VWRFBDYl9RcDhkNGpsVTBlOWRqekdLTTJyNnl5UEpQMW53OUU0RExjanVKN18xRGtWZ2dDWTNyR1FHM292RDlvaW5XWVphV1NsNGJZSHFZT0N1N21lSzZDTlJ6eWZV?oc=5",
-            "published_at": "2026-12-11T21:21:23.000Z"
-          },
-          {
             "title": "Lebanon: Unrest challenges government’s pledge to disarm Hezbollah - BBC",
             "source": "BBC",
             "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwenNqdVdDUDZXMXl6a1MzbEt3SEZFY3E4WThIYWc5d3VTeDRIbDBtcGpUMFpyb3B6Unc1S2N3WVNrY1JhYjBtSS1jSVRFNUtuZ2JCVnoydkNkOVk?oc=5",
             "published_at": "2026-12-16T06:09:13.000Z"
           },
           {
-            "title": "Exclusive: US plan to disarm Hezbollah raises fears of direct Lebanon-Israel military coordination - Middle East Eye",
-            "source": "Middle East Eye",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUzhXamtKNGFfZWRoUk9jOTA5aVgxbzZDVTY5MHRmOU5PTlVQU3hPekg4MTJudVN0R0t4eGY1QkZVVlNodmFNbTJpUkk5MGdQc0l0THZlWVRYOFNBbGZzcXNOMFE2UEJVMUxhajVSb3M5R3Z5OXJJX253RHRaTXBwLUF0UWlDcmlyOFd3Yk81ZUNnRHo3bzZJRlRzRFJDRHNiYXlEbXhpZWpIVUNzRDFOSmpkUDBOaUU?oc=5",
-            "published_at": "2026-12-15T15:00:00.000Z"
+            "title": "Hezbollah Supporters Protest Lebanese Government in Beirut - The New York Times",
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
+            "published_at": "2026-12-20T11:34:17.000Z"
+          },
+          {
+            "title": "Hezbollah supporters stream into Beirut for anti-government protest - NPR",
+            "source": "NPR",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhzV0xJS1Y1bG80UHRNUzBhakZ6Z2NOZURiQXFMQjJBTkxETFU4Zy1ZS28ycm1CUVZxS1VQV25FVHBrSjEyR1RUVThzSVNnOHJ0cGhfcm9WeUZRLV9MTTVvRUozNjViSUFTQ2Y1TEZTUk1FTTZKZnFaNlFrUXp3bnNzOWlpZHF6alIzOWpyUnNqSlY2MmlyLU5VR3M0NUhKd3BBTmdTMTFoUQ?oc=5",
+            "published_at": "2026-12-20T13:41:34.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -5299,22 +5025,16 @@
         "review_case_id": "case-yem-mxcf68pv",
         "citations": [
           {
-            "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says - The New York Times",
-            "source": "The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVdWYjA4c0xCS1dsUWhYM3pKQmpqQXMzallSQW9jaktLeHZrVlQ1ZU1ZWVZYT0NXYk5sZmk2dmJoQlBrSkl6VXVqQnZNRUdFY1BqR2s5UkQ0MFFnc1lndHRMTGFrbjNqYVNYNjNXcjk5TGxPcDBmNW52dDJudEU1MW1aSm9tNnB1bVM4Y2x0Rk4?oc=5",
-            "published_at": "2026-12-12T11:28:33.000Z"
+            "title": "Yemen Conflict & Security Situation Update",
+            "source": "UN OCHA ReliefWeb",
+            "url": "https://reliefweb.int/updates?search=Yemen",
+            "published_at": "2026-12-22T04:29:59.579Z"
           },
           {
-            "title": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg?oc=5",
-            "published_at": "2026-12-14T13:56:23.000Z"
-          },
-          {
-            "title": "Yemen: Authorities Curb Information During Conflict - Human Rights Watch",
-            "source": "Human Rights Watch",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeW1ZY1NQd1RweEVuYjNLX1QxMGRObDFZWmlCSUd4NFZmdmRkVDllbWEwTzluNVJWQW16YTNRNUU2bmppenVOcG1uRXg0dVZWcEdYXzFQb0tvUnJFUlFHckdRYmVoUG9sbmw5d3pKbHotVUlHdGVURi1pbFQ2NmxlN210NVlyME0zV2czYk11QQ?oc=5",
-            "published_at": "2026-12-14T05:00:00.000Z"
+            "title": "Yemen Regional Protest & Armed Event Monitor",
+            "source": "ACLED Conflict Watchlist",
+            "url": "https://acleddata.com/conflict-watchlist/",
+            "published_at": "2026-12-22T04:29:59.579Z"
           }
         ],
         "marker-color": "#ffe600",
@@ -6124,22 +5844,22 @@
         "review_case_id": "case-bgd-mxkc3utc",
         "citations": [
           {
-            "title": "Steering Bangladesh Off a Collision Course as Sheikh Hasina Seeks a Comeback - International Crisis Group",
-            "source": "International Crisis Group",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXRuR3NWVjBhcUxpWk5NQ2RXVDEyX2NncVpNUmR3MldtM2dybFJ6ZlZwcUJRT2d4OGZfb1R1Q29PeklSelNQOTVlTFhESURvOEI2SEZwQlRHWG9qX2hRbnozZ3ZJdGh6SF9YM05wSkl1UjROSkZhcW9mUmFCQ0xmQ1gxSk1OVVlLamFkU3puNERsZU9CYjZVV1JwUWtqYzJ4a1F3Mm44LUpHT2ZtMml1cHRoTFBBcndUSDNPODFn?oc=5",
-            "published_at": "2026-12-10T23:00:00.000Z"
+            "title": "Bangladesh: Clashes over Sheikh Hasina's planned return leave 6 dead and dozens injured - DW.com",
+            "source": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV3Atb2hrWkRrZFN4M0t6ajc1ZzIzLXhUYXJUcjRlOS1EbzI0cEphRk5majBERHUtM0xUQUpLUUNNZjQyTEx2MXA4V1VreWdTRmJSLW1VS1pZNlJLNHg0RGswNVR6NWZyV0ZxcHZIZlcxZzRCTGpQaDRtVU9UaGZ0YnlkYnFZUDBoeEI0M2p3UDNDRERIdWJmdVZpMEd1NVVi0gGgAUFVX3lxTE03UmtURHZIc1QxRkZqYV8xQmF3Q0lfVm5CeEpPNUZrQVc0bnJOdHE2dlBjbExEOFota2t0TVRUaUJmZzZ3ZzBGdFpCVTltNnpxdE1LY0JWU0pvV1FPSkJxcW1SZEpOMkhsM0E3V0tDMHpRemFXQUF3b1pNNmdwZ0lLRFA5RmRQTEdURDEtYk5VaU5oZTd0M3hLZVlIRHh4Q0I?oc=5",
+            "published_at": "2026-12-19T19:28:18.000Z"
           },
           {
-            "title": "Bangladesh protest clip falsely linked to India's disputed religious site - AFP Fact Check",
-            "source": "AFP Fact Check",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ROWdubzItZkUtVWRoWmJJMHVhVFVNQlp2VUQyTk5pTDREc2N1V2lxdUswQzJla2YxYlZfaThwN2llQ1lWZ3hzeEN3M3FOdWZHdDhxMnZiMU0?oc=5",
-            "published_at": "2026-12-16T07:30:28.000Z"
+            "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina - AP News",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
+            "published_at": "2026-12-20T04:13:00.000Z"
           },
           {
-            "title": "Bishops join protest against Bangladesh government’s controversial Islamic directive - Crux: Covering all things Catholic",
-            "source": "Crux: Covering all things Catholic",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRHhnMi1TLVNEdFFPVHpqVi02REhIM3NFNEFQOWdrcENCMzBTeERDcXVLeU9DbDhmakhrcWd5aGZsSlRkQlpIc2toa2NybzBuWkpjczVvVVhGTEF3RFNJZjZYRllnd2tBWHVxVlllZmlIelFneFBGaFNfTFF1VGo4NHQwWDZmNmp5SDJkd0YzemUycE5ySTZZR2N1NmpHR1JJUEEzZ00yQXQ1RnlYeTVPYkY3NlZ3UVVxMFBYTFlBa09DNmFKRVpBOVB6TlZNOS05SHVKZm9n?oc=5",
-            "published_at": "2026-12-13T14:56:19.000Z"
+            "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5",
+            "published_at": "2026-12-19T15:51:00.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -6422,280 +6142,6 @@
     },
     {
       "type": "Feature",
-      "id": "col-cauca-micay-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -76.614,
-              2.8947
-            ],
-            [
-              -76.5499,
-              2.8901
-            ],
-            [
-              -76.4872,
-              2.8764
-            ],
-            [
-              -76.427,
-              2.854
-            ],
-            [
-              -76.3706,
-              2.8233
-            ],
-            [
-              -76.3192,
-              2.7848
-            ],
-            [
-              -76.2738,
-              2.7394
-            ],
-            [
-              -76.2353,
-              2.688
-            ],
-            [
-              -76.2045,
-              2.6317
-            ],
-            [
-              -76.1821,
-              2.5716
-            ],
-            [
-              -76.1685,
-              2.5089
-            ],
-            [
-              -76.1639,
-              2.4449
-            ],
-            [
-              -76.1685,
-              2.3809
-            ],
-            [
-              -76.1822,
-              2.3182
-            ],
-            [
-              -76.2047,
-              2.2581
-            ],
-            [
-              -76.2354,
-              2.2018
-            ],
-            [
-              -76.2739,
-              2.1505
-            ],
-            [
-              -76.3193,
-              2.1051
-            ],
-            [
-              -76.3707,
-              2.0667
-            ],
-            [
-              -76.4271,
-              2.036
-            ],
-            [
-              -76.4872,
-              2.0135
-            ],
-            [
-              -76.55,
-              1.9999
-            ],
-            [
-              -76.614,
-              1.9953
-            ],
-            [
-              -76.678,
-              1.9999
-            ],
-            [
-              -76.7408,
-              2.0135
-            ],
-            [
-              -76.8009,
-              2.036
-            ],
-            [
-              -76.8573,
-              2.0667
-            ],
-            [
-              -76.9087,
-              2.1051
-            ],
-            [
-              -76.9541,
-              2.1505
-            ],
-            [
-              -76.9926,
-              2.2018
-            ],
-            [
-              -77.0233,
-              2.2581
-            ],
-            [
-              -77.0458,
-              2.3182
-            ],
-            [
-              -77.0595,
-              2.3809
-            ],
-            [
-              -77.0641,
-              2.4449
-            ],
-            [
-              -77.0595,
-              2.5089
-            ],
-            [
-              -77.0459,
-              2.5716
-            ],
-            [
-              -77.0235,
-              2.6317
-            ],
-            [
-              -76.9927,
-              2.688
-            ],
-            [
-              -76.9542,
-              2.7394
-            ],
-            [
-              -76.9088,
-              2.7848
-            ],
-            [
-              -76.8574,
-              2.8233
-            ],
-            [
-              -76.801,
-              2.854
-            ],
-            [
-              -76.7408,
-              2.8764
-            ],
-            [
-              -76.6781,
-              2.8901
-            ],
-            [
-              -76.614,
-              2.8947
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Cauca & Micay Canyon Armed Group Counter-Offensive [S4 · 50km]",
-        "id": "col-cauca-micay",
-        "feature_role": "footprint_polygon",
-        "country_iso": "COL",
-        "country_name": "Colombia",
-        "region_name": "Cauca Department",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 4,
-        "scale_label": "Tier 3 · Regional Counter-Insurgency & Drone Skirmishes",
-        "estimated_impact": "Rural confinement & displacement in El Plateado / Argelia",
-        "coverage_radius_km": 50,
-        "duration_days": 742,
-        "duration_category": "entrenched",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#d946ef",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#d946ef",
-        "fill-opacity": 0.44000000000000006
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "col-cauca-micay-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -76.614,
-          2.445
-        ]
-      },
-      "properties": {
-        "name": "Cauca & Micay Canyon Armed Group Counter-Offensive (COL · S4)",
-        "id": "col-cauca-micay",
-        "feature_role": "epicenter_point",
-        "country_iso": "COL",
-        "country_name": "Colombia",
-        "region_name": "Cauca Department",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 4,
-        "scale_label": "Tier 3 · Regional Counter-Insurgency & Drone Skirmishes",
-        "estimated_impact": "Rural confinement & displacement in El Plateado / Argelia",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 50,
-        "coverage_area_km2": 7854,
-        "start_date": "2024-10-12",
-        "duration_days": 742,
-        "duration_category": "entrenched",
-        "description": "Colombian Armed Forces armored and air-mobile operations contesting EMC dissident strongholds in the Micay Canyon corridor.",
-        "key_actors": [
-          "Colombian National Army",
-          "EMC FARC Dissidents (Carlos Patiño Front)"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-col-mxcwbrpk",
-        "citations": [
-          {
-            "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMU5jUXFrV1VfRUtwMUJJay1iZ1BLd0NFRVdQUjUyMjBlUlVEMk4xMG1GOVhOa3JiLXBxekRqV09jRi1TbmROU2ZGRnp0UU45Qzdwam9NUmt4V0c2WXI4T0E2WUV3d3lqMlp4VDFJS1d2aHUwcDdNVVY0YXI1ZXJuclBMc1BtWVdLT1FKMEs3WGJaOGZac0pUUUdXUkR3SFhTRVZfUlNKQzJ0clRjZFAzWm9R0gG3AUFVX3lxTE9JckNuVkFLaTBnV1hWWkpQLXNXMjhsWG5pUnoyM3JZR3h2WGxaT3hkQmY2U1c0NTRXQVZPMkhCX1J0UkYwdlhSdFVGaFl5TElvUFJndEZRODJZVUlkRG91c2x0X1RxU3p4cDA0MnIwSGhGS0VIb2gyZkZrQ0E0NFJpdVhjaVo1TTlOaDRZWHA3VGFaa29vT25VZjNpeEZ2cDFHLWhucG52UnBiN0psemdnTUItV3VsUQ?oc=5",
-            "published_at": "2026-12-11T10:05:22.000Z"
-          },
-          {
-            "title": "Colombian President Abelardo De La Espriella says he was target in deadly drone strike - DW.com",
-            "source": "DW.com",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkxDbktXVVh5d0ZOZjlmWC1wWi1PSUJiTzMxZUNsTHpYeVBhUDBmS0twZWF5Vm1QY0drZlVfX3M2Q1QyWTZlYVM3eV9RS2dzbXpjTHVLMXVYcUkyU3lBU1huN3hiOVRhTm5aSDBDdEZGXzBmd1RKY1dhbENEVi1qVENVenhWY09nT2V0M3owOTU5Z9IBkgFBVV95cUxQMzYtRlhCQ3VRX19ScTdFc3cwa2NDWFY5VVJoc3daSG5aSDk4MTVyWDl0QWtlT2xXZ0lKUTE1WmlyYUlSS1pNaDBTb2ptMUpUVVRNQ2ZpUzJoNHZRNWlGUjM1dHYxQlBIczA0QjdHYXpjbTdrVzhTcm5hOWVkTENQZVJHal9iVzZFY3VXUnpmUC1Tdw?oc=5",
-            "published_at": "2026-12-10T13:57:51.000Z"
-          },
-          {
-            "title": "Six soldiers killed in drone attack in Colombia amid wave of violence - AFP.com",
-            "source": "AFP.com",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1NyVURKZkVGZWNwNUJpY1pnRExuTkNUVERBVHVDSko4TU1fSHFPRnl4dFl3Slk5SXd3VTZlUFdnOEVSOUdvNmx1cG9hLXFMRE5VSHdYanFIeXNyWjFyZkhhNDVrQ0tGWVB6cDY2LUVYZl9nNS1BRzZtdE9RdWJ0Tmw4blFYMGg1UW1n?oc=5",
-            "published_at": "2026-12-14T00:19:54.000Z"
-          }
-        ],
-        "marker-color": "#d946ef",
-        "marker-size": "large"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "yem-marib-taiz-footprint",
       "geometry": {
         "type": "Polygon",
@@ -6946,22 +6392,16 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says - The New York Times",
-            "source": "The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQVdWYjA4c0xCS1dsUWhYM3pKQmpqQXMzallSQW9jaktLeHZrVlQ1ZU1ZWVZYT0NXYk5sZmk2dmJoQlBrSkl6VXVqQnZNRUdFY1BqR2s5UkQ0MFFnc1lndHRMTGFrbjNqYVNYNjNXcjk5TGxPcDBmNW52dDJudEU1MW1aSm9tNnB1bVM4Y2x0Rk4?oc=5",
-            "published_at": "2026-12-12T11:28:33.000Z"
+            "title": "Yemen Conflict & Security Situation Update",
+            "source": "UN OCHA ReliefWeb",
+            "url": "https://reliefweb.int/updates?search=Yemen",
+            "published_at": "2026-12-22T04:29:59.579Z"
           },
           {
-            "title": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg?oc=5",
-            "published_at": "2026-12-14T13:56:23.000Z"
-          },
-          {
-            "title": "Yemen: Authorities Curb Information During Conflict - Human Rights Watch",
-            "source": "Human Rights Watch",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeW1ZY1NQd1RweEVuYjNLX1QxMGRObDFZWmlCSUd4NFZmdmRkVDllbWEwTzluNVJWQW16YTNRNUU2bmppenVOcG1uRXg0dVZWcEdYXzFQb0tvUnJFUlFHckdRYmVoUG9sbmw5d3pKbHotVUlHdGVURi1pbFQ2NmxlN210NVlyME0zV2czYk11QQ?oc=5",
-            "published_at": "2026-12-14T05:00:00.000Z"
+            "title": "Yemen Regional Protest & Armed Event Monitor",
+            "source": "ACLED Conflict Watchlist",
+            "url": "https://acleddata.com/conflict-watchlist/",
+            "published_at": "2026-12-22T04:29:59.579Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -7223,20 +6663,20 @@
           {
             "title": "Burkina Faso’s militant conflict disrupts Christmas homecomings - Mission Network News",
             "source": "Mission Network News",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGY3RHpGTUgtQWUzeEFzcFdYLVlra1VrVldpWGpOZmp6RXdfdVlWNGdMSTctNXgtZGtCWUpwNmNYZ3lER1ppaWxMS0prMGtNRUdPVDY5d3RMR2VkVGI3NTNRcGRXNkVuUU9PNHRmZUgzeWFrN1V4YnptNi03amhyTWZOSHVqOTRRdkRMV1VqNl9qY0g5SmhDNk1B?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkNVZKamZVNnlobkJFTHFnZFQxcS1UTktXcWRoNmdFZ3RHai0zZmtNcWcwSVE4dkpxblV6WWhpMWpOaXh3Z3E2LS03Ql92ejJkZHh5MnUwUEdqMjkxUGRr?oc=5",
             "published_at": "2026-12-17T07:19:19.000Z"
-          },
-          {
-            "title": "Burkina Faso showcases military power in National Day parade - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PQ3h1ODZBbjFTTG54SG0tLXc3czlzR3BGb0diblRLZFQ0Z2RkaWF2c0NUUC1kdXBJaFN5blJzVWJKUmU0bVRoZkhtRmllNTA4eFJSUTMtRi1CbElhX2FqUnZET1NaOXc?oc=5",
-            "published_at": "2026-12-11T23:44:15.000Z"
           },
           {
             "title": "Terror Deaths Drop in Burkina Faso, but Threat Remains High - Africa Defense Forum",
             "source": "Africa Defense Forum",
             "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ2FkNWxHc05JN1FxVmJOVk5mWFlQaklWWDZpRUxHVEhsNlJxalRKXzBXdWwzZHliZGQyYTZJcWoxbHktWFNxWjJvR3NOSzlNUW8tVzkxWUZjVk9MWkhmNFEwazZsQXd4V0dvbGQxUGo5WDY3SUtvdjRLejFrN2Yzc0pleDk0WW81ejhZajdZTEhjWnpzSUhN?oc=5",
             "published_at": "2026-12-15T17:53:58.000Z"
+          },
+          {
+            "title": "The Sahel is locked in a war that neither the jihadists nor the military juntas can win - EL PAÍS English",
+            "source": "EL PAÍS English",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYWdLbElnOFVpX0txQmxodHhHUGE3XzY3emM5S1YxeEI0b0w2SDQ3TW1ma1pldzJUVWJrNThLX3dxaTFHVGNMOXUtangwbDdtR1ozS3Y1N0VRM1FnQkVpaDJDN19OYVJxVE9vSVF6N1ZsQ2FoS0NGaWtOSGlXYnlpMmNXbVp6cXVZREdsb0xwYzJyTmJhWEdaU1VZSk9KeGFSdkRhNG05OGRTeElZb2NIQjJfU3ZJNGh5bnhQenVrOWgxSmptNjZwelFLamJUSUhMMVg1ZnBrUmNVMFVW0gHwAUFVX3lxTFBzQ1ZkanlTSDhkTVBnNElMR0dBVXlTdWdwbGVOQUtZd2t5QUh5Z1FjZ1NnNWptTWlNXzJsOTEzTy1VSmh0RHRRN3dxcmJrd3E3Skc1anZFREdVV2pNUV9RRFNIWm1kVzlSMzRPaVhIMlNqRXF2eUVqVWZfSlFPUHJhWlRfX3VBdTI0bGwtQzliOG9FZDRPSEphVloweTNMellGM1gwc3FHNlJLcW5idFh4blR0REhWUTNPWjYtdER6OWpsYkhsenBXSWd3aW5HZHQydnBEdFNfckJyU05jb3ByZlJESDl3Ql84U0gzcnJzNw?oc=5",
+            "published_at": "2026-12-16T09:50:15.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -7501,16 +6941,16 @@
             "published_at": "2026-12-15T11:31:47.000Z"
           },
           {
-            "title": "Take a seat. Hear the story of Judite de Jesus founder of the Hixikanwe Association - EEAS",
-            "source": "EEAS",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdUpJcEt0SERpNEprdjEzdkhzd3ZseHNjZG1rcW5PdW5BZUhkaUVSX2pkMHZjOHgxOGswOU9YdW5odlVwaXpNd3g1YWdoelZxeUl4ZV9nVDh6VkQtbklCWU9xVDJOZFJIbi1vZ1p6UF9VVmdwekY5eHZmalFQWGFRTFJJQVBWNGlpRVp6Q3M4VHgyVUNxaGlOcmFFaHRSQ1BlTmM4WkpIaUlXeVpnTGZGV2gzOA?oc=5",
-            "published_at": "2026-12-10T15:44:11.000Z"
+            "title": "Mozambique - Civil War, Peace, Reconciliation - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54VFFnSzhMbjRwbTlMZEVsNE9YUmhsQm1vUTFKV2lTUlJnWEo2dWlzZWFoN1Z5SmVTUTZxLVBLeDhqaXRnZDlrUHhNSGkwRjBreTJXWl9ETElROXJHU0xabjBuU3lkYVIybG5JLVBKSlk?oc=5",
+            "published_at": "2026-12-18T08:00:00.000Z"
           },
           {
-            "title": "Mozambique: Humanitarian Snapshot, as of November 2026 [EN/PT] - ReliefWeb",
-            "source": "ReliefWeb",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnBxMHVvYnUzemNqVGVvaGp2dFhfQ0UxT0dDdDZYa2VXUGlrb1VINGpzZDBQMUVDZlMwZG50QkIzOTFxUUVNSF9pN0dVdzlXTXdQTzU3RlBzVHFjaEZ1ekhzUzNjcWVFVXJCN0E5cmtLbHpxZnBNQnpKZ2VXZ2dncUZCblFQMS1nRFR6bDJQQURyWFo1dWc?oc=5",
-            "published_at": "2026-12-11T09:19:52.000Z"
+            "title": "EUMAM MOZ Supports Training on the Rights and Treatment of Prisoners of War at Katembe - EEAS",
+            "source": "EEAS",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORzAzdUNQMFNBUTFDbXgwY1Q5d0ZIRWVSU3Zyd0RUX3JZYXl4Mm9PVzZvTTRpUTlabkhLc2NUb2w2Ny0zU1h1TDZXVWVNd1V3ZThBMmZrY3BjVy1UYU1BYkdmM2pCSFNCRlpzb29DVUZVcVdPQ1ZrbTRzTFhtZXVfVVR4SlJuWXlpaTRMYzZiTkcwRE1VVkRlTG5Xa0h1SHl4ZVlhcDJfaUd1a1ZIQ0RLNFlMNVEtSkF0?oc=5",
+            "published_at": "2026-12-17T08:00:00.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -7793,280 +7233,6 @@
     },
     {
       "type": "Feature",
-      "id": "tur-southeast-clawlock-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              43.74,
-              38.4733
-            ],
-            [
-              43.9035,
-              38.4641
-            ],
-            [
-              44.0635,
-              38.4365
-            ],
-            [
-              44.2166,
-              38.3911
-            ],
-            [
-              44.3598,
-              38.3289
-            ],
-            [
-              44.4899,
-              38.2513
-            ],
-            [
-              44.6044,
-              38.1598
-            ],
-            [
-              44.7008,
-              38.0563
-            ],
-            [
-              44.7773,
-              37.9431
-            ],
-            [
-              44.8324,
-              37.8223
-            ],
-            [
-              44.865,
-              37.6967
-            ],
-            [
-              44.8746,
-              37.5686
-            ],
-            [
-              44.8612,
-              37.4407
-            ],
-            [
-              44.825,
-              37.3157
-            ],
-            [
-              44.767,
-              37.196
-            ],
-            [
-              44.6884,
-              37.084
-            ],
-            [
-              44.5908,
-              36.982
-            ],
-            [
-              44.4764,
-              36.892
-            ],
-            [
-              44.3473,
-              36.8159
-            ],
-            [
-              44.2063,
-              36.755
-            ],
-            [
-              44.056,
-              36.7107
-            ],
-            [
-              43.8996,
-              36.6837
-            ],
-            [
-              43.74,
-              36.6747
-            ],
-            [
-              43.5804,
-              36.6837
-            ],
-            [
-              43.424,
-              36.7107
-            ],
-            [
-              43.2737,
-              36.755
-            ],
-            [
-              43.1327,
-              36.8159
-            ],
-            [
-              43.0036,
-              36.892
-            ],
-            [
-              42.8892,
-              36.982
-            ],
-            [
-              42.7916,
-              37.084
-            ],
-            [
-              42.713,
-              37.196
-            ],
-            [
-              42.655,
-              37.3157
-            ],
-            [
-              42.6188,
-              37.4407
-            ],
-            [
-              42.6054,
-              37.5686
-            ],
-            [
-              42.615,
-              37.6967
-            ],
-            [
-              42.6476,
-              37.8223
-            ],
-            [
-              42.7027,
-              37.9431
-            ],
-            [
-              42.7792,
-              38.0563
-            ],
-            [
-              42.8756,
-              38.1598
-            ],
-            [
-              42.9901,
-              38.2513
-            ],
-            [
-              43.1202,
-              38.3289
-            ],
-            [
-              43.2634,
-              38.3911
-            ],
-            [
-              43.4165,
-              38.4365
-            ],
-            [
-              43.5765,
-              38.4641
-            ],
-            [
-              43.74,
-              38.4733
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector [S3 · 100km]",
-        "id": "tur-southeast-clawlock",
-        "feature_role": "footprint_polygon",
-        "country_iso": "TUR",
-        "country_name": "Turkey",
-        "region_name": "Southeastern Anatolia",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 3,
-        "scale_label": "Tier 3 · Cross-Border UAV, Air & Mountain Security Operations",
-        "estimated_impact": "Restricted military security zones along the Iraq–Turkey frontier",
-        "coverage_radius_km": 100,
-        "duration_days": 1650,
-        "duration_category": "entrenched",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#d946ef",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#d946ef",
-        "fill-opacity": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "tur-southeast-clawlock-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          43.74,
-          37.574
-        ]
-      },
-      "properties": {
-        "name": "Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector (TUR · S3)",
-        "id": "tur-southeast-clawlock",
-        "feature_role": "epicenter_point",
-        "country_iso": "TUR",
-        "country_name": "Turkey",
-        "region_name": "Southeastern Anatolia",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
-        "scale_level": 3,
-        "scale_label": "Tier 3 · Cross-Border UAV, Air & Mountain Security Operations",
-        "estimated_impact": "Restricted military security zones along the Iraq–Turkey frontier",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 100,
-        "coverage_area_km2": 31416,
-        "start_date": "2022-04-17",
-        "duration_days": 1650,
-        "duration_category": "entrenched",
-        "description": "Sustained Turkish military mountain outposts and UAV/air operations targeting PKK militants along the southeastern frontier.",
-        "key_actors": [
-          "Turkish Armed Forces (TSK)",
-          "PKK Militants"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-tur-mxrmsknv",
-        "citations": [
-          {
-            "title": "Turkey - Russia, Regional Affairs, Erdogan - Britannica",
-            "source": "Britannica",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWko5cXlobWwzWWVkc0pZYXhOaGFIdWhyWmo5ckxrdHBGbGgxRWI4RG9yc0liT01ieDM3TW9jRGJMdDBlTWR1MDdiSTYxLXNHWHVsUjZhaWNQZlZBZ0RSMlo5ZGhKVTlsR19lVWR1cFpCUVZBRGFYaW9SLURrTnltbTVEanM0dVNEQUd3bkFuQy1FU25ZbktPT2ptZ01TRWNXT0wxbkl5WjI?oc=5",
-            "published_at": "2026-12-13T08:00:00.000Z"
-          },
-          {
-            "title": "Iraq moves to end Turkish military presence at Zilikan base - The Arab Weekly",
-            "source": "The Arab Weekly",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR0pnQnpBTFdOUTBsY08zRDV3Y1dfRDZMek0xQ2hUdHowUkk4MjRVVzdRWkVkZXQxTjhvb0pGdzVDd3hhMjk2S09TcGdVejQ5YWMyODM2SzlQSkdwRUlidDE1eVZETW5RTlNBZzc4WmRaSGlfRklkbWNHRkdpd0NWRU1HNFMzQQ?oc=5",
-            "published_at": "2026-12-16T05:45:52.000Z"
-          },
-          {
-            "title": "Go to Turkey or face military action, Trump warns Cuba’s leaders - The Times",
-            "source": "The Times",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUNlNnZwS05SRlB0MEd0c3NxVjFORGUwQ0V3SVd0NGhCWURaQTRIYjYyeXUzM01KVl9XbzdzNVRHZVlfd2RVVGllM1Q4OEhOTjhEZC1QaURVZDBUNktsVGI4dFVPdENQZWtBeTJ5MkxGdlVBWFMwR1BIRzFGbW1jbXhaVllBc3JudDNNdWlfcVRnOEFKQWM3Z01Qd0UtWWlSLXg1YnR0TXV2dl9rcnhBNA?oc=5",
-            "published_at": "2026-12-11T18:05:00.000Z"
-          }
-        ],
-        "marker-color": "#d946ef",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "twn-strait-median-adiz-footprint",
       "geometry": {
         "type": "Polygon",
@@ -8317,16 +7483,22 @@
         "review_case_id": "case-twn-mxrmqr2l",
         "citations": [
           {
-            "title": "Taiwan Conflict & Security Situation Update",
-            "source": "UN OCHA ReliefWeb",
-            "url": "https://reliefweb.int/updates?search=Taiwan",
-            "published_at": "2026-12-17T14:02:03.627Z"
+            "title": "US bid to deny Beijing element of surprise in Taiwan conflict stalls in Congress - South China Morning Post",
+            "source": "South China Morning Post",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNS10TlpyMmdHYnhWVURZT0JHNXFFbXM3bGg3UF9GdDJWSHNfcmVUU0ZTZ0RLMjZQRTN3UEVnRjFUTVhLa2NFR3VIQ1JVZ09MS1pxRTQxNTFBQTNZbmlERWpJaEduSE5YRHM5Q0g4MEdhSWI2U3VKR2x2TUt2TmNSMFVRUXc3Y3diODczcGJvTGZlNHduLVFpbHNfZnFzLVZyMkp1UjB2cGtmWGs2QVRGWmx1U09FMVBDWmNqMnIxc0JIbGfSAcMBQVVfeXFMT3pLeWdGOXFNZXJVMGZITnZjQ0hRQjRGZXBOT1JYTm1NU25VdEVIRHVra2tOalFVdW5VbEpmb1UyeVFSM1R3UThnZGZxVlhUa1pSd1RQaVRzRFpoQWtzaHJ6ZWhzVDlPSHlFU0xhQk9tTEtFN1pGaGJrZ1pMZnMweEFFYjJTMEpBS292MVRZbWhWdm50VkJ3R0tfenlRZzY5c3hVWE9NM1pXWHZvWnV2TUpkTnJhWnRGZ2NFXzBuV01DdWln?oc=5",
+            "published_at": "2026-12-17T08:56:10.000Z"
           },
           {
-            "title": "Taiwan Regional Protest & Armed Event Monitor",
-            "source": "ACLED Conflict Watchlist",
-            "url": "https://acleddata.com/conflict-watchlist/",
-            "published_at": "2026-12-17T14:02:03.627Z"
+            "title": "In a Taiwan War, Would China Strike First in Space? - The Diplomat – Asia-Pacific Current Affairs Magazine",
+            "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa3BrcHpsZUp6QjVzZFhTU0ZrdmJ2QXllLTUzYzZKWW9SY3JTMk1PWmNjRWtQRnp5ZUtTS2dqSmxZYXdBVm9Xdm1NR1E2Smk2R0U3Mm5iRlFLQW9QOVRTOFdWNnVaa1l6Znpad2ZDOTBmekJlUzlJUnVGWkpXVkdXT0FybVAyN2JjNWc?oc=5",
+            "published_at": "2026-12-15T15:45:49.000Z"
+          },
+          {
+            "title": "Religious Communities and Civil Defense in Taiwan - Council on Foreign Relations",
+            "source": "Council on Foreign Relations",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMnVaclJTSUY5X2tKeUtaQV8xZTZyTTNWMGU1SVlTWlprVlFQMDNraWpDU1NxM0tlLUlMSzlvLXo0SU0yelhMNmRfV1Qyb2ZKdHhxcG8tZnhGR1VLSzl1QklScUVxd0haclNwcXQzQ0tlNjFtNW5haFUzTmg3MUx6NQ?oc=5",
+            "published_at": "2026-12-16T21:40:20.000Z"
           }
         ],
         "marker-color": "#ffe600",
@@ -8335,275 +7507,275 @@
     },
     {
       "type": "Feature",
-      "id": "ind-jk-pirpanjal-footprint",
+      "id": "lby-tripoli-zawiya-militia-footprint",
       "geometry": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              74.65,
-              34.3876
+              13.191,
+              33.3367
             ],
             [
-              74.7306,
-              34.3829
+              13.2676,
+              33.3321
             ],
             [
-              74.8096,
-              34.3686
+              13.3426,
+              33.3184
             ],
             [
-              74.8853,
-              34.3452
+              13.4145,
+              33.2958
             ],
             [
-              74.9561,
-              34.313
+              13.4817,
+              33.2649
             ],
             [
-              75.0206,
-              34.2729
+              13.543,
+              33.2263
             ],
             [
-              75.0774,
-              34.2255
+              13.597,
+              33.1808
             ],
             [
-              75.1255,
-              34.1719
+              13.6427,
+              33.1293
             ],
             [
-              75.1638,
-              34.1132
+              13.6791,
+              33.0728
             ],
             [
-              75.1916,
-              34.0506
+              13.7055,
+              33.0126
             ],
             [
-              75.2082,
-              33.9853
+              13.7214,
+              32.9499
             ],
             [
-              75.2135,
-              33.9187
+              13.7265,
+              32.8859
             ],
             [
-              75.2074,
-              33.8522
+              13.7206,
+              32.8219
             ],
             [
-              75.1899,
-              33.7871
+              13.704,
+              32.7593
             ],
             [
-              75.1615,
-              33.7247
+              13.6771,
+              32.6993
             ],
             [
-              75.1227,
-              33.6663
+              13.6402,
+              32.6431
             ],
             [
-              75.0744,
-              33.613
+              13.5943,
+              32.5919
             ],
             [
-              75.0175,
-              33.566
+              13.5403,
+              32.5467
             ],
             [
-              74.9533,
-              33.5262
+              13.4793,
+              32.5084
             ],
             [
-              74.8829,
-              33.4944
+              13.4124,
+              32.4778
             ],
             [
-              74.8079,
-              33.4712
+              13.3411,
+              32.4555
             ],
             [
-              74.7298,
-              33.4571
+              13.2668,
+              32.4419
             ],
             [
-              74.65,
-              33.4524
+              13.191,
+              32.4373
             ],
             [
-              74.5702,
-              33.4571
+              13.1152,
+              32.4419
             ],
             [
-              74.4921,
-              33.4712
+              13.0409,
+              32.4555
             ],
             [
-              74.4171,
-              33.4944
+              12.9696,
+              32.4778
             ],
             [
-              74.3467,
-              33.5262
+              12.9027,
+              32.5084
             ],
             [
-              74.2825,
-              33.566
+              12.8417,
+              32.5467
             ],
             [
-              74.2256,
-              33.613
+              12.7877,
+              32.5919
             ],
             [
-              74.1773,
-              33.6663
+              12.7418,
+              32.6431
             ],
             [
-              74.1385,
-              33.7247
+              12.7049,
+              32.6993
             ],
             [
-              74.1101,
-              33.7871
+              12.678,
+              32.7593
             ],
             [
-              74.0926,
-              33.8522
+              12.6614,
+              32.8219
             ],
             [
-              74.0865,
-              33.9187
+              12.6555,
+              32.8859
             ],
             [
-              74.0918,
-              33.9853
+              12.6606,
+              32.9499
             ],
             [
-              74.1084,
-              34.0506
+              12.6765,
+              33.0126
             ],
             [
-              74.1362,
-              34.1132
+              12.7029,
+              33.0728
             ],
             [
-              74.1745,
-              34.1719
+              12.7393,
+              33.1293
             ],
             [
-              74.2226,
-              34.2255
+              12.785,
+              33.1808
             ],
             [
-              74.2794,
-              34.2729
+              12.839,
+              33.2263
             ],
             [
-              74.3439,
-              34.313
+              12.9003,
+              33.2649
             ],
             [
-              74.4147,
-              34.3452
+              12.9675,
+              33.2958
             ],
             [
-              74.4904,
-              34.3686
+              13.0394,
+              33.3184
             ],
             [
-              74.5694,
-              34.3829
+              13.1144,
+              33.3321
             ],
             [
-              74.65,
-              34.3876
+              13.191,
+              33.3367
             ]
           ]
         ]
       },
       "properties": {
-        "name": "Jammu & Kashmir Counter-Militancy Security Operations [S3 · 52km]",
-        "id": "ind-jk-pirpanjal",
+        "name": "Tripoli–Zawiya Coastal Militia Standoff & Security Cordons [S3 · 50km]",
+        "id": "lby-tripoli-zawiya-militia",
         "feature_role": "footprint_polygon",
-        "country_iso": "IND",
-        "country_name": "India",
-        "region_name": "Jammu & Kashmir",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
+        "country_iso": "LBY",
+        "country_name": "Libya",
+        "region_name": "Tripolitania",
+        "conflict_type": "political_crisis",
+        "conflict_type_label": "Political Turmoil / State Crisis",
         "scale_level": 3,
-        "scale_label": "Tier 3 · Mountain Counter-Infiltration & Cordon-and-Search",
-        "estimated_impact": "Targeted cordon-and-search operations in Pir Panjal and Kashmir Valley",
-        "coverage_radius_km": 52,
-        "duration_days": 1391,
+        "scale_label": "Tier 3 · Rival Armed Brigade Mobilizations & Checkpoints",
+        "estimated_impact": "Intermittent coastal road closures between Tripoli and Zawiya",
+        "coverage_radius_km": 50,
+        "duration_days": 1518,
         "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "stroke": "#d946ef",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#00e5ff",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
-        "fill": "#d946ef",
+        "fill": "#00e5ff",
         "fill-opacity": 0.4
       }
     },
     {
       "type": "Feature",
-      "id": "ind-jk-pirpanjal-epicenter",
+      "id": "lby-tripoli-zawiya-militia-epicenter",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          74.65,
-          33.92
+          13.191,
+          32.887
         ]
       },
       "properties": {
-        "name": "Jammu & Kashmir Counter-Militancy Security Operations (IND · S3)",
-        "id": "ind-jk-pirpanjal",
+        "name": "Tripoli–Zawiya Coastal Militia Standoff & Security Cordons (LBY · S3)",
+        "id": "lby-tripoli-zawiya-militia",
         "feature_role": "epicenter_point",
-        "country_iso": "IND",
-        "country_name": "India",
-        "region_name": "Jammu & Kashmir",
-        "conflict_type": "insurgency",
-        "conflict_type_label": "Insurgency / Militia / Terror",
+        "country_iso": "LBY",
+        "country_name": "Libya",
+        "region_name": "Tripolitania",
+        "conflict_type": "political_crisis",
+        "conflict_type_label": "Political Turmoil / State Crisis",
         "scale_level": 3,
-        "scale_label": "Tier 3 · Mountain Counter-Infiltration & Cordon-and-Search",
-        "estimated_impact": "Targeted cordon-and-search operations in Pir Panjal and Kashmir Valley",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 52,
-        "coverage_area_km2": 8495,
-        "start_date": "2023-01-01",
-        "duration_days": 1391,
+        "scale_label": "Tier 3 · Rival Armed Brigade Mobilizations & Checkpoints",
+        "estimated_impact": "Intermittent coastal road closures between Tripoli and Zawiya",
+        "geographic_coverage_type": "metro_zone",
+        "coverage_radius_km": 50,
+        "coverage_area_km2": 7854,
+        "start_date": "2022-08-27",
+        "duration_days": 1518,
         "duration_category": "entrenched",
-        "description": "Indian Army and J&K Police counter-terror operations targeting militant infiltration cells in forested mountain sectors.",
+        "description": "Periodic armed standoffs and skirmishes among rival western Libyan brigades in greater Tripoli and Zawiya.",
         "key_actors": [
-          "Indian Army / J&K Police",
-          "Militant Cells"
+          "GNU Affiliated Brigades",
+          "Rival Western Armed Groups"
         ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "review_case_id": null,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-lby-mxy6fha1",
         "citations": [
           {
-            "title": "CJP: How India became the world's 'protest capital' - BBC",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBabkdMUEVpQjh5NFVqNUFFZldOby1yVVRqaXpsNzc4THY2dHUzVVl3cmZ1UzZhUWtZQ2N6WU9NRlZzU3M4dVNualBHZ1hYNm1IVHozek1TREQ0ZWM?oc=5",
-            "published_at": "2026-12-15T00:31:52.000Z"
+            "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’ - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxYlJOZzZsNUFBT09aSlRWQ0tGd0I0RzZWUjhnVE44QVg2ZVZIYkduR0FmMHNrZFI2ZzIxcHNCZjZxM2F4ekxEa3NoYWpMVHhYbS1jSWZHZw?oc=5",
+            "published_at": "2026-12-15T16:17:52.000Z"
           },
           {
-            "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDMtLUc0N1pkeEQxdFhYOFVxN0FveEpjSkhlU1NMcUFqSnBvN1hMWGZUN2labFAxQ1oyRkRKNGMzRm5OVjBFMGpDNnNDZDJhcDlWOE8zeVZ6RWl6azhZbng2ZkE4TnduYzZkRUtNbjFaXzZrZ0hITmF2YnhydmktOHZCVW9McktvYnZ0SGt4eU5sN1pYTWZiTG9LMi1YLVJ4Q2M4VTJLdXNvOU5sS0Jr0gG0AUFVX3lxTE9mZS1ENFpGbTVyN01HQzBXNE5mY0pQM3NsSkpuSHhVZzBrNExRZC1fQ1hpVWoyUkFWXzhoSzd1ckx1emNRM2xpODV0Umt3bVhoZG9xWmhJSG1uelRQSUE0WDBjU1FkVmVnWGh6aVFvT0xHSXRuUHl0Wk5oQ1NDS2tiLURrTmpYOU1MUTl2RjdxMWJoYVpjTkNEYU44dXJJZURZVUJKTVlHamhlY0liYXdKb1F5bA?oc=5",
-            "published_at": "2026-12-16T12:53:16.000Z"
+            "title": "Trump is proposing a military aircraft sale to Libya. Russian troops on the ground raise red flags, congressional sources say - CNN",
+            "source": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmJCMU5jN2xWaVJXbG1TbVNVc0FhaEh3Ti1PVFpOMVVwNG1hODdoX1lnWnNnZ01IcHBPN1NsSmYwQ0FuUFEwbVN5bE4zUTlsTUZIbnQtYTNYYTdyVEtETmEyZ1R1U3c3Q0RjdC1xUmFhV0JyRHNPR25KSEFIY1RwLXhkWXBzMlk?oc=5",
+            "published_at": "2026-12-16T05:01:21.000Z"
           },
           {
-            "title": "Conflict, Cooperation, and the Economics of Getting Along - Stanford Graduate School of Business",
-            "source": "Stanford Graduate School of Business",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG5seUtIWWVNMGhOSzhpLWRhR19pTE9ZNmFYT0ZLYXlYRkxQbnltWkwxZ2htY0tYU1k5WnFNMlU5UlJnLW9ST0pCYjlxVVRLLTFubWxncmhxbDVEcGdqbXBYTENQTW5KWmhaSFJtSXVxeFJ6S21KZXNfbWhUYW5IWjdnZUd3VG03NWc?oc=5",
-            "published_at": "2026-12-16T17:52:08.000Z"
+            "title": "Libya Revolt of 2011 | History, War, Timeline, & Map - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yT1pKNHRHZTFjZFNYaVlkSzNaNk40RzAzTFJTQXFtcllieDNyV1RBdVdNV0JiNm1rR0h6MVRNLVVFS19YSHlzZkJVdE51dG13dGNyRDlPeFhtXzFpR3JMT3pLNA?oc=5",
+            "published_at": "2026-12-19T08:00:00.000Z"
           }
         ],
-        "marker-color": "#d946ef",
+        "marker-color": "#00e5ff",
         "marker-size": "medium"
       }
     },
@@ -8865,16 +8037,16 @@
             "published_at": "2026-12-16T16:19:17.000Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, December 13, 2026 - Institute for the Study of War",
+            "title": "Russian Offensive Campaign Assessment, December 17, 2026 - Institute for the Study of War",
             "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzd1ZFN4a1lSbWxSUlFnN1BvbklnRkN2VVlGTkt1ZVBtaGdyQkRURmhsdnVId1huQW1oRldqeTNRSXZRSUlzSXRrZVVJZTVoZl93Zk5SUk51Y0Vqek51LTdreWxCTW5FYjJDMHkxdXBQalNUYkZ1RnJHMHdhV2dadWFSVnRFU2VKNnl2QjJzLS1GQTNrMWRmcFFEOGdhWUp2b282cVM4eXRZb21Z?oc=5",
-            "published_at": "2026-12-14T00:28:21.000Z"
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJ4WlJPYmk1Q3luTUNKaklYTnBDZHZ5bnR4Y2tab25PemRsNlhrS3VJMVgyRjZNdzJjMWNTYkJzVy1VUzdyeDZsY1N5MkN3ek1GSjJ0MHdrbW1Eai04WlNZZTRRLUl0RlRCR2J4bmtpUWM1T1pNUVBmZzU4Z1Utd04tOEhreHRSR0QwdlBYYU9NU1NoSm9QR2JnaWFoMkV5dkt0RExrNzd3cldY?oc=5",
+            "published_at": "2026-12-18T03:30:36.000Z"
           },
           {
-            "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5",
-            "published_at": "2026-12-14T00:06:00.000Z"
+            "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike - The Guardian",
+            "source": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5",
+            "published_at": "2026-12-21T20:33:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -9133,22 +8305,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "CJP: How India became the world's 'protest capital' - BBC",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBabkdMUEVpQjh5NFVqNUFFZldOby1yVVRqaXpsNzc4THY2dHUzVVl3cmZ1UzZhUWtZQ2N6WU9NRlZzU3M4dVNualBHZ1hYNm1IVHozek1TREQ0ZWM?oc=5",
-            "published_at": "2026-12-15T00:31:52.000Z"
+            "title": "India, US, France lead world in protest activity in 2026: Report - Anadolu Ajansı",
+            "source": "Anadolu Ajansı",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUElzOENwaVFaS1UxM1VMUUxXbUdPSFd3Z0ttVEhvRHJBOHZoeVJTRTZmZVFNRzlUcG13VDZjUFRxeWs4cG1rWDRPTmVsQVNRd3B1czVPdHl4dUI2UDNHZ0ZGeEJNRFZJcF9aRWo1Mk5JcTQ5RFVMQW9yNFVNRm1ZeVM5dGZiSXg4eTZSdVM3blZRcVo1SXRSMzJQZ1gyVkYwNWc?oc=5",
+            "published_at": "2026-12-18T14:59:57.000Z"
           },
           {
-            "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding - Al Jazeera",
+            "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDMtLUc0N1pkeEQxdFhYOFVxN0FveEpjSkhlU1NMcUFqSnBvN1hMWGZUN2labFAxQ1oyRkRKNGMzRm5OVjBFMGpDNnNDZDJhcDlWOE8zeVZ6RWl6azhZbng2ZkE4TnduYzZkRUtNbjFaXzZrZ0hITmF2YnhydmktOHZCVW9McktvYnZ0SGt4eU5sN1pYTWZiTG9LMi1YLVJ4Q2M4VTJLdXNvOU5sS0Jr0gG0AUFVX3lxTE9mZS1ENFpGbTVyN01HQzBXNE5mY0pQM3NsSkpuSHhVZzBrNExRZC1fQ1hpVWoyUkFWXzhoSzd1ckx1emNRM2xpODV0Umt3bVhoZG9xWmhJSG1uelRQSUE0WDBjU1FkVmVnWGh6aVFvT0xHSXRuUHl0Wk5oQ1NDS2tiLURrTmpYOU1MUTl2RjdxMWJoYVpjTkNEYU44dXJJZURZVUJKTVlHamhlY0liYXdKb1F5bA?oc=5",
-            "published_at": "2026-12-16T12:53:16.000Z"
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnpQZ05Ya21uUmV1ZWU2T3JHZml5Y3psMTlDb0pBdVBNV24wSndlOVpfcDE2MHdQclhkZExSbkwyNWlHR184NGx5d3BmREktTmN5Uk85WmJlcEhnbDc5SmFza3duVEVrSU1hdEx2SDZ3ancxak9WaTV5cWJBX2tnZnA0TmpXVHozMDM0eF9IYkNRcU5ZSGkxc3g5U1pFSmN4UTJ5OHE4M3FsRHJZemJNR1d3YTdNd9IBuwFBVV95cUxOcTVJa0llUnN4TXZuSV9YZDdGNk1uNk5FaGtCbDd6RXBHc1lUTTJycDZDVm0xNHZFdXZkRG5jbzdnU29XamM4NTNKVmVWU0FvS0pITFFCNnBLYXRBZ2h0NTh3LXp6OGZBdWtaOTZBRHJXQjdIZGVhanlzTDNxMUdUUjZGMUlNTXJwYjNUSml6T0ZZVFllUElYNmVqSGEtYXp6dzc0M0ZzcDNscHVDSmNqZmRYdU5NdWtvMGZj?oc=5",
+            "published_at": "2026-12-19T23:52:51.000Z"
           },
           {
-            "title": "Conflict, Cooperation, and the Economics of Getting Along - Stanford Graduate School of Business",
-            "source": "Stanford Graduate School of Business",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG5seUtIWWVNMGhOSzhpLWRhR19pTE9ZNmFYT0ZLYXlYRkxQbnltWkwxZ2htY0tYU1k5WnFNMlU5UlJnLW9ST0pCYjlxVVRLLTFubWxncmhxbDVEcGdqbXBYTENQTW5KWmhaSFJtSXVxeFJ6S21KZXNfbWhUYW5IWjdnZUd3VG03NWc?oc=5",
-            "published_at": "2026-12-16T17:52:08.000Z"
+            "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes - France 24",
+            "source": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHBzOVV2Y0NUT0JWUjFXMzEyaTBqU210emE1Z25aUkpzTi1mejNZaW91S2lEU0NSUXhfdXJJU0hINXNiMTg1UzJlOGlSZ3NYVldqOHh5NGFIWTZaRlJ3dEhqTjdrRHhJMGdsMUpVUE10SHdPNHpHMXJQdEI5NWJZM1ZMN2szWWYzTzU4MXZoM0FVTGQ5ajdWS3ZOMUFtU0RzQ0EtRGtaV2NLcExfR0Z0eHplQ3F3OEhMYXZ5ejdWUE1IS3FVejJUSzJzVEpnYVR0Q0xtUWNNMA?oc=5",
+            "published_at": "2026-12-21T08:58:14.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -9413,291 +8585,16 @@
             "published_at": "2026-12-15T21:25:00.000Z"
           },
           {
-            "title": "Philippines: Conflict-displaced families in Sultan Kudarat gain improved access to water ahead of El Niño - ICRC",
-            "source": "ICRC",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmUtODlsRURBX3psN3ZLRmhnQkpjNEpDQ0lUdnhLZGZ6REJndHF2MldobUhkQXc3VWx6VVpRbFc2eERMa01rakdPemdzakFrQWE3SWIwSVl0ODRIZVVpTkhPM256cnJKcXN4bzE0M2NheFRycm1GdkZ1R1Y4aUV0YWY4SE1scWxmNEMxMGNLRXQ1QzU1b3dabGVHOGl2V0ZIV1MySjdwWm1nYlVjcXpQZGpLY1FYM0RoLU5uUERaNA?oc=5",
-            "published_at": "2026-12-14T08:52:51.000Z"
+            "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDg0YmxmTXlYbkYtcUdUS2NOOE5pNDY3a3lYSDBvV0kwdWV6SmVQekJpeXU0ZmhZZ3R2cW4yeFE2ZWNPZlNLZVZpLUQ0amtlRjgwRFR1dHFZWXAtUEVsUmhaWjNjaUxwOTJydmtkYnB4Q1NzSlBQVDhZc19WZG1ucV9qNHBEVzhOMzVlcGF2NW1ZVjhUSmREWW9NZDAwWW9WelVMU0N5d0lkS2pycXZYY1ZaY9IBuAFBVV95cUxNX0NsMFluekQ4V1Y0QnRzQVJyZ2U5N00xUVQ5NTh2b2NPc29paVR3amR0cElZRk85QWYyVWJ5aFJ6SWpHd1ZuN3FsOHM3b3ZWdl92a21uOF8yVjZLeF9GZXJ2NUc1Y1J3TFpxVEhfbjVLelM1TVh6bkZESWlkNWw1WVJGd2F4M2R2ZGhwRmNZaDNHUjlMSGdEYWFVbEw3SGJxWUc4VFQ2eC1SaS15SVZxVUFpRVRVY2ZO?oc=5",
+            "published_at": "2026-12-19T02:58:45.000Z"
           },
           {
-            "title": "Philippines declares national energy emergency as Asia risks energy crisis amid Iran war - ABC News - Breaking News, Latest News and Videos",
-            "source": "ABC News - Breaking News, Latest News and Videos",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeE1ldVFZSXdBWWRGcDlTNDdpaEE0aFNicTNidEJrLWlycTQ4NDlqdzFhdXk2cl9XWXRxdExqWFhtcDgzNzdNMTljVmVCQ28zQjhIM1hzUXd5TllON2dEaGZYTm8xSUNtT0xQUm5fOVQzX19RT1E5b3FYVmpXejZWYkFnenVmMllSOVAxNk8xMFRSUXgwblJ6TFdkUXgxbzU3ZFQ2cnNxXzVZeVVhY1VkUzdB0gG3AUFVX3lxTE5mSTJ3M2xnS2g1Nm80TzZ4WGtla3RQSWkzdjRXRXNacWtJQUZvSTdRbXltSy15ZW51cGhzTnBVRXZ0X0JMT1h3Y0ZBOWZrNlZHWGszR3RmVGxRTGFNaUdIMzJpSWRYM3pFY1U3aEtlYnlubVJtZTFyWDRHdExfYnlySWFibktCN2ZPTjROSjgtVnB0Ymk2UkxIdHJkTEVuQWxEM0NMMzBKXzI3dmE4ZENUdllMakRXSQ?oc=5",
-            "published_at": "2026-12-16T07:19:51.000Z"
-          }
-        ],
-        "marker-color": "#ffe600",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "afg-nangarhar-durand-line-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              70.85,
-              34.6146
-            ],
-            [
-              70.9355,
-              34.6096
-            ],
-            [
-              71.0193,
-              34.5945
-            ],
-            [
-              71.0995,
-              34.5697
-            ],
-            [
-              71.1746,
-              34.5357
-            ],
-            [
-              71.243,
-              34.4932
-            ],
-            [
-              71.3033,
-              34.4431
-            ],
-            [
-              71.3542,
-              34.3864
-            ],
-            [
-              71.3948,
-              34.3243
-            ],
-            [
-              71.4242,
-              34.258
-            ],
-            [
-              71.4419,
-              34.189
-            ],
-            [
-              71.4475,
-              34.1186
-            ],
-            [
-              71.4409,
-              34.0482
-            ],
-            [
-              71.4223,
-              33.9793
-            ],
-            [
-              71.3922,
-              33.9133
-            ],
-            [
-              71.351,
-              33.8516
-            ],
-            [
-              71.2998,
-              33.7953
-            ],
-            [
-              71.2395,
-              33.7456
-            ],
-            [
-              71.1714,
-              33.7035
-            ],
-            [
-              71.0969,
-              33.6698
-            ],
-            [
-              71.0174,
-              33.6453
-            ],
-            [
-              70.9345,
-              33.6304
-            ],
-            [
-              70.85,
-              33.6254
-            ],
-            [
-              70.7655,
-              33.6304
-            ],
-            [
-              70.6826,
-              33.6453
-            ],
-            [
-              70.6031,
-              33.6698
-            ],
-            [
-              70.5286,
-              33.7035
-            ],
-            [
-              70.4605,
-              33.7456
-            ],
-            [
-              70.4002,
-              33.7953
-            ],
-            [
-              70.349,
-              33.8516
-            ],
-            [
-              70.3078,
-              33.9133
-            ],
-            [
-              70.2777,
-              33.9793
-            ],
-            [
-              70.2591,
-              34.0482
-            ],
-            [
-              70.2525,
-              34.1186
-            ],
-            [
-              70.2581,
-              34.189
-            ],
-            [
-              70.2758,
-              34.258
-            ],
-            [
-              70.3052,
-              34.3243
-            ],
-            [
-              70.3458,
-              34.3864
-            ],
-            [
-              70.3967,
-              34.4431
-            ],
-            [
-              70.457,
-              34.4932
-            ],
-            [
-              70.5254,
-              34.5357
-            ],
-            [
-              70.6005,
-              34.5697
-            ],
-            [
-              70.6807,
-              34.5945
-            ],
-            [
-              70.7645,
-              34.6096
-            ],
-            [
-              70.85,
-              34.6146
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Eastern Durand Line (Torkham–Khost) Border Skirmishes & ISKP Sweeps [S3 · 55km]",
-        "id": "afg-nangarhar-durand-line",
-        "feature_role": "footprint_polygon",
-        "country_iso": "AFG",
-        "country_name": "Afghanistan",
-        "region_name": "Nangarhar & Khost Provinces",
-        "conflict_type": "border_tension",
-        "conflict_type_label": "Border & Maritime Standoff",
-        "scale_level": 3,
-        "scale_label": "Tier 3 · Frontier Outpost Exchanges & Counter-ISKP Raids",
-        "estimated_impact": "Periodic border crossing halts & security operations in eastern provinces",
-        "coverage_radius_km": 55,
-        "duration_days": 1143,
-        "duration_category": "entrenched",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "stroke": "#ffe600",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ffe600",
-        "fill-opacity": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "afg-nangarhar-durand-line-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          70.85,
-          34.12
-        ]
-      },
-      "properties": {
-        "name": "Eastern Durand Line (Torkham–Khost) Border Skirmishes & ISKP Sweeps (AFG · S3)",
-        "id": "afg-nangarhar-durand-line",
-        "feature_role": "epicenter_point",
-        "country_iso": "AFG",
-        "country_name": "Afghanistan",
-        "region_name": "Nangarhar & Khost Provinces",
-        "conflict_type": "border_tension",
-        "conflict_type_label": "Border & Maritime Standoff",
-        "scale_level": 3,
-        "scale_label": "Tier 3 · Frontier Outpost Exchanges & Counter-ISKP Raids",
-        "estimated_impact": "Periodic border crossing halts & security operations in eastern provinces",
-        "geographic_coverage_type": "provincial_corridor",
-        "coverage_radius_km": 55,
-        "coverage_area_km2": 9503,
-        "start_date": "2023-09-06",
-        "duration_days": 1143,
-        "duration_category": "entrenched",
-        "description": "Frontier outpost clashes along the eastern border and counter-insurgency raids targeting ISKP cells.",
-        "key_actors": [
-          "De Facto Security Forces",
-          "Pakistan Frontier Corps",
-          "ISKP Cells"
-        ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "review_case_id": null,
-        "citations": [
-          {
-            "title": "Afghanistan-Pakistan Clashes Leave More Than 1,200 Civilian Casualties, Displace Thousands of Families - The Media Line",
-            "source": "The Media Line",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRndsQjZBQ2tETkhNby1CWVZ2bHZjZDM3N0ZXZDBEQi1OeXUtM1o0cG9tQ1VBa2ltdldUek1IbTRteDMwY3JETUlUbDdweVVIaTcwSUxoT1phUE9vamQ1cTRBWnZZbWRQRlUyd1Y1YXZnanh1NW9hcHFDWmxRd1ZwN0RKSlF2VndSN3NYNkU4OUdHRDJ5ajVuVEJoUFpyQXR2Vl9QMHllS3V2QmRKQlY1UTgwWEQxMEowWDg3U29GWDJUNktHVTIwc1gzTkd1U05uVmc?oc=5",
-            "published_at": "2026-12-15T22:44:07.000Z"
-          },
-          {
-            "title": "Afghanistan's youth bear physical and emotional scars from decades of war - PBS",
-            "source": "PBS",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2NldE9aN2xvNUNrV1dYSlVWU1dmamhWUG9HMlZWV0FmRnRyaF80NTdveUExcjVMcElvMkdvelVPc1RseUp6a2ZXVzNnWHItd1ZNeUx6cDRab21vaEltQ0toQlZJdnI2NTIxSHhVSzNPSk5YRUVXemhaWTVwOTFNZ1hyYXlsZUd2anBPaUV2dlRwTUo4Qk13Q2p3RWV3UXJQLUNwejZpRzVOQQ?oc=5",
-            "published_at": "2026-12-15T23:35:07.000Z"
-          },
-          {
-            "title": "We escaped Afghanistan, but not fear - Devpolicy Blog from the Development Policy Centre",
-            "source": "Devpolicy Blog from the Development Policy Centre",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14M1g0TklqOEYtUmVON2lTWVdiWDFGWmlRemlTU2VYOXRYUlN4U2tfNndpWnM1XzF0LXYwMmw2LThWU01obGtGaXQ3aEtyU0NZekRrLURpRlozZjRZbHJGWFZsOU00bTI3Ync?oc=5",
-            "published_at": "2026-12-15T19:27:22.000Z"
+            "title": "Ex-Philippine vice president accepts her removal from office and asks followers not to protest - AP News",
+            "source": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOWtTTU9iUzktbURXM2xZRG1Ic2dJYVNFOUl0WFRtVXdaU1B0MXFOTlhCWWV6SkRldS16MnlqdHZHY3ZMMUJIY0xVdGt2TGJyQ25LRzA2UW5Wd05jdEZBbldwMEF5Z0dTUGt2REJTSU50Y28ySDduYkpGdnlxQV9ibFVZeU4xS2ZjRzdoODg2UEFQcXdPZXk2ek9FNVZVLURT?oc=5",
+            "published_at": "2026-12-18T18:11:00.000Z"
           }
         ],
         "marker-color": "#ffe600",
@@ -9956,22 +8853,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "‘This isn’t what I want to be a part of’: Air Force officer leaves military over Iran war - MS NOW",
-            "source": "MS NOW",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9USW5hWlFFcTVhYVdvZGpUMHlkS3pJdXN4OHdYQlNBWE93UzFIbHpfT19RRzE2NnVsdEd4Q0dMOVQ3Sjc4bHNJSlFLSmhrSnREZEJPeTlkYWtxWHBzMi03REpSOWdGOWhHNG1ScC14dlR0Szg?oc=5",
-            "published_at": "2026-12-17T04:06:00.000Z"
+            "title": "What We Know About Iran’s Military Budget - The New York Times",
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ1FCTV84X1lYUE41MHZucXFDNDctU0NUaU5GTTNuS2NkU2lxb0N5RzQ2aFVtYWJWd0wybjJPRnJza2xkWExCeG9RTV9ucXpacm5ta1AtSUd3TkViM0lVbTdHRktfNVhiZEZiTzBnS3kwN1NQSWdwVHJjVnd2eG1QaEt5VHMybUtvckw2SUVkUjhpZ0RBWHc?oc=5",
+            "published_at": "2026-12-21T10:11:10.000Z"
           },
           {
-            "title": "US: Military personnel moved to hotels during Operation Epic Fury ‘put civilian lives at risk’ – new briefing - Amnesty International",
-            "source": "Amnesty International",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1dlaVhMQnFRMk1PQnBHUWlCblRITjg3dm9weEotLTRrM3RGWjl1THRneXIzbDc0UHpiVXNTNWFodFM2SGluemdBUjIyRlF6cFVSMVNMTmNEdktlbXhqNW1Qb05FaVNZU000X0NmS0V0T3ZHejNpaWVVT3pMSF9GVkZBcWd5c0NUNDZzQ1VwSTNTSTVkQWtTWm9aV1Z4dWZfdVdzTDZueENvV1RoZnJMZU83NDJKTDB4a3lELWVIdTlFNmJ0SFR6WDJMX1lGRG5kcWhsd2toZ2hrNjRkLW41UERQLTNQb2s?oc=5",
-            "published_at": "2026-12-17T00:01:00.000Z"
+            "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in - Axios",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmd3Z1l4eU5NRGZ1cmk4TmJ4eWhpM1BiVklVakttQjJxb3diN0RCX255bGlIYkl3SkJibS1Sekk3V0pvekFqcExBT0Q4U3NjYk1ZZGI1M0gzYU05bDN3YkU4T0VKQnliTE9tOWdTZ1RCalV5Q1NUazM3dEJZRElta0xvajY?oc=5",
+            "published_at": "2026-12-21T19:54:54.000Z"
           },
           {
-            "title": "Iran Update, December 11, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzFtRlo4cldvdEFGaFNLSHZIRWhwNTJlY2JfWGstdzBZQ0ZkaXVtaTNNWU1WZHFNSTdiYzVKNFpWMmJ0SWNDSndEcG10MEtIME5rc0dTOC1wSThKQ2oyX25mbENpcGxSOVNkR3NYdmM3UkgySlM3Q01lVExBN2RVa1RqellCdw?oc=5",
-            "published_at": "2026-12-12T00:24:13.000Z"
+            "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor",
+            "source": "Al-Monitor",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
+            "published_at": "2026-12-21T18:10:55.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -10230,22 +9127,22 @@
         "review_case_id": "case-ecu-mxchblj8",
         "citations": [
           {
-            "title": "US military assists Ecuador in 1st land operation against cartels: Source - ABC News - Breaking News, Latest News and Videos",
-            "source": "ABC News - Breaking News, Latest News and Videos",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0FEVERUTVcwVFd4NUNKX2dRRzNzQXhfQUlNX2JDRW9zeWsyeU93ZVl5XzJ1a3BJbUtZQ1N2SjVPLTVlN0pfZUw4OFVWRWptM2VuNVYtSV9wbm5ELW5hdEtZdWNDclZwLTFFSmlLeUNrY3RnVk9KdkJfNFdkbmxZS0lMVXdpZWVROE9ob3VQY0E2UDJyVjhoekRlN3ljWHVseVNCNklFLUlVYm_SAbABQVVfeXFMUEVoWXJOeGhaM1FGMWZfUFRyOXRYVnJBTUFWV3FBT1U0YTVDdF9iR3g0NGhxWjVLOHhBTVhqYUNWemVNSms2U3ItX21fUVJKZUg4S2U5SVBSMzg3TGVLa0RwY3lqWUR2WjdZSUVELXJETElPNmctMkVva3hWTURMa3QzU1ZIcGx1dU5tWDlRT3Z2bjVVMUJmNzVnSFA1c1BQNHVCUGUzLUxCUnV1azI4Rzg?oc=5",
-            "published_at": "2026-12-16T05:41:37.000Z"
+            "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTElPVnVsdTNhZzZLbEhuNE9TM0xsX0dDcXZVUE1ObTNfNTFJSXZuTGFEMDhvdmtfSGxfR2FkcDNieXZwQ3VFWVZkS3VEdjItV0RDTjhCSWQybHBZMm1XSnAtN1pPcU5YOHF3bkdoX050aENIY3VfOXlnazJPUGg2RHZlM01hNnRUMF9LM0hSTExEWXpKbVhoVThoS21qRGJsSVRLU1dmV21kOTVZZy1VNUhud3NkaXM5T2I3ODZGeHZrb2V4d2Exa1JjcUxldw?oc=5",
+            "published_at": "2026-12-19T22:12:45.000Z"
           },
           {
-            "title": "60 Minutes Transcript: Ecuador is \"the new frontier\" of the Trump administration's war on cocaine - CBS News",
-            "source": "CBS News",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR2M0VFM4TS1hRWZFZ3RCazZockdkNDFpOXg2ck1xRXVhZ2dVaDJxQXpkN19PQkJheHlXZ0NUaEtlSU1lQnZlVGFoZFRsR3JYNG1kb2ktNXhpNTdpeHp0Z0dhRkF0TW1JbTRWeHUzSjhpRzBXM3J0VmhLakNHU1I5a0c0WWdnZ01vbkEyVGRDVTFPakNSakVmZnVjWjY3RjJjRGdUNDNLbEtUUHhHWFFaOVVB?oc=5",
-            "published_at": "2026-12-14T00:00:17.000Z"
+            "title": "Cocaine in President Noboa’s banana exports and Trump’s war on Ecuador’s fishermen - World Socialist Web Site",
+            "source": "World Socialist Web Site",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LYTZjNVZOLUN5NEtxZ0pDb3g1a1Jmb3dSdUpGTDk2TnhwdEZkMUpxWHRfLS1tbzJmTkFUaGFYY2F6eEVKRGdpSGVzcWdBdlNmSGdHZUxxSmRpclFxemxqZFpxb2tZNTJI?oc=5",
+            "published_at": "2026-12-18T01:57:58.000Z"
           },
           {
-            "title": "Social groups in Ecuador protest a government-backed bill that would tax wage bonuses - Yahoo",
-            "source": "Yahoo",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUWdsUlJXb0tTbmVSa1pmeVBKcl9oTWE5bXExMkl0RlBLSGpyRjBBR3ZHMlRhUTFSSWYxX21BTzBoMFREaHY5Szl3M0dxMXZTWndPTGdKcVhKMlQzdmxMM3d1bzJVdW1OWm93cDNVZ2dNZkYxUmR4M3QzeGdjX2UzVVdWMU43Q0JmVnpqVGVNb0ROS2c?oc=5",
-            "published_at": "2026-12-11T12:55:33.000Z"
+            "title": "Trump’s Imperialist Fantasy for Latin America Is Already Failing - Foreign Policy in Focus",
+            "source": "Foreign Policy in Focus",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQel9yUDN2YjFsZGdzc2FobTl6Y1RoeXZmWTRXQ1czTnlhWFVLRmRJUmFtTHg1aTV0WGdabkVkckhPRHdwaEdLbllHTjhjZlB2aF9YMTVVN3VJam5lX2tBS1RWczlWRXBUOXM2ZVdsLVFlbzF4bER1RmhfTUZDNjVGaTcwWmhyYjlZ?oc=5",
+            "published_at": "2026-12-15T19:20:30.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -10505,22 +9402,22 @@
         "review_case_id": "case-ven-mxd5yt2u",
         "citations": [
           {
-            "title": "A Cuban Coup for the Holidays - The Atlantic",
-            "source": "The Atlantic",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORElWVllNWEVrQlBlYldTSldMOHdoMGZSZUtXd1duajlQcjNJSllac3dxal9RNWZla0JUcEw2Zkl5Z0s0YU8xWm1NdGxpbHVSdEdIN3VaRHNnQ2Q0SFV1c1QtZ0JCN2lJLV9jSkNmaDNFbThIc1FWVldQejVmYlZldHUydWRLcHZJLWlSVHlLcDUtU28?oc=5",
-            "published_at": "2026-12-11T21:49:25.000Z"
+            "title": "ICC Office of the Prosecutor: Arrest warrants mark a first step towards ending impunity in Venezuela - | International Criminal Court",
+            "source": "| International Criminal Court",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNampEdTIyMGpqM0l2LTEzUG5wbWRwUkhoSGZDcy1aOElLVDQwR2tDblhqZlRQbFg3eERMWUtaMFRKam9FRXU0bVdRRGNCRUo4RmtSc1FCcGE4RnFaSGxXX1hiMGpxSWwyMmFUbE42dTVtV25lMXVrTVZjZjhoTjR1REZNc3BEbDVZVXFmTGdDakNTU1FDUXVyWmJVSDdTQ1I2NDZlQUFDd1Y0NWtUMUg2N2xhNnhUWkk?oc=5",
+            "published_at": "2026-12-17T11:43:22.000Z"
           },
           {
-            "title": "Trump started the year in Venezuela but may end it in Cuba - Responsible Statecraft",
-            "source": "Responsible Statecraft",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoX1R6TzlFRHA4SFNrVnoxNzVhamZoN19pcXJPWTQ4d3hCa1lyalU3anFsQ09IZjFFZ1BMa2FPOHRaVmJvWEpabzZnTl9uaG5vOTI3LTIwOUgyUWVyNWdaQk1hZ0g?oc=5",
-            "published_at": "2026-12-16T05:05:20.000Z"
+            "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro’s ouster in Venezuela - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdXZhRUJKLU1wVFEwbnJONnNWYlZQcUU1TFk0amlRT3ZxM0ktSy1WRUR4M0RWRFdPZDhBN3V5dDRmT19YVzZDSXRpXzh6d1FZNVo2SnJBbHhCR3dJa0FBbW5wMGozY056dElVOVhaTEtiZ3YyNk9FZ2lsUV81UzF6TDdKNXZhY29yb1p5RzhTUlNHcmp5X2VySVRIRWtoMV9tX0tVam1kRjk3aXc1MndJTFVWNnY3eU51RUhPVGN1c05lT3M?oc=5",
+            "published_at": "2026-12-19T00:13:48.000Z"
           },
           {
-            "title": "Delcy Rodríguez announces pardon for over 1,000 people ‘linked to the political conflict’ in Venezuela - EL PAÍS English",
-            "source": "EL PAÍS English",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNGVRY3NHNUdPVWJ5REpEMExVZ2t3a0hYa0lIRmgzeUlPeHVDS2JkZk9Lb2lucDB2aEpIQ0ZlVVVFcDFWbHJhcnBfVno5SnR1UnRTSEtsWkdSbnVJLWFqOW9NVGVKN3VrckpGdDhFRF9id3VQdFpnWnBtY3luNlYwdDUyaUpJdlFPMklEUXNSYXpzdzdORDdSVXd1aGRldExLYjB1ZEYwdnI0dzVNVDJYQ3pfZnp2dTlpMUs5bWtRVGZQZmpRdGk4UWF2c2pPQWhDR0dBbDg4R2lnVGdOaFBuNHVxTEpNTEE5SnUyQdIBgAJBVV95cUxPZXNKSlc1WFBpcmtZUUd1a2ljbTBhNWgxYjZqOFlnNm5WZk5jRk9hYUhtakd3STNQd0Y2OWhWMjBJRC1yOWVOX2VyVm1zc2VrTFNwamgxV1J4blJIdjIxU0tlYVB6Ukh2R2ZUOUc2emNOSEt5dlg5bHhsVTQ2OGlHVkFERUJ1SkJCZjN5UWFPUjIta21XcUJ0WEJRQllvQm01bmNra3NiUjlCVjZtSmR2RV9sdllXdGJWRlRlYmV2VWlSdG4tZmlDYWp2dDhEN2xRangxUmE4S2M0TXM5aGhYc3Fiekl3RzFxSm5lWGhtU0dobFFNdkVkeHNjYkVLRFdH?oc=5",
-            "published_at": "2026-12-15T09:44:18.000Z"
+            "title": "ICC unseals warrants for former Venezuelan military officials in crimes against humanity probe tied to Maduro - CNN",
+            "source": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcU5SbWp2czF3RTVWSWVIcXJTOEdiMk82REUwT1BJU3pDOU4xb0xPLVAyYTAtazNDUHJBSnFnWUJ4dHhFYVZDQ3lOcUt4bVFreVh1YXdMYW91R190TkZ2WTNMbVY4UkYzaTVvd1oxcTBQellndHB2aUhqb3Nra0FLT0I1ODFJYkIyREJlZDM4c09nWXlBejlXUDYtTQ?oc=5",
+            "published_at": "2026-12-18T02:15:00.000Z"
           }
         ],
         "marker-color": "#00e5ff",
@@ -11077,6 +9974,280 @@
     },
     {
       "type": "Feature",
+      "id": "col-cauca-micay-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.614,
+              2.7148
+            ],
+            [
+              -76.5756,
+              2.712
+            ],
+            [
+              -76.5379,
+              2.7039
+            ],
+            [
+              -76.5018,
+              2.6904
+            ],
+            [
+              -76.468,
+              2.672
+            ],
+            [
+              -76.4371,
+              2.6489
+            ],
+            [
+              -76.4099,
+              2.6217
+            ],
+            [
+              -76.3868,
+              2.5908
+            ],
+            [
+              -76.3683,
+              2.5571
+            ],
+            [
+              -76.3549,
+              2.521
+            ],
+            [
+              -76.3467,
+              2.4834
+            ],
+            [
+              -76.344,
+              2.445
+            ],
+            [
+              -76.3467,
+              2.4066
+            ],
+            [
+              -76.3549,
+              2.369
+            ],
+            [
+              -76.3684,
+              2.3329
+            ],
+            [
+              -76.3869,
+              2.2991
+            ],
+            [
+              -76.4099,
+              2.2683
+            ],
+            [
+              -76.4372,
+              2.2411
+            ],
+            [
+              -76.468,
+              2.218
+            ],
+            [
+              -76.5018,
+              2.1996
+            ],
+            [
+              -76.5379,
+              2.1861
+            ],
+            [
+              -76.5756,
+              2.1779
+            ],
+            [
+              -76.614,
+              2.1752
+            ],
+            [
+              -76.6524,
+              2.1779
+            ],
+            [
+              -76.6901,
+              2.1861
+            ],
+            [
+              -76.7262,
+              2.1996
+            ],
+            [
+              -76.76,
+              2.218
+            ],
+            [
+              -76.7908,
+              2.2411
+            ],
+            [
+              -76.8181,
+              2.2683
+            ],
+            [
+              -76.8411,
+              2.2991
+            ],
+            [
+              -76.8596,
+              2.3329
+            ],
+            [
+              -76.8731,
+              2.369
+            ],
+            [
+              -76.8813,
+              2.4066
+            ],
+            [
+              -76.884,
+              2.445
+            ],
+            [
+              -76.8813,
+              2.4834
+            ],
+            [
+              -76.8731,
+              2.521
+            ],
+            [
+              -76.8597,
+              2.5571
+            ],
+            [
+              -76.8412,
+              2.5908
+            ],
+            [
+              -76.8181,
+              2.6217
+            ],
+            [
+              -76.7909,
+              2.6489
+            ],
+            [
+              -76.76,
+              2.672
+            ],
+            [
+              -76.7262,
+              2.6904
+            ],
+            [
+              -76.6901,
+              2.7039
+            ],
+            [
+              -76.6524,
+              2.712
+            ],
+            [
+              -76.614,
+              2.7148
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Cauca & Micay Canyon Armed Group Counter-Offensive [S3 · 30km]",
+        "id": "col-cauca-micay",
+        "feature_role": "footprint_polygon",
+        "country_iso": "COL",
+        "country_name": "Colombia",
+        "region_name": "Cauca Department",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 3,
+        "scale_label": "Tier 3 · Regional Counter-Insurgency & Drone Skirmishes",
+        "estimated_impact": "Rural confinement & displacement in El Plateado / Argelia",
+        "coverage_radius_km": 30,
+        "duration_days": 742,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#d946ef",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#d946ef",
+        "fill-opacity": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "col-cauca-micay-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.614,
+          2.445
+        ]
+      },
+      "properties": {
+        "name": "Cauca & Micay Canyon Armed Group Counter-Offensive (COL · S3)",
+        "id": "col-cauca-micay",
+        "feature_role": "epicenter_point",
+        "country_iso": "COL",
+        "country_name": "Colombia",
+        "region_name": "Cauca Department",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 3,
+        "scale_label": "Tier 3 · Regional Counter-Insurgency & Drone Skirmishes",
+        "estimated_impact": "Rural confinement & displacement in El Plateado / Argelia",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 30,
+        "coverage_area_km2": 2827,
+        "start_date": "2024-10-12",
+        "duration_days": 742,
+        "duration_category": "entrenched",
+        "description": "Colombian Armed Forces armored and air-mobile operations contesting EMC dissident strongholds in the Micay Canyon corridor.",
+        "key_actors": [
+          "Colombian National Army",
+          "EMC FARC Dissidents (Carlos Patiño Front)"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-col-mxy9n971",
+        "citations": [
+          {
+            "title": "Exclusive | Three People Rescued After U.S. Strike on Suspected Drug Boat - WSJ",
+            "source": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXJwV1IwRFdZSEI2SlBKVE5MTmlsa1lLNHJrNjZHYnNGTEREOHV2TEZKQ3luMjAxcWsycjc5NXN5dGtPcmVEanR6cC1Da2xSb3EzZUFNTTVnZWJQa1R0YUloT2hEaTAyNDRsOHBmTzVjRDUzY2ZNWkdCQWV1aGpud3NSc252VFF6MmM3YUgydmdESXBTeTVIV3hnR1VBVmNqREN3T3ZDbTlmb1AwTnYw?oc=5",
+            "published_at": "2026-12-19T19:19:00.000Z"
+          },
+          {
+            "title": "National Strike In Colombia Against Ivan Duque - Washington Office on Latin America | WOLA",
+            "source": "Washington Office on Latin America | WOLA",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajAxOG1UUWlUdnBaRnI4c1dEQ3dHekhNTU1IV3g0RmJjTTJjbXdpbXkxOEF2TXN0OVpMTFpYNUs1Smh1dE9HejZkQ0ptNEFtb3ltcHNyZUROWmJaTjJFZ2MwVUVDTmFVcGhxNkZBYTViUUhqT2stSk9XQlp3XzQxTjNjX1JpM0NtOHZOZUl5QkZUYTVtMmF2VkprSXdSblNzcUpSZmI5N0NXN1k?oc=5",
+            "published_at": "2026-12-18T12:50:42.000Z"
+          },
+          {
+            "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia - CBS News",
+            "source": "CBS News",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sRFI2SUZodHBHVVRodF9vbERpRno0dDhvdG52VzZVZlo1cUxVdnYyYWJRYThINmdQcjMyQ3k5TUJETF80ckp3dTdfVXRhSUxvenlqWmdod2tpaEV1SGtQWGxzc01WS2x1TjBlMkpZQXRIZy1zSjRFS0hWQQ?oc=5",
+            "published_at": "2026-12-19T19:26:14.000Z"
+          }
+        ],
+        "marker-color": "#d946ef",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "pak-islamabad-protest-footprint",
       "geometry": {
         "type": "Polygon",
@@ -11603,22 +10774,22 @@
         "review_case_id": "case-isr-mxbx1tdl",
         "citations": [
           {
+            "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdW9IeERFcnJIQkdObGh2NkcxcGkxUUVhMHVpRThxTEtwcTdYdWUyM3M0NnFFUDJBTjRYczhmaWhSY3hGTm5UYnc4aHlFOU5XeXdBdE1nMA?oc=5",
+            "published_at": "2026-12-17T14:45:00.000Z"
+          },
+          {
             "title": "A Guide to Gadi Eisenkot’s Policy Vision for Israel - Council on Foreign Relations",
             "source": "Council on Foreign Relations",
             "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalRMVlBub0J3NldPRzFzU29vTVgycTJZS2RVN05EVFI3REZyd1E4QkVlLUNqakwxM1dOdXNtcWRFOHcxVVJfVHZpRW9kMXdMU056ckxTQ0xjTldSSjFPSjUxSmk5djRZZmdHS0dEMWs4OUtjZjJjdU85VGJPNGJPdEhWclNQdw?oc=5",
             "published_at": "2026-12-15T19:07:49.000Z"
           },
           {
-            "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power - Al Jazeera",
+            "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes? - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFB0N2g5dm1sN29aNDkwOHdDdEV4RFVPU0MzZFBBTkhEd0ppQVBjSW5pZHRBSTRKeHVVS3otUDJCNUpZSXI5ckVQN3NHV0dCdFdtQkhwVENHc2YtLXR1WE45RkVoVlVGMHB4cm9CWmhmYTBrb2p5ejhCM2NIX2VQdkhPdjR2M3lWdmNlTTM0UDlyQkJhck01OERaSWk4M2Z2THEtQ3FiS0N5eEFCUU1fMlhmb1nSAboBQVVfeXFMTWhkOTRKcl9iWWZxa1FsaWpaa25xejM5MHlFMVpxU2MwUkMtT0dmY3d6MEpzTFZRaFF0Nk9lQmd4bUxNclY4eUF3dEFhRkhjWlRJLXBJWTRYaEg2dUttZVhtNEdQVGJuWUphdDJHV2dsSTllNU5jX045NlVCb2NsaTZUdGVTSEIyLWdRNzFKV3J4NTRWcEpiQnluZTRIS3hQbnNzeEJsbXltVzFiN2JacFZPQjc4UTQ4Q2h3?oc=5",
-            "published_at": "2026-12-11T22:14:27.000Z"
-          },
-          {
-            "title": "What Israel’s new Eisenkot government means for the region and the world - Atlantic Council",
-            "source": "Atlantic Council",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEJOcy1PS0ZGcjRVN191eHJpU1ZwbnAzbXV6MWNqYVZuMkRyLUdCN0pEb1JLbl9CQUEzRFo0U2hWWkFQdUc0c3ROMkRMYUF3Tnh2UzJLbTZ2bVoyNXZaTHJabnhsY050dkxCMlVuVFlJOUVnYlhfT01ybWZIMjBIQkpobmdLYkFyWkhzTUNkdVFpU21iLUEyTS1SWF9PWHhXdTJHai0zOWt6ZjBKZmR0cDFCTmZyZw?oc=5",
-            "published_at": "2026-12-10T23:25:08.000Z"
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemNOeDRKcE1FZlFUNnc5b2RsZTU2ZUFWS2FuZkFocHNxM2dsTm9Md2JodXVDT1dsWkhDWHlSQ3hBMkxRRXR1SVp1OTF5ZjVUVkxqOTlUSmxhNUhreDFXeVVVdmZ1R0sxaE1xRUJsbElfazFnT3JFT0UwekVlRGFCM1JsRHJRa0FCOGFRd25nekpBbXpvbGxkMHBQMEpWUFpTNWJxbnh0X2VBQzFBQ1NpemtoWkpjVkXSAbwBQVVfeXFMTU5QaUNnVmFTTHIta2h1NG5PXzFPazUxWUdZMDludDNETEw1cGFnQXRuOElrN3RLcTBKZTZJVmx3VlFCY1dlY0p6T0N0YXZiWTJvZ2VRcWJZVnZ5VTBWYkVPNFUwMjZ3NkxKS1c0RGEwbVhEdDE5VUF0ejZCQmlMY2c3V3Z6RGw5NWZzT3Y1bXpFdTBxMXQ3cUZsTGFZLU5CNkdELUY2MlhhN1JxTEhVUHhPbF9ZZFQ2YVNRem0?oc=5",
+            "published_at": "2026-12-19T13:36:10.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -11883,16 +11054,16 @@
             "published_at": "2026-12-15T11:31:47.000Z"
           },
           {
-            "title": "Take a seat. Hear the story of Judite de Jesus founder of the Hixikanwe Association - EEAS",
-            "source": "EEAS",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdUpJcEt0SERpNEprdjEzdkhzd3ZseHNjZG1rcW5PdW5BZUhkaUVSX2pkMHZjOHgxOGswOU9YdW5odlVwaXpNd3g1YWdoelZxeUl4ZV9nVDh6VkQtbklCWU9xVDJOZFJIbi1vZ1p6UF9VVmdwekY5eHZmalFQWGFRTFJJQVBWNGlpRVp6Q3M4VHgyVUNxaGlOcmFFaHRSQ1BlTmM4WkpIaUlXeVpnTGZGV2gzOA?oc=5",
-            "published_at": "2026-12-10T15:44:11.000Z"
+            "title": "Mozambique - Civil War, Peace, Reconciliation - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54VFFnSzhMbjRwbTlMZEVsNE9YUmhsQm1vUTFKV2lTUlJnWEo2dWlzZWFoN1Z5SmVTUTZxLVBLeDhqaXRnZDlrUHhNSGkwRjBreTJXWl9ETElROXJHU0xabjBuU3lkYVIybG5JLVBKSlk?oc=5",
+            "published_at": "2026-12-18T08:00:00.000Z"
           },
           {
-            "title": "Mozambique: Humanitarian Snapshot, as of November 2026 [EN/PT] - ReliefWeb",
-            "source": "ReliefWeb",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUnBxMHVvYnUzemNqVGVvaGp2dFhfQ0UxT0dDdDZYa2VXUGlrb1VINGpzZDBQMUVDZlMwZG50QkIzOTFxUUVNSF9pN0dVdzlXTXdQTzU3RlBzVHFjaEZ1ekhzUzNjcWVFVXJCN0E5cmtLbHpxZnBNQnpKZ2VXZ2dncUZCblFQMS1nRFR6bDJQQURyWFo1dWc?oc=5",
-            "published_at": "2026-12-11T09:19:52.000Z"
+            "title": "EUMAM MOZ Supports Training on the Rights and Treatment of Prisoners of War at Katembe - EEAS",
+            "source": "EEAS",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORzAzdUNQMFNBUTFDbXgwY1Q5d0ZIRWVSU3Zyd0RUX3JZYXl4Mm9PVzZvTTRpUTlabkhLc2NUb2w2Ny0zU1h1TDZXVWVNd1V3ZThBMmZrY3BjVy1UYU1BYkdmM2pCSFNCRlpzb29DVUZVcVdPQ1ZrbTRzTFhtZXVfVVR4SlJuWXlpaTRMYzZiTkcwRE1VVkRlTG5Xa0h1SHl4ZVlhcDJfaUd1a1ZIQ0RLNFlMNVEtSkF0?oc=5",
+            "published_at": "2026-12-17T08:00:00.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -12151,22 +11322,22 @@
         "review_case_id": null,
         "citations": [
           {
+            "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdW9IeERFcnJIQkdObGh2NkcxcGkxUUVhMHVpRThxTEtwcTdYdWUyM3M0NnFFUDJBTjRYczhmaWhSY3hGTm5UYnc4aHlFOU5XeXdBdE1nMA?oc=5",
+            "published_at": "2026-12-17T14:45:00.000Z"
+          },
+          {
             "title": "A Guide to Gadi Eisenkot’s Policy Vision for Israel - Council on Foreign Relations",
             "source": "Council on Foreign Relations",
             "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalRMVlBub0J3NldPRzFzU29vTVgycTJZS2RVN05EVFI3REZyd1E4QkVlLUNqakwxM1dOdXNtcWRFOHcxVVJfVHZpRW9kMXdMU056ckxTQ0xjTldSSjFPSjUxSmk5djRZZmdHS0dEMWs4OUtjZjJjdU85VGJPNGJPdEhWclNQdw?oc=5",
             "published_at": "2026-12-15T19:07:49.000Z"
           },
           {
-            "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power - Al Jazeera",
+            "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes? - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFB0N2g5dm1sN29aNDkwOHdDdEV4RFVPU0MzZFBBTkhEd0ppQVBjSW5pZHRBSTRKeHVVS3otUDJCNUpZSXI5ckVQN3NHV0dCdFdtQkhwVENHc2YtLXR1WE45RkVoVlVGMHB4cm9CWmhmYTBrb2p5ejhCM2NIX2VQdkhPdjR2M3lWdmNlTTM0UDlyQkJhck01OERaSWk4M2Z2THEtQ3FiS0N5eEFCUU1fMlhmb1nSAboBQVVfeXFMTWhkOTRKcl9iWWZxa1FsaWpaa25xejM5MHlFMVpxU2MwUkMtT0dmY3d6MEpzTFZRaFF0Nk9lQmd4bUxNclY4eUF3dEFhRkhjWlRJLXBJWTRYaEg2dUttZVhtNEdQVGJuWUphdDJHV2dsSTllNU5jX045NlVCb2NsaTZUdGVTSEIyLWdRNzFKV3J4NTRWcEpiQnluZTRIS3hQbnNzeEJsbXltVzFiN2JacFZPQjc4UTQ4Q2h3?oc=5",
-            "published_at": "2026-12-11T22:14:27.000Z"
-          },
-          {
-            "title": "What Israel’s new Eisenkot government means for the region and the world - Atlantic Council",
-            "source": "Atlantic Council",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEJOcy1PS0ZGcjRVN191eHJpU1ZwbnAzbXV6MWNqYVZuMkRyLUdCN0pEb1JLbl9CQUEzRFo0U2hWWkFQdUc0c3ROMkRMYUF3Tnh2UzJLbTZ2bVoyNXZaTHJabnhsY050dkxCMlVuVFlJOUVnYlhfT01ybWZIMjBIQkpobmdLYkFyWkhzTUNkdVFpU21iLUEyTS1SWF9PWHhXdTJHai0zOWt6ZjBKZmR0cDFCTmZyZw?oc=5",
-            "published_at": "2026-12-10T23:25:08.000Z"
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemNOeDRKcE1FZlFUNnc5b2RsZTU2ZUFWS2FuZkFocHNxM2dsTm9Md2JodXVDT1dsWkhDWHlSQ3hBMkxRRXR1SVp1OTF5ZjVUVkxqOTlUSmxhNUhreDFXeVVVdmZ1R0sxaE1xRUJsbElfazFnT3JFT0UwekVlRGFCM1JsRHJRa0FCOGFRd25nekpBbXpvbGxkMHBQMEpWUFpTNWJxbnh0X2VBQzFBQ1NpemtoWkpjVkXSAbwBQVVfeXFMTU5QaUNnVmFTTHIta2h1NG5PXzFPazUxWUdZMDludDNETEw1cGFnQXRuOElrN3RLcTBKZTZJVmx3VlFCY1dlY0p6T0N0YXZiWTJvZ2VRcWJZVnZ5VTBWYkVPNFUwMjZ3NkxKS1c0RGEwbVhEdDE5VUF0ejZCQmlMY2c3V3Z6RGw5NWZzT3Y1bXpFdTBxMXQ3cUZsTGFZLU5CNkdELUY2MlhhN1JxTEhVUHhPbF9ZZFQ2YVNRem0?oc=5",
+            "published_at": "2026-12-19T13:36:10.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -12449,6 +11620,280 @@
     },
     {
       "type": "Feature",
+      "id": "tur-southeast-clawlock-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              43.74,
+              38.0237
+            ],
+            [
+              43.8212,
+              38.0191
+            ],
+            [
+              43.9008,
+              38.0053
+            ],
+            [
+              43.977,
+              37.9828
+            ],
+            [
+              44.0483,
+              37.9519
+            ],
+            [
+              44.1132,
+              37.9132
+            ],
+            [
+              44.1705,
+              37.8677
+            ],
+            [
+              44.2188,
+              37.8161
+            ],
+            [
+              44.2574,
+              37.7597
+            ],
+            [
+              44.2853,
+              37.6994
+            ],
+            [
+              44.302,
+              37.6367
+            ],
+            [
+              44.3073,
+              37.5726
+            ],
+            [
+              44.3011,
+              37.5087
+            ],
+            [
+              44.2834,
+              37.4461
+            ],
+            [
+              44.2548,
+              37.3861
+            ],
+            [
+              44.2157,
+              37.3299
+            ],
+            [
+              44.1671,
+              37.2788
+            ],
+            [
+              44.1098,
+              37.2336
+            ],
+            [
+              44.0452,
+              37.1953
+            ],
+            [
+              43.9744,
+              37.1647
+            ],
+            [
+              43.8989,
+              37.1424
+            ],
+            [
+              43.8203,
+              37.1289
+            ],
+            [
+              43.74,
+              37.1243
+            ],
+            [
+              43.6597,
+              37.1289
+            ],
+            [
+              43.5811,
+              37.1424
+            ],
+            [
+              43.5056,
+              37.1647
+            ],
+            [
+              43.4348,
+              37.1953
+            ],
+            [
+              43.3702,
+              37.2336
+            ],
+            [
+              43.3129,
+              37.2788
+            ],
+            [
+              43.2643,
+              37.3299
+            ],
+            [
+              43.2252,
+              37.3861
+            ],
+            [
+              43.1966,
+              37.4461
+            ],
+            [
+              43.1789,
+              37.5087
+            ],
+            [
+              43.1727,
+              37.5726
+            ],
+            [
+              43.178,
+              37.6367
+            ],
+            [
+              43.1947,
+              37.6994
+            ],
+            [
+              43.2226,
+              37.7597
+            ],
+            [
+              43.2612,
+              37.8161
+            ],
+            [
+              43.3095,
+              37.8677
+            ],
+            [
+              43.3668,
+              37.9132
+            ],
+            [
+              43.4317,
+              37.9519
+            ],
+            [
+              43.503,
+              37.9828
+            ],
+            [
+              43.5792,
+              38.0053
+            ],
+            [
+              43.6588,
+              38.0191
+            ],
+            [
+              43.74,
+              38.0237
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector [S2 · 50km]",
+        "id": "tur-southeast-clawlock",
+        "feature_role": "footprint_polygon",
+        "country_iso": "TUR",
+        "country_name": "Turkey",
+        "region_name": "Southeastern Anatolia",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 2,
+        "scale_label": "Tier 3 · Cross-Border UAV, Air & Mountain Security Operations",
+        "estimated_impact": "Restricted military security zones along the Iraq–Turkey frontier",
+        "coverage_radius_km": 50,
+        "duration_days": 1650,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#d946ef",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#d946ef",
+        "fill-opacity": 0.36000000000000004
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "tur-southeast-clawlock-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.74,
+          37.574
+        ]
+      },
+      "properties": {
+        "name": "Hakkari–Şırnak Cross-Border Counter-PKK Air & Ground Sector (TUR · S2)",
+        "id": "tur-southeast-clawlock",
+        "feature_role": "epicenter_point",
+        "country_iso": "TUR",
+        "country_name": "Turkey",
+        "region_name": "Southeastern Anatolia",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 2,
+        "scale_label": "Tier 3 · Cross-Border UAV, Air & Mountain Security Operations",
+        "estimated_impact": "Restricted military security zones along the Iraq–Turkey frontier",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 50,
+        "coverage_area_km2": 7854,
+        "start_date": "2022-04-17",
+        "duration_days": 1650,
+        "duration_category": "entrenched",
+        "description": "Sustained Turkish military mountain outposts and UAV/air operations targeting PKK militants along the southeastern frontier.",
+        "key_actors": [
+          "Turkish Armed Forces (TSK)",
+          "PKK Militants"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-tur-mxyoncna",
+        "citations": [
+          {
+            "title": "Why were the earthquakes in Turkey and Syria so devastating? - The University of North Carolina at Chapel Hill",
+            "source": "The University of North Carolina at Chapel Hill",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWXk4LVJhVWxtZjg3RW9kbUFXeXc1R2ZrNkR5NUZLSFdTSHo1ZVJTaG5zcmh6bjR1QnJ2OHRjaC1uRGR0YngxTVFUQXJFZ3piOFB1TnpLTGY2Q1NtQmZGbE5qTXo4bkxBU3pVcmQzN1duX0RmWGtKRlNZNk5CbnMxTDQ3blRKUXBLcExYTHkzdVU0N0E?oc=5",
+            "published_at": "2026-12-17T08:00:00.000Z"
+          },
+          {
+            "title": "US, Turkey enter new stage of military partnership as F-35s, F16s ‘all set to go’ - The Arab Weekly",
+            "source": "The Arab Weekly",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRmU4azZpTUFYOG9ROG90a3pXYjlkcDhIQlI0eV96MFdSdzFxc19QbHNjVEVuczVQTUFJR0k1TUJVX1B2b21mQVFqS1drN3pKMkc5VW9BWFUxTmFUWHR1d1dlVlpzVWJSS1pCQXI1ZXllay1rM1M5TGJtY0dBdXpibnMwWnZsUmJRZXl1SWFCR1QwRHQxRlZJLVN3?oc=5",
+            "published_at": "2026-12-15T16:42:06.000Z"
+          },
+          {
+            "title": "Turkey to hand Zilikan military base in northern Iraq to Iraqi army - The Jerusalem Post",
+            "source": "The Jerusalem Post",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiQVB4Y1lPcFhkbXJBU1V5aDZqTDJFNXRLOTRGWTM5bnNsSzVadFJvSlBGNFh0YVVJRjlrLS1SUUNQRE5CT3JPLVdlVWV0c3lCUmFpd1R4cmFBR2R4?oc=5",
+            "published_at": "2026-12-15T16:11:08.000Z"
+          }
+        ],
+        "marker-color": "#d946ef",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "som-shabelle-hiraan-footprint",
       "geometry": {
         "type": "Polygon",
@@ -12719,6 +12164,555 @@
           }
         ],
         "marker-color": "#d946ef",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ind-jk-pirpanjal-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.65,
+              34.1898
+            ],
+            [
+              74.6964,
+              34.187
+            ],
+            [
+              74.7419,
+              34.1788
+            ],
+            [
+              74.7855,
+              34.1653
+            ],
+            [
+              74.8262,
+              34.1468
+            ],
+            [
+              74.8634,
+              34.1237
+            ],
+            [
+              74.8962,
+              34.0964
+            ],
+            [
+              74.924,
+              34.0656
+            ],
+            [
+              74.9461,
+              34.0317
+            ],
+            [
+              74.9622,
+              33.9956
+            ],
+            [
+              74.972,
+              33.958
+            ],
+            [
+              74.9751,
+              33.9196
+            ],
+            [
+              74.9717,
+              33.8812
+            ],
+            [
+              74.9617,
+              33.8436
+            ],
+            [
+              74.9454,
+              33.8076
+            ],
+            [
+              74.923,
+              33.7738
+            ],
+            [
+              74.8952,
+              33.7431
+            ],
+            [
+              74.8624,
+              33.7159
+            ],
+            [
+              74.8253,
+              33.6929
+            ],
+            [
+              74.7847,
+              33.6745
+            ],
+            [
+              74.7413,
+              33.6611
+            ],
+            [
+              74.6961,
+              33.6529
+            ],
+            [
+              74.65,
+              33.6502
+            ],
+            [
+              74.6039,
+              33.6529
+            ],
+            [
+              74.5587,
+              33.6611
+            ],
+            [
+              74.5153,
+              33.6745
+            ],
+            [
+              74.4747,
+              33.6929
+            ],
+            [
+              74.4376,
+              33.7159
+            ],
+            [
+              74.4048,
+              33.7431
+            ],
+            [
+              74.377,
+              33.7738
+            ],
+            [
+              74.3546,
+              33.8076
+            ],
+            [
+              74.3383,
+              33.8436
+            ],
+            [
+              74.3283,
+              33.8812
+            ],
+            [
+              74.3249,
+              33.9196
+            ],
+            [
+              74.328,
+              33.958
+            ],
+            [
+              74.3378,
+              33.9956
+            ],
+            [
+              74.3539,
+              34.0317
+            ],
+            [
+              74.376,
+              34.0656
+            ],
+            [
+              74.4038,
+              34.0964
+            ],
+            [
+              74.4366,
+              34.1237
+            ],
+            [
+              74.4738,
+              34.1468
+            ],
+            [
+              74.5145,
+              34.1653
+            ],
+            [
+              74.5581,
+              34.1788
+            ],
+            [
+              74.6036,
+              34.187
+            ],
+            [
+              74.65,
+              34.1898
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Jammu & Kashmir Counter-Militancy Security Operations [S2 · 30km]",
+        "id": "ind-jk-pirpanjal",
+        "feature_role": "footprint_polygon",
+        "country_iso": "IND",
+        "country_name": "India",
+        "region_name": "Jammu & Kashmir",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 2,
+        "scale_label": "Tier 3 · Mountain Counter-Infiltration & Cordon-and-Search",
+        "estimated_impact": "Targeted cordon-and-search operations in Pir Panjal and Kashmir Valley",
+        "coverage_radius_km": 30,
+        "duration_days": 1391,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#d946ef",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#d946ef",
+        "fill-opacity": 0.36000000000000004
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ind-jk-pirpanjal-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.65,
+          33.92
+        ]
+      },
+      "properties": {
+        "name": "Jammu & Kashmir Counter-Militancy Security Operations (IND · S2)",
+        "id": "ind-jk-pirpanjal",
+        "feature_role": "epicenter_point",
+        "country_iso": "IND",
+        "country_name": "India",
+        "region_name": "Jammu & Kashmir",
+        "conflict_type": "insurgency",
+        "conflict_type_label": "Insurgency / Militia / Terror",
+        "scale_level": 2,
+        "scale_label": "Tier 3 · Mountain Counter-Infiltration & Cordon-and-Search",
+        "estimated_impact": "Targeted cordon-and-search operations in Pir Panjal and Kashmir Valley",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 30,
+        "coverage_area_km2": 2827,
+        "start_date": "2023-01-01",
+        "duration_days": 1391,
+        "duration_category": "entrenched",
+        "description": "Indian Army and J&K Police counter-terror operations targeting militant infiltration cells in forested mountain sectors.",
+        "key_actors": [
+          "Indian Army / J&K Police",
+          "Militant Cells"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-ind-mxydxip6",
+        "citations": [
+          {
+            "title": "India, US, France lead world in protest activity in 2026: Report - Anadolu Ajansı",
+            "source": "Anadolu Ajansı",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUElzOENwaVFaS1UxM1VMUUxXbUdPSFd3Z0ttVEhvRHJBOHZoeVJTRTZmZVFNRzlUcG13VDZjUFRxeWs4cG1rWDRPTmVsQVNRd3B1czVPdHl4dUI2UDNHZ0ZGeEJNRFZJcF9aRWo1Mk5JcTQ5RFVMQW9yNFVNRm1ZeVM5dGZiSXg4eTZSdVM3blZRcVo1SXRSMzJQZ1gyVkYwNWc?oc=5",
+            "published_at": "2026-12-18T14:59:57.000Z"
+          },
+          {
+            "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnpQZ05Ya21uUmV1ZWU2T3JHZml5Y3psMTlDb0pBdVBNV24wSndlOVpfcDE2MHdQclhkZExSbkwyNWlHR184NGx5d3BmREktTmN5Uk85WmJlcEhnbDc5SmFza3duVEVrSU1hdEx2SDZ3ancxak9WaTV5cWJBX2tnZnA0TmpXVHozMDM0eF9IYkNRcU5ZSGkxc3g5U1pFSmN4UTJ5OHE4M3FsRHJZemJNR1d3YTdNd9IBuwFBVV95cUxOcTVJa0llUnN4TXZuSV9YZDdGNk1uNk5FaGtCbDd6RXBHc1lUTTJycDZDVm0xNHZFdXZkRG5jbzdnU29XamM4NTNKVmVWU0FvS0pITFFCNnBLYXRBZ2h0NTh3LXp6OGZBdWtaOTZBRHJXQjdIZGVhanlzTDNxMUdUUjZGMUlNTXJwYjNUSml6T0ZZVFllUElYNmVqSGEtYXp6dzc0M0ZzcDNscHVDSmNqZmRYdU5NdWtvMGZj?oc=5",
+            "published_at": "2026-12-19T23:52:51.000Z"
+          },
+          {
+            "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes - France 24",
+            "source": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHBzOVV2Y0NUT0JWUjFXMzEyaTBqU210emE1Z25aUkpzTi1mejNZaW91S2lEU0NSUXhfdXJJU0hINXNiMTg1UzJlOGlSZ3NYVldqOHh5NGFIWTZaRlJ3dEhqTjdrRHhJMGdsMUpVUE10SHdPNHpHMXJQdEI5NWJZM1ZMN2szWWYzTzU4MXZoM0FVTGQ5ajdWS3ZOMUFtU0RzQ0EtRGtaV2NLcExfR0Z0eHplQ3F3OEhMYXZ5ejdWUE1IS3FVejJUSzJzVEpnYVR0Q0xtUWNNMA?oc=5",
+            "published_at": "2026-12-21T08:58:14.000Z"
+          }
+        ],
+        "marker-color": "#d946ef",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "afg-nangarhar-durand-line-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              70.85,
+              34.7945
+            ],
+            [
+              70.9669,
+              34.7876
+            ],
+            [
+              71.0813,
+              34.767
+            ],
+            [
+              71.1909,
+              34.7331
+            ],
+            [
+              71.2935,
+              34.6866
+            ],
+            [
+              71.3868,
+              34.6286
+            ],
+            [
+              71.469,
+              34.5601
+            ],
+            [
+              71.5384,
+              34.4827
+            ],
+            [
+              71.5936,
+              34.398
+            ],
+            [
+              71.6335,
+              34.3075
+            ],
+            [
+              71.6573,
+              34.2133
+            ],
+            [
+              71.6647,
+              34.1173
+            ],
+            [
+              71.6555,
+              34.0214
+            ],
+            [
+              71.63,
+              33.9275
+            ],
+            [
+              71.5887,
+              33.8376
+            ],
+            [
+              71.5325,
+              33.7535
+            ],
+            [
+              71.4625,
+              33.6768
+            ],
+            [
+              71.3804,
+              33.6091
+            ],
+            [
+              71.2876,
+              33.5518
+            ],
+            [
+              71.186,
+              33.506
+            ],
+            [
+              71.0778,
+              33.4726
+            ],
+            [
+              70.965,
+              33.4523
+            ],
+            [
+              70.85,
+              33.4455
+            ],
+            [
+              70.735,
+              33.4523
+            ],
+            [
+              70.6222,
+              33.4726
+            ],
+            [
+              70.514,
+              33.506
+            ],
+            [
+              70.4124,
+              33.5518
+            ],
+            [
+              70.3196,
+              33.6091
+            ],
+            [
+              70.2375,
+              33.6768
+            ],
+            [
+              70.1675,
+              33.7535
+            ],
+            [
+              70.1113,
+              33.8376
+            ],
+            [
+              70.07,
+              33.9275
+            ],
+            [
+              70.0445,
+              34.0214
+            ],
+            [
+              70.0353,
+              34.1173
+            ],
+            [
+              70.0427,
+              34.2133
+            ],
+            [
+              70.0665,
+              34.3075
+            ],
+            [
+              70.1064,
+              34.398
+            ],
+            [
+              70.1616,
+              34.4827
+            ],
+            [
+              70.231,
+              34.5601
+            ],
+            [
+              70.3132,
+              34.6286
+            ],
+            [
+              70.4065,
+              34.6866
+            ],
+            [
+              70.5091,
+              34.7331
+            ],
+            [
+              70.6187,
+              34.767
+            ],
+            [
+              70.7331,
+              34.7876
+            ],
+            [
+              70.85,
+              34.7945
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Eastern Durand Line (Torkham–Khost) Border Skirmishes & ISKP Sweeps [S2 · 75km]",
+        "id": "afg-nangarhar-durand-line",
+        "feature_role": "footprint_polygon",
+        "country_iso": "AFG",
+        "country_name": "Afghanistan",
+        "region_name": "Nangarhar & Khost Provinces",
+        "conflict_type": "border_tension",
+        "conflict_type_label": "Border & Maritime Standoff",
+        "scale_level": 2,
+        "scale_label": "Tier 3 · Frontier Outpost Exchanges & Counter-ISKP Raids",
+        "estimated_impact": "Periodic border crossing halts & security operations in eastern provinces",
+        "coverage_radius_km": 75,
+        "duration_days": 1143,
+        "duration_category": "entrenched",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ffe600",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ffe600",
+        "fill-opacity": 0.36000000000000004
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "afg-nangarhar-durand-line-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.85,
+          34.12
+        ]
+      },
+      "properties": {
+        "name": "Eastern Durand Line (Torkham–Khost) Border Skirmishes & ISKP Sweeps (AFG · S2)",
+        "id": "afg-nangarhar-durand-line",
+        "feature_role": "epicenter_point",
+        "country_iso": "AFG",
+        "country_name": "Afghanistan",
+        "region_name": "Nangarhar & Khost Provinces",
+        "conflict_type": "border_tension",
+        "conflict_type_label": "Border & Maritime Standoff",
+        "scale_level": 2,
+        "scale_label": "Tier 3 · Frontier Outpost Exchanges & Counter-ISKP Raids",
+        "estimated_impact": "Periodic border crossing halts & security operations in eastern provinces",
+        "geographic_coverage_type": "provincial_corridor",
+        "coverage_radius_km": 75,
+        "coverage_area_km2": 17671,
+        "start_date": "2023-09-06",
+        "duration_days": 1143,
+        "duration_category": "entrenched",
+        "description": "Frontier outpost clashes along the eastern border and counter-insurgency raids targeting ISKP cells.",
+        "key_actors": [
+          "De Facto Security Forces",
+          "Pakistan Frontier Corps",
+          "ISKP Cells"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-afg-mxyjahgb",
+        "citations": [
+          {
+            "title": "US military doctors fear lifesaving lessons of Iraq and Afghanistan are slipping away - Task & Purpose",
+            "source": "Task & Purpose",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORXhWOWlJSXItQmNhakY0TWRZbE1kUkxXM3Z1MThwYnYwYTU1bEtWeTJubWdQT0h1Vmc2Y1JuelFMU1R0MG0tRnA3UVRKT1k3U2FKWGVwYlgxQ2JicjVTT1RWZzlvekF5Vnh6ZVNWTWhUVnpWV19XY2VzLXlLUkI4cGFOS21fRjZ2?oc=5",
+            "published_at": "2026-12-18T17:05:05.000Z"
+          },
+          {
+            "title": "Afghanistan's youth bear physical and emotional scars from decades of war - PBS",
+            "source": "PBS",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR2NldE9aN2xvNUNrV1dYSlVWU1dmamhWUG9HMlZWV0FmRnRyaF80NTdveUExcjVMcElvMkdvelVPc1RseUp6a2ZXVzNnWHItd1ZNeUx6cDRab21vaEltQ0toQlZJdnI2NTIxSHhVSzNPSk5YRUVXemhaWTVwOTFNZ1hyYXlsZUd2anBPaUV2dlRwTUo4Qk13Q2p3RWV3UXJQLUNwejZpRzVOQQ?oc=5",
+            "published_at": "2026-12-15T23:35:07.000Z"
+          },
+          {
+            "title": "UN warns of ‘fragile’ stability in Afghanistan as security threats rise - VOA - Voice of America English News",
+            "source": "VOA - Voice of America English News",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWE1xNDlxX19XV2tXaGJ6V0NPU0F5amdMbjE5SGhnaHRLSDZsQmR2SWRSUTZmZVhGZHc4MHVWUXhRUGVPb2N2eWp4REpuMXRaWHJEejJsYjV4eTZEejZSWGJEdnRtMUNHekE0UXVwdG9NMGNuTHBWOGQ1X1FLQ1k1U0xyMi1YMWpCVHVBdDVudGtLMjJEd3otZXNtTHVZS0RxdzVWVHZvcS1FRHJ50gGvAUFVX3lxTE1HNk01Yjg3S2t2Rk1qM01hOVNlWkFfZU9meWRmOXBzYmJiNmJTMVlxaVE3cUJVcnAwbHpKSmVsRnRseUdxcTBkVUFXaVBtMmRjVm1KNl9FcndfSDUzLUEtUlB4QjhKMnhSWDdkTkwxSllqam9WZnlxRzBMX1dYaFA1c0hWU3EyUTYyTE0tWnZ4b1RNY2pTblA2aEhfZHNiOGlrUU5udXFTRHFXRy1SRWs?oc=5",
+            "published_at": "2026-12-17T22:06:31.000Z"
+          }
+        ],
+        "marker-color": "#ffe600",
         "marker-size": "medium"
       }
     },
@@ -13250,22 +13244,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "CJP: How India became the world's 'protest capital' - BBC",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBabkdMUEVpQjh5NFVqNUFFZldOby1yVVRqaXpsNzc4THY2dHUzVVl3cmZ1UzZhUWtZQ2N6WU9NRlZzU3M4dVNualBHZ1hYNm1IVHozek1TREQ0ZWM?oc=5",
-            "published_at": "2026-12-15T00:31:52.000Z"
+            "title": "India, US, France lead world in protest activity in 2026: Report - Anadolu Ajansı",
+            "source": "Anadolu Ajansı",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUElzOENwaVFaS1UxM1VMUUxXbUdPSFd3Z0ttVEhvRHJBOHZoeVJTRTZmZVFNRzlUcG13VDZjUFRxeWs4cG1rWDRPTmVsQVNRd3B1czVPdHl4dUI2UDNHZ0ZGeEJNRFZJcF9aRWo1Mk5JcTQ5RFVMQW9yNFVNRm1ZeVM5dGZiSXg4eTZSdVM3blZRcVo1SXRSMzJQZ1gyVkYwNWc?oc=5",
+            "published_at": "2026-12-18T14:59:57.000Z"
           },
           {
-            "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding - Al Jazeera",
+            "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDMtLUc0N1pkeEQxdFhYOFVxN0FveEpjSkhlU1NMcUFqSnBvN1hMWGZUN2labFAxQ1oyRkRKNGMzRm5OVjBFMGpDNnNDZDJhcDlWOE8zeVZ6RWl6azhZbng2ZkE4TnduYzZkRUtNbjFaXzZrZ0hITmF2YnhydmktOHZCVW9McktvYnZ0SGt4eU5sN1pYTWZiTG9LMi1YLVJ4Q2M4VTJLdXNvOU5sS0Jr0gG0AUFVX3lxTE9mZS1ENFpGbTVyN01HQzBXNE5mY0pQM3NsSkpuSHhVZzBrNExRZC1fQ1hpVWoyUkFWXzhoSzd1ckx1emNRM2xpODV0Umt3bVhoZG9xWmhJSG1uelRQSUE0WDBjU1FkVmVnWGh6aVFvT0xHSXRuUHl0Wk5oQ1NDS2tiLURrTmpYOU1MUTl2RjdxMWJoYVpjTkNEYU44dXJJZURZVUJKTVlHamhlY0liYXdKb1F5bA?oc=5",
-            "published_at": "2026-12-16T12:53:16.000Z"
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnpQZ05Ya21uUmV1ZWU2T3JHZml5Y3psMTlDb0pBdVBNV24wSndlOVpfcDE2MHdQclhkZExSbkwyNWlHR184NGx5d3BmREktTmN5Uk85WmJlcEhnbDc5SmFza3duVEVrSU1hdEx2SDZ3ancxak9WaTV5cWJBX2tnZnA0TmpXVHozMDM0eF9IYkNRcU5ZSGkxc3g5U1pFSmN4UTJ5OHE4M3FsRHJZemJNR1d3YTdNd9IBuwFBVV95cUxOcTVJa0llUnN4TXZuSV9YZDdGNk1uNk5FaGtCbDd6RXBHc1lUTTJycDZDVm0xNHZFdXZkRG5jbzdnU29XamM4NTNKVmVWU0FvS0pITFFCNnBLYXRBZ2h0NTh3LXp6OGZBdWtaOTZBRHJXQjdIZGVhanlzTDNxMUdUUjZGMUlNTXJwYjNUSml6T0ZZVFllUElYNmVqSGEtYXp6dzc0M0ZzcDNscHVDSmNqZmRYdU5NdWtvMGZj?oc=5",
+            "published_at": "2026-12-19T23:52:51.000Z"
           },
           {
-            "title": "Conflict, Cooperation, and the Economics of Getting Along - Stanford Graduate School of Business",
-            "source": "Stanford Graduate School of Business",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG5seUtIWWVNMGhOSzhpLWRhR19pTE9ZNmFYT0ZLYXlYRkxQbnltWkwxZ2htY0tYU1k5WnFNMlU5UlJnLW9ST0pCYjlxVVRLLTFubWxncmhxbDVEcGdqbXBYTENQTW5KWmhaSFJtSXVxeFJ6S21KZXNfbWhUYW5IWjdnZUd3VG03NWc?oc=5",
-            "published_at": "2026-12-16T17:52:08.000Z"
+            "title": "Bangladesh tightens security ahead of ex-PM Hasina's possible return after deadly clashes - France 24",
+            "source": "France 24",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaHBzOVV2Y0NUT0JWUjFXMzEyaTBqU210emE1Z25aUkpzTi1mejNZaW91S2lEU0NSUXhfdXJJU0hINXNiMTg1UzJlOGlSZ3NYVldqOHh5NGFIWTZaRlJ3dEhqTjdrRHhJMGdsMUpVUE10SHdPNHpHMXJQdEI5NWJZM1ZMN2szWWYzTzU4MXZoM0FVTGQ5ajdWS3ZOMUFtU0RzQ0EtRGtaV2NLcExfR0Z0eHplQ3F3OEhMYXZ5ejdWUE1IS3FVejJUSzJzVEpnYVR0Q0xtUWNNMA?oc=5",
+            "published_at": "2026-12-21T08:58:14.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -13796,25 +13790,25 @@
         ],
         "verification_status": "BOARD_MODIFIED",
         "veracity_score": 0.94,
-        "review_case_id": "case-bra-mxrby73v",
+        "review_case_id": "case-bra-mxyrvzv1",
         "citations": [
           {
-            "title": "Amazon village prepares to say farewell to iconic Chief Raoni - AFP.com",
+            "title": "Jair Bolsonaro - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZXdhZ0JaeXRBRDdaR2FwX0E0UjE0c1Z5Rnl0M3RKdmJyVWNhMVlJeDZYal96bVJMTHBWOHhGSXNfQXltcDZjQThsMWxtb2U5OUUtWlg4RDMxWjBaS1ZLWQ?oc=5",
+            "published_at": "2026-12-16T08:00:00.000Z"
+          },
+          {
+            "title": "Amazon village says tearful goodbye to iconic Chief Raoni - AFP.com",
             "source": "AFP.com",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU2c5UFlDMlRnN0pLYWptTFJIbXhsemZlclU2OGNyZmozSHFrOXBVOXdDSVVOT1l6SHJxbldPTHVNY3JKQTcwQk1lbW5kR1diR3dEMmdiOVZEdUVLWklNUXZwUFVMWWhUV0N1ZDdfS1VxZFMxREMyZUNGVUdKY1hXLXRxMmI?oc=5",
-            "published_at": "2026-12-15T22:18:29.000Z"
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEhIdHFrSnJmcW5iMFU2S0lPcUh1anNzMERTbVJiMlJ6WjFXX0hqa2t3Qmd4V1JPVTJ4OTRiUW42VGtZZE1jLS10ZDlaQUhMX2trOW9HR3YwcDgzdWFkMDFTeDYzajFJaXZvWFg4dXAtLUY3R3FRdDNsOGtaU0dTcFhRWQ?oc=5",
+            "published_at": "2026-12-16T19:19:19.000Z"
           },
           {
-            "title": "Brazil mourns Amazon defender Chief Raoni ahead of village burial - France 24",
-            "source": "France 24",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWNWVEo5UVBrOVR5cjBjc1pJRFMxcnhQbkpfSjFtRnlqWjJrQTdySEsyd0tpRUM2enN4eHFYcUV2N2JHNFhrcHl3Rm41QVY4MjhxZ3RhZXVkV1hHU2FBQkxQRTNPcGtMSmNYY1Jtd0tid0l1WlBZUC1uVFBIbnR3dE9tNHJLWG9sSVo4eFl4ZHdIT1JINVY3NlVpekotbUpOSVRKMDhtSURTZUNFSHhUNg?oc=5",
-            "published_at": "2026-12-14T19:17:28.000Z"
-          },
-          {
-            "title": "Brazil’s Dosimetry Law: A Political Deal that Could Shorten Bolsonaro’s Prison Sentence - Fair Observer",
-            "source": "Fair Observer",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWZPMXhsdXBfSEM1M1drZWFrYzFFZFBuLUR2aFZzejBwTlFzcG9QM0pvNHJqY01BMWtvcmxFdU9ET25wbS1tLWhuRWhndmxFNUdTWG1mOUw3MEV2V0hLOWs4b2ZkLXVob3pPcjMtZlRVbW5SekFMNXFyZXBDbGZfWGtpdnVfT1d1N2tRUE5NNWR3ZFJfdFRPVjRPRmg0WGJMaWt2Z1llWnhmc05YbDhoU0xQdmp2X2lsWHhwTmNKdTBIZTlOeF9MVVBDVUdPOUk2?oc=5",
-            "published_at": "2026-12-13T12:29:00.000Z"
+            "title": "Brazil needs overhaul of defense governance, expert says - Valor International",
+            "source": "Valor International",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZlFmZkgxTVJlUHV0bXg4eE9HTW5uY1FlNlM2bDdaZVF3VVpXa1BmYklYakRMSWVHVUx5ZnJTT3JGYUJOM2NULUYxdTdGYUtXU1BId0NDSXpJa1VDaEpyRndNQnI3cEJyN1NTbFNiY0N0LTBBcmtRQXB0TTBuSEVwN1lrSXVwNW1KTWtRb3RnNnNia1N6UlRXazFqcVc4RXRNTjBwWmJ0TWZiZFJKcmJGRS0tT1BlY2ZBbVlBVWpfei3SAc8BQVVfeXFMTkxJVjM5a0hha0NXX1BjZDU1TVdYVW5zOF9uMjdpLUJHUElUVE00cVJ2QVg4YVM2aWNkcXU1UmEyemJWRVRMRXkwWGhEMERoaU9KMFlvQ3J4SXZZNEowRldtZ2lpMlIyWGxvNklWTHVZSkw4dFVWQ2xuRlhSTjd2Mi1pYUo3NlZ4dXFYY2JIekluNU05MDREYjZ6ZE5sb3I4QmVZRFJtNkZuQnUyNUxqQkxsa2ZJNlJfVUx6UGsxZXdrLTVPOHlWbzVlS1FHVXEw?oc=5",
+            "published_at": "2026-12-18T15:32:23.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -14347,22 +14341,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Kenya Military Academy Cadets Strengthen Field Training and Leadership Skills - AfricaBrief",
-            "source": "AfricaBrief",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3p1UWhLNWtDOFdtMm94ek9HNWxHQ3NwV1ZVbFlEQXF2a0pQa2FaTjZGNWZQWFg2QkQtQkxxMG9OOGZwcjF3b21QZm5USkpyOHdkLUxJY19YMmdUWW1lcjNvV19KdVNDOXMybkFXRkdsWHJRVWJoS0RpNTlwTm1UbQ?oc=5",
-            "published_at": "2026-12-16T09:09:39.000Z"
+            "title": "Kenya aviation workers threaten strike from December 23 - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMUx2emg4OFg0b21IUVA5al9RY3JCNUVOS1BZMzdXbXUtajN6Nmc5SVNDQVQ2R2hSeV9EUkdIOXl6NkZ5ZzZRMEFlWmMyVVNEenBBMkExU29lZjF0UmxyOG5iQUhQeUU5TTZyMlFFZkVVTjgwaG80NFd3VTlRQndhczVkbDB4T09MaEtTMHZvQ2gxeTVWb09ZQk9VaVZNTVE4bi1NMXAtQnBOZTYzc3c?oc=5",
+            "published_at": "2026-12-17T07:33:00.000Z"
           },
           {
-            "title": "Families fleeing conflict in Ethiopia find refuge in Kenya as humanitarian needs grow - UNHCR - The UN Refugee Agency",
-            "source": "UNHCR - The UN Refugee Agency",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM1BzdS1WUl9WMWw1eTJweUhjb2F1a0FGMVlJNUNrUlR4dlU1OXJqdmlVMmdwamhtc1RTQzd6T3BYeTAtdjYyRFAwU1Znb1JSY0NfR09lOEhNUERQZTRtUmMxbVZSUzUycW1yQS1XWnU5NFlvVDE0RlgwWUl0V2JvWC04SDhETExkZHlwSTQ0UmZ3R3N6bWpjSThKMlZwSGI5TnQ3YnE2cjYtdnVfdDl2VFh3bW0?oc=5",
-            "published_at": "2026-12-14T12:08:24.000Z"
+            "title": "Kenya aviation workers suspend strike threat until January 8 - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2Nrc18zQWFzSlZ1NS01X1VBSmpIR2VsOENYajZMblZxbVVvNUhLS1NNQk90UDdSV2tjQzRqLTVJYnBqWjdvTmZOYm5CQW5BUnJ0ZW52UWFsZURvVXZoNF90Zm5wdXFycklZODI4NFdfcDYwSExNZHc0cmFfcnN4Y3l6c2k5dl92TlotZUE4YS1OZXZnLW1iQ0tGaUVxNzJxeHpUcUdLbXJITmdHMU9RemdXTW9YYUtmOHBF?oc=5",
+            "published_at": "2026-12-21T06:55:55.000Z"
           },
           {
-            "title": "Kenya Air Force Jamhuri Day Display: Rain Grounds 44 Aircraft - MiGFlug",
-            "source": "MiGFlug",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWM1R3NlZWE3blpfVlZkWlRHQUswRy1CU0N2WEk0Y2hoMnRreERERGZ6bTNaaFk1RUVkMG5YLVNmVmZPVEtoNkc4UTJEaDNjdGdiaVpRbHlScFVPQUp4SWxwaXgtaWxaU1pCdWpDcTNvaXhub21ORFNpS2kwaDM0TUV1YVFsbDJuMG1qalJFSDlfVUk5ZFNZMUlBMzNrZ2NVd2c?oc=5",
-            "published_at": "2026-12-13T12:13:21.000Z"
+            "title": "Kenya aviation workers suspend strike threat until January 8 - CNBC Africa",
+            "source": "CNBC Africa",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNmpPbkFDaV8xNC1OX2tfQldxdUZaVVg4MmxCVndKODNIOEhPb2pPaG1uZUVVdlNxcVZPOFBDVXowS2o3U3MweHFROXh2MFBkczlyZllad0ltNngwUm5ZZmVwWWM5MjBLNnZreWt3OGxsNFEyYVF6NDkwcms4NWtMQ3dvYXVteWtTM25SNzJXTkpfWmFrMG5z?oc=5",
+            "published_at": "2026-12-21T17:23:00.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -14895,22 +14889,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "‘This isn’t what I want to be a part of’: Air Force officer leaves military over Iran war - MS NOW",
-            "source": "MS NOW",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9USW5hWlFFcTVhYVdvZGpUMHlkS3pJdXN4OHdYQlNBWE93UzFIbHpfT19RRzE2NnVsdEd4Q0dMOVQ3Sjc4bHNJSlFLSmhrSnREZEJPeTlkYWtxWHBzMi03REpSOWdGOWhHNG1ScC14dlR0Szg?oc=5",
-            "published_at": "2026-12-17T04:06:00.000Z"
+            "title": "What We Know About Iran’s Military Budget - The New York Times",
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ1FCTV84X1lYUE41MHZucXFDNDctU0NUaU5GTTNuS2NkU2lxb0N5RzQ2aFVtYWJWd0wybjJPRnJza2xkWExCeG9RTV9ucXpacm5ta1AtSUd3TkViM0lVbTdHRktfNVhiZEZiTzBnS3kwN1NQSWdwVHJjVnd2eG1QaEt5VHMybUtvckw2SUVkUjhpZ0RBWHc?oc=5",
+            "published_at": "2026-12-21T10:11:10.000Z"
           },
           {
-            "title": "US: Military personnel moved to hotels during Operation Epic Fury ‘put civilian lives at risk’ – new briefing - Amnesty International",
-            "source": "Amnesty International",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1dlaVhMQnFRMk1PQnBHUWlCblRITjg3dm9weEotLTRrM3RGWjl1THRneXIzbDc0UHpiVXNTNWFodFM2SGluemdBUjIyRlF6cFVSMVNMTmNEdktlbXhqNW1Qb05FaVNZU000X0NmS0V0T3ZHejNpaWVVT3pMSF9GVkZBcWd5c0NUNDZzQ1VwSTNTSTVkQWtTWm9aV1Z4dWZfdVdzTDZueENvV1RoZnJMZU83NDJKTDB4a3lELWVIdTlFNmJ0SFR6WDJMX1lGRG5kcWhsd2toZ2hrNjRkLW41UERQLTNQb2s?oc=5",
-            "published_at": "2026-12-17T00:01:00.000Z"
+            "title": "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in - Axios",
+            "source": "Axios",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmd3Z1l4eU5NRGZ1cmk4TmJ4eWhpM1BiVklVakttQjJxb3diN0RCX255bGlIYkl3SkJibS1Sekk3V0pvekFqcExBT0Q4U3NjYk1ZZGI1M0gzYU05bDN3YkU4T0VKQnliTE9tOWdTZ1RCalV5Q1NUazM3dEJZRElta0xvajY?oc=5",
+            "published_at": "2026-12-21T19:54:54.000Z"
           },
           {
-            "title": "Iran Update, December 11, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzFtRlo4cldvdEFGaFNLSHZIRWhwNTJlY2JfWGstdzBZQ0ZkaXVtaTNNWU1WZHFNSTdiYzVKNFpWMmJ0SWNDSndEcG10MEtIME5rc0dTOC1wSThKQ2oyX25mbENpcGxSOVNkR3NYdmM3UkgySlM3Q01lVExBN2RVa1RqellCdw?oc=5",
-            "published_at": "2026-12-12T00:24:13.000Z"
+            "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures - Al-Monitor",
+            "source": "Al-Monitor",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFQLWdfYnNaSUVXRU9WYUF0YnpNbkF2NWVwX0t6dUNfSXJJazFCQmVsY0RSSGlidlpJZlhMcDRGNE1XWEwyUVYxZXJ2NkVmVFlLWEpYYTBjZjRxQ1duRXY5M3hnNHY5SEw3VTl2REtvaXdaVkZZdzJ6cWFrbUR3dGRlaDJtUDFYaU9wYjJUbm51MXA2UFR5LTZwekJCeFM0RGQyaUlCbnBrQkZpZDlHSXlJWQ?oc=5",
+            "published_at": "2026-12-21T18:10:55.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -15396,8 +15390,8 @@
         "coverage_radius_km": 16,
         "duration_days": 24,
         "duration_category": "acute",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
         "stroke": "#ff9f1c",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -15438,27 +15432,27 @@
           "CUPE Longshoremen Union",
           "Maritime Employers Association"
         ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.95,
-        "review_case_id": null,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-can-mxyrxxtq",
         "citations": [
           {
-            "title": "U.S.-Canada rift widens as Pentagon plans to slash military cooperation - CBS News",
-            "source": "CBS News",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckVlZkg4aFpfdWJ3YkhZYm9Jbi1iR2hvWk9RcEdaUlN2SkVRdl9RM0dRYXdNdEI2NDBTbjlyeHAyc1hrZTdPZzFtanJPTm96QU5lczh2akFpZUdoTW1EVm5DWXlINVJZT2ZWbDZIeldEdjhvT3I1a3EwY3oybEFSbTZJdWEzUm1XQV9JOGR1TGhjUi1VaElqMFhTMA?oc=5",
-            "published_at": "2026-12-10T23:17:00.000Z"
+            "title": "Canada’s New Strike Law Breaks a Promise It Already Made to Europe - Social Europe",
+            "source": "Social Europe",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTd6VEcxOG5SZ2RMSFdiMWZ3WWl5UldFUld5UzFCaHpuMDFNWlV5TzYwMGZGODFTQTlxclZTRTBMUHZKSFVoM1NQdk10Ukd5WHc2VmdybkU0QUFWV094YnJjSDkzQmNRclN5dnVvQ21WbXZ0eWxFNGpXeW1XcmtPXzNhV2pPZkJZYUVBTV9TQ1ptOFM2TGZKVQ?oc=5",
+            "published_at": "2026-12-18T06:00:00.000Z"
           },
           {
-            "title": "Porter Airlines' pilots issue strike notice, airline expects no disruptions - Reuters",
+            "title": "US Plans to Send 30 Personnel to Canada Under $1.3 Billion Military Deal - Newsweek",
+            "source": "Newsweek",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NHNNVjR4dFBKSFpNc3AzeW1CZmJxTkwwT0RWTGpNcDk2RDI4SW5KVnZmQ2hxUHdNMWhYRDVJa1ZBTzB2alZ1NEYwQW83WFFaeWVVeHJ5S0xmeEQ0R3lZTi0wY1ktZlVkbFpwN3JiS1N2WGlhbTdEaG15Zk1Pdw?oc=5",
+            "published_at": "2026-12-22T10:50:00.000Z"
+          },
+          {
+            "title": "Canada's prime minister fined C$100 over failure to disclose friendship with Telesat CEO - Reuters",
             "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcjhsbXU5SzRKSUV4b3JMVjFXZ2dVZzB4dVZ3RFJwTjdXNVNrOUs0VFFsd2Y5c0p1dDNuQnh4UnB1MEFoVFIweDZVS003NXNpUGdTTW52Mlp0dDRCUWlINnMyY2FCeDVPYmFHSnRZS2c0eEFyU3RqZWlZal8zTmVFNkJRYnlvTllzVnM2NFFfNGs5eW9LaDRlQnN6SF9GRDFWNmZSUmFaZ3lqc1dabDRLai0yMmZPZjRLRHY1YkFjczNaR1VtcWNuak4wcE4?oc=5",
-            "published_at": "2026-12-15T02:46:34.000Z"
-          },
-          {
-            "title": "Pilots’ union for Canada’s Porter Airlines issues 72-hour strike notice - AP News",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjR1NnZmZnZaZU5vMUhwSi0xUjlTaGlXWXE5blRZY08wVjBqQUVYRGFUNjk2TUtkeS1zOFBqZUlzUjBybld4SzVMejJJMUY2aWQ4S2lodEp0MUZ1ZzJqSUthSVpHX0F6NFUxZkU4TmM1LXJsc0NZZGJsOC01VVpmRGVMRmNfQmlEMVdxbHFoSXNzamQ3T1JnaWlGRU4tcjRkU0l2SE9oZ1JvWmJXb3c?oc=5",
-            "published_at": "2026-12-15T03:21:00.000Z"
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmtCRHRuSzFaQ0lTSlJ3YTc2OV9PVG1KN3o3VjgtTVlYbXhmYVFJZjlwcnRsSEQtX2dPVnkxMDdVb1VhdDlva3RCQ0hlZ3RzNGpVdk1aS0RUYWJkMFNsTENyUl9EQmwyZllESjA0anV4V0JkM0pQYXNJbUVrT1h3VGRIOEV6dG5Qbk1zUms2S3ZmZDIwOFBvU2FSOTlwdHlJM1VfRkNJYTBBOVlENVRfOTQ1Q2lKTWMtNTFob1dn?oc=5",
+            "published_at": "2026-12-17T00:59:00.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -15718,22 +15712,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Protesters in the United States denounce Trump, ICE, and data centers - ACLED",
-            "source": "ACLED",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDZQbGtyaTd3OWFNX1BaM3dZNXRHQmlwZUhqQmY2YS14NlF1UFJSSzlKMmh4dVZteWJxM05JZWhzNzRZQ1Q0QlFEQTVIT3BOR0JlMkdkZ1hMdnBrczdjSkJVSjRUN1MtUEw4S2pUV1BHTHRqSEMzVjIwdVVIV3Q3NUdTRUd6dFlwVGVQLTBPYXlBSHc?oc=5",
-            "published_at": "2026-12-14T00:36:11.000Z"
-          },
-          {
-            "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera - navy.mil",
-            "source": "navy.mil",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-            "published_at": "2026-12-16T02:13:53.000Z"
-          },
-          {
-            "title": "September 2019 Bid-Protest Roundup - Legal 500",
+            "title": "Annual GAO Bid Protest Statistics: Filings Down, But Relief Rate Steady - Legal 500",
             "source": "Legal 500",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFmTXViQVc3VFppX2VXTW8yNGZIWU9BRjROOWlKUWYtT0l4Q3pDQi1TQ3VLdUN4X1RlcDFrYjIwWl9zTGpwNXE3bENxdW5NUGlLV2tpbHVQMUlVZk5yWlhUaEF6bUtYZktXRDlCYThSblZJa25WMTdJTWlxZEY0akZMQzRCaFU1aGd0dWg5QTA5M3pKZnpTbjZmVVM1ZU82R3FXRXhudC1Xd3paTkpRTg?oc=5",
-            "published_at": "2026-12-13T20:14:29.000Z"
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHZHdWkzTW1hcXA0V1p0TDktVi1BS00yOUpxd1lqcXRBcU5Gem5JTWVhbjJOd2FSYU5CYkwyM2MtU1F0TnVfc3kwTExwVkRHTUpkZVYwc0IwQ2haWVFsRk9BMWctZEtldktoZVhRRzZZY29LZmM5MTlsTU9BWEhhNHVhWkN5VGRvUTgzenNDTWlPQjVoODlIU19MMWtPRV9VeTd5UFJxYThDaG5SMzBHemxodjB0X1djaV9rdGF1aUE2Y19zNExQY0kzSlpUUXBhYU9vTnJkTXBNTEV0N0tr?oc=5",
+            "published_at": "2026-12-18T11:18:38.000Z"
+          },
+          {
+            "title": "How did the PATCO strike affect labor relations in the United States? - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTFkSWlraVdPbXpEX2tuTGVpdm5yOFFiX2Y4WWNOb0UtLXZZSDdxcUIzWFBERFpzUWFOeXozY2dYdzg4RVZsd1lkeTNPQzRrbE1DWTFIcjAtQU9DZ2VnWHVmVlp5VUI4eGdwSGZ4MWs0d0lhRGl3QmpsYnppYXhZcUJERTVHOS00UGR6TUhjWHNpY2YyY0JfZXhPSTk3eVNqS2hneXhQdDE?oc=5",
+            "published_at": "2026-12-19T15:58:14.000Z"
+          },
+          {
+            "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
+            "published_at": "2026-12-18T07:36:55.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -17091,22 +17085,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Amazon village prepares to say farewell to iconic Chief Raoni - AFP.com",
+            "title": "Jair Bolsonaro - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZXdhZ0JaeXRBRDdaR2FwX0E0UjE0c1Z5Rnl0M3RKdmJyVWNhMVlJeDZYal96bVJMTHBWOHhGSXNfQXltcDZjQThsMWxtb2U5OUUtWlg4RDMxWjBaS1ZLWQ?oc=5",
+            "published_at": "2026-12-16T08:00:00.000Z"
+          },
+          {
+            "title": "Amazon village says tearful goodbye to iconic Chief Raoni - AFP.com",
             "source": "AFP.com",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU2c5UFlDMlRnN0pLYWptTFJIbXhsemZlclU2OGNyZmozSHFrOXBVOXdDSVVOT1l6SHJxbldPTHVNY3JKQTcwQk1lbW5kR1diR3dEMmdiOVZEdUVLWklNUXZwUFVMWWhUV0N1ZDdfS1VxZFMxREMyZUNGVUdKY1hXLXRxMmI?oc=5",
-            "published_at": "2026-12-15T22:18:29.000Z"
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEhIdHFrSnJmcW5iMFU2S0lPcUh1anNzMERTbVJiMlJ6WjFXX0hqa2t3Qmd4V1JPVTJ4OTRiUW42VGtZZE1jLS10ZDlaQUhMX2trOW9HR3YwcDgzdWFkMDFTeDYzajFJaXZvWFg4dXAtLUY3R3FRdDNsOGtaU0dTcFhRWQ?oc=5",
+            "published_at": "2026-12-16T19:19:19.000Z"
           },
           {
-            "title": "Brazil mourns Amazon defender Chief Raoni ahead of village burial - France 24",
-            "source": "France 24",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWNWVEo5UVBrOVR5cjBjc1pJRFMxcnhQbkpfSjFtRnlqWjJrQTdySEsyd0tpRUM2enN4eHFYcUV2N2JHNFhrcHl3Rm41QVY4MjhxZ3RhZXVkV1hHU2FBQkxQRTNPcGtMSmNYY1Jtd0tid0l1WlBZUC1uVFBIbnR3dE9tNHJLWG9sSVo4eFl4ZHdIT1JINVY3NlVpekotbUpOSVRKMDhtSURTZUNFSHhUNg?oc=5",
-            "published_at": "2026-12-14T19:17:28.000Z"
-          },
-          {
-            "title": "Brazil’s Dosimetry Law: A Political Deal that Could Shorten Bolsonaro’s Prison Sentence - Fair Observer",
-            "source": "Fair Observer",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWZPMXhsdXBfSEM1M1drZWFrYzFFZFBuLUR2aFZzejBwTlFzcG9QM0pvNHJqY01BMWtvcmxFdU9ET25wbS1tLWhuRWhndmxFNUdTWG1mOUw3MEV2V0hLOWs4b2ZkLXVob3pPcjMtZlRVbW5SekFMNXFyZXBDbGZfWGtpdnVfT1d1N2tRUE5NNWR3ZFJfdFRPVjRPRmg0WGJMaWt2Z1llWnhmc05YbDhoU0xQdmp2X2lsWHhwTmNKdTBIZTlOeF9MVVBDVUdPOUk2?oc=5",
-            "published_at": "2026-12-13T12:29:00.000Z"
+            "title": "Brazil needs overhaul of defense governance, expert says - Valor International",
+            "source": "Valor International",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZlFmZkgxTVJlUHV0bXg4eE9HTW5uY1FlNlM2bDdaZVF3VVpXa1BmYklYakRMSWVHVUx5ZnJTT3JGYUJOM2NULUYxdTdGYUtXU1BId0NDSXpJa1VDaEpyRndNQnI3cEJyN1NTbFNiY0N0LTBBcmtRQXB0TTBuSEVwN1lrSXVwNW1KTWtRb3RnNnNia1N6UlRXazFqcVc4RXRNTjBwWmJ0TWZiZFJKcmJGRS0tT1BlY2ZBbVlBVWpfei3SAc8BQVVfeXFMTkxJVjM5a0hha0NXX1BjZDU1TVdYVW5zOF9uMjdpLUJHUElUVE00cVJ2QVg4YVM2aWNkcXU1UmEyemJWRVRMRXkwWGhEMERoaU9KMFlvQ3J4SXZZNEowRldtZ2lpMlIyWGxvNklWTHVZSkw4dFVWQ2xuRlhSTjd2Mi1pYUo3NlZ4dXFYY2JIekluNU05MDREYjZ6ZE5sb3I4QmVZRFJtNkZuQnUyNUxqQkxsa2ZJNlJfVUx6UGsxZXdrLTVPOHlWbzVlS1FHVXEw?oc=5",
+            "published_at": "2026-12-18T15:32:23.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -17640,22 +17634,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "U.S.-Canada rift widens as Pentagon plans to slash military cooperation - CBS News",
-            "source": "CBS News",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckVlZkg4aFpfdWJ3YkhZYm9Jbi1iR2hvWk9RcEdaUlN2SkVRdl9RM0dRYXdNdEI2NDBTbjlyeHAyc1hrZTdPZzFtanJPTm96QU5lczh2akFpZUdoTW1EVm5DWXlINVJZT2ZWbDZIeldEdjhvT3I1a3EwY3oybEFSbTZJdWEzUm1XQV9JOGR1TGhjUi1VaElqMFhTMA?oc=5",
-            "published_at": "2026-12-10T23:17:00.000Z"
+            "title": "Canada’s New Strike Law Breaks a Promise It Already Made to Europe - Social Europe",
+            "source": "Social Europe",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTd6VEcxOG5SZ2RMSFdiMWZ3WWl5UldFUld5UzFCaHpuMDFNWlV5TzYwMGZGODFTQTlxclZTRTBMUHZKSFVoM1NQdk10Ukd5WHc2VmdybkU0QUFWV094YnJjSDkzQmNRclN5dnVvQ21WbXZ0eWxFNGpXeW1XcmtPXzNhV2pPZkJZYUVBTV9TQ1ptOFM2TGZKVQ?oc=5",
+            "published_at": "2026-12-18T06:00:00.000Z"
           },
           {
-            "title": "Porter Airlines' pilots issue strike notice, airline expects no disruptions - Reuters",
+            "title": "US Plans to Send 30 Personnel to Canada Under $1.3 Billion Military Deal - Newsweek",
+            "source": "Newsweek",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NHNNVjR4dFBKSFpNc3AzeW1CZmJxTkwwT0RWTGpNcDk2RDI4SW5KVnZmQ2hxUHdNMWhYRDVJa1ZBTzB2alZ1NEYwQW83WFFaeWVVeHJ5S0xmeEQ0R3lZTi0wY1ktZlVkbFpwN3JiS1N2WGlhbTdEaG15Zk1Pdw?oc=5",
+            "published_at": "2026-12-22T10:50:00.000Z"
+          },
+          {
+            "title": "Canada's prime minister fined C$100 over failure to disclose friendship with Telesat CEO - Reuters",
             "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcjhsbXU5SzRKSUV4b3JMVjFXZ2dVZzB4dVZ3RFJwTjdXNVNrOUs0VFFsd2Y5c0p1dDNuQnh4UnB1MEFoVFIweDZVS003NXNpUGdTTW52Mlp0dDRCUWlINnMyY2FCeDVPYmFHSnRZS2c0eEFyU3RqZWlZal8zTmVFNkJRYnlvTllzVnM2NFFfNGs5eW9LaDRlQnN6SF9GRDFWNmZSUmFaZ3lqc1dabDRLai0yMmZPZjRLRHY1YkFjczNaR1VtcWNuak4wcE4?oc=5",
-            "published_at": "2026-12-15T02:46:34.000Z"
-          },
-          {
-            "title": "Pilots’ union for Canada’s Porter Airlines issues 72-hour strike notice - AP News",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjR1NnZmZnZaZU5vMUhwSi0xUjlTaGlXWXE5blRZY08wVjBqQUVYRGFUNjk2TUtkeS1zOFBqZUlzUjBybld4SzVMejJJMUY2aWQ4S2lodEp0MUZ1ZzJqSUthSVpHX0F6NFUxZkU4TmM1LXJsc0NZZGJsOC01VVpmRGVMRmNfQmlEMVdxbHFoSXNzamQ3T1JnaWlGRU4tcjRkU0l2SE9oZ1JvWmJXb3c?oc=5",
-            "published_at": "2026-12-15T03:21:00.000Z"
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmtCRHRuSzFaQ0lTSlJ3YTc2OV9PVG1KN3o3VjgtTVlYbXhmYVFJZjlwcnRsSEQtX2dPVnkxMDdVb1VhdDlva3RCQ0hlZ3RzNGpVdk1aS0RUYWJkMFNsTENyUl9EQmwyZllESjA0anV4V0JkM0pQYXNJbUVrT1h3VGRIOEV6dG5Qbk1zUms2S3ZmZDIwOFBvU2FSOTlwdHlJM1VfRkNJYTBBOVlENVRfOTQ1Q2lKTWMtNTFob1dn?oc=5",
+            "published_at": "2026-12-17T00:59:00.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -18141,8 +18135,8 @@
         "coverage_radius_km": 28,
         "duration_days": 9,
         "duration_category": "acute",
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
         "stroke": "#ff9f1c",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -18183,27 +18177,27 @@
           "CGT Port & Docks Federation",
           "Grand Port Maritime de Marseille"
         ],
-        "verification_status": "VERIFIED_DIRECT",
-        "veracity_score": 0.96,
-        "review_case_id": null,
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-fra-mxyrzvsv",
         "citations": [
+          {
+            "title": "French cities stage new cleanup after protest clashes - AFP.com",
+            "source": "AFP.com",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTVNdU5ObXBraEhualFBMmUyVWxOMTM4RXBfT0w3MVF1MEl6cW41UzRLWWxueFEzVGh6dUk2UTNNZjhFSFNLdm9oRjF0cmNob0JHT2hsNGMyOEpraVE1a251RERlNWRhdDdVaHdCSENsdThiTTQ5S0p5eWdrVEdMQTJ3?oc=5",
+            "published_at": "2026-12-20T11:03:59.000Z"
+          },
           {
             "title": "How a 'low-wage trap' feeds anger in protest-hit France - Reuters",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmxWYUVNWUZ3Y19aTFBiSVZBREh5cUVKT0hzUkI4WkJhQnh1eExncnp5Tm5POW40N1kzR3RfbjlRcEVZVWVYRzRGbXdtRVJkendfWGRmN1hucGdrZ19DS05jcm9TandMZTRHVmdab0Zwa1FpQ19VSmllR0NWVHNCZ0tZMlNaTDdObnFsREU1ZDRJMGV2TGo0d0M0MTNpUHl0LXRsb09xYmVweGM?oc=5",
-            "published_at": "2026-12-16T05:51:33.000Z"
+            "published_at": "2026-12-16T05:02:00.000Z"
           },
           {
-            "title": "Holiday disruption, two continents: France and Argentina strike windows bracket Christmas for business aviation - Business Airport International",
-            "source": "Business Airport International",
-            "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPamlqblo3SWg5WGM2WHVEMGNnaFJ1YWVBR21iVjE3VmpDY1JUTzJyY3cxSjUwajVGc1ZsYlF6RGZPV3A4Q0oxMG92YjZGOHBHX0wtUTBBaXZOWWFYbzZBMDcwOW5tM2czNEdBNi1CeDJWOHk4dFNLd1B1M1VJejFGWGVsR2FTaFk2czNvNkZHWEcyaVYzQWt4blNKV1lrWFpicXNfVzZmLUl6WDN6enF0MGFjSVE3dV9yR2gwcWhqcUpJa2ZNY0h2aDl6SzFLMDdWOTlaYmhFV2ZjMGxFb01kQ3FUT1FYTUdTYmRBUjVNc01sbmFFV3IyTVV2X1ZfOGdBM1lVZ0tubzNPTG1WZWdNWA?oc=5",
-            "published_at": "2026-12-15T12:10:58.000Z"
-          },
-          {
-            "title": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations - The New York Times",
-            "source": "The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2hrNVd0akhpNXBKM0RFY0Rta1VscnBNTllrX2tHc0JPWGNnTk82UncxODVNRFpzNUN6eFNwc0VSRlE5blNQT0dnX1Y3NVY1aFlYVVA4Umw0WWs5QUNBc2lpc2lreUxCQlY3b0lXM0RxNmxSMVVCaU1vaGRjZ2s0cmxCNGw?oc=5",
-            "published_at": "2026-12-15T10:01:32.000Z"
+            "title": "Police and courts crack down on France’s pre-Christmas protests - The Guardian",
+            "source": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2REWWUwMkdPZWxqcjhJbWtrc0FibXYyamlpQUotTVNJSEtMcC1GUWx3cHF4UmlTbkhXQXpobDVUcDB2Tk9OM2g1MzVjdEdGUFpVazYtVVVjTjRiMzhyRm45TGtsdEZnNWVsdl9Jc2RrTl83eU1zX2MtczdSUVNHRGlwNnVzekU4ZEV1Q1R5bk1OLUVIdWdmQmpVdXU2YzBpM3dHcXRB?oc=5",
+            "published_at": "2026-12-19T21:54:46.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -18463,22 +18457,22 @@
         "review_case_id": "case-usa-nyc-01",
         "citations": [
           {
-            "title": "Protesters in the United States denounce Trump, ICE, and data centers - ACLED",
-            "source": "ACLED",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDZQbGtyaTd3OWFNX1BaM3dZNXRHQmlwZUhqQmY2YS14NlF1UFJSSzlKMmh4dVZteWJxM05JZWhzNzRZQ1Q0QlFEQTVIT3BOR0JlMkdkZ1hMdnBrczdjSkJVSjRUN1MtUEw4S2pUV1BHTHRqSEMzVjIwdVVIV3Q3NUdTRUd6dFlwVGVQLTBPYXlBSHc?oc=5",
-            "published_at": "2026-12-14T00:36:11.000Z"
-          },
-          {
-            "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera - navy.mil",
-            "source": "navy.mil",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-            "published_at": "2026-12-16T02:13:53.000Z"
-          },
-          {
-            "title": "September 2019 Bid-Protest Roundup - Legal 500",
+            "title": "Annual GAO Bid Protest Statistics: Filings Down, But Relief Rate Steady - Legal 500",
             "source": "Legal 500",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFmTXViQVc3VFppX2VXTW8yNGZIWU9BRjROOWlKUWYtT0l4Q3pDQi1TQ3VLdUN4X1RlcDFrYjIwWl9zTGpwNXE3bENxdW5NUGlLV2tpbHVQMUlVZk5yWlhUaEF6bUtYZktXRDlCYThSblZJa25WMTdJTWlxZEY0akZMQzRCaFU1aGd0dWg5QTA5M3pKZnpTbjZmVVM1ZU82R3FXRXhudC1Xd3paTkpRTg?oc=5",
-            "published_at": "2026-12-13T20:14:29.000Z"
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHZHdWkzTW1hcXA0V1p0TDktVi1BS00yOUpxd1lqcXRBcU5Gem5JTWVhbjJOd2FSYU5CYkwyM2MtU1F0TnVfc3kwTExwVkRHTUpkZVYwc0IwQ2haWVFsRk9BMWctZEtldktoZVhRRzZZY29LZmM5MTlsTU9BWEhhNHVhWkN5VGRvUTgzenNDTWlPQjVoODlIU19MMWtPRV9VeTd5UFJxYThDaG5SMzBHemxodjB0X1djaV9rdGF1aUE2Y19zNExQY0kzSlpUUXBhYU9vTnJkTXBNTEV0N0tr?oc=5",
+            "published_at": "2026-12-18T11:18:38.000Z"
+          },
+          {
+            "title": "How did the PATCO strike affect labor relations in the United States? - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTFkSWlraVdPbXpEX2tuTGVpdm5yOFFiX2Y4WWNOb0UtLXZZSDdxcUIzWFBERFpzUWFOeXozY2dYdzg4RVZsd1lkeTNPQzRrbE1DWTFIcjAtQU9DZ2VnWHVmVlp5VUI4eGdwSGZ4MWs0d0lhRGl3QmpsYnppYXhZcUJERTVHOS00UGR6TUhjWHNpY2YyY0JfZXhPSTk3eVNqS2hneXhQdDE?oc=5",
+            "published_at": "2026-12-19T15:58:14.000Z"
+          },
+          {
+            "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
+            "published_at": "2026-12-18T07:36:55.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -19238,8 +19232,8 @@
         "coverage_radius_km": 10,
         "duration_days": 5,
         "duration_category": "flash",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "stroke": "#ff9f1c",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -19281,27 +19275,27 @@
           "Student Coalitions",
           "Paris Police Prefecture (CRS)"
         ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "review_case_id": "case-fra-mxrd0rnt",
         "citations": [
+          {
+            "title": "French cities stage new cleanup after protest clashes - AFP.com",
+            "source": "AFP.com",
+            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTVNdU5ObXBraEhualFBMmUyVWxOMTM4RXBfT0w3MVF1MEl6cW41UzRLWWxueFEzVGh6dUk2UTNNZjhFSFNLdm9oRjF0cmNob0JHT2hsNGMyOEpraVE1a251RERlNWRhdDdVaHdCSENsdThiTTQ5S0p5eWdrVEdMQTJ3?oc=5",
+            "published_at": "2026-12-20T11:03:59.000Z"
+          },
           {
             "title": "How a 'low-wage trap' feeds anger in protest-hit France - Reuters",
             "source": "Reuters",
             "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmxWYUVNWUZ3Y19aTFBiSVZBREh5cUVKT0hzUkI4WkJhQnh1eExncnp5Tm5POW40N1kzR3RfbjlRcEVZVWVYRzRGbXdtRVJkendfWGRmN1hucGdrZ19DS05jcm9TandMZTRHVmdab0Zwa1FpQ19VSmllR0NWVHNCZ0tZMlNaTDdObnFsREU1ZDRJMGV2TGo0d0M0MTNpUHl0LXRsb09xYmVweGM?oc=5",
-            "published_at": "2026-12-16T05:51:33.000Z"
+            "published_at": "2026-12-16T05:02:00.000Z"
           },
           {
-            "title": "Holiday disruption, two continents: France and Argentina strike windows bracket Christmas for business aviation - Business Airport International",
-            "source": "Business Airport International",
-            "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPamlqblo3SWg5WGM2WHVEMGNnaFJ1YWVBR21iVjE3VmpDY1JUTzJyY3cxSjUwajVGc1ZsYlF6RGZPV3A4Q0oxMG92YjZGOHBHX0wtUTBBaXZOWWFYbzZBMDcwOW5tM2czNEdBNi1CeDJWOHk4dFNLd1B1M1VJejFGWGVsR2FTaFk2czNvNkZHWEcyaVYzQWt4blNKV1lrWFpicXNfVzZmLUl6WDN6enF0MGFjSVE3dV9yR2gwcWhqcUpJa2ZNY0h2aDl6SzFLMDdWOTlaYmhFV2ZjMGxFb01kQ3FUT1FYTUdTYmRBUjVNc01sbmFFV3IyTVV2X1ZfOGdBM1lVZ0tubzNPTG1WZWdNWA?oc=5",
-            "published_at": "2026-12-15T12:10:58.000Z"
-          },
-          {
-            "title": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations - The New York Times",
-            "source": "The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2hrNVd0akhpNXBKM0RFY0Rta1VscnBNTllrX2tHc0JPWGNnTk82UncxODVNRFpzNUN6eFNwc0VSRlE5blNQT0dnX1Y3NVY1aFlYVVA4Umw0WWs5QUNBc2lpc2lreUxCQlY3b0lXM0RxNmxSMVVCaU1vaGRjZ2s0cmxCNGw?oc=5",
-            "published_at": "2026-12-15T10:01:32.000Z"
+            "title": "Police and courts crack down on France’s pre-Christmas protests - The Guardian",
+            "source": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2REWWUwMkdPZWxqcjhJbWtrc0FibXYyamlpQUotTVNJSEtMcC1GUWx3cHF4UmlTbkhXQXpobDVUcDB2Tk9OM2g1MzVjdEdGUFpVazYtVVVjTjRiMzhyRm45TGtsdEZnNWVsdl9Jc2RrTl83eU1zX2MtczdSUVNHRGlwNnVzekU4ZEV1Q1R5bk1OLUVIdWdmQmpVdXU2YzBpM3dHcXRB?oc=5",
+            "published_at": "2026-12-19T21:54:46.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -19561,22 +19555,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Protesters in the United States denounce Trump, ICE, and data centers - ACLED",
-            "source": "ACLED",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDZQbGtyaTd3OWFNX1BaM3dZNXRHQmlwZUhqQmY2YS14NlF1UFJSSzlKMmh4dVZteWJxM05JZWhzNzRZQ1Q0QlFEQTVIT3BOR0JlMkdkZ1hMdnBrczdjSkJVSjRUN1MtUEw4S2pUV1BHTHRqSEMzVjIwdVVIV3Q3NUdTRUd6dFlwVGVQLTBPYXlBSHc?oc=5",
-            "published_at": "2026-12-14T00:36:11.000Z"
-          },
-          {
-            "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera - navy.mil",
-            "source": "navy.mil",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-            "published_at": "2026-12-16T02:13:53.000Z"
-          },
-          {
-            "title": "September 2019 Bid-Protest Roundup - Legal 500",
+            "title": "Annual GAO Bid Protest Statistics: Filings Down, But Relief Rate Steady - Legal 500",
             "source": "Legal 500",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFmTXViQVc3VFppX2VXTW8yNGZIWU9BRjROOWlKUWYtT0l4Q3pDQi1TQ3VLdUN4X1RlcDFrYjIwWl9zTGpwNXE3bENxdW5NUGlLV2tpbHVQMUlVZk5yWlhUaEF6bUtYZktXRDlCYThSblZJa25WMTdJTWlxZEY0akZMQzRCaFU1aGd0dWg5QTA5M3pKZnpTbjZmVVM1ZU82R3FXRXhudC1Xd3paTkpRTg?oc=5",
-            "published_at": "2026-12-13T20:14:29.000Z"
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHZHdWkzTW1hcXA0V1p0TDktVi1BS00yOUpxd1lqcXRBcU5Gem5JTWVhbjJOd2FSYU5CYkwyM2MtU1F0TnVfc3kwTExwVkRHTUpkZVYwc0IwQ2haWVFsRk9BMWctZEtldktoZVhRRzZZY29LZmM5MTlsTU9BWEhhNHVhWkN5VGRvUTgzenNDTWlPQjVoODlIU19MMWtPRV9VeTd5UFJxYThDaG5SMzBHemxodjB0X1djaV9rdGF1aUE2Y19zNExQY0kzSlpUUXBhYU9vTnJkTXBNTEV0N0tr?oc=5",
+            "published_at": "2026-12-18T11:18:38.000Z"
+          },
+          {
+            "title": "How did the PATCO strike affect labor relations in the United States? - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTFkSWlraVdPbXpEX2tuTGVpdm5yOFFiX2Y4WWNOb0UtLXZZSDdxcUIzWFBERFpzUWFOeXozY2dYdzg4RVZsd1lkeTNPQzRrbE1DWTFIcjAtQU9DZ2VnWHVmVlp5VUI4eGdwSGZ4MWs0d0lhRGl3QmpsYnppYXhZcUJERTVHOS00UGR6TUhjWHNpY2YyY0JfZXhPSTk3eVNqS2hneXhQdDE?oc=5",
+            "published_at": "2026-12-19T15:58:14.000Z"
+          },
+          {
+            "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
+            "published_at": "2026-12-18T07:36:55.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -19841,16 +19835,16 @@
             "published_at": "2026-12-16T16:19:17.000Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, December 13, 2026 - Institute for the Study of War",
+            "title": "Russian Offensive Campaign Assessment, December 17, 2026 - Institute for the Study of War",
             "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzd1ZFN4a1lSbWxSUlFnN1BvbklnRkN2VVlGTkt1ZVBtaGdyQkRURmhsdnVId1huQW1oRldqeTNRSXZRSUlzSXRrZVVJZTVoZl93Zk5SUk51Y0Vqek51LTdreWxCTW5FYjJDMHkxdXBQalNUYkZ1RnJHMHdhV2dadWFSVnRFU2VKNnl2QjJzLS1GQTNrMWRmcFFEOGdhWUp2b282cVM4eXRZb21Z?oc=5",
-            "published_at": "2026-12-14T00:28:21.000Z"
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJ4WlJPYmk1Q3luTUNKaklYTnBDZHZ5bnR4Y2tab25PemRsNlhrS3VJMVgyRjZNdzJjMWNTYkJzVy1VUzdyeDZsY1N5MkN3ek1GSjJ0MHdrbW1Eai04WlNZZTRRLUl0RlRCR2J4bmtpUWM1T1pNUVBmZzU4Z1Utd04tOEhreHRSR0QwdlBYYU9NU1NoSm9QR2JnaWFoMkV5dkt0RExrNzd3cldY?oc=5",
+            "published_at": "2026-12-18T03:30:36.000Z"
           },
           {
-            "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5",
-            "published_at": "2026-12-14T00:06:00.000Z"
+            "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike - The Guardian",
+            "source": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5",
+            "published_at": "2026-12-21T20:33:00.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -20109,22 +20103,22 @@
         "review_case_id": null,
         "citations": [
           {
+            "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge - UN News",
+            "source": "UN News",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdW9IeERFcnJIQkdObGh2NkcxcGkxUUVhMHVpRThxTEtwcTdYdWUyM3M0NnFFUDJBTjRYczhmaWhSY3hGTm5UYnc4aHlFOU5XeXdBdE1nMA?oc=5",
+            "published_at": "2026-12-17T14:45:00.000Z"
+          },
+          {
             "title": "A Guide to Gadi Eisenkot’s Policy Vision for Israel - Council on Foreign Relations",
             "source": "Council on Foreign Relations",
             "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNalRMVlBub0J3NldPRzFzU29vTVgycTJZS2RVN05EVFI3REZyd1E4QkVlLUNqakwxM1dOdXNtcWRFOHcxVVJfVHZpRW9kMXdMU056ckxTQ0xjTldSSjFPSjUxSmk5djRZZmdHS0dEMWs4OUtjZjJjdU85VGJPNGJPdEhWclNQdw?oc=5",
             "published_at": "2026-12-15T19:07:49.000Z"
           },
           {
-            "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power - Al Jazeera",
+            "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes? - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFB0N2g5dm1sN29aNDkwOHdDdEV4RFVPU0MzZFBBTkhEd0ppQVBjSW5pZHRBSTRKeHVVS3otUDJCNUpZSXI5ckVQN3NHV0dCdFdtQkhwVENHc2YtLXR1WE45RkVoVlVGMHB4cm9CWmhmYTBrb2p5ejhCM2NIX2VQdkhPdjR2M3lWdmNlTTM0UDlyQkJhck01OERaSWk4M2Z2THEtQ3FiS0N5eEFCUU1fMlhmb1nSAboBQVVfeXFMTWhkOTRKcl9iWWZxa1FsaWpaa25xejM5MHlFMVpxU2MwUkMtT0dmY3d6MEpzTFZRaFF0Nk9lQmd4bUxNclY4eUF3dEFhRkhjWlRJLXBJWTRYaEg2dUttZVhtNEdQVGJuWUphdDJHV2dsSTllNU5jX045NlVCb2NsaTZUdGVTSEIyLWdRNzFKV3J4NTRWcEpiQnluZTRIS3hQbnNzeEJsbXltVzFiN2JacFZPQjc4UTQ4Q2h3?oc=5",
-            "published_at": "2026-12-11T22:14:27.000Z"
-          },
-          {
-            "title": "What Israel’s new Eisenkot government means for the region and the world - Atlantic Council",
-            "source": "Atlantic Council",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEJOcy1PS0ZGcjRVN191eHJpU1ZwbnAzbXV6MWNqYVZuMkRyLUdCN0pEb1JLbl9CQUEzRFo0U2hWWkFQdUc0c3ROMkRMYUF3Tnh2UzJLbTZ2bVoyNXZaTHJabnhsY050dkxCMlVuVFlJOUVnYlhfT01ybWZIMjBIQkpobmdLYkFyWkhzTUNkdVFpU21iLUEyTS1SWF9PWHhXdTJHai0zOWt6ZjBKZmR0cDFCTmZyZw?oc=5",
-            "published_at": "2026-12-10T23:25:08.000Z"
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPemNOeDRKcE1FZlFUNnc5b2RsZTU2ZUFWS2FuZkFocHNxM2dsTm9Md2JodXVDT1dsWkhDWHlSQ3hBMkxRRXR1SVp1OTF5ZjVUVkxqOTlUSmxhNUhreDFXeVVVdmZ1R0sxaE1xRUJsbElfazFnT3JFT0UwekVlRGFCM1JsRHJRa0FCOGFRd25nekpBbXpvbGxkMHBQMEpWUFpTNWJxbnh0X2VBQzFBQ1NpemtoWkpjVkXSAbwBQVVfeXFMTU5QaUNnVmFTTHIta2h1NG5PXzFPazUxWUdZMDludDNETEw1cGFnQXRuOElrN3RLcTBKZTZJVmx3VlFCY1dlY0p6T0N0YXZiWTJvZ2VRcWJZVnZ5VTBWYkVPNFUwMjZ3NkxKS1c0RGEwbVhEdDE5VUF0ejZCQmlMY2c3V3Z6RGw5NWZzT3Y1bXpFdTBxMXQ3cUZsTGFZLU5CNkdELUY2MlhhN1JxTEhVUHhPbF9ZZFQ2YVNRem0?oc=5",
+            "published_at": "2026-12-19T13:36:10.000Z"
           }
         ],
         "marker-color": "#ff2442",
@@ -20610,8 +20604,8 @@
         "coverage_radius_km": 50,
         "duration_days": 39,
         "duration_category": "protracted",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "stroke": "#ff9f1c",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -20652,27 +20646,27 @@
           "Industrial & Healthcare Labor Unions",
           "Pacific Northwest Activist Coalitions"
         ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "review_case_id": "case-usa-mxrot60p",
         "citations": [
           {
-            "title": "Protesters in the United States denounce Trump, ICE, and data centers - ACLED",
-            "source": "ACLED",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDZQbGtyaTd3OWFNX1BaM3dZNXRHQmlwZUhqQmY2YS14NlF1UFJSSzlKMmh4dVZteWJxM05JZWhzNzRZQ1Q0QlFEQTVIT3BOR0JlMkdkZ1hMdnBrczdjSkJVSjRUN1MtUEw4S2pUV1BHTHRqSEMzVjIwdVVIV3Q3NUdTRUd6dFlwVGVQLTBPYXlBSHc?oc=5",
-            "published_at": "2026-12-14T00:36:11.000Z"
-          },
-          {
-            "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera - navy.mil",
-            "source": "navy.mil",
-            "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-            "published_at": "2026-12-16T02:13:53.000Z"
-          },
-          {
-            "title": "September 2019 Bid-Protest Roundup - Legal 500",
+            "title": "Annual GAO Bid Protest Statistics: Filings Down, But Relief Rate Steady - Legal 500",
             "source": "Legal 500",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFmTXViQVc3VFppX2VXTW8yNGZIWU9BRjROOWlKUWYtT0l4Q3pDQi1TQ3VLdUN4X1RlcDFrYjIwWl9zTGpwNXE3bENxdW5NUGlLV2tpbHVQMUlVZk5yWlhUaEF6bUtYZktXRDlCYThSblZJa25WMTdJTWlxZEY0akZMQzRCaFU1aGd0dWg5QTA5M3pKZnpTbjZmVVM1ZU82R3FXRXhudC1Xd3paTkpRTg?oc=5",
-            "published_at": "2026-12-13T20:14:29.000Z"
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUHZHdWkzTW1hcXA0V1p0TDktVi1BS00yOUpxd1lqcXRBcU5Gem5JTWVhbjJOd2FSYU5CYkwyM2MtU1F0TnVfc3kwTExwVkRHTUpkZVYwc0IwQ2haWVFsRk9BMWctZEtldktoZVhRRzZZY29LZmM5MTlsTU9BWEhhNHVhWkN5VGRvUTgzenNDTWlPQjVoODlIU19MMWtPRV9VeTd5UFJxYThDaG5SMzBHemxodjB0X1djaV9rdGF1aUE2Y19zNExQY0kzSlpUUXBhYU9vTnJkTXBNTEV0N0tr?oc=5",
+            "published_at": "2026-12-18T11:18:38.000Z"
+          },
+          {
+            "title": "How did the PATCO strike affect labor relations in the United States? - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTFkSWlraVdPbXpEX2tuTGVpdm5yOFFiX2Y4WWNOb0UtLXZZSDdxcUIzWFBERFpzUWFOeXozY2dYdzg4RVZsd1lkeTNPQzRrbE1DWTFIcjAtQU9DZ2VnWHVmVlp5VUI4eGdwSGZ4MWs0d0lhRGl3QmpsYnppYXhZcUJERTVHOS00UGR6TUhjWHNpY2YyY0JfZXhPSTk3eVNqS2hneXhQdDE?oc=5",
+            "published_at": "2026-12-19T15:58:14.000Z"
+          },
+          {
+            "title": "US military strike on boat in the Caribbean kills three people - Al Jazeera",
+            "source": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVUxxQkJocGhEc3FjV0Zra29EMFJad0N2Y3JaOFlaV2hnaG1yWnd1MVR1WXdQX1RrRFByRHJibU9jeTFiU3VlTnRRRmJHV3h3MGY5SjFWZG1iZ1FRQmJjQlR1X0tRMFAxZGpabGRjZ2xwRlNwTU1nYTZNRFlsdFV4cXAtWDN1LW5CQmNMVHNqN0RVT1o1OVlzRFA4dEJNZ3NSc3M3c3Z3MNIBrAFBVV95cUxPUUR1SE9PYnRwVTJIQkV1ZV9NeGM1U3h1NGNaN0UzclFqZFp0VmRvRnhoOTZYNXY0WWxFQ08taVhaQWdNRDlxalpIaEp1YjNTMTRnVVZWVmU2S29lSm1ZMDM3Wkx0ODBoUldtUnU0dk9mR2dOdFJ5NTRsNEFaTUFXOE02Q0hjNC1DeXJoMTg4clJfRmhlQVh2bVZ2X1BHeWVtYjRWWGRBQTIxd2dZ?oc=5",
+            "published_at": "2026-12-18T07:36:55.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -21211,16 +21205,16 @@
             "published_at": "2026-12-16T16:19:17.000Z"
           },
           {
-            "title": "Russian Offensive Campaign Assessment, December 13, 2026 - Institute for the Study of War",
+            "title": "Russian Offensive Campaign Assessment, December 17, 2026 - Institute for the Study of War",
             "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzd1ZFN4a1lSbWxSUlFnN1BvbklnRkN2VVlGTkt1ZVBtaGdyQkRURmhsdnVId1huQW1oRldqeTNRSXZRSUlzSXRrZVVJZTVoZl93Zk5SUk51Y0Vqek51LTdreWxCTW5FYjJDMHkxdXBQalNUYkZ1RnJHMHdhV2dadWFSVnRFU2VKNnl2QjJzLS1GQTNrMWRmcFFEOGdhWUp2b282cVM4eXRZb21Z?oc=5",
-            "published_at": "2026-12-14T00:28:21.000Z"
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRmJ4WlJPYmk1Q3luTUNKaklYTnBDZHZ5bnR4Y2tab25PemRsNlhrS3VJMVgyRjZNdzJjMWNTYkJzVy1VUzdyeDZsY1N5MkN3ek1GSjJ0MHdrbW1Eai04WlNZZTRRLUl0RlRCR2J4bmtpUWM1T1pNUVBmZzU4Z1Utd04tOEhreHRSR0QwdlBYYU9NU1NoSm9QR2JnaWFoMkV5dkt0RExrNzd3cldY?oc=5",
+            "published_at": "2026-12-18T03:30:36.000Z"
           },
           {
-            "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0hnMnBJaXY0RC1iM3A4UjJPN2ZrNGRjZU9laWotZW0yVTBQZWx6TGFNa0NRS3ZxUjZZanpZUzlDTHpjNGxMWUkwa1Y5aVNRQmJ1VlRTeE5pS24wcnJ3S3hPS1NSSXFzOHY2Snd3X29wLUpaM3pQUzMtRWtaMnFWUldVbzZzLVJCeUpuLWVXZnppbUpvcFliaHgwV0lRZkZJR0txX3BIanp1T1BDRC1nQk9qSXR6SnVyUUFsd1hnMG5FRDFaTUJNc09PWU4wcllEdDBEMQ?oc=5",
-            "published_at": "2026-12-14T00:06:00.000Z"
+            "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike - The Guardian",
+            "source": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSGEzOVBXYlZ6c3V3RVJBNXdMLUxla0Rqd0RlOWRwblVYem1RbkNteFhYWlJPVnhiTS1HVkpoYkw2dXluNzM5bVNLbGVEYTAyV2pteDRQSVNjNzh5VTRubGg0S3BaRlZZYmJrXzdEOXFwd18tY0NDV2RUZGE2NVBNNUVXNU1Xc1BvLUdkVzc2ZUc4UUk3dnpWaG0wcUFZa1laSkdsYQ?oc=5",
+            "published_at": "2026-12-21T20:33:00.000Z"
           }
         ],
         "marker-color": "#ff2442",

@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Yemen (YEM)
-**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
+**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Yemen (YEM) on 2026-12-17 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Yemen (YEM) on 2026-12-22 analyzed 2 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Hodeidah & Bab el-Mandeb Red Sea Maritime Strike Corridor (Al Hudaydah / Bab el-Mandeb):** `border_tension` · Scale Tier 4 · Coverage 100 km (multi_region) · Duration 1069d (entrenched) — Anti-ship missile/drone attacks on commercial shipping lanes in the Bab el-Mandeb corridor and coalition airstrikes on coastal launch infrastructure.

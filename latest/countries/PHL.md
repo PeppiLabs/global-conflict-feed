@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Philippines (PHL)
-**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
+**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Philippines (PHL) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Philippines (PHL) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **West Philippine Sea (Scarborough & Sabina Shoal Maritime Zone) (West Philippine Sea EEZ):** `border_tension` · Scale Tier 3 · Coverage 80 km (multi_region) · Duration 1175d (entrenched) — Maritime confrontation between Philippine Coast Guard / BFAR resupply vessels and Chinese Coast Guard / maritime militia ships around contested shoals.

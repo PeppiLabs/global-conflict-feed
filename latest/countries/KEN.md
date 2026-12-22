@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Kenya (KEN)
-**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5
+**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 5
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Kenya (KEN) on 2026-12-17 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Kenya (KEN) on 2026-12-22 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Nairobi CBD Civic Accountability & Healthcare Funding Protest (Nairobi County):** `protest` · Scale Tier 5 · Coverage 10 km (point_city) · Duration 4d (flash) — Youth-led civic demonstrations and public university/health worker marches in central Nairobi calling for fiscal transparency and police accountability.

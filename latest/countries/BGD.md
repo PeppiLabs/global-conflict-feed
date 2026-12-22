@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Bangladesh (BGD)
-**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
+**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Bangladesh (BGD) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Bangladesh (BGD) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Dhaka Shahbagh & Gazipur Garment Belt Labor & Student Rallies (Dhaka Division):** `protest` · Scale Tier 4 · Coverage 50 km (metro_zone) · Duration 830d (entrenched) — Garment sector wage protests in Gazipur/Ashulia and student/civic reform rallies in central Dhaka.

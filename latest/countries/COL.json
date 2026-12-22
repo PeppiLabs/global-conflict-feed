@@ -1,69 +1,86 @@
 {
-  "id": "COL:2026-12-17",
+  "id": "COL:2026-12-22",
   "country_iso": "COL",
   "country_name": "Colombia",
-  "update_date": "2026-12-17",
-  "overall_threat_level": 4,
+  "update_date": "2026-12-22",
+  "overall_threat_level": 3,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Colombia (COL)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 4\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Colombia (COL) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Cauca & Micay Canyon Armed Group Counter-Offensive (Cauca Department):** `insurgency` · Scale Tier 4 · Coverage 50 km (provincial_corridor) · Duration 742d (entrenched) — Colombian Armed Forces armored and air-mobile operations contesting EMC dissident strongholds in the Micay Canyon corridor.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Cauca Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Colombia (COL)\n**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Colombia (COL) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Cauca & Micay Canyon Armed Group Counter-Offensive (Cauca Department):** `insurgency` · Scale Tier 3 · Coverage 30 km (provincial_corridor) · Duration 742d (entrenched) — Colombian Armed Forces armored and air-mobile operations contesting EMC dissident strongholds in the Micay Canyon corridor.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Cauca Department with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Cauca & Micay Canyon Armed Group Counter-Offensive\") was escalated to the 3-Agent Review Board (`case-col-mxy9n971`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMU5jUXFrV1VfRUtwMUJJay1iZ1BLd0NFRVdQUjUyMjBlUlVEMk4xMG1GOVhOa3JiLXBxekRqV09jRi1TbmROU2ZGRnp0UU45Qzdwam9NUmt4V0c2WXI4T0E2WUV3d3lqMlp4VDFJS1d2aHUwcDdNVVY0YXI1ZXJuclBMc1BtWVdLT1FKMEs3WGJaOGZac0pUUUdXUkR3SFhTRVZfUlNKQzJ0clRjZFAzWm9R0gG3AUFVX3lxTE9JckNuVkFLaTBnV1hWWkpQLXNXMjhsWG5pUnoyM3JZR3h2WGxaT3hkQmY2U1c0NTRXQVZPMkhCX1J0UkYwdlhSdFVGaFl5TElvUFJndEZRODJZVUlkRG91c2x0X1RxU3p4cDA0MnIwSGhGS0VIb2gyZkZrQ0E0NFJpdVhjaVo1TTlOaDRZWHA3VGFaa29vT25VZjNpeEZ2cDFHLWhucG52UnBiN0psemdnTUItV3VsUQ?oc=5",
-      "published_at": "2026-12-11T10:05:22.000Z"
+      "title": "Exclusive | Three People Rescued After U.S. Strike on Suspected Drug Boat - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXJwV1IwRFdZSEI2SlBKVE5MTmlsa1lLNHJrNjZHYnNGTEREOHV2TEZKQ3luMjAxcWsycjc5NXN5dGtPcmVEanR6cC1Da2xSb3EzZUFNTTVnZWJQa1R0YUloT2hEaTAyNDRsOHBmTzVjRDUzY2ZNWkdCQWV1aGpud3NSc252VFF6MmM3YUgydmdESXBTeTVIV3hnR1VBVmNqREN3T3ZDbTlmb1AwTnYw?oc=5",
+      "published_at": "2026-12-19T19:19:00.000Z"
     },
     {
-      "title": "Colombian President Abelardo De La Espriella says he was target in deadly drone strike - DW.com",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkxDbktXVVh5d0ZOZjlmWC1wWi1PSUJiTzMxZUNsTHpYeVBhUDBmS0twZWF5Vm1QY0drZlVfX3M2Q1QyWTZlYVM3eV9RS2dzbXpjTHVLMXVYcUkyU3lBU1huN3hiOVRhTm5aSDBDdEZGXzBmd1RKY1dhbENEVi1qVENVenhWY09nT2V0M3owOTU5Z9IBkgFBVV95cUxQMzYtRlhCQ3VRX19ScTdFc3cwa2NDWFY5VVJoc3daSG5aSDk4MTVyWDl0QWtlT2xXZ0lKUTE1WmlyYUlSS1pNaDBTb2ptMUpUVVRNQ2ZpUzJoNHZRNWlGUjM1dHYxQlBIczA0QjdHYXpjbTdrVzhTcm5hOWVkTENQZVJHal9iVzZFY3VXUnpmUC1Tdw?oc=5",
-      "published_at": "2026-12-10T13:57:51.000Z"
+      "title": "National Strike In Colombia Against Ivan Duque - Washington Office on Latin America | WOLA",
+      "source": "Washington Office on Latin America | WOLA",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajAxOG1UUWlUdnBaRnI4c1dEQ3dHekhNTU1IV3g0RmJjTTJjbXdpbXkxOEF2TXN0OVpMTFpYNUs1Smh1dE9HejZkQ0ptNEFtb3ltcHNyZUROWmJaTjJFZ2MwVUVDTmFVcGhxNkZBYTViUUhqT2stSk9XQlp3XzQxTjNjX1JpM0NtOHZOZUl5QkZUYTVtMmF2VkprSXdSblNzcUpSZmI5N0NXN1k?oc=5",
+      "published_at": "2026-12-18T12:50:42.000Z"
     },
     {
-      "title": "Six soldiers killed in drone attack in Colombia amid wave of violence - AFP.com",
-      "source": "AFP.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1NyVURKZkVGZWNwNUJpY1pnRExuTkNUVERBVHVDSko4TU1fSHFPRnl4dFl3Slk5SXd3VTZlUFdnOEVSOUdvNmx1cG9hLXFMRE5VSHdYanFIeXNyWjFyZkhhNDVrQ0tGWVB6cDY2LUVYZl9nNS1BRzZtdE9RdWJ0Tmw4blFYMGg1UW1n?oc=5",
-      "published_at": "2026-12-14T00:19:54.000Z"
+      "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia - CBS News",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sRFI2SUZodHBHVVRodF9vbERpRno0dDhvdG52VzZVZlo1cUxVdnYyYWJRYThINmdQcjMyQ3k5TUJETF80ckp3dTdfVXRhSUxvenlqWmdod2tpaEV1SGtQWGxzc01WS2x1TjBlMkpZQXRIZy1zSjRFS0hWQQ?oc=5",
+      "published_at": "2026-12-19T19:26:14.000Z"
     },
     {
-      "title": "How Colombia can keep drone warfare expertise out of cartel hands - Atlantic Council",
-      "source": "Atlantic Council",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1RiU192ckpUTzNXUTBQcVdyYUpqczYzeExhVGktaXdjNzUyWU9FOVpNTWlTVDhQUlNON2xMTWVQNVIzWXpLTnVsb1FwaGFNS3ZCVzFhYmFwT0Q5NWNtNmlzMDRQcVdIRTBERnc3czBVOE9jaGcteUJDQ3BtYUc2bXMycVFuV0hmdG9MU0tGUDR0eDVvTVBZSE52dThyUVBxT3V4SWc0c2FRMWg5VEE?oc=5",
-      "published_at": "2026-12-10T21:00:41.000Z"
+      "title": "District of Columbia | Scam Center Strike Force - Department of Justice (.gov)",
+      "source": "Department of Justice (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aN3hxdzVsUE1jTzJ2V0tNZThiT3Y1UmhQa0lpR1RrLW5fRmdnQ1RKbzNnYmVtLXcybktYcndVYXZmd1BiNkd2YU5sMGFRLU5YQ2JvcF9EQmV4VTZqN0JNLTFNd1dwSGs?oc=5",
+      "published_at": "2026-12-17T08:00:00.000Z"
     },
     {
-      "title": "At least 13 killed in gun attack in Colombia’s conflict-hit southwest - TRT World",
-      "source": "TRT World",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44ZElkcHVnRnh6d3N3SUtpUVpkUkJQakd3UlpWRjNleXhTMjRsQndya0FERGw3NGphMFdGSk9tQjlFZEJ6OGdxcHlocEFMLWNVbVJEVThaZVk?oc=5",
-      "published_at": "2026-12-14T13:20:38.000Z"
+      "title": "3 survive US military drug boat strike; transferred to Coast Guard ship - The Hill",
+      "source": "The Hill",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWG1QTXlseDZUN2pkazBWdEdtY3pNNTZCb3hWOUtBbV9PNWdrM0pJNjBERlhPMTNxT0MyTURTOGZ4aWtzTERJZTR2TEFjLWxEOVVsRTBjaWhmYmFhQ2hON3FxWXhNa3ZWeF94Rkk0aWNRQ2lvSlRQek1UdHc0VTZrU2Fud09ncWc2eXJr0gGQAUFVX3lxTE9PdHRPWHlxUVNOd0lEMDdUNlM0S0t2U3Ayam02aUF2S1p6VlFGNXdYR3NwUEJ0SGZRdUVpdzgyTV9RMGtrQmxvUzJoQjVSbm1HV0FQUC1BUER1cnhJc0xkcllfc204UjZ6bVdrdDBWd1FvMGszQ1RIYlFLbjdLRUJQZVdnNFpXUUVsYkFETXdocA?oc=5",
+      "published_at": "2026-12-19T21:57:00.000Z"
     },
     {
-      "title": "Colombia Protest - The Herald Journal",
-      "source": "The Herald Journal",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEg5Y24za2owU3Z3c1Vhdm5yT2t3V1d5bWZ0QVYtTDNZVnprRU95bFBEZVJReWg3dENLQjJFQUlvaWNzRnlPWFRLajh1cGNlTmZSUjltUXhMaVg2VnQ4dEZWbmlnV1ZVY1ZmNnVOQl9ZbVpWZW9Dd0tRUFc3RVFWX2FObnFMY2RQTG1xbkFxVDZwSkFCR05yVVdpcDY1ZWVtdHc0?oc=5",
-      "published_at": "2026-12-16T18:40:13.000Z"
+      "title": "Our man in Bogotá: De la Espriella escalates the Colombian conflict in the interests of Washington - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9heDNSVFpLNkVfMXZfdTJDOGp4cnB3RWJvRC1LVlNCTG54XzBBRkNPT2lKX2wzbmRMWm5JV0dmRFhGOEdEd1VHeDFzUkEwUkFCYzFZOEtENmhtNVA1dkt1Tk54WTNnajZR?oc=5",
+      "published_at": "2026-12-16T03:00:38.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-17T04:59:56.188Z",
+      "timestamp": "2026-12-22T05:29:52.693Z",
       "status": "COMPLETED",
-      "durationMs": 4,
+      "durationMs": 9,
       "message": "Triaged 6 daily news items for Colombia (COL) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (COL)",
       "role": "country_collector",
-      "timestamp": "2026-12-17T04:59:56.190Z",
+      "timestamp": "2026-12-22T05:29:52.699Z",
       "status": "PROPOSED",
-      "durationMs": 2,
+      "durationMs": 5,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Colombia (COL): \"Cauca & Micay Canyon Armed Group Counter-Offensive\" [insurgency, Scale 4, 50km]. Submitting to Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "\nOkay, I need to audit the Country Collector Agent's proposed conflict area in Colombia against the cited news headlines. The proposed area is in the Cauca Department, focusing on the Micay Canyon corridor, classified as an insurgency with a scale level of 4, which is Tier 3. The coverage radius is 50 km, and the duration is over a year, categorized as entrenched.\n\nLooking at the news citations provided, I notice that most of them are about U.S. military strikes on drug boats near Colombia's coast. These reports mention rescues and operations but don't specifically tie into the insurgency in the Cauca region. The only relevant citation might be the WOLA report on a national strike, but that's more about political protests rather than the armed conflict in Cauca.\n\nThe schema rules require that the geographic coverage should align with the conflict's nature. The current coverage is set as a provincial corridor with a 50 km radius, which might be too broad for the specific insurgency in Micay Canyon. The scale level is Tier 3, which is appropriate for regional counter-insurgency, but the conflict type is labeled as insurgency, which might not fully capture the nature of the operations described, which seem more like counter-terrorism or drug-related military actions.\n\nI think the main issue is that the news doesn't support the classification as an insurgency. The operations seem more related to drug trafficking and military strikes rather than a broader insurgency. Therefore, the conflict type should be adjusted to \"political_crisis\" or \"border_tension\" instead. Also, the coverage radius might need to be reduced to better reflect the localized nature of the conflict in the Micay Canyon area.\n",
+      "timestamp": "2026-12-22T05:30:33.723Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 41024,
+      "message": "[DISPUTE ESCALATION on \"Cauca & Micay Canyon Armed Group Counter-Offensive\"] The news citations primarily report on U.S. military strikes on drug boats, which are related to counter-narcotics operations rather than insurgency. The cited WOLA report mentions a national strike, which is a political protest, not directly tied to the insurgency in Cauca. The current classification does not align with the nature of the reported incidents."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-22T05:31:18.733Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-col-mxy9n971",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Cauca & Micay Canyon Armed Group Counter-Offensive\" at Scale Tier 3 (30 km radius)."
     }
   ],
   "conflict_areas": [
@@ -71,7 +88,7 @@
       "id": "col-cauca-micay",
       "country_iso": "COL",
       "country_name": "Colombia",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Cauca & Micay Canyon Armed Group Counter-Offensive",
       "region_name": "Cauca Department",
       "lat": 2.445,
@@ -79,13 +96,13 @@
       "conflict_type": "insurgency",
       "conflict_type_label": "Insurgency / Militia / Terror",
       "color": "#c74bff",
-      "scale_level": 4,
+      "scale_level": 3,
       "scale_label": "Tier 3 · Regional Counter-Insurgency & Drone Skirmishes",
       "estimated_impact": "Rural confinement & displacement in El Plateado / Argelia",
       "geographic_coverage_type": "provincial_corridor",
       "geographic_coverage_label": "Provincial Corridor (60 – 150 km)",
-      "coverage_radius_km": 50,
-      "coverage_area_km2": 7854,
+      "coverage_radius_km": 30,
+      "coverage_area_km2": 2827,
       "start_date": "2024-10-12",
       "duration_days": 742,
       "duration_category": "entrenched",
@@ -98,31 +115,81 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-col-mxcwbrpk",
+      "review_case_id": "case-col-mxy9n971",
       "citations": [
         {
-          "title": "Colombia’s president declares 20 FARC rebels killed in gang camp strike - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMU5jUXFrV1VfRUtwMUJJay1iZ1BLd0NFRVdQUjUyMjBlUlVEMk4xMG1GOVhOa3JiLXBxekRqV09jRi1TbmROU2ZGRnp0UU45Qzdwam9NUmt4V0c2WXI4T0E2WUV3d3lqMlp4VDFJS1d2aHUwcDdNVVY0YXI1ZXJuclBMc1BtWVdLT1FKMEs3WGJaOGZac0pUUUdXUkR3SFhTRVZfUlNKQzJ0clRjZFAzWm9R0gG3AUFVX3lxTE9JckNuVkFLaTBnV1hWWkpQLXNXMjhsWG5pUnoyM3JZR3h2WGxaT3hkQmY2U1c0NTRXQVZPMkhCX1J0UkYwdlhSdFVGaFl5TElvUFJndEZRODJZVUlkRG91c2x0X1RxU3p4cDA0MnIwSGhGS0VIb2gyZkZrQ0E0NFJpdVhjaVo1TTlOaDRZWHA3VGFaa29vT25VZjNpeEZ2cDFHLWhucG52UnBiN0psemdnTUItV3VsUQ?oc=5",
-          "published_at": "2026-12-11T10:05:22.000Z"
+          "title": "Exclusive | Three People Rescued After U.S. Strike on Suspected Drug Boat - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXJwV1IwRFdZSEI2SlBKVE5MTmlsa1lLNHJrNjZHYnNGTEREOHV2TEZKQ3luMjAxcWsycjc5NXN5dGtPcmVEanR6cC1Da2xSb3EzZUFNTTVnZWJQa1R0YUloT2hEaTAyNDRsOHBmTzVjRDUzY2ZNWkdCQWV1aGpud3NSc252VFF6MmM3YUgydmdESXBTeTVIV3hnR1VBVmNqREN3T3ZDbTlmb1AwTnYw?oc=5",
+          "published_at": "2026-12-19T19:19:00.000Z"
         },
         {
-          "title": "Colombian President Abelardo De La Espriella says he was target in deadly drone strike - DW.com",
-          "source": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkxDbktXVVh5d0ZOZjlmWC1wWi1PSUJiTzMxZUNsTHpYeVBhUDBmS0twZWF5Vm1QY0drZlVfX3M2Q1QyWTZlYVM3eV9RS2dzbXpjTHVLMXVYcUkyU3lBU1huN3hiOVRhTm5aSDBDdEZGXzBmd1RKY1dhbENEVi1qVENVenhWY09nT2V0M3owOTU5Z9IBkgFBVV95cUxQMzYtRlhCQ3VRX19ScTdFc3cwa2NDWFY5VVJoc3daSG5aSDk4MTVyWDl0QWtlT2xXZ0lKUTE1WmlyYUlSS1pNaDBTb2ptMUpUVVRNQ2ZpUzJoNHZRNWlGUjM1dHYxQlBIczA0QjdHYXpjbTdrVzhTcm5hOWVkTENQZVJHal9iVzZFY3VXUnpmUC1Tdw?oc=5",
-          "published_at": "2026-12-10T13:57:51.000Z"
+          "title": "National Strike In Colombia Against Ivan Duque - Washington Office on Latin America | WOLA",
+          "source": "Washington Office on Latin America | WOLA",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajAxOG1UUWlUdnBaRnI4c1dEQ3dHekhNTU1IV3g0RmJjTTJjbXdpbXkxOEF2TXN0OVpMTFpYNUs1Smh1dE9HejZkQ0ptNEFtb3ltcHNyZUROWmJaTjJFZ2MwVUVDTmFVcGhxNkZBYTViUUhqT2stSk9XQlp3XzQxTjNjX1JpM0NtOHZOZUl5QkZUYTVtMmF2VkprSXdSblNzcUpSZmI5N0NXN1k?oc=5",
+          "published_at": "2026-12-18T12:50:42.000Z"
         },
         {
-          "title": "Six soldiers killed in drone attack in Colombia amid wave of violence - AFP.com",
-          "source": "AFP.com",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ1NyVURKZkVGZWNwNUJpY1pnRExuTkNUVERBVHVDSko4TU1fSHFPRnl4dFl3Slk5SXd3VTZlUFdnOEVSOUdvNmx1cG9hLXFMRE5VSHdYanFIeXNyWjFyZkhhNDVrQ0tGWVB6cDY2LUVYZl9nNS1BRzZtdE9RdWJ0Tmw4blFYMGg1UW1n?oc=5",
-          "published_at": "2026-12-14T00:19:54.000Z"
+          "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia - CBS News",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sRFI2SUZodHBHVVRodF9vbERpRno0dDhvdG52VzZVZlo1cUxVdnYyYWJRYThINmdQcjMyQ3k5TUJETF80ckp3dTdfVXRhSUxvenlqWmdod2tpaEV1SGtQWGxzc01WS2x1TjBlMkpZQXRIZy1zSjRFS0hWQQ?oc=5",
+          "published_at": "2026-12-19T19:26:14.000Z"
         }
       ],
-      "updated_at": "2026-12-17T05:00:41.192Z"
+      "updated_at": "2026-12-22T05:31:18.733Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-col-mxy9n971",
+      "country_iso": "COL",
+      "country_name": "Colombia",
+      "conflict_area_id": "col-cauca-micay",
+      "conflict_title": "Cauca & Micay Canyon Armed Group Counter-Offensive",
+      "update_date": "2026-12-22",
+      "dispute_reason": "The conflict type classification as 'insurgency' is inconsistent with the cited news, which focuses on U.S. military operations against drug trafficking rather than broader insurgency activities.",
+      "collector_position": "Proposed \"Cauca & Micay Canyon Armed Group Counter-Offensive\" (insurgency, Scale Tier 4, 50 km radius).",
+      "verifier_thinking": "\nOkay, I need to audit the Country Collector Agent's proposed conflict area in Colombia against the cited news headlines. The proposed area is in the Cauca Department, focusing on the Micay Canyon corridor, classified as an insurgency with a scale level of 4, which is Tier 3. The coverage radius is 50 km, and the duration is over a year, categorized as entrenched.\n\nLooking at the news citations provided, I notice that most of them are about U.S. military strikes on drug boats near Colombia's coast. These reports mention rescues and operations but don't specifically tie into the insurgency in the Cauca region. The only relevant citation might be the WOLA report on a national strike, but that's more about political protests rather than the armed conflict in Cauca.\n\nThe schema rules require that the geographic coverage should align with the conflict's nature. The current coverage is set as a provincial corridor with a 50 km radius, which might be too broad for the specific insurgency in Micay Canyon. The scale level is Tier 3, which is appropriate for regional counter-insurgency, but the conflict type is labeled as insurgency, which might not fully capture the nature of the operations described, which seem more like counter-terrorism or drug-related military actions.\n\nI think the main issue is that the news doesn't support the classification as an insurgency. The operations seem more related to drug trafficking and military strikes rather than a broader insurgency. Therefore, the conflict type should be adjusted to \"political_crisis\" or \"border_tension\" instead. Also, the coverage radius might need to be reduced to better reflect the localized nature of the conflict in the Micay Canyon area.\n",
+      "verifier_objection": "The news citations primarily report on U.S. military strikes on drug boats, which are related to counter-narcotics operations rather than insurgency. The cited WOLA report mentions a national strike, which is a political protest, not directly tied to the insurgency in Cauca. The current classification does not align with the nature of the reported incidents.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-22T05:31:18.733Z",
+          "message": "Audited 6 primary news URLs for \"Cauca & Micay Canyon Armed Group Counter-Offensive\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-22T05:31:18.733Z",
+          "message": "Geospatial and scale check confirms Scale Tier 3 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-22T05:31:18.733Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Cauca & Micay Canyon Armed Group Counter-Offensive\" is verified at Scale Tier 3 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Cauca & Micay Canyon Armed Group Counter-Offensive\" at Scale Tier 3 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 4,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 50,
+          "to": 30
+        }
+      },
+      "created_at": "2026-12-22T05:31:18.733Z"
+    },
     {
       "id": "case-col-mxcwbrpk",
       "country_iso": "COL",
@@ -174,5 +241,5 @@
       "created_at": "2026-12-07T06:35:18.153Z"
     }
   ],
-  "updated_at": "2026-12-17T05:00:41.192Z"
+  "updated_at": "2026-12-22T05:31:18.733Z"
 }

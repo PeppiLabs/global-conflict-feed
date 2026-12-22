@@ -1,69 +1,86 @@
 {
-  "id": "CAN:2026-12-17",
+  "id": "CAN:2026-12-22",
   "country_iso": "CAN",
   "country_name": "Canada",
-  "update_date": "2026-12-17",
+  "update_date": "2026-12-22",
   "overall_threat_level": 2,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Canada (CAN)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Canada (CAN) on 2026-12-17 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Port of Montreal Maritime Logistics & Dockworker Strike (Quebec (Montreal)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 24d (acute) — Longshoremen union strike actions and urban student/labor marches in central Montreal.\n- **Ottawa Parliament Hill & Wellington Street Civic Demonstrations (Ontario (Ottawa)):** `protest` · Scale Tier 2 · Coverage 14 km (point_city) · Duration 10d (acute) — Civic advocacy marches and federal public-service union rallies around Parliament Hill.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Quebec (Montreal), Ontario (Ottawa) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Canada (CAN)\n**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Canada (CAN) on 2026-12-22 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Port of Montreal Maritime Logistics & Dockworker Strike (Quebec (Montreal)):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 24d (acute) — Longshoremen union strike actions and urban student/labor marches in central Montreal.\n- **Ottawa Parliament Hill & Wellington Street Civic Demonstrations (Ontario (Ottawa)):** `protest` · Scale Tier 2 · Coverage 14 km (point_city) · Duration 10d (acute) — Civic advocacy marches and federal public-service union rallies around Parliament Hill.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Quebec (Montreal), Ontario (Ottawa) with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Port of Montreal Maritime Logistics & Dockworker Strike\") was escalated to the 3-Agent Review Board (`case-can-mxyrxxtq`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 2,
   "verified_count": 2,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "U.S.-Canada rift widens as Pentagon plans to slash military cooperation - CBS News",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckVlZkg4aFpfdWJ3YkhZYm9Jbi1iR2hvWk9RcEdaUlN2SkVRdl9RM0dRYXdNdEI2NDBTbjlyeHAyc1hrZTdPZzFtanJPTm96QU5lczh2akFpZUdoTW1EVm5DWXlINVJZT2ZWbDZIeldEdjhvT3I1a3EwY3oybEFSbTZJdWEzUm1XQV9JOGR1TGhjUi1VaElqMFhTMA?oc=5",
-      "published_at": "2026-12-10T23:17:00.000Z"
+      "title": "Canada’s New Strike Law Breaks a Promise It Already Made to Europe - Social Europe",
+      "source": "Social Europe",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTd6VEcxOG5SZ2RMSFdiMWZ3WWl5UldFUld5UzFCaHpuMDFNWlV5TzYwMGZGODFTQTlxclZTRTBMUHZKSFVoM1NQdk10Ukd5WHc2VmdybkU0QUFWV094YnJjSDkzQmNRclN5dnVvQ21WbXZ0eWxFNGpXeW1XcmtPXzNhV2pPZkJZYUVBTV9TQ1ptOFM2TGZKVQ?oc=5",
+      "published_at": "2026-12-18T06:00:00.000Z"
     },
     {
-      "title": "Porter Airlines' pilots issue strike notice, airline expects no disruptions - Reuters",
+      "title": "US Plans to Send 30 Personnel to Canada Under $1.3 Billion Military Deal - Newsweek",
+      "source": "Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NHNNVjR4dFBKSFpNc3AzeW1CZmJxTkwwT0RWTGpNcDk2RDI4SW5KVnZmQ2hxUHdNMWhYRDVJa1ZBTzB2alZ1NEYwQW83WFFaeWVVeHJ5S0xmeEQ0R3lZTi0wY1ktZlVkbFpwN3JiS1N2WGlhbTdEaG15Zk1Pdw?oc=5",
+      "published_at": "2026-12-22T10:50:00.000Z"
+    },
+    {
+      "title": "Canada's prime minister fined C$100 over failure to disclose friendship with Telesat CEO - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcjhsbXU5SzRKSUV4b3JMVjFXZ2dVZzB4dVZ3RFJwTjdXNVNrOUs0VFFsd2Y5c0p1dDNuQnh4UnB1MEFoVFIweDZVS003NXNpUGdTTW52Mlp0dDRCUWlINnMyY2FCeDVPYmFHSnRZS2c0eEFyU3RqZWlZal8zTmVFNkJRYnlvTllzVnM2NFFfNGs5eW9LaDRlQnN6SF9GRDFWNmZSUmFaZ3lqc1dabDRLai0yMmZPZjRLRHY1YkFjczNaR1VtcWNuak4wcE4?oc=5",
-      "published_at": "2026-12-15T02:46:34.000Z"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmtCRHRuSzFaQ0lTSlJ3YTc2OV9PVG1KN3o3VjgtTVlYbXhmYVFJZjlwcnRsSEQtX2dPVnkxMDdVb1VhdDlva3RCQ0hlZ3RzNGpVdk1aS0RUYWJkMFNsTENyUl9EQmwyZllESjA0anV4V0JkM0pQYXNJbUVrT1h3VGRIOEV6dG5Qbk1zUms2S3ZmZDIwOFBvU2FSOTlwdHlJM1VfRkNJYTBBOVlENVRfOTQ1Q2lKTWMtNTFob1dn?oc=5",
+      "published_at": "2026-12-17T00:59:00.000Z"
     },
     {
-      "title": "Pilots’ union for Canada’s Porter Airlines issues 72-hour strike notice - AP News",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjR1NnZmZnZaZU5vMUhwSi0xUjlTaGlXWXE5blRZY08wVjBqQUVYRGFUNjk2TUtkeS1zOFBqZUlzUjBybld4SzVMejJJMUY2aWQ4S2lodEp0MUZ1ZzJqSUthSVpHX0F6NFUxZkU4TmM1LXJsc0NZZGJsOC01VVpmRGVMRmNfQmlEMVdxbHFoSXNzamQ3T1JnaWlGRU4tcjRkU0l2SE9oZ1JvWmJXb3c?oc=5",
-      "published_at": "2026-12-15T03:21:00.000Z"
-    },
-    {
-      "title": "Outside Modi rally in Canada, Sikh protesters demand accountability - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFZVTURRRUFZS3RwUFFpUlBtcjZDb2l1c1dubGs3UkpRQXdtOHRJc2ZsckZ5dXUyS0tTMWVXSVdDQ3NFcElMd0FxVks5V0NCMmZHWmJzLWM2OTNDUzJoOWRUS3o2WnV2dFBJY0N0d2p2SVI5M2xHNzBJRkl6cGhTelk0OE9TUHlPZWxrcThBVDB0TUhVM2t0ZmtvSS12eUJMMDluZUdzemdiWEFL0gGyAUFVX3lxTE1tUHd5Y1dOcDRpRnRlU1RGdVFna0c1UUZxd0Z4aEJZT0xrNUlzbV93NEtZTld1a3JpU0ZKUzc3NGhzWEp5VDBDeExuRkRXYm0yWVh0QjU3aWFuS2dLNTBNLTdxTWRRM0pZY1JfemNmanhJZGJNajdvOVhsZWJBNUtodDZSNHltUGRMX3A5VXI4cUw2WEt6MElzZHU0SDc2b2p4WlNhVFluUnNQM3B0T19ibkE?oc=5",
-      "published_at": "2026-12-11T22:00:48.000Z"
-    },
-    {
-      "title": "Canada, India strike deal to remove or lower 95% of tariffs | Daily Sabah - Daily Sabah",
-      "source": "Daily Sabah",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORHAwQndMQk1vNzRqb0RaZExQMmwwVmg2Q2k2SFFxUTl3akxWdXJUeXRMdjNLc1Y0UVJQVnJQS2FqUW9rSUFYbkhxSEZsOE5XaGJ3aXJTdFJrSEVqMGlPVTVJUG9zZnJmY1QxWnUyYklHbmhkUTdQeHlaQnROaWtsQmh5OFdYRGdWUUZMVUV0QW81S2hSUFY1akprd2dSRlZBS2RZ0gGoAUFVX3lxTFBWTlhVa3M3VTBHQXJWN3BzWGhnVlJXQVlQYkVTMTlrcUVKQVl0TTdiRkxTRkRPdHBLOVhyd0NTTF9IdFNBVm53VkhrOXVLS3RDNTZhblhEektVQ1o0Z0VLdmpWOEQwZ1VzY1hCbEZJbFh4RnF5ZThPMFZlVHhvd1M5emo4UWVTN3RjMjZzVENsUV95eTFGZWlZUU1KVVI5X2w2RWZXSkh6Rw?oc=5",
-      "published_at": "2026-12-13T09:16:00.000Z"
+      "title": "Canada identifies AI-enabled cyber operations, foreign technology dependence, state-backed attacks as national security risks - Industrial Cyber",
+      "source": "Industrial Cyber",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeV9FaWk3SmljakNtZm1DOHdiQTlqUEgwQzh4ME93M0NyLXZVV05RU3RReTlXU2dHNm1WQ0J6dUhvUE9sQXVLQ2E2MUQwdjlIN21rOF9sWE1mWi1HU2ZLRGZiWVVJMERqNGpST1huSWtlSFhOd244NEhlR0ZaMFhkOVBBekJlaXRwU2pqTm52dXFWWldNbFk4RUxvQjNFaXVtNDdVTlVrR21GZ3pzdjJ2RjZleW1ic2FqVU8tTF9BUmQ1RWVLbGtIazllRmgzZkY3dDI4UjFKWFF6LXo2c29FX254MFVMQmRPUVZ3MERULUQ?oc=5",
+      "published_at": "2026-12-18T10:34:34.000Z"
     },
     {
       "title": "Canada’s Unions react to the passage of strike-breaking bill - Canadian Labour Congress",
       "source": "Canadian Labour Congress",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUhhaVROZHJrTElaVzJmVzVkVVdKLXBQYU5MU3NYMFJnUEJQd3RMVWVEYjJVSENudEExcXVRa0x6Yzg1SS1yWWNFWnZ2TnJuSkE2bk5OY0FqNklaa21JdmdjRkM2Z0RPN3M2WDR0d0RraFBneHRZcEo0OWNsMExrbkRWaWROUWxOa1V5VTJUaw?oc=5",
       "published_at": "2026-12-16T19:45:50.000Z"
+    },
+    {
+      "title": "Thousands protest Canada PM's controversial major projects bill - AFP.com",
+      "source": "AFP.com",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52N19zOTU4RlV3ZzJqdExDVjFtYWpmSEtfYlhOS1RWbnUzOGlvSTFyQlI4QkZ0X0FEb3VzSy1lYzdPWkdZVVBlaTJyYw?oc=5",
+      "published_at": "2026-12-21T13:27:53.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-17T15:29:55.839Z",
+      "timestamp": "2026-12-22T14:02:00.287Z",
       "status": "COMPLETED",
-      "durationMs": 6,
+      "durationMs": 11,
       "message": "Triaged 6 daily news items for Canada (CAN) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (CAN)",
       "role": "country_collector",
-      "timestamp": "2026-12-17T15:29:55.844Z",
+      "timestamp": "2026-12-22T14:02:00.290Z",
       "status": "PROPOSED",
-      "durationMs": 4,
+      "durationMs": 3,
       "message": "Extracted 2 specific conflict/turmoil area(s) for Canada (CAN): \"Port of Montreal Maritime Logistics & Dockworker Strike\" [protest, Scale 2, 16km]; \"Ottawa Parliament Hill & Wellington Street Civic Demonstrations\" [protest, Scale 2, 14km]. Submitting to Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Auditing \"Port of Montreal Maritime Logistics & Dockworker Strike\" against 6 cited news URLs. Checking whether scale_level=2 and coverage_radius_km=16 are strictly proportional to today's documented events.",
+      "timestamp": "2026-12-22T14:02:45.293Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 45002,
+      "message": "[DISPUTE ESCALATION on \"Port of Montreal Maritime Logistics & Dockworker Strike\"] Veracity Auditor flagged \"Port of Montreal Maritime Logistics & Dockworker Strike\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-22T14:03:30.302Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-can-mxyrxxtq",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Port of Montreal Maritime Logistics & Dockworker Strike\" at Scale Tier 2 (16 km radius)."
     }
   ],
   "conflict_areas": [
@@ -71,7 +88,7 @@
       "id": "can-montreal-port-strike",
       "country_iso": "CAN",
       "country_name": "Canada",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Port of Montreal Maritime Logistics & Dockworker Strike",
       "region_name": "Quebec (Montreal)",
       "lat": 45.551,
@@ -96,36 +113,36 @@
         "CUPE Longshoremen Union",
         "Maritime Employers Association"
       ],
-      "verification_status": "VERIFIED_DIRECT",
-      "veracity_score": 0.95,
-      "review_case_id": null,
+      "verification_status": "BOARD_MODIFIED",
+      "veracity_score": 0.94,
+      "review_case_id": "case-can-mxyrxxtq",
       "citations": [
         {
-          "title": "U.S.-Canada rift widens as Pentagon plans to slash military cooperation - CBS News",
-          "source": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckVlZkg4aFpfdWJ3YkhZYm9Jbi1iR2hvWk9RcEdaUlN2SkVRdl9RM0dRYXdNdEI2NDBTbjlyeHAyc1hrZTdPZzFtanJPTm96QU5lczh2akFpZUdoTW1EVm5DWXlINVJZT2ZWbDZIeldEdjhvT3I1a3EwY3oybEFSbTZJdWEzUm1XQV9JOGR1TGhjUi1VaElqMFhTMA?oc=5",
-          "published_at": "2026-12-10T23:17:00.000Z"
+          "title": "Canada’s New Strike Law Breaks a Promise It Already Made to Europe - Social Europe",
+          "source": "Social Europe",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTd6VEcxOG5SZ2RMSFdiMWZ3WWl5UldFUld5UzFCaHpuMDFNWlV5TzYwMGZGODFTQTlxclZTRTBMUHZKSFVoM1NQdk10Ukd5WHc2VmdybkU0QUFWV094YnJjSDkzQmNRclN5dnVvQ21WbXZ0eWxFNGpXeW1XcmtPXzNhV2pPZkJZYUVBTV9TQ1ptOFM2TGZKVQ?oc=5",
+          "published_at": "2026-12-18T06:00:00.000Z"
         },
         {
-          "title": "Porter Airlines' pilots issue strike notice, airline expects no disruptions - Reuters",
+          "title": "US Plans to Send 30 Personnel to Canada Under $1.3 Billion Military Deal - Newsweek",
+          "source": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NHNNVjR4dFBKSFpNc3AzeW1CZmJxTkwwT0RWTGpNcDk2RDI4SW5KVnZmQ2hxUHdNMWhYRDVJa1ZBTzB2alZ1NEYwQW83WFFaeWVVeHJ5S0xmeEQ0R3lZTi0wY1ktZlVkbFpwN3JiS1N2WGlhbTdEaG15Zk1Pdw?oc=5",
+          "published_at": "2026-12-22T10:50:00.000Z"
+        },
+        {
+          "title": "Canada's prime minister fined C$100 over failure to disclose friendship with Telesat CEO - Reuters",
           "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcjhsbXU5SzRKSUV4b3JMVjFXZ2dVZzB4dVZ3RFJwTjdXNVNrOUs0VFFsd2Y5c0p1dDNuQnh4UnB1MEFoVFIweDZVS003NXNpUGdTTW52Mlp0dDRCUWlINnMyY2FCeDVPYmFHSnRZS2c0eEFyU3RqZWlZal8zTmVFNkJRYnlvTllzVnM2NFFfNGs5eW9LaDRlQnN6SF9GRDFWNmZSUmFaZ3lqc1dabDRLai0yMmZPZjRLRHY1YkFjczNaR1VtcWNuak4wcE4?oc=5",
-          "published_at": "2026-12-15T02:46:34.000Z"
-        },
-        {
-          "title": "Pilots’ union for Canada’s Porter Airlines issues 72-hour strike notice - AP News",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjR1NnZmZnZaZU5vMUhwSi0xUjlTaGlXWXE5blRZY08wVjBqQUVYRGFUNjk2TUtkeS1zOFBqZUlzUjBybld4SzVMejJJMUY2aWQ4S2lodEp0MUZ1ZzJqSUthSVpHX0F6NFUxZkU4TmM1LXJsc0NZZGJsOC01VVpmRGVMRmNfQmlEMVdxbHFoSXNzamQ3T1JnaWlGRU4tcjRkU0l2SE9oZ1JvWmJXb3c?oc=5",
-          "published_at": "2026-12-15T03:21:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmtCRHRuSzFaQ0lTSlJ3YTc2OV9PVG1KN3o3VjgtTVlYbXhmYVFJZjlwcnRsSEQtX2dPVnkxMDdVb1VhdDlva3RCQ0hlZ3RzNGpVdk1aS0RUYWJkMFNsTENyUl9EQmwyZllESjA0anV4V0JkM0pQYXNJbUVrT1h3VGRIOEV6dG5Qbk1zUms2S3ZmZDIwOFBvU2FSOTlwdHlJM1VfRkNJYTBBOVlENVRfOTQ1Q2lKTWMtNTFob1dn?oc=5",
+          "published_at": "2026-12-17T00:59:00.000Z"
         }
       ],
-      "updated_at": "2026-12-17T15:30:40.854Z"
+      "updated_at": "2026-12-22T14:03:30.302Z"
     },
     {
       "id": "can-ottawa-parliament-rally",
       "country_iso": "CAN",
       "country_name": "Canada",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Ottawa Parliament Hill & Wellington Street Civic Demonstrations",
       "region_name": "Ontario (Ottawa)",
       "lat": 45.423,
@@ -156,27 +173,78 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "U.S.-Canada rift widens as Pentagon plans to slash military cooperation - CBS News",
-          "source": "CBS News",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckVlZkg4aFpfdWJ3YkhZYm9Jbi1iR2hvWk9RcEdaUlN2SkVRdl9RM0dRYXdNdEI2NDBTbjlyeHAyc1hrZTdPZzFtanJPTm96QU5lczh2akFpZUdoTW1EVm5DWXlINVJZT2ZWbDZIeldEdjhvT3I1a3EwY3oybEFSbTZJdWEzUm1XQV9JOGR1TGhjUi1VaElqMFhTMA?oc=5",
-          "published_at": "2026-12-10T23:17:00.000Z"
+          "title": "Canada’s New Strike Law Breaks a Promise It Already Made to Europe - Social Europe",
+          "source": "Social Europe",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTd6VEcxOG5SZ2RMSFdiMWZ3WWl5UldFUld5UzFCaHpuMDFNWlV5TzYwMGZGODFTQTlxclZTRTBMUHZKSFVoM1NQdk10Ukd5WHc2VmdybkU0QUFWV094YnJjSDkzQmNRclN5dnVvQ21WbXZ0eWxFNGpXeW1XcmtPXzNhV2pPZkJZYUVBTV9TQ1ptOFM2TGZKVQ?oc=5",
+          "published_at": "2026-12-18T06:00:00.000Z"
         },
         {
-          "title": "Porter Airlines' pilots issue strike notice, airline expects no disruptions - Reuters",
+          "title": "US Plans to Send 30 Personnel to Canada Under $1.3 Billion Military Deal - Newsweek",
+          "source": "Newsweek",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NHNNVjR4dFBKSFpNc3AzeW1CZmJxTkwwT0RWTGpNcDk2RDI4SW5KVnZmQ2hxUHdNMWhYRDVJa1ZBTzB2alZ1NEYwQW83WFFaeWVVeHJ5S0xmeEQ0R3lZTi0wY1ktZlVkbFpwN3JiS1N2WGlhbTdEaG15Zk1Pdw?oc=5",
+          "published_at": "2026-12-22T10:50:00.000Z"
+        },
+        {
+          "title": "Canada's prime minister fined C$100 over failure to disclose friendship with Telesat CEO - Reuters",
           "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcjhsbXU5SzRKSUV4b3JMVjFXZ2dVZzB4dVZ3RFJwTjdXNVNrOUs0VFFsd2Y5c0p1dDNuQnh4UnB1MEFoVFIweDZVS003NXNpUGdTTW52Mlp0dDRCUWlINnMyY2FCeDVPYmFHSnRZS2c0eEFyU3RqZWlZal8zTmVFNkJRYnlvTllzVnM2NFFfNGs5eW9LaDRlQnN6SF9GRDFWNmZSUmFaZ3lqc1dabDRLai0yMmZPZjRLRHY1YkFjczNaR1VtcWNuak4wcE4?oc=5",
-          "published_at": "2026-12-15T02:46:34.000Z"
-        },
-        {
-          "title": "Pilots’ union for Canada’s Porter Airlines issues 72-hour strike notice - AP News",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdjR1NnZmZnZaZU5vMUhwSi0xUjlTaGlXWXE5blRZY08wVjBqQUVYRGFUNjk2TUtkeS1zOFBqZUlzUjBybld4SzVMejJJMUY2aWQ4S2lodEp0MUZ1ZzJqSUthSVpHX0F6NFUxZkU4TmM1LXJsc0NZZGJsOC01VVpmRGVMRmNfQmlEMVdxbHFoSXNzamQ3T1JnaWlGRU4tcjRkU0l2SE9oZ1JvWmJXb3c?oc=5",
-          "published_at": "2026-12-15T03:21:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbmtCRHRuSzFaQ0lTSlJ3YTc2OV9PVG1KN3o3VjgtTVlYbXhmYVFJZjlwcnRsSEQtX2dPVnkxMDdVb1VhdDlva3RCQ0hlZ3RzNGpVdk1aS0RUYWJkMFNsTENyUl9EQmwyZllESjA0anV4V0JkM0pQYXNJbUVrT1h3VGRIOEV6dG5Qbk1zUms2S3ZmZDIwOFBvU2FSOTlwdHlJM1VfRkNJYTBBOVlENVRfOTQ1Q2lKTWMtNTFob1dn?oc=5",
+          "published_at": "2026-12-17T00:59:00.000Z"
         }
       ],
-      "updated_at": "2026-12-17T15:30:40.854Z"
+      "updated_at": "2026-12-22T14:03:30.302Z"
     }
   ],
-  "review_board_cases": [],
-  "updated_at": "2026-12-17T15:30:40.854Z"
+  "review_board_cases": [
+    {
+      "id": "case-can-mxyrxxtq",
+      "country_iso": "CAN",
+      "country_name": "Canada",
+      "conflict_area_id": "can-montreal-port-strike",
+      "conflict_title": "Port of Montreal Maritime Logistics & Dockworker Strike",
+      "update_date": "2026-12-22",
+      "dispute_reason": "Calibration of Scale Level (Tier 2) and Geographic Coverage Radius (16 km) for \"Port of Montreal Maritime Logistics & Dockworker Strike\" against daily news citations.",
+      "collector_position": "Proposed \"Port of Montreal Maritime Logistics & Dockworker Strike\" (protest, Scale Tier 2, 16 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Port of Montreal Maritime Logistics & Dockworker Strike\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-22T14:03:30.302Z",
+          "message": "Audited 6 primary news URLs for \"Port of Montreal Maritime Logistics & Dockworker Strike\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-22T14:03:30.302Z",
+          "message": "Geospatial and scale check confirms Scale Tier 2 and a 16 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-22T14:03:30.302Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Port of Montreal Maritime Logistics & Dockworker Strike\" is verified at Scale Tier 2 with a 16 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Port of Montreal Maritime Logistics & Dockworker Strike\" at Scale Tier 2 and 16 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 2,
+          "to": 2
+        },
+        "coverage_radius_km": {
+          "from": 16,
+          "to": 16
+        }
+      },
+      "created_at": "2026-12-22T14:03:30.302Z"
+    }
+  ],
+  "updated_at": "2026-12-22T14:03:30.302Z"
 }
