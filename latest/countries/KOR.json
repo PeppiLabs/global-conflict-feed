@@ -1,21 +1,27 @@
 {
-  "id": "KOR:2026-12-17",
+  "id": "KOR:2026-12-22",
   "country_iso": "KOR",
   "country_name": "South Korea",
-  "update_date": "2026-12-17",
+  "update_date": "2026-12-22",
   "overall_threat_level": 2,
-  "dominant_type": "border_tension",
-  "dominant_type_label": "Border & Maritime Standoff",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: South Korea (KOR)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for South Korea (KOR) on 2026-12-17 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Korean DMZ & Northern Limit Line Frontier Standoff (Gyeonggi & Gangwon Border Sector):** `border_tension` · Scale Tier 2 · Coverage 30 km (provincial_corridor) · Duration 513d (entrenched) — Elevated military posture along the Demilitarized Zone following inter-Korean road demolitions and border psychological operations.\n- **Seoul Gwanghwamun Labor & Medical Sector Demonstrations (Seoul Capital Area):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 976d (entrenched) — KCTU trade union rallies and ongoing medical-sector policy demonstrations in central Seoul.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Gyeonggi & Gangwon Border Sector, Seoul Capital Area with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Korean DMZ & Northern Limit Line Frontier Standoff\") was escalated to the 3-Agent Review Board (`case-kor-mxrg8ivp`) and resolved via 3–0 BOARD_MODIFIED.",
+  "dominant_type": "protest",
+  "dominant_type_label": "Protests & Civil Unrest",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: South Korea (KOR)\n**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for South Korea (KOR) on 2026-12-22 analyzed 6 live news sources and verified 2 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Seoul Gwanghwamun Labor & Medical Sector Demonstrations (Seoul Capital Area):** `protest` · Scale Tier 2 · Coverage 16 km (point_city) · Duration 976d (entrenched) — KCTU trade union rallies and ongoing medical-sector policy demonstrations in central Seoul.\n- **Korean DMZ & Northern Limit Line Frontier Standoff (Gyeonggi & Gangwon Border Sector):** `border_tension` · Scale Tier 2 · Coverage 30 km (provincial_corridor) · Duration 513d (entrenched) — Elevated military posture along the Demilitarized Zone following inter-Korean road demolitions and border psychological operations.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Seoul Capital Area, Gyeonggi & Gangwon Border Sector with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 2,
   "verified_count": 2,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "South Korea considers new military command amid wartime control talks with US - Military Times",
-      "source": "Military Times",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3JDQlEzc3R6WXFyZmR1TlpZaXZJVmhPTTh3UmZjc3BSeEhfX3JSdjRRTlVnMkMtbHVVbWE3TjRvTlhaT3d6LUYzaks0MkhVUHZyUlNfOGNZeEVjRXZXcEQwdG9Gdk1tNHM3azBpajZhZUVlc0pkbHdoQVJFeGR2ZVNtcldwQUFCa1I2c1p2VGkxRkdYMHJseDBBWTB2WFR3WlFjUnRhXzc4T3BjcmplZTU2U3BHSTNFMWRpU1M0NzMxUQ?oc=5",
-      "published_at": "2026-12-15T16:12:29.000Z"
+      "title": "South Koreans learn to live without the North – maybe against it - Lowy Institute",
+      "source": "Lowy Institute",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3A0cEZnNHdwSVF2WGJ4SEd5VEVxQVdnc0xuZXNuYUJzN2Y0SHZZS0llNnhlbkUwYmE3QmtzaFcyc2staDNtQkt2RVgyS1BOVXBaYVE4TERvTWpTOWFvMXU3TWJOeHIwaGcwczdNajA0V2NLdm9WTUpkZGl1aGxyOFZNZmR1a0owbDl0MDFkQlhwWGk3NVNMa1JNMVM1d1lmNnJmajZYMVdKRVFB?oc=5",
+      "published_at": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbHJmUWRNTlRBZGI4WGd2R0pTS0lrU1ZfRlF1Y1ZpMm9mNFdpb1M5bmNNZndPVW1TR2xIUzZVUGQ5Z29YeTZ1cDN4MDJicDFKQWJnVHFWVi0wQ2FfOFZxQ1ZYWDVsOEhDTWVYNTMwTzVKSGkxbm9ZdmNkWW_SAYIBQVVfeXFMT3lJRVBGbmUyUGpYNW01b3VHWUFZUjU5V2tXOWZxTXJkandmS3lnTzQ3dURyM1lMWnl1X053dlBuWEYxbDR6X3BsNk01TU8zd2JoTndVR1lCLTZjbmpUa2Qza2hHeTNLSk51SC11ZzYwUFhoelI5dGh5RnZBQlJ0bFp1Zw?oc=5",
+      "published_at": "2026-12-18T06:19:28.000Z"
     },
     {
       "title": "North Korea again launches ballistic missile toward the sea - ABC News - Breaking News, Latest News and Videos",
@@ -24,63 +30,40 @@
       "published_at": "2026-12-16T12:52:50.000Z"
     },
     {
-      "title": "How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia - Atlantic Council",
-      "source": "Atlantic Council",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRTJKZmJSSjUxS21EWU9oWVRtdzlZVVVFX09zZlQyRVNyb2dPQi03NGMtclJRdHE3TjByb1VJTHBKblNuZ2tMX00zaU1HZGZybHVYeGdpblJxZzZqWDdmNy15QzZ3SzNaRVhoNWtic2NaazdJcldyY3JScjdPT29lal9Rai1CbXBiSHBNYjNWazFWU0tPdVN3T1BlSldPZ3ppMUljQlp5ZjVyaVFzT1czbFZUbEN3ZmlDSmR6SnVSaDhXMWpnRDNzbzc4SHg1eTAwVl9lTGM4MFljbGNyYXRBMnhrb3JZV28?oc=5",
-      "published_at": "2026-12-16T21:25:00.000Z"
+      "title": "South Korea considers new military command amid wartime control talks with US - Military Times",
+      "source": "Military Times",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3JDQlEzc3R6WXFyZmR1TlpZaXZJVmhPTTh3UmZjc3BSeEhfX3JSdjRRTlVnMkMtbHVVbWE3TjRvTlhaT3d6LUYzaks0MkhVUHZyUlNfOGNZeEVjRXZXcEQwdG9Gdk1tNHM3azBpajZhZUVlc0pkbHdoQVJFeGR2ZVNtcldwQUFCa1I2c1p2VGkxRkdYMHJseDBBWTB2WFR3WlFjUnRhXzc4T3BjcmplZTU2U3BHSTNFMWRpU1M0NzMxUQ?oc=5",
+      "published_at": "2026-12-15T16:12:29.000Z"
     },
     {
-      "title": "Belarus interested in North Korean military technology, Lukashenko says - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ0ZJMm9YTkhTRWlOa3RiOG9hOVRLVThfQVRaWERXZGNVR1lCTGZ1aW9ua2FDUmdGeXN3YjVaSnRnejZIbUVhb1lrZ0hXR25rbGU2WXl4MTNPWi1oWEJlM0RwUGR0Qm1GMmo1bG1CbVJtTEVFb2hLRl9MdzRFQkRDMjJkbGh2VHMyUTZvalZjeG9LSndZem1ZZi1GZWxSQmNvUHVTLTNRR0xXdzFwREZ1ZzBBUkNIM3FSdUl6Y2hNSEJJQ3NhN241STdn?oc=5",
-      "published_at": "2026-12-15T14:47:24.000Z"
+      "title": "North Korea’s Emerging Drone-Enabled Way of War - War on the Rocks",
+      "source": "War on the Rocks",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BYVYxMGZZbGxOUjNBUzN6QkY3VnZ4WXpJdzRPWjlDcVhSaGVVZGprdThGRVpxZVhIdUM5bmxhYlNaYmZBb0IzUjdwWm5QM2QxQ1o5TUFJUENfWWpIdXJ1WmpodTNoVjRlUFBRTmVQcHpma1k3S0Y2VG0ydEFHZw?oc=5",
+      "published_at": "2026-12-18T08:32:42.000Z"
     },
     {
-      "title": "Hegseth Hosts South Korean Counterpart at Pentagon - U.S. Department of War (.gov)",
-      "source": "U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd3I0UWN6bl9sUFE1M2NhSVhxZ29EZFpxdmh3dmJJVm55VGRCbkw1bW93QzNCZW12T0t3bXdINWRFVGVLNEtjTWJRcWlhRVNWMjJEYVVJeDRtcC16dG9MQXVZeUNOM0M3c25LR0lHNVZYeDFLZVMyR1BncEU2X1ZmSlk0YXNzYzlEWS1RazFueTRydXJuTGRJMHljZlR6cHdZUDBvUzdfQUFmeXlQQ1ptTzltMA?oc=5",
-      "published_at": "2026-12-15T08:00:00.000Z"
-    },
-    {
-      "title": "Kim Jong Un Crowdfunds Donations to Meet North Korea’s Military Ambitions - Time Magazine",
-      "source": "Time Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMFhWVHFsVWpOcXMtdWZvc0VzU0NXWGZPU0s4U1BieHBZQ0c3bWc0SXhNbmd1TEE4MDhEWl83NnFRUmpuSFo2aW82d0pWTmxDT3lEamE3anp6VUNvYVROR01EamRSdjlxWWh1YWxrZ1VRWVRkanNmRVg5bXpKVGdsdXZuUmlreVpSVURJOEpqOEFXMDBLWnhqak5lWHgtcGZHTHJXeVM3ZUM3UlR6?oc=5",
-      "published_at": "2026-12-10T11:00:00.000Z"
+      "title": "Trump threatens to pull US troops from South Korea over trade and military costs - Fox News",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOODZMN3VFYmJDVmFiTmJNTjlac2p2dGNyZUpxa3pzRXFIZ0pZVXlSMXgtMVo0MmZzOUllVmgtckgzWk93X3UtMDBMSU1kaW0wTkhmRnFMZFBUaHltbUlDVERONGNxUll0ZGVuVEQ5ci1ZRENMV3Z1ekNjajZIMjcxU3pMOWgtVm0yOHpnVHNnRGc3U0pGOE44Q9IBngFBVV95cUxQcWdQVVR2TzdtVWY3RWQtS2drNmw0eUcweEZnUDR5bW1vSDF6LWlhTmpZZmhmOHhrYXotZGlGQzBaM3MtNHlxc3F5TG5ZRUstczVEdU00OW5LV1d1cDRhM3Ftcmx6NlNoTzgzR0RRb1d3d00zTDI5Qmw5Ni1sM3Bsd3ZpYkh4a0kyMkRYR01PT2d3V2FJWnFVOE9FYjdGQQ?oc=5",
+      "published_at": "2026-12-19T04:56:30.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-17T10:59:55.965Z",
+      "timestamp": "2026-12-22T14:29:52.559Z",
       "status": "COMPLETED",
-      "durationMs": 11,
+      "durationMs": 5,
       "message": "Triaged 6 daily news items for South Korea (KOR) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (KOR)",
       "role": "country_collector",
-      "timestamp": "2026-12-17T10:59:55.970Z",
+      "timestamp": "2026-12-22T14:29:52.562Z",
       "status": "PROPOSED",
-      "durationMs": 4,
-      "message": "Extracted 2 specific conflict/turmoil area(s) for South Korea (KOR): \"Korean DMZ & Northern Limit Line Frontier Standoff\" [border_tension, Scale 3, 48km]; \"Seoul Gwanghwamun Labor & Medical Sector Demonstrations\" [protest, Scale 2, 16km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "\nOkay, so I'm trying to figure out whether the Country Collector Agent's proposed conflict area for South Korea is accurate. The proposed area is around the Korean DMZ and Northern Limit Line, classified as a \"border_tension\" with a scale_level of 3, coverage_radius_km of 48, and other details. \n\nLooking at the news citations provided, I see that the main sources are about South Korea considering a new military command, North Korea launching ballistic missiles, and US-South Korea-Japan cooperation. There's also a mention of Belarus interested in North Korean military tech and a meeting at the Pentagon.\n\nThe proposed area is about the DMZ and border standoffs, which makes sense given the military activities. However, the scale_level is set to 3, which is \"Tier 3 · Fortified DMZ Readiness, Artillery & Border Demolitions.\" The coverage_radius_km is 48, which falls into the \"provincial_corridor\" category (60–150 km). \n\nI'm a bit concerned because the news doesn't specifically mention large-scale military buildups or fortified positions beyond the usual tensions. The missile launches and military talks are important, but do they reach the level of \"Tier 3\"? Maybe the scale is overestimated. Also, the coverage radius might be too broad if the actual tensions are more localized.\n\nAnother point is the conflict_type. It's labeled as \"border_tension,\" which fits, but I wonder if it should be \"political_crisis\" given the broader regional cooperation and implications. \n\nI think the scale_level should be adjusted down to 2 since the activities don't seem as escalated as Tier 3 suggests. The coverage radius might also need to be tighter, maybe around 30 km, to focus on the immediate border areas. The conflict_type could stay as \"border_tension\" but perhaps with a note on the regional context.\n\nSo, my main disagreements are the scale_level and coverage_radius_km. I'll suggest lowering the scale and adjusting the radius to better reflect the localized nature of the conflict.\n",
-      "timestamp": "2026-12-17T11:00:40.509Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 44539,
-      "message": "[DISPUTE ESCALATION on \"Korean DMZ & Northern Limit Line Frontier Standoff\"] The news citations focus on missile launches and military talks, not large-scale fortifications. The scale_level should be Tier 2, and coverage_radius_km adjusted to 30 km to reflect localized tensions."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-17T11:01:25.525Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-kor-mxrg8ivp",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Korean DMZ & Northern Limit Line Frontier Standoff\" at Scale Tier 2 (30 km radius)."
+      "durationMs": 1,
+      "message": "Extracted 2 specific conflict/turmoil area(s) for South Korea (KOR): \"Seoul Gwanghwamun Labor & Medical Sector Demonstrations\" [protest, Scale 2, 16km]; \"Korean DMZ & Northern Limit Line Frontier Standoff\" [border_tension, Scale 2, 30km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "kor-seoul-labor-medical-rally",
       "country_iso": "KOR",
       "country_name": "South Korea",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Seoul Gwanghwamun Labor & Medical Sector Demonstrations",
       "region_name": "Seoul Capital Area",
       "lat": 37.566,
@@ -119,31 +102,31 @@
       "review_case_id": null,
       "citations": [
         {
-          "title": "South Korea considers new military command amid wartime control talks with US - Military Times",
-          "source": "Military Times",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3JDQlEzc3R6WXFyZmR1TlpZaXZJVmhPTTh3UmZjc3BSeEhfX3JSdjRRTlVnMkMtbHVVbWE3TjRvTlhaT3d6LUYzaks0MkhVUHZyUlNfOGNZeEVjRXZXcEQwdG9Gdk1tNHM3azBpajZhZUVlc0pkbHdoQVJFeGR2ZVNtcldwQUFCa1I2c1p2VGkxRkdYMHJseDBBWTB2WFR3WlFjUnRhXzc4T3BjcmplZTU2U3BHSTNFMWRpU1M0NzMxUQ?oc=5",
-          "published_at": "2026-12-15T16:12:29.000Z"
+          "title": "South Koreans learn to live without the North – maybe against it - Lowy Institute",
+          "source": "Lowy Institute",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3A0cEZnNHdwSVF2WGJ4SEd5VEVxQVdnc0xuZXNuYUJzN2Y0SHZZS0llNnhlbkUwYmE3QmtzaFcyc2staDNtQkt2RVgyS1BOVXBaYVE4TERvTWpTOWFvMXU3TWJOeHIwaGcwczdNajA0V2NLdm9WTUpkZGl1aGxyOFZNZmR1a0owbDl0MDFkQlhwWGk3NVNMa1JNMVM1d1lmNnJmajZYMVdKRVFB?oc=5",
+          "published_at": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years - CNBC",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbHJmUWRNTlRBZGI4WGd2R0pTS0lrU1ZfRlF1Y1ZpMm9mNFdpb1M5bmNNZndPVW1TR2xIUzZVUGQ5Z29YeTZ1cDN4MDJicDFKQWJnVHFWVi0wQ2FfOFZxQ1ZYWDVsOEhDTWVYNTMwTzVKSGkxbm9ZdmNkWW_SAYIBQVVfeXFMT3lJRVBGbmUyUGpYNW01b3VHWUFZUjU5V2tXOWZxTXJkandmS3lnTzQ3dURyM1lMWnl1X053dlBuWEYxbDR6X3BsNk01TU8zd2JoTndVR1lCLTZjbmpUa2Qza2hHeTNLSk51SC11ZzYwUFhoelI5dGh5RnZBQlJ0bFp1Zw?oc=5",
+          "published_at": "2026-12-18T06:19:28.000Z"
         },
         {
           "title": "North Korea again launches ballistic missile toward the sea - ABC News - Breaking News, Latest News and Videos",
           "source": "ABC News - Breaking News, Latest News and Videos",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZkOGoxSExpS2VwUm5fSmdrbjF5emVnWjNlSE4zcWVzYllKREpVX3FVOGFEeUpSdDJZeGYzOWpUUmZrTWFVT2xsbTNtY2oyeGhqSDQ2WmFoTUdOcVpubkRYTlFWazNheko2UlpXYVR2OVJtdGpubG9jdHVhNlVONURJU2UzVWVGTm9OZjFZUU13bkZGTEkxc3gtdGtHMXQ3NDFiT2JSOWFfS19RRkNmLTFKWTXSAboBQVVfeXFMT2Qtby15dkVZdktUQnFzMElzNGt6R3FUbjhUTzBLMVJEVmxGTTBjaTRTV1ROa2VENTdHUnNCdjhSbFQyUG1DOWxEaWdJZkliMnl0Q0t4Qk1ac0JfNnc1LXA2QWtGVGM4SUlhME5LbklhZmYwRW9ETVJPdWMzWm51YjRDMkthaDdYUnNjUTZhdnU3VW4tdEo2M0FSTEwtU21hd0h1ZmxlOGtYYy1GUDB6al9PV2ZzWElpZkVB?oc=5",
           "published_at": "2026-12-16T12:52:50.000Z"
-        },
-        {
-          "title": "How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia - Atlantic Council",
-          "source": "Atlantic Council",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRTJKZmJSSjUxS21EWU9oWVRtdzlZVVVFX09zZlQyRVNyb2dPQi03NGMtclJRdHE3TjByb1VJTHBKblNuZ2tMX00zaU1HZGZybHVYeGdpblJxZzZqWDdmNy15QzZ3SzNaRVhoNWtic2NaazdJcldyY3JScjdPT29lal9Rai1CbXBiSHBNYjNWazFWU0tPdVN3T1BlSldPZ3ppMUljQlp5ZjVyaVFzT1czbFZUbEN3ZmlDSmR6SnVSaDhXMWpnRDNzbzc4SHg1eTAwVl9lTGM4MFljbGNyYXRBMnhrb3JZV28?oc=5",
-          "published_at": "2026-12-16T21:25:00.000Z"
         }
       ],
-      "updated_at": "2026-12-17T11:01:25.525Z"
+      "updated_at": "2026-12-22T14:30:37.567Z"
     },
     {
       "id": "kor-dmz-paju-cheorwon",
       "country_iso": "KOR",
       "country_name": "South Korea",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Korean DMZ & Northern Limit Line Frontier Standoff",
       "region_name": "Gyeonggi & Gangwon Border Sector",
       "lat": 37.956,
@@ -168,30 +151,30 @@
         "Republic of Korea Armed Forces",
         "Korean People’s Army (KPA)"
       ],
-      "verification_status": "BOARD_MODIFIED",
-      "veracity_score": 0.94,
+      "verification_status": "VERIFIED_DIRECT",
+      "veracity_score": 0.96,
       "review_case_id": "case-kor-mxrg8ivp",
       "citations": [
         {
-          "title": "South Korea considers new military command amid wartime control talks with US - Military Times",
-          "source": "Military Times",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3JDQlEzc3R6WXFyZmR1TlpZaXZJVmhPTTh3UmZjc3BSeEhfX3JSdjRRTlVnMkMtbHVVbWE3TjRvTlhaT3d6LUYzaks0MkhVUHZyUlNfOGNZeEVjRXZXcEQwdG9Gdk1tNHM3azBpajZhZUVlc0pkbHdoQVJFeGR2ZVNtcldwQUFCa1I2c1p2VGkxRkdYMHJseDBBWTB2WFR3WlFjUnRhXzc4T3BjcmplZTU2U3BHSTNFMWRpU1M0NzMxUQ?oc=5",
-          "published_at": "2026-12-15T16:12:29.000Z"
+          "title": "South Koreans learn to live without the North – maybe against it - Lowy Institute",
+          "source": "Lowy Institute",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3A0cEZnNHdwSVF2WGJ4SEd5VEVxQVdnc0xuZXNuYUJzN2Y0SHZZS0llNnhlbkUwYmE3QmtzaFcyc2staDNtQkt2RVgyS1BOVXBaYVE4TERvTWpTOWFvMXU3TWJOeHIwaGcwczdNajA0V2NLdm9WTUpkZGl1aGxyOFZNZmR1a0owbDl0MDFkQlhwWGk3NVNMa1JNMVM1d1lmNnJmajZYMVdKRVFB?oc=5",
+          "published_at": "2026-12-18T00:00:00.000Z"
+        },
+        {
+          "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years - CNBC",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbHJmUWRNTlRBZGI4WGd2R0pTS0lrU1ZfRlF1Y1ZpMm9mNFdpb1M5bmNNZndPVW1TR2xIUzZVUGQ5Z29YeTZ1cDN4MDJicDFKQWJnVHFWVi0wQ2FfOFZxQ1ZYWDVsOEhDTWVYNTMwTzVKSGkxbm9ZdmNkWW_SAYIBQVVfeXFMT3lJRVBGbmUyUGpYNW01b3VHWUFZUjU5V2tXOWZxTXJkandmS3lnTzQ3dURyM1lMWnl1X053dlBuWEYxbDR6X3BsNk01TU8zd2JoTndVR1lCLTZjbmpUa2Qza2hHeTNLSk51SC11ZzYwUFhoelI5dGh5RnZBQlJ0bFp1Zw?oc=5",
+          "published_at": "2026-12-18T06:19:28.000Z"
         },
         {
           "title": "North Korea again launches ballistic missile toward the sea - ABC News - Breaking News, Latest News and Videos",
           "source": "ABC News - Breaking News, Latest News and Videos",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZkOGoxSExpS2VwUm5fSmdrbjF5emVnWjNlSE4zcWVzYllKREpVX3FVOGFEeUpSdDJZeGYzOWpUUmZrTWFVT2xsbTNtY2oyeGhqSDQ2WmFoTUdOcVpubkRYTlFWazNheko2UlpXYVR2OVJtdGpubG9jdHVhNlVONURJU2UzVWVGTm9OZjFZUU13bkZGTEkxc3gtdGtHMXQ3NDFiT2JSOWFfS19RRkNmLTFKWTXSAboBQVVfeXFMT2Qtby15dkVZdktUQnFzMElzNGt6R3FUbjhUTzBLMVJEVmxGTTBjaTRTV1ROa2VENTdHUnNCdjhSbFQyUG1DOWxEaWdJZkliMnl0Q0t4Qk1ac0JfNnc1LXA2QWtGVGM4SUlhME5LbklhZmYwRW9ETVJPdWMzWm51YjRDMkthaDdYUnNjUTZhdnU3VW4tdEo2M0FSTEwtU21hd0h1ZmxlOGtYYy1GUDB6al9PV2ZzWElpZkVB?oc=5",
           "published_at": "2026-12-16T12:52:50.000Z"
-        },
-        {
-          "title": "How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia - Atlantic Council",
-          "source": "Atlantic Council",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRTJKZmJSSjUxS21EWU9oWVRtdzlZVVVFX09zZlQyRVNyb2dPQi03NGMtclJRdHE3TjByb1VJTHBKblNuZ2tMX00zaU1HZGZybHVYeGdpblJxZzZqWDdmNy15QzZ3SzNaRVhoNWtic2NaazdJcldyY3JScjdPT29lal9Rai1CbXBiSHBNYjNWazFWU0tPdVN3T1BlSldPZ3ppMUljQlp5ZjVyaVFzT1czbFZUbEN3ZmlDSmR6SnVSaDhXMWpnRDNzbzc4SHg1eTAwVl9lTGM4MFljbGNyYXRBMnhrb3JZV28?oc=5",
-          "published_at": "2026-12-16T21:25:00.000Z"
         }
       ],
-      "updated_at": "2026-12-17T11:01:25.525Z"
+      "updated_at": "2026-12-22T14:30:37.567Z"
     }
   ],
   "review_board_cases": [
@@ -246,5 +229,5 @@
       "created_at": "2026-12-17T11:01:25.525Z"
     }
   ],
-  "updated_at": "2026-12-17T11:01:25.525Z"
+  "updated_at": "2026-12-22T14:30:37.567Z"
 }

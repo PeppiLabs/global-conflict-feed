@@ -2,7 +2,7 @@
   "type": "FeatureCollection",
   "metadata": {
     "layer_name": "Global Unrest",
-    "generated_at": "2026-12-22T14:05:03.731Z",
+    "generated_at": "2026-12-22T21:29:15.503Z",
     "source": "God's Eye View — Global Unrest Multi-Agent Feed",
     "total_conflict_areas": 77,
     "total_features": 154,
@@ -10248,6 +10248,280 @@
     },
     {
       "type": "Feature",
+      "id": "per-lima-transport-strike-footprint",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.042,
+              -11.7762
+            ],
+            [
+              -77.0028,
+              -11.7789
+            ],
+            [
+              -76.9644,
+              -11.7871
+            ],
+            [
+              -76.9275,
+              -11.8006
+            ],
+            [
+              -76.893,
+              -11.819
+            ],
+            [
+              -76.8615,
+              -11.842
+            ],
+            [
+              -76.8336,
+              -11.8692
+            ],
+            [
+              -76.81,
+              -11.9
+            ],
+            [
+              -76.7912,
+              -11.9338
+            ],
+            [
+              -76.7774,
+              -11.9699
+            ],
+            [
+              -76.769,
+              -12.0075
+            ],
+            [
+              -76.7661,
+              -12.0459
+            ],
+            [
+              -76.7689,
+              -12.0843
+            ],
+            [
+              -76.7772,
+              -12.1219
+            ],
+            [
+              -76.791,
+              -12.158
+            ],
+            [
+              -76.8098,
+              -12.1918
+            ],
+            [
+              -76.8334,
+              -12.2226
+            ],
+            [
+              -76.8612,
+              -12.2498
+            ],
+            [
+              -76.8927,
+              -12.2729
+            ],
+            [
+              -76.9273,
+              -12.2914
+            ],
+            [
+              -76.9642,
+              -12.3049
+            ],
+            [
+              -77.0027,
+              -12.313
+            ],
+            [
+              -77.042,
+              -12.3158
+            ],
+            [
+              -77.0813,
+              -12.313
+            ],
+            [
+              -77.1198,
+              -12.3049
+            ],
+            [
+              -77.1567,
+              -12.2914
+            ],
+            [
+              -77.1913,
+              -12.2729
+            ],
+            [
+              -77.2228,
+              -12.2498
+            ],
+            [
+              -77.2506,
+              -12.2226
+            ],
+            [
+              -77.2742,
+              -12.1918
+            ],
+            [
+              -77.293,
+              -12.158
+            ],
+            [
+              -77.3068,
+              -12.1219
+            ],
+            [
+              -77.3151,
+              -12.0843
+            ],
+            [
+              -77.3179,
+              -12.0459
+            ],
+            [
+              -77.315,
+              -12.0075
+            ],
+            [
+              -77.3066,
+              -11.9699
+            ],
+            [
+              -77.2928,
+              -11.9338
+            ],
+            [
+              -77.274,
+              -11.9
+            ],
+            [
+              -77.2504,
+              -11.8692
+            ],
+            [
+              -77.2225,
+              -11.842
+            ],
+            [
+              -77.191,
+              -11.819
+            ],
+            [
+              -77.1565,
+              -11.8006
+            ],
+            [
+              -77.1196,
+              -11.7871
+            ],
+            [
+              -77.0812,
+              -11.7789
+            ],
+            [
+              -77.042,
+              -11.7762
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches [S3 · 30km]",
+        "id": "per-lima-transport-strike",
+        "feature_role": "footprint_polygon",
+        "country_iso": "PER",
+        "country_name": "Peru",
+        "region_name": "Lima Province",
+        "conflict_type": "protest",
+        "conflict_type_label": "Protests & Civil Unrest",
+        "scale_level": 3,
+        "scale_label": "Tier 3 · Metropolitan Transit Strike & Congressional Marches",
+        "estimated_impact": "Bus lines suspended across northern/eastern Lima; clashes on Av. Abancay",
+        "coverage_radius_km": 30,
+        "duration_days": 28,
+        "duration_category": "acute",
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "stroke": "#ff9f1c",
+        "stroke-width": 2.2,
+        "stroke-opacity": 0.88,
+        "fill": "#ff9f1c",
+        "fill-opacity": 0.4
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "per-lima-transport-strike-epicenter",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.042,
+          -12.046
+        ]
+      },
+      "properties": {
+        "name": "Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches (PER · S3)",
+        "id": "per-lima-transport-strike",
+        "feature_role": "epicenter_point",
+        "country_iso": "PER",
+        "country_name": "Peru",
+        "region_name": "Lima Province",
+        "conflict_type": "protest",
+        "conflict_type_label": "Protests & Civil Unrest",
+        "scale_level": 3,
+        "scale_label": "Tier 3 · Metropolitan Transit Strike & Congressional Marches",
+        "estimated_impact": "Bus lines suspended across northern/eastern Lima; clashes on Av. Abancay",
+        "geographic_coverage_type": "metro_zone",
+        "coverage_radius_km": 30,
+        "coverage_area_km2": 2827,
+        "start_date": "2026-09-26",
+        "duration_days": 28,
+        "duration_category": "acute",
+        "description": "Bus drivers, market vendors, and student groups marching in central Lima demanding stronger security measures against gang extortion.",
+        "key_actors": [
+          "Urban Transport Unions",
+          "Peruvian National Police (PNP)"
+        ],
+        "verification_status": "BOARD_MODIFIED",
+        "veracity_score": 0.94,
+        "review_case_id": "case-per-mxz1iaew",
+        "citations": [
+          {
+            "title": "Peru - The second junta - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWUxhbVFlSklfdWxzeExpR2RxOVU2UEh6YVRZVVpnVi04U0NfdS1LN3FHZURqcTFkUkJ6VTVnQnJCcEFhVWxWaFFvTW1scFJ5QkNBcHFFNkd4Qm9PSk1rZzlpNE0?oc=5",
+            "published_at": "2026-12-18T08:00:00.000Z"
+          },
+          {
+            "title": "UNITAS 26 | Joint Planning Exercise [Image 3 of 56] - DVIDS",
+            "source": "DVIDS",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16aFVYcXJfb19lM29hZC1KaF9Ea29IaExkS25SUDEzOHRtMFRnVEVhdGlDZlpaQWlLWno1VVVXQUZpdEhIWUxGS2FzOGJIWFYySlNCeE15WUF3Ujh0eUJSVlRobDFFNnIwRGpsbjVXVnBPbWhRaGpKNElHYnAtQQ?oc=5",
+            "published_at": "2026-12-20T16:26:00.000Z"
+          },
+          {
+            "title": "Death toll rises to 21 in Peru's Andes landslide - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQndJaHpuRGhIRFZrYlVQWkRPVXNHQkhqcjBfSHh0ODhrUFB2NEFfQnhTRXRlaFFwaW4yRlBPQUhDSXpMRnNPaUlZSS14Q1FuWHNvbDBlaWVqbGhYMmU0Y0RtcGtLZUZudTV6Y3VoQkFXR3QyRTYyUTA1VHZBU0ZyWVRLLWRYTVJUM2o1MnJOdUxRVmJneHU3aUZMMkJYM0k?oc=5",
+            "published_at": "2026-12-20T08:00:00.000Z"
+          }
+        ],
+        "marker-color": "#ff9f1c",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
       "id": "pak-islamabad-protest-footprint",
       "geometry": {
         "type": "Polygon",
@@ -11596,22 +11870,22 @@
         "review_case_id": "case-irq-mxkhhhbk",
         "citations": [
           {
-            "title": "Iran Update, December 14, 2026 - Institute for the Study of War",
-            "source": "Institute for the Study of War",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaEpPNlNhTDdRV1R5YkFUcjRoT29YN0p2MWR2N3JRaEJOOU8wNEhiNmRWa3JEQU5nMDVJeS1MNnAwZHZuWTZmeExiNjJBUjhSQ0pYekpHRzRRNXZLNmR1cGtIMnA1TVloeXU0V2EyWnBHMGNnSktaWjhJMXBzM1NNZnZ1TEJZZw?oc=5",
-            "published_at": "2026-12-15T02:05:23.000Z"
+            "title": "Drone Strike in Iraq Kills Several Iranians - The New York Times",
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMOFZObFFuOVpDZ3ZZcG5aMzRzY1AzOHBPSWJwZU1lZmVvYnFOZmZTcm11eU9EM0dWdTJZcy14SDRCbXNYVWliNGh5ZVhGRHFUNGllVU50a2JwdF9yYVZLME9BMmtVczhoN2ViVFVRMjhRQ0FqbGFRZEtLcGFQelk?oc=5",
+            "published_at": "2026-12-22T03:32:58.000Z"
           },
           {
-            "title": "Baghdad-Erbil conflict in Iraq in the shadow of the war against Iran - World Socialist Web Site",
-            "source": "World Socialist Web Site",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BbS1raUJZX0FkemJiTkUwSjBFWXlSNkFOSHFqQlR5WDZyQy13MW1jYXJTX3JKVTJMRjRFRXRsU0hUQzhHYzFWZVpSYmFhbl9sbWd4QVJQTlJ3d255YWk0RC1fOVkyV09m?oc=5",
-            "published_at": "2026-12-11T18:02:21.000Z"
+            "title": "Iraq condemns U.S. strike that killed 3 Iranians and senior militia commander - NBC News",
+            "source": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VOMDJRcEhxUWc1YXBLWjlBUWRTZ1l4YWpVYnVXX2gwWXRUWWVrdnNvWURfQzFXZl9pZkJ1QkFTelozQ1l6RllpX1RKTjNhalFsb191Y0ZpdWdHNmlXQzZVRXd4c3dndWtEWmk3STN0bm5oR3luMElyRUNWZkdackhSZGVxMlNZYTgxak0wOVQyTWM5WmNkdnJTbWZLbWxNLVhZTTBOVmRfeHRRN3BSM3QtRkFabW9oVTFn?oc=5",
+            "published_at": "2026-12-22T09:10:00.000Z"
           },
           {
-            "title": "Iraq After Withdrawal - Progressive.org",
-            "source": "Progressive.org",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmZmM4QkFQOVdPRHRIUktTTE0zUGtBdVpOMFJvSHB4UFJoUlZnX0NaN0NtOFVidnluclhTZWlHMmdKTmRMRTVyM1dkTEpGNV9lempDd3F6ZzRPX2tYSF92ZTZjRFhEWG1VYmFVMXhlcTZ3NzdPX0RSYjR3?oc=5",
-            "published_at": "2026-12-16T01:03:37.000Z"
+            "title": "Iraq PM says drone hit vehicle after report of US strike targeting Iranians - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEh0Z3ZPaTFNSUtxVnBONmN5aGgtclRoQUhac0J6dGxGSlM5NmtXbHVIa3M0RzRNSFRReUd0eGpVWlVsempiTXl2NjgwQ1dvU1hXUnZEODNTWk9oQ2x2RDRxVW9vVUNqenBaZlN3TVhoT3dkNnRlZjVzZkVaTHBwaTJuVDRfX3h4ODN4Wm5ERXV4RC1xNENqMERvYzJDSkFmZVBxQlUtNjk?oc=5",
+            "published_at": "2026-12-22T07:20:54.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -12145,22 +12419,22 @@
         "review_case_id": "case-som-mxrmonsl",
         "citations": [
           {
-            "title": "Secretary-General Offers Condolences to the Federal Republic of Somalia Following Military Plane Crash - Organisation of Islamic Cooperation — OIC",
-            "source": "Organisation of Islamic Cooperation — OIC",
-            "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2aUZrYW5RcUprVDA1WWpEeF9qdVQ0VnRxNzdmVDQ5VzFyODR6Z3E4ejVNSmxrY19Wd2dpMjl1ZlAwaU91ZW5xdVYzSWY?oc=5",
-            "published_at": "2026-12-11T08:00:00.000Z"
+            "title": "Conflict to Climate Change for Africa’s Most Vulnerable - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1lsZkc2elVhZ0NXUHM2XzhzU2RkUDBnS3ItZk5qY2tPeTdUYnNjUkIzT3dQcmZyZFlPSlk5ZUZRc1JUZ1RNT0tvWWlzS1VCOTI5VmdtMjlRYTgyNkdFQ2RkNnkyUFYzd3BRU3FLTm9sZl9iZVgtZ21nWGNDTzhva09oRU42Q3NwRDNWcHdSVDhiME9ZcjFxOE9Ra2xNRnNoVFFEdWxfX1ZtYWxWYjUzM2ZiNjZ6WXNac01vb0YtUlAyYjVnUkE?oc=5",
+            "published_at": "2026-12-18T13:00:21.000Z"
           },
           {
-            "title": "Somali army helicopter crash kills all 13 on board - Al Jazeera",
+            "title": "Rubio clears way to deport Somali refugees without permanent residence - Al Jazeera",
             "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXRLMk9XcU83eUk4RG1uUHlvbDNWcjEwWHlHVWhNMHBGMm00MWJmZm0xLXY2M3luT3hlMGFhYzZWRWtiajUtY0ttMGFpekNPTUMwSmdvN0NFdW5BRzdPUG9LcmtQNk1UT3hOMjl1emZLM1JoWmRDM0FUcFEtRjhyT3dkUTE5RWk1OGEw0gGQAUFVX3lxTE5neV9nT2lfZzdkV193b0VsUVhZX2xBSnJkWGI5NjJDNko4YjhTSFJCNTlRbkQ4NDNqQ2xTQ2wwMU9WaDNwVVpUZGZwb3FYa0RRdE9qdlpTUWV6MXJLOHV5SG9uYkRTWlRvZjFyajB5LXF4Vzlaa2czNjU4eFBqLWI5ejE5d2hiTUE0N21sQ19iVg?oc=5",
-            "published_at": "2026-12-12T15:40:04.000Z"
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0FHZmQ3UjQ5ZnUwcXZkSmM1MUY0eFR5LXR2UXRfdzNSTW5YbUlOMlVFbW5MUzVmMkhxTTBKRFd5aDJfZ0ZtVFRGQUpFM0g2LXFoNUl3eW81T1NyZ0pmanhfd181aVlMcXZEbVpGQ2FSZEoyX2Q2ejFaRHJ6YVpKVnJidk9ySXhDTzlYQzRsRWlfaXZNUXIyTmNHNVEwVnQzYTM5R3oxOWliNFNPRUtjX1RB0gG3AUFVX3lxTE14cmowU09HeVFoOTBfRkJRZXZGelVrUXFWNFUyX0F1UWoyV2VZU2ZHU0VtY3NNNjNEYmhNZEJ0Y2xvVE1mbmczclA1ZEVmUFpFV1NfZ3dtU3Vsc0RXYnEtMm1UUTlYZnh0VEs2dlBfWWtQc1czc1c0NVdsMm9oejc0ckxKa1ZMM0ZncExEa3ltYTY1RnJ0ZFJGVG9yZ2VMNWpwM0NDbzFrREtKSXBCbzhMVnJONjJmUQ?oc=5",
+            "published_at": "2026-12-19T05:05:13.000Z"
           },
           {
-            "title": "Fighters loyal to former state president take control of the Somali city of Baidoa - AP News",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd0RQQ0lnZGFuNmxMaWVNWUNWNS0zVWxtLXZQaTYxX05yaHNwSW55M2xoanVQajM5SmpjNGpaQWUyZTBhaDhtMTZDTS1PZ2tKdkdiU1AtYktMLWp0ZlM4X1JJdTRQVDBWQmc2MUNnWmRRRURtN1hjWU5BT254ME1kY21tMFlXR1IwOVE?oc=5",
-            "published_at": "2026-12-13T19:59:30.000Z"
+            "title": "Somalia warns of foreign-backed plot to undermine military, national security - Türkiye Today",
+            "source": "Türkiye Today",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0pXcEhpSTRPOVVISEVUT2NBc0ROOC16bmVtX24wMGpHVDdoX1ViWTJmRGEzbGY4dXhSeHcxZWxEbGhuWDVtdWdPMXprNzBaV0Y1TjlnZmpia3c3U2lURFVYaXN5NUs1aV83LWpKVGwtLUFyVEF0MFZ5TGhqUGdMWHhjTHpXZlVDRGMwN2M4UmR1Z2lvNVVjVTJEQ3ZDY2RTU3A4TVNLU3ZRdDFzUGV5cU1Wc1Jjc2Q1ZTVUdlJkcW0?oc=5",
+            "published_at": "2026-12-21T06:41:15.000Z"
           }
         ],
         "marker-color": "#d946ef",
@@ -12969,22 +13243,22 @@
         "review_case_id": "case-arg-mxk9yqht",
         "citations": [
           {
-            "title": "Holiday disruption, two continents: France and Argentina strike windows bracket Christmas for business aviation - Business Airport International",
-            "source": "Business Airport International",
-            "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPamlqblo3SWg5WGM2WHVEMGNnaFJ1YWVBR21iVjE3VmpDY1JUTzJyY3cxSjUwajVGc1ZsYlF6RGZPV3A4Q0oxMG92YjZGOHBHX0wtUTBBaXZOWWFYbzZBMDcwOW5tM2czNEdBNi1CeDJWOHk4dFNLd1B1M1VJejFGWGVsR2FTaFk2czNvNkZHWEcyaVYzQWt4blNKV1lrWFpicXNfVzZmLUl6WDN6enF0MGFjSVE3dV9yR2gwcWhqcUpJa2ZNY0h2aDl6SzFLMDdWOTlaYmhFV2ZjMGxFb01kQ3FUT1FYTUdTYmRBUjVNc01sbmFFV3IyTVV2X1ZfOGdBM1lVZ0tubzNPTG1WZWdNWA?oc=5",
-            "published_at": "2026-12-15T12:10:58.000Z"
-          },
-          {
             "title": "Argentina's airport strike has been delayed 48 hours, but Christmas travel remains at risk - Latin Times",
             "source": "Latin Times",
             "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaGhka2tDYjJqQjRGXzk3ZVgxNVBKVzBEQVFxYnFnSzRqUTZsZUthS091SkE1dnpXb211SHg5dWRHUnV2MXVxaF9PanJZcXRZSnA2MGpxT1ppbXBxSmN2bVpEUTBOU3hiakd1Vk8zWFB0cUVzeUh4djVHMUVpcHpYTmxUZDlDdk5ORXFaYVVLWQ?oc=5",
             "published_at": "2026-12-15T15:54:56.000Z"
           },
           {
-            "title": "Argentina’s defence modernisation: ambitions and constraints - The International Institute for Strategic Studies",
-            "source": "The International Institute for Strategic Studies",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkVtekwzV3dtR0VTZU5DTUlnNngwZ2FleWZpckptUHpvQUd2LXF1bkw0bTVqanlmOVpQNlRYbGRsV2FQb3JFSUNISnNxLVFXeDBzTTVNbHR2ZGdJb2drM2VzYlRuUUxDSUgxVlFiTWEzNTYtSnpfTkxONVRMZVBOSDhUY3ZCMU9MdnFYYThZWEZ3NkN0ZngxTm96RlRfQVBmZzlkY3ZfZmJ6Y2RXclVXRUI4UmxGX0laYTdBaDR3?oc=5",
-            "published_at": "2026-12-14T13:34:52.000Z"
+            "title": "Flights and access to airports were affected by strike across Argentina - Buenos Aires Herald",
+            "source": "Buenos Aires Herald",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcmJETXZ2ZDVkOVFwQ0JadFpIQlB5bVJfOGhxbUFGdzZqcko4YXByYUV4dXBvM1IyNm5SNFdnQWhoTXowSlFmZjUzTjlfSWhtNDhfSWx4NmVDU1dCaGtsYy15WE5Ua1duU1Nib2V3b2FDUnI0dm1PWGRDZ0NkaWY4ZXl2U1lZTWMwTnV1QU5fQ2xmS0hHR2QxNjVmc2J5WkE4WlAyNWVvcw?oc=5",
+            "published_at": "2026-12-21T13:47:13.000Z"
+          },
+          {
+            "title": "Which groups did Argentina’s military dictatorship target during the Dirty War? - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlVwX0RGLXdCRjd6enZzdU1iS05jcTlqdWV4YnJUTnlZR1Y1M2NqYmpFaUJUU0Z6UHhGbXZMR3JaaENLei1XTG1LV0ZfTTJkeWhzTEpBWW1sMFhUQ1ZVa1RpQk8wSjlMQUN1VlJsNW0yMTdXaDRvQlQtRTM0bjRUMDdOQ2tLSmhDbWpveW92ZmtRSEw5czNiS2RMVVJBS2ZXRDlPNUpkVkw5a0tYdGVR?oc=5",
+            "published_at": "2026-12-16T16:04:09.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -13519,22 +13793,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "South Korea considers new military command amid wartime control talks with US - Military Times",
-            "source": "Military Times",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3JDQlEzc3R6WXFyZmR1TlpZaXZJVmhPTTh3UmZjc3BSeEhfX3JSdjRRTlVnMkMtbHVVbWE3TjRvTlhaT3d6LUYzaks0MkhVUHZyUlNfOGNZeEVjRXZXcEQwdG9Gdk1tNHM3azBpajZhZUVlc0pkbHdoQVJFeGR2ZVNtcldwQUFCa1I2c1p2VGkxRkdYMHJseDBBWTB2WFR3WlFjUnRhXzc4T3BjcmplZTU2U3BHSTNFMWRpU1M0NzMxUQ?oc=5",
-            "published_at": "2026-12-15T16:12:29.000Z"
+            "title": "South Koreans learn to live without the North – maybe against it - Lowy Institute",
+            "source": "Lowy Institute",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3A0cEZnNHdwSVF2WGJ4SEd5VEVxQVdnc0xuZXNuYUJzN2Y0SHZZS0llNnhlbkUwYmE3QmtzaFcyc2staDNtQkt2RVgyS1BOVXBaYVE4TERvTWpTOWFvMXU3TWJOeHIwaGcwczdNajA0V2NLdm9WTUpkZGl1aGxyOFZNZmR1a0owbDl0MDFkQlhwWGk3NVNMa1JNMVM1d1lmNnJmajZYMVdKRVFB?oc=5",
+            "published_at": "2026-12-18T00:00:00.000Z"
+          },
+          {
+            "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years - CNBC",
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbHJmUWRNTlRBZGI4WGd2R0pTS0lrU1ZfRlF1Y1ZpMm9mNFdpb1M5bmNNZndPVW1TR2xIUzZVUGQ5Z29YeTZ1cDN4MDJicDFKQWJnVHFWVi0wQ2FfOFZxQ1ZYWDVsOEhDTWVYNTMwTzVKSGkxbm9ZdmNkWW_SAYIBQVVfeXFMT3lJRVBGbmUyUGpYNW01b3VHWUFZUjU5V2tXOWZxTXJkandmS3lnTzQ3dURyM1lMWnl1X053dlBuWEYxbDR6X3BsNk01TU8zd2JoTndVR1lCLTZjbmpUa2Qza2hHeTNLSk51SC11ZzYwUFhoelI5dGh5RnZBQlJ0bFp1Zw?oc=5",
+            "published_at": "2026-12-18T06:19:28.000Z"
           },
           {
             "title": "North Korea again launches ballistic missile toward the sea - ABC News - Breaking News, Latest News and Videos",
             "source": "ABC News - Breaking News, Latest News and Videos",
             "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZkOGoxSExpS2VwUm5fSmdrbjF5emVnWjNlSE4zcWVzYllKREpVX3FVOGFEeUpSdDJZeGYzOWpUUmZrTWFVT2xsbTNtY2oyeGhqSDQ2WmFoTUdOcVpubkRYTlFWazNheko2UlpXYVR2OVJtdGpubG9jdHVhNlVONURJU2UzVWVGTm9OZjFZUU13bkZGTEkxc3gtdGtHMXQ3NDFiT2JSOWFfS19RRkNmLTFKWTXSAboBQVVfeXFMT2Qtby15dkVZdktUQnFzMElzNGt6R3FUbjhUTzBLMVJEVmxGTTBjaTRTV1ROa2VENTdHUnNCdjhSbFQyUG1DOWxEaWdJZkliMnl0Q0t4Qk1ac0JfNnc1LXA2QWtGVGM4SUlhME5LbklhZmYwRW9ETVJPdWMzWm51YjRDMkthaDdYUnNjUTZhdnU3VW4tdEo2M0FSTEwtU21hd0h1ZmxlOGtYYy1GUDB6al9PV2ZzWElpZkVB?oc=5",
             "published_at": "2026-12-16T12:52:50.000Z"
-          },
-          {
-            "title": "How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia - Atlantic Council",
-            "source": "Atlantic Council",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRTJKZmJSSjUxS21EWU9oWVRtdzlZVVVFX09zZlQyRVNyb2dPQi03NGMtclJRdHE3TjByb1VJTHBKblNuZ2tMX00zaU1HZGZybHVYeGdpblJxZzZqWDdmNy15QzZ3SzNaRVhoNWtic2NaazdJcldyY3JScjdPT29lal9Rai1CbXBiSHBNYjNWazFWU0tPdVN3T1BlSldPZ3ppMUljQlp5ZjVyaVFzT1czbFZUbEN3ZmlDSmR6SnVSaDhXMWpnRDNzbzc4SHg1eTAwVl9lTGM4MFljbGNyYXRBMnhrb3JZV28?oc=5",
-            "published_at": "2026-12-16T21:25:00.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -14020,8 +14294,8 @@
         "coverage_radius_km": 30,
         "duration_days": 513,
         "duration_category": "entrenched",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "stroke": "#ffe600",
         "stroke-width": 2.2,
         "stroke-opacity": 0.88,
@@ -14062,27 +14336,27 @@
           "Republic of Korea Armed Forces",
           "Korean People’s Army (KPA)"
         ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
+        "verification_status": "VERIFIED_DIRECT",
+        "veracity_score": 0.96,
         "review_case_id": "case-kor-mxrg8ivp",
         "citations": [
           {
-            "title": "South Korea considers new military command amid wartime control talks with US - Military Times",
-            "source": "Military Times",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR3JDQlEzc3R6WXFyZmR1TlpZaXZJVmhPTTh3UmZjc3BSeEhfX3JSdjRRTlVnMkMtbHVVbWE3TjRvTlhaT3d6LUYzaks0MkhVUHZyUlNfOGNZeEVjRXZXcEQwdG9Gdk1tNHM3azBpajZhZUVlc0pkbHdoQVJFeGR2ZVNtcldwQUFCa1I2c1p2VGkxRkdYMHJseDBBWTB2WFR3WlFjUnRhXzc4T3BjcmplZTU2U3BHSTNFMWRpU1M0NzMxUQ?oc=5",
-            "published_at": "2026-12-15T16:12:29.000Z"
+            "title": "South Koreans learn to live without the North – maybe against it - Lowy Institute",
+            "source": "Lowy Institute",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNd3A0cEZnNHdwSVF2WGJ4SEd5VEVxQVdnc0xuZXNuYUJzN2Y0SHZZS0llNnhlbkUwYmE3QmtzaFcyc2staDNtQkt2RVgyS1BOVXBaYVE4TERvTWpTOWFvMXU3TWJOeHIwaGcwczdNajA0V2NLdm9WTUpkZGl1aGxyOFZNZmR1a0owbDl0MDFkQlhwWGk3NVNMa1JNMVM1d1lmNnJmajZYMVdKRVFB?oc=5",
+            "published_at": "2026-12-18T00:00:00.000Z"
+          },
+          {
+            "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years - CNBC",
+            "source": "CNBC",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbHJmUWRNTlRBZGI4WGd2R0pTS0lrU1ZfRlF1Y1ZpMm9mNFdpb1M5bmNNZndPVW1TR2xIUzZVUGQ5Z29YeTZ1cDN4MDJicDFKQWJnVHFWVi0wQ2FfOFZxQ1ZYWDVsOEhDTWVYNTMwTzVKSGkxbm9ZdmNkWW_SAYIBQVVfeXFMT3lJRVBGbmUyUGpYNW01b3VHWUFZUjU5V2tXOWZxTXJkandmS3lnTzQ3dURyM1lMWnl1X053dlBuWEYxbDR6X3BsNk01TU8zd2JoTndVR1lCLTZjbmpUa2Qza2hHeTNLSk51SC11ZzYwUFhoelI5dGh5RnZBQlJ0bFp1Zw?oc=5",
+            "published_at": "2026-12-18T06:19:28.000Z"
           },
           {
             "title": "North Korea again launches ballistic missile toward the sea - ABC News - Breaking News, Latest News and Videos",
             "source": "ABC News - Breaking News, Latest News and Videos",
             "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFZkOGoxSExpS2VwUm5fSmdrbjF5emVnWjNlSE4zcWVzYllKREpVX3FVOGFEeUpSdDJZeGYzOWpUUmZrTWFVT2xsbTNtY2oyeGhqSDQ2WmFoTUdOcVpubkRYTlFWazNheko2UlpXYVR2OVJtdGpubG9jdHVhNlVONURJU2UzVWVGTm9OZjFZUU13bkZGTEkxc3gtdGtHMXQ3NDFiT2JSOWFfS19RRkNmLTFKWTXSAboBQVVfeXFMT2Qtby15dkVZdktUQnFzMElzNGt6R3FUbjhUTzBLMVJEVmxGTTBjaTRTV1ROa2VENTdHUnNCdjhSbFQyUG1DOWxEaWdJZkliMnl0Q0t4Qk1ac0JfNnc1LXA2QWtGVGM4SUlhME5LbklhZmYwRW9ETVJPdWMzWm51YjRDMkthaDdYUnNjUTZhdnU3VW4tdEo2M0FSTEwtU21hd0h1ZmxlOGtYYy1GUDB6al9PV2ZzWElpZkVB?oc=5",
             "published_at": "2026-12-16T12:52:50.000Z"
-          },
-          {
-            "title": "How the US, South Korea, and Japan can cooperate more effectively in Northeast Asia - Atlantic Council",
-            "source": "Atlantic Council",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRTJKZmJSSjUxS21EWU9oWVRtdzlZVVVFX09zZlQyRVNyb2dPQi03NGMtclJRdHE3TjByb1VJTHBKblNuZ2tMX00zaU1HZGZybHVYeGdpblJxZzZqWDdmNy15QzZ3SzNaRVhoNWtic2NaazdJcldyY3JScjdPT29lal9Rai1CbXBiSHBNYjNWazFWU0tPdVN3T1BlSldPZ3ppMUljQlp5ZjVyaVFzT1czbFZUbEN3ZmlDSmR6SnVSaDhXMWpnRDNzbzc4SHg1eTAwVl9lTGM4MFljbGNyYXRBMnhrb3JZV28?oc=5",
-            "published_at": "2026-12-16T21:25:00.000Z"
           }
         ],
         "marker-color": "#ffe600",
@@ -14913,280 +15187,6 @@
     },
     {
       "type": "Feature",
-      "id": "per-lima-transport-strike-footprint",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -77.042,
-              -11.9111
-            ],
-            [
-              -77.0224,
-              -11.9125
-            ],
-            [
-              -77.0032,
-              -11.9166
-            ],
-            [
-              -76.9847,
-              -11.9233
-            ],
-            [
-              -76.9675,
-              -11.9325
-            ],
-            [
-              -76.9517,
-              -11.944
-            ],
-            [
-              -76.9378,
-              -11.9576
-            ],
-            [
-              -76.926,
-              -11.973
-            ],
-            [
-              -76.9166,
-              -11.9899
-            ],
-            [
-              -76.9097,
-              -12.008
-            ],
-            [
-              -76.9055,
-              -12.0268
-            ],
-            [
-              -76.9041,
-              -12.046
-            ],
-            [
-              -76.9055,
-              -12.0652
-            ],
-            [
-              -76.9096,
-              -12.084
-            ],
-            [
-              -76.9165,
-              -12.102
-            ],
-            [
-              -76.9259,
-              -12.1189
-            ],
-            [
-              -76.9377,
-              -12.1343
-            ],
-            [
-              -76.9516,
-              -12.1479
-            ],
-            [
-              -76.9674,
-              -12.1595
-            ],
-            [
-              -76.9847,
-              -12.1687
-            ],
-            [
-              -77.0031,
-              -12.1754
-            ],
-            [
-              -77.0224,
-              -12.1795
-            ],
-            [
-              -77.042,
-              -12.1809
-            ],
-            [
-              -77.0616,
-              -12.1795
-            ],
-            [
-              -77.0809,
-              -12.1754
-            ],
-            [
-              -77.0993,
-              -12.1687
-            ],
-            [
-              -77.1166,
-              -12.1595
-            ],
-            [
-              -77.1324,
-              -12.1479
-            ],
-            [
-              -77.1463,
-              -12.1343
-            ],
-            [
-              -77.1581,
-              -12.1189
-            ],
-            [
-              -77.1675,
-              -12.102
-            ],
-            [
-              -77.1744,
-              -12.084
-            ],
-            [
-              -77.1785,
-              -12.0652
-            ],
-            [
-              -77.1799,
-              -12.046
-            ],
-            [
-              -77.1785,
-              -12.0268
-            ],
-            [
-              -77.1743,
-              -12.008
-            ],
-            [
-              -77.1674,
-              -11.9899
-            ],
-            [
-              -77.158,
-              -11.973
-            ],
-            [
-              -77.1462,
-              -11.9576
-            ],
-            [
-              -77.1323,
-              -11.944
-            ],
-            [
-              -77.1165,
-              -11.9325
-            ],
-            [
-              -77.0993,
-              -11.9233
-            ],
-            [
-              -77.0808,
-              -11.9166
-            ],
-            [
-              -77.0616,
-              -11.9125
-            ],
-            [
-              -77.042,
-              -11.9111
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "name": "Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches [S2 · 15km]",
-        "id": "per-lima-transport-strike",
-        "feature_role": "footprint_polygon",
-        "country_iso": "PER",
-        "country_name": "Peru",
-        "region_name": "Lima Province",
-        "conflict_type": "protest",
-        "conflict_type_label": "Protests & Civil Unrest",
-        "scale_level": 2,
-        "scale_label": "Tier 3 · Metropolitan Transit Strike & Congressional Marches",
-        "estimated_impact": "Bus lines suspended across northern/eastern Lima; clashes on Av. Abancay",
-        "coverage_radius_km": 15,
-        "duration_days": 28,
-        "duration_category": "acute",
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "stroke": "#ff9f1c",
-        "stroke-width": 2.2,
-        "stroke-opacity": 0.88,
-        "fill": "#ff9f1c",
-        "fill-opacity": 0.36000000000000004
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "per-lima-transport-strike-epicenter",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -77.042,
-          -12.046
-        ]
-      },
-      "properties": {
-        "name": "Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches (PER · S2)",
-        "id": "per-lima-transport-strike",
-        "feature_role": "epicenter_point",
-        "country_iso": "PER",
-        "country_name": "Peru",
-        "region_name": "Lima Province",
-        "conflict_type": "protest",
-        "conflict_type_label": "Protests & Civil Unrest",
-        "scale_level": 2,
-        "scale_label": "Tier 3 · Metropolitan Transit Strike & Congressional Marches",
-        "estimated_impact": "Bus lines suspended across northern/eastern Lima; clashes on Av. Abancay",
-        "geographic_coverage_type": "metro_zone",
-        "coverage_radius_km": 15,
-        "coverage_area_km2": 707,
-        "start_date": "2026-09-26",
-        "duration_days": 28,
-        "duration_category": "acute",
-        "description": "Bus drivers, market vendors, and student groups marching in central Lima demanding stronger security measures against gang extortion.",
-        "key_actors": [
-          "Urban Transport Unions",
-          "Peruvian National Police (PNP)"
-        ],
-        "verification_status": "BOARD_MODIFIED",
-        "veracity_score": 0.94,
-        "review_case_id": "case-per-mxkhl4ks",
-        "citations": [
-          {
-            "title": "Miners protest in Peru and Bolivia: capitalist exploitation and the class struggle in South America - World Socialist Web Site",
-            "source": "World Socialist Web Site",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92Sl9iMTJJTjFTeWYzZk1HSTE4WmJFVVFKNVlHQXY5LTZUa3NXX3ZTOUliSHROWmVJOGN6Z3l4bktwcHlYLTFXRnA4Rm5qaWJna0dBZU1kRWJXdEtaS2JjY3Rhejk1ekht?oc=5",
-            "published_at": "2026-12-11T01:27:07.000Z"
-          },
-          {
-            "title": "Peruvian Senate votes to end informal mining scheme despite protests - Reuters",
-            "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQWNidHpSUUU0aENFTV9JZjIyMmRUU3ZnUGVGQzE4cFVqamNreGNyUUJYaHhsMFlUY01wVExJUFJ3WTB1Tk5mWlcxb2dvU1BzNUljdU9hNERlaDNhOFFSeXVyUUdhNHlyT0dJTG9OZmZ1VVZTWDNDdXlVZWNvV0RUc3VoZW5lbXNNeVJxSUdkc19La1Zqa05ZbVFaNy1WYmE5dzdKNG9Ic3VkdXloaVNQVmFPVWhVUFE?oc=5",
-            "published_at": "2026-12-14T08:00:00.000Z"
-          },
-          {
-            "title": "Peru Brings Operational Experience Forged in the Region’s Most Demanding Terrain to Shield of the Americas - Diálogo Americas",
-            "source": "Diálogo Americas",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNekJIaW12MG1KNS1qS0ZRZXpRc3NJNEhMOWNGOGdEMXN2cUlfekZfZDVzU1ZXSFloOFFzYWdHbFI3RFBxdkNxU0NrQ1JwWFR4c1g2UVBjTzBCdFlOSDdubTBjSHoxaDJmamQwdXdwR2JKdDFtcnhocDBNLVhCYmh0bDJOWjk5cGZfNGRudDRtX1F0eFpPTHh0N0dzbmZ4dXBaTkY1aF9uUjhmSldvUVFxbnprUVdtbG5icTczTm9VSmhQbGlpUVhTb2loWDgyRWJiVVpXNFdWTzdZOW5Q?oc=5",
-            "published_at": "2026-12-11T11:30:50.000Z"
-          }
-        ],
-        "marker-color": "#ff9f1c",
-        "marker-size": "medium"
-      }
-    },
-    {
-      "type": "Feature",
       "id": "can-montreal-port-strike-footprint",
       "geometry": {
         "type": "Polygon",
@@ -15986,22 +15986,22 @@
         "review_case_id": "case-zaf-mxdce3n3",
         "citations": [
           {
-            "title": "South Africa - Security, Politics, Economy - Britannica",
-            "source": "Britannica",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlT1JRRDhPdnNYendodHYxOGNJeTZRY3ZuQmxQX21JWG9qUTFwZkN0R055bURYUDBGbjR2X3NucFRqOHVvMkhtU080QjlWaEJjMUdiTnpnYzN6cUk1OGl2SHNZVmw?oc=5",
-            "published_at": "2026-12-14T08:00:00.000Z"
+            "title": "Talking While Fighting: An Expanding Rebel Coalition and the Implications for Peace and Security in the DRC - Africa Center for Strategic Studies",
+            "source": "Africa Center for Strategic Studies",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YkFnV09tTzVlc3BHb3hzU2dsc0xiUHhZNVNjUDlkaEl0ZVRRdjJGLUNpWjVaYmRLZWVuN2lsWmJTVFdCYnpZN1Z5QWx3V1AtVTEzazRGekVkNWFWY212eEFwOGpZalZfV3BQNnFMQVZzRWpxQkE?oc=5",
+            "published_at": "2026-12-18T20:20:23.000Z"
           },
           {
-            "title": "South African court rules UCT ban on IDF-linked researchers is constitutional - The Jerusalem Post",
-            "source": "The Jerusalem Post",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NMTA3ZUZaMkxUai15ck1JUkhYTHBpRXp6YllqS1V3T2ZXM0wwWjc2ZWwtWVp6b29oemVEalYzR3FmVkZBOU16TE8yc1EzM0NUX2hudHVseW41Vk96?oc=5",
-            "published_at": "2026-12-13T14:57:39.000Z"
+            "title": "South Africa Says It Sentenced 14 Men Recruited by Russian Army - Bloomberg.com",
+            "source": "Bloomberg.com",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLVdiNXhPTmpfNm45MFdmU2FmNXBMTHRXa2NaMmdVNF9wcTdWVGFJWVZHZDNUSXdyc3RFTTcxNGd5S0ZiZUpBbmM3b05BUHJHcURIUDRDV3hvOGxpSzdhYkZ0QnRSMTNUMG9NOHBQakFVX0I2MDVxc2U3MlpPYi1qdHV6Wjg5RDBGd1RLM3BpUDVZRnlSdTEyeTN6ZzNra1gtY2d6elJMLWJ1b05mWXFuTU0zRkM?oc=5",
+            "published_at": "2026-12-22T17:45:54.000Z"
           },
           {
-            "title": "South Africa uncovers $50,000 plot to free Benin's pro-Russian activist as two lawyers are arrested - Business Insider Africa",
-            "source": "Business Insider Africa",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWWM5OWdSWDZNSXc0bkdWN2U5eXJFLXpUYlFGZWxLY1FpWFptLWhtRURlQkc5VkNOaW0wWEtiWUVjTTBXa1ViXzZzTE0xTXk1ZnZhNDI1b2VsVm95Nm9xcm5WSEQxWmV2NnJDZWl1V3Y2LVk2MG1mYi04ZEFPRXB3cy1xaEpHX2dYRDYwRVpkMTRpR0c1X1c3bnRKcTNtbHhwczlKVHRuYjFnN19yVEg1Y3lmaVRHVlJqdlZMT3BsQWxmTEFhckFOV285MmNZdmR1NlFMZQ?oc=5",
-            "published_at": "2026-12-16T11:15:22.000Z"
+            "title": "South Africa's anti-immigration protest dilemma - DW.com",
+            "source": "DW.com",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVJTYk9QWWFORjR2ZmlyVW1xQ0tBbDVRR0Y1UWlHanRlXy1Dc2JIZHYyU3ZRREFHT0hLTGhKaUgyZGE3TGVfaG11WG5PMlVzZDlJQ2xBYm4tblNNVE4wbmhEU3ZzNC1ZSDJnNzdwVkRleVQ0MW5RMkt6c3RvNnlXb2pIeEhnSXVBV0R3?oc=5",
+            "published_at": "2026-12-20T04:26:41.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -16261,22 +16261,22 @@
         "review_case_id": "case-srb-mxdcc5r8",
         "citations": [
           {
-            "title": "Destruction of Serbian explosives plant leaves U.S. and European military supply chains vulnerable - Fortune",
-            "source": "Fortune",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUtaUzZYaTEwUzF6V1ZndEJEUGRlU2JpTjZVamE3a3Jyc3RVNFFpaUEwMldONG16YVozRHVBWHJWSm5EZGdLblpSZEtUMHk5a0c5YW1KaFdHRC1iSjFaakpKWHBXbTUxMVk2TXZwaTRQV25oVVRmOFRXRHdIb0NQX3F4SWJRdmIwam9jN2VqajRabDFMTGdRUUFQZUxrZXh5SjdxM1pzSTd3N2FQQkZXNHFfQ0xEdGg2cDFFd0w3V0x6OUFtcW5BVmhIbXE4ZnR0d09ldFMzei0?oc=5",
-            "published_at": "2026-12-13T17:30:00.000Z"
+            "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The New York Times",
+            "source": "The New York Times",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+            "published_at": "2026-12-19T17:12:11.000Z"
           },
           {
-            "title": "What the Serbian Munitions Factory Explosion Reveals about the Fragility of Europe’s Arsenal - Modern War Institute -",
-            "source": "Modern War Institute -",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUTNyVXV4UlkzNjF4WkMwS2Juc1VieGh1ZlJKZm1lcGNMR2pDTUZGVjlDcTJZOXhwMmgyUGNFMEVZSjNER3U1UzJzQjh1dy1zdG15WWt5Z0JJZkROMDRqaVJtOUd4aElzV3NYcEtFbkRzenN4N1Z5cXRlc2xueURlNDdHeGVMTjNvMHhSTjZ5Und1T0wxSVlPeExvM3VNeHZWRk56SGxHVjJqR2FmWEhrV1Y5YVAxUWRWMWc?oc=5",
-            "published_at": "2026-12-14T17:33:04.000Z"
+            "title": "US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant - Radio Free Europe/Radio Liberty",
+            "source": "Radio Free Europe/Radio Liberty",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQXhldDBxZEVKOVBpVTVrcy1kNzFvQ0E1LXVidEhzUTlRWHlUbWlSVDM0SlVmQWhpU19YMk9LaDU5NzNDOGN3Sm1DRjhDWFdXQUVwQXdoelRpRWoxVWxlRGNGMGt3cjRuaUlieC1pN2xHTWl4aV82bGJnWUU4SlczNDRYV3RFenlOd1JBcmttWWZjdXB2ckE?oc=5",
+            "published_at": "2026-12-19T23:03:31.000Z"
           },
           {
-            "title": "Blasts at Serbian Arms Plant Kill 13, Injure More Than 1,700 - WSJ",
-            "source": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkRzYURQZGtTSGE3WXVKZGZvd3hJb0R5MGtxN0UwaklJQkQwVXVMWDJ5VW1JTWpvVEt3RVRnNjlZWThJcEZjR1MyUUdXY2FfTTAwX0dZUnBtZFFwVV9INFJKbng2TWJUMW8yQXcyWXltSWdZQjdpc291LVVHaHdmQkdQYWtmTzVvY3JYeG01aWhyS0NBYkJzcVZ5UllCZXRtZGdsdHgwZw?oc=5",
-            "published_at": "2026-12-12T14:34:00.000Z"
+            "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
+            "published_at": "2026-12-19T20:21:06.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -16536,22 +16536,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "UK downplays China’s suggestions of new military ties: What that means - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1EzZEpjVm5lZUlkSUZvVzRxNldscTFtb0dWbFlMSjBRV3BGQnpucExKbVZrQng3alFWNnFYaUZzMDlEaksxbHR1MFdGVWV1bUJyeWloY2VzMDRGN0U0VUpWdWlGeTlJMTJJMHR0M0ZaTm80TElFSGtTNzhwU3d5YWh3NXFERDJEUE5zc3VRQVZUdEpqSkNvZTFLRm5qekxtVHJHZDJhMVTSAa4BQVVfeXFMT3NUSWU3ZmVmc09UdzF4RmUwXzlWNFNXSnJrWGtNaVo5YnBjVEJRaFNnaGdZN1JNbVlHZmd2alA1aUFHeERHdzloZU81bmdRelRkTmphOVlrN3VpeUJtYXoyTTFpM1dwWjFUMHY0aE50WG1hbFZzdmN5b0ZHZVg4VV9XVGFVYXhaYThadjQwV29QM2hfcE5uZHBFQmR5S1N2QzJ3WU40WWJBZm9OWnR3?oc=5",
-            "published_at": "2026-12-12T14:01:19.000Z"
+            "title": "UNITED KINGDOM: OVER 4000 ARRESTED FOR PEACEFUL PROTEST (Seventh 77.25) - Amnesty International USA",
+            "source": "Amnesty International USA",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjMwcFpLYlR5bGhVZndqd2E1dUE5R3dJNXNjZFpvUEhoZ01ZcVUzeFl0VWVTNDFoVU1BVU44Nk5SQTVqTENTUHl5MzFzb0tIZDhkUDRKNHc5Q0d6Z1diMUJhOGFMSjYzd256dnlZWmFMQzF5TlVySTByTl9MZDdPblY0eGZfZVRhT2dmNFZBTHQxUzZ4aTJzY015dDMydw?oc=5",
+            "published_at": "2026-12-20T22:41:08.000Z"
           },
           {
-            "title": "Some UK defence capabilities will soon be at lowest point, military chief warns - BBC",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54ODcwMUZJV2VUeHUzZjRoN09COC1WN2Y1T3JFQW5Gc29FTndiN3VpV3NGV1A0Ul9zcHIyTUYtNUViOGM1aXZvbkRVQVphaERsYjIwTlJmd1dyYzQ?oc=5",
-            "published_at": "2026-12-14T19:37:42.000Z"
+            "title": "Ukraine's Ambassador To UK And Ex-Military Chief Zaluzhniy Submits Resignation - Radio Free Europe/Radio Liberty",
+            "source": "Radio Free Europe/Radio Liberty",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYjZHZVN6bkRNVHFqSkUzYldvQWhOWDJiaFRTaURwclJzYUxpQ0JXZUZ6eTRjcjBDd2ZLRWRkY2VnWTM0S21IMWRNNEg1dWhlWnBCYWZ0VVh2VU9STnVoeUx0YmxUb096WlFoQVlCcGVQTjJ4NTY3UENqQ3htWWl1MVo5QkVfNXBtZ0g0cEp30gGQAUFVX3lxTE9KS3kxcndKYVhFcmgzWlhnaTU2cm9IX0k5YmZzWFdvbW9CVlJXc0N1R284ZDdPRUpxeWJMMmV2VUY4WHVfT0NsVXB0WGJ3QnpfMjZCNWNMZmZ0VkJNd2VUaXdzcElIX0hBaWdGQWtEeGVzdHFyMGlKTDN4QWVvcjV1QkNqZ1p5UGlLVVNXSmZhTw?oc=5",
+            "published_at": "2026-12-18T23:16:37.000Z"
           },
           {
-            "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June - PBS",
-            "source": "PBS",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY05WaXA3YkJTQzNXOTZPempXb0JOUldqRVFBczd1QkRBVmJ6aFRlTm1VcU5xWVpNQXFxUGxUa2J5LUNrc2dHVVNWQXBlNnkyUWVHaXctWVJkSTBYSnkxN3R6MW9uNWYtaElZeHVEaldxWFR3VE9LbFBMNlhOX0FBb1RNaWd0c2xabG9BdnFXUGNSazJSdTJ2aUp6cndOa1BKU2I2Q3lEaFVySnFOWDBuVjE2UWd0MlRiR2c?oc=5",
-            "published_at": "2026-12-14T12:51:30.000Z"
+            "title": "UK Activists Set to Appeal Peaceful Protest Convictions - Human Rights Watch",
+            "source": "Human Rights Watch",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUGZ2ZXFDbzdvb0JBNm1VY0tpektIU09KazhBTmxxcFQyTURJVWljSjJDZ24xN2VQRFIwLUV4V0xFRUplbTdPeWh3YmE5dlV6SnBtWEdQcVBLRVZjSHdnUXlkVllJcjVfQ3Z3allmSEx0VGp3M0VNNi1JMEdSZHFTaVRxYmpReEd2RGl6bWdVamxsN2h4OUE?oc=5",
+            "published_at": "2026-12-17T19:05:28.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -16811,22 +16811,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "National Guard Prepares for Keris Strike 2027 with Malaysian, Australian Partners - PACOM (.mil)",
-            "source": "PACOM (.mil)",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS0JhVi01THdJZDJPOWM2SnktdnIwSEZneWg3VFpPUmV6MFE1UkVoa2szcnh5VGdVeThjajRNcUNuQzZYWF9FbVM1TGZpMmg1ODJFT1R6WFFvRXJMRnFlaWVrSHNJNUtxVDl1X3hOS3EtRlR4UHZ6eUJ1TTExRDJhUzNXRjJTUk0zSll3bG95SVVOUVFzS1ltNDI2Uk1TR1pCYVRUd3piczhUTmtpUDhKTGN6U1lodkN4bXZWbGp3R2phc3FMcVAtcDFxc3FWejN0NWVwdlNJMUNRRGZC?oc=5",
-            "published_at": "2026-12-14T22:58:12.000Z"
+            "title": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people - BBC",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1va3ExYTY5TTVQZEtZUWM1OHFlYmxXRlE4LWdydUZUaXQxa3RweTZXTktNZkJYckRZUFlWOUlWd2VRRkEwdWV4UjZFYkhwTlhsSUl6STJKdVVoSVE?oc=5",
+            "published_at": "2026-12-21T09:00:45.000Z"
+          },
+          {
+            "title": "Australia's ANZ escapes third 'strike' over executive pay - Reuters",
+            "source": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTHR5UW9KVlhycnJxMFFUc1VjNy1JNUtSWVJWQ0JyMmpDdlFNYVFGel9LX295ZE9mMHhyRVRHb3hkODVTN2tfMVV0dmpNaVNsZURNc1d1WFBTUFVkNHp5N2l0Z2VMMDJjMFdEM1dmWjZQZjRzN0JCVTRsTmw4LWNmY0NHZlJRWHlNU0hZTkR4ZkZjODl4Uzg1MzBvZEowd2FqMU43U3ZLcm9TMlE?oc=5",
+            "published_at": "2026-12-17T04:14:00.000Z"
           },
           {
             "title": "Ex-US Marine extradited from Australia in China pilots case - AFP.com",
             "source": "AFP.com",
             "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEbW5oaEs1TW1LLUxSY09VRUpRU0pvMlNsT1lRZGc1RXhUNUViUUpkSGN1OV90c0hwX0F4TFFDZmxkY3ZjNGNBRzJPNVZqbXFpcnpUMFJiZ0JwbVBDdUpaQ1BvYS1vZnRTN09zbk1yOHQ3OEJFUk50ZlpXVjdXakk?oc=5",
             "published_at": "2026-12-17T04:04:36.000Z"
-          },
-          {
-            "title": "Degrees of autonomy: Australia’s self-reliance within the alliance - Lowy Institute",
-            "source": "Lowy Institute",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2lwMzBqOUJObjB6dTVHeE1nOG1HTl9kSW5yVFF1MVRvYjZLTVNVT01UZGU0Q1dveDNRVVJYZGptbmJoREdGT0kwY1ktbEpQMHdyM2Fpcm4xX1ZzejR1MkN1VnRVLUROa2g3aGRldVdwaVdKeDk3cDl3bk55aFhyZWtleXVnR0MycVktX1R1SDBNR3VLZFNIdkhYcnBZNThZTmhvVUtqN1ZSaXgt?oc=5",
-            "published_at": "2026-12-15T11:32:34.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -17359,22 +17359,22 @@
         "review_case_id": "case-bol-mxkd6i2m",
         "citations": [
           {
-            "title": "Bolivian President Rodrigo Paz turns to the military against mounting class struggle - World Socialist Web Site",
-            "source": "World Socialist Web Site",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TS1NaeGN1N2hYWWdwY25JQk1sX04wV2pzd3Bya0gxdnZmZFQyOV8tR0d1OFVlN1l4NkQyTmJUQmRzWUViTExDeFhXZnhQT2FvUVcxQWhjWUdvTmRONVNDaExQUzM2cmY1?oc=5",
-            "published_at": "2026-12-14T01:56:19.000Z"
+            "title": "Bolivia’s prosperity proved fragile - Atlantic Council",
+            "source": "Atlantic Council",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYUg1cDk4TURwYnJvTV8yOEhURUt1UTdHZW94czBWbTlVcENVVk41eGxQLWJNTTV3dU83bFNiQVRiZGFsdFROMTlkTGJJTklyMzhxWDMtY29tNHdkNUJfRE9Yai1ieVFkR21OVERmRVlYNU9HODdvQ0czS0xEZjE3YlpzOEJlSDZSei0xbGphb1NoQkNfTTEyOGkwVnFaMnBrM3c?oc=5",
+            "published_at": "2026-12-18T18:03:51.000Z"
           },
           {
-            "title": "Bolivia Sends Troops and Armored Vehicles Into the Streets After Two Armed Attacks in 24 Hours - Latin Times",
-            "source": "Latin Times",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQenRZMUE1MThfSWRyQkotdHNnTlp3NkZ6Q2FrNng1T3paZVFjY3hXSFRwSmpxZ1VfaVk3Tm05UHEzeWxuQWFqbXA2Qy1hSDdjN3NLMloyNVV1STV4dkZFWEN5VnRxQTd4ekZQQUo2dTkxalRwME96QW5yM25jRkhwczlmV1JKUFFRUnpMSTBYOHZuMzZJb01XLTFXUFBQdHZYWVRVU29veVI0YmEyejAxZGln?oc=5",
-            "published_at": "2026-12-16T15:39:10.000Z"
+            "title": "Bolivia - Tin Mining, Andes, La Paz - Britannica",
+            "source": "Britannica",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6X0I2U0F1ZVR1NkdDM0hzX0NYRGZwZ2daSU9pdHBiNFVLbUdwLVFjejV3X3FiejdqN0l5Z2xfQWRYMy0wVTVIX3RRaGRpcUFjSXZuWTlVUmNtMnZ2Rl9ta2VpMzM3T3FpQXNXMl92bng?oc=5",
+            "published_at": "2026-12-16T08:00:00.000Z"
           },
           {
-            "title": "Miners protest in Peru and Bolivia: capitalist exploitation and the class struggle in South America - World Socialist Web Site",
+            "title": "Latin America’s strike wave and the record fortunes of the billionaires - World Socialist Web Site",
             "source": "World Socialist Web Site",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92Sl9iMTJJTjFTeWYzZk1HSTE4WmJFVVFKNVlHQXY5LTZUa3NXX3ZTOUliSHROWmVJOGN6Z3l4bktwcHlYLTFXRnA4Rm5qaWJna0dBZU1kRWJXdEtaS2JjY3Rhejk1ekht?oc=5",
-            "published_at": "2026-12-11T01:27:07.000Z"
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KMEtXb2ZZTjY4RlpNRnNsTHZSQnRvbzdvUDk2VHRFNkR1ZHplcHNiN1RUN3lrYjM3S29GVTRtNmJXWUZ4ZV90b09oX0tFMlZZcWd0OThfRkFmb1cxM0NaREw4UDJfTVhD?oc=5",
+            "published_at": "2026-12-16T04:22:38.000Z"
           }
         ],
         "marker-color": "#00e5ff",
@@ -17908,22 +17908,22 @@
         "review_case_id": null,
         "citations": [
           {
-            "title": "Thousands protest in Germany, days after the far right AfD's win in the state of Saxony-Anhalt - AP News",
-            "source": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWxDTTBXN0ZKdXU4ZWNLalZqeThpdkhxUjZ5bklvQjE5U2J1OUxIbVJmQmhfS3d0c05WN2h1ekNvRkU0WEJoWU5iVG1TUzRsZ3NZdnJmcWdXNElLdTdzYTV4d21QVXJfMndkQnlpRmMtcGdYd3lsUlB0Wmg1XzgwcXJkaUNGcG5KbWNuNW5n?oc=5",
-            "published_at": "2026-12-12T16:16:00.000Z"
-          },
-          {
             "title": "Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks - Defense News",
             "source": "Defense News",
             "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNc19rbDJwWnBLM0VBZEFqeWtDOUNWY3FmNXlRcXJDWnp0dGpzT3RHOElQUkJvS0pvTUd1OURoTlJqOEpUXzdxbE1NN1lfQ29fMjRyeG8zdzg3YVBPakhSX0lfTHc1dHVCOF9VNTBBcFhpMUUzWTNSX3d3b1FHcVF5c2dXZWhtRkh0Z2dlQ19DOVh5UnFLZUJuVHdhdnhNXzY5VUE1TVpUeEpzTmtjd3E5Z05XTE1WajczeHFIMDdnMmVzLUdrVFh5cjViYjhzVHpwbEliZ09kUFNITXptNEF5b1VaQ0t1dk00aXJQcw?oc=5",
             "published_at": "2026-12-17T13:00:30.000Z"
           },
           {
-            "title": "Tens of thousands rally against far-right AfD across Germany - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa0FCQlFnc2dDbEg3SVd0dElkN0g1TVRYaFJjNUZwZFFRVnItSGFTNlNsdGFqNnBJMTV1cEJuTjl5TkQ4blBaU0JweUR0TUk5N2ltRDdKd1pKU3lfdlZ1LWpKR00tM2I0THJCY2tNb09UclNwQzE5cXhqOVd5LWdwc0lsTjFjNUUtV1BGQ2xSazVUcWRneUxsbk9Sd1JXWVdBZjRzatIBqgFBVV95cUxNamxhcnUzaG5XVmJHdG9YdHl5dEhSOFNoeUZfblUxWk5Pa1hINTE5czBXYnVWMlpDdHBlNnVodWNtNkhYWHZkMEYzSWtBMDhfOWxYdUhScUxEeU1Jam5fWVBxV2lvWGhyUU9vWkpaWHFMOFo2RV9sSzFXdThnMmNqYm5wUncxNWpHU1l6dmVDODRVMjBWSjg1Nm52Z29rdmU0MkZPaHNxV2ZWdw?oc=5",
-            "published_at": "2026-12-12T23:03:01.000Z"
+            "title": "Why Germany Turned to Israel Over America for Its Military Buildup - Haaretz",
+            "source": "Haaretz",
+            "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQZ3dYUFJnTXlTWnBfWW5XT3d3eW9FZk1IY185alJnUGlnNlk5eUVQbGJaS3V2UnU2QmRqUHpVMGxqbEZhTEg3azR5VVRqTi1YSkQ2RGFpMWJ2ZmFqMWh6MkRXM09UOWRFRkg5b0NPUmN4ckNBdnNCbE9WOXdmay1YRU1EdnFFbUNpTHdlWDZ6cDU2aXROcEkzMmlVX0FFRTVsd3NnMWVIRWttZ2UzT1RSWG5JVTJyVEVPYU84NVJXamZVSDdoR1c4NjdjSVM3eGRDcFNuOUdzRnN2MGx5NVY1LU93d3ZkTlFxNGNCOGtTYTdVU1otZ1VwNjVwbko4Zkw0djhjZk1OSW9EVW5nZjc1UGt6S1dCWmJfcWRGN3NkZlg?oc=5",
+            "published_at": "2026-12-21T14:29:00.000Z"
+          },
+          {
+            "title": "Germany's compulsory military assessment could be skipped for €5 fine - Euronews.com",
+            "source": "Euronews.com",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1BVcFc4Q05aaDJjUGFsNjRvZ3lsSVhlbW83WlBYczZRRWxvWTVDVG9aMUFWU2pRQUMyQUZvaUNqTGNQWk5MTXRIV0NuSmNlR0V5dnZ2clZUN3lCb1hNZjBXSmE4VXN1SVV0T1VQS3FoRXA2VGN6djNTYjlRYjQyTHRTb0MwT1ZBb202NHRkRFNvV1R6RGdrYl9tRGFhZ1hZWW1NaXp6YUE4eXRnX3BrNWU3Z3dubzF0?oc=5",
+            "published_at": "2026-12-17T09:31:38.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -18731,22 +18731,22 @@
         "review_case_id": "case-grc-mxdbbz6d",
         "citations": [
           {
-            "title": "Greece Taxi Strike - WV News",
-            "source": "WV News",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3VqNXZuVHdCbnVQNUo5QlpDY0h6OFhEN05zNXdjQUxESjlDTHdHNmZRLWp1V1dhZDUyMzFEUWdrTDZ0SUh1QVA5SzRhRTVHOGRueURoamNLWUtXbTZ3QlROUUJIeVRVRHdkWmVpc2pwS2lBNk45RUhXVHlrdmdEVHlNOWpOM1dpTXdlQ0N5QzBVSmVFYmZBdWxscjNSZHE3b1B0ZUdzOA?oc=5",
-            "published_at": "2026-12-15T10:34:50.000Z"
-          },
-          {
-            "title": "Greece Budget Protest - The Herald Journal",
-            "source": "The Herald Journal",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd1J4SVRJcHVJVmVyR1R6OGFkay15dktfM0VOaHQ5c2M4Umx1eWRRMEZTdmxKeUlLMDh3Ukx2NkNaZzNISnpOYlBVWFA2YmZEYnl3WjJKR1JPVmZOSkZTNUJMdFlWWTQ5NDVVbWFoaVJLMGExR3d2VVhXczU1NUxJZEVQTUhhZ1hJYXFVaUxhbjE3WnlQbFFYaWowUnY5NzBlTmNzMzVXOGZBZw?oc=5",
-            "published_at": "2026-12-15T18:18:04.000Z"
-          },
-          {
             "title": "Greece Takes Its Rivalry with Turkey Into Space - Middle East Forum",
             "source": "Middle East Forum",
             "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSlNXU3p5UWxiMHJJV1ZwX1cxc2Jjb2U3enBubkthSzZ0OXRHZ2Yzb2paNFI5UVM2eDV0YWlqZVdvbFVoUGcyNnRGa0hSOEdybVMwUFJTeVhnY09QeEFxdFZoTDYzRkxSVWpmM01rTnRyV0N0Mk1sMlRaYVhvT2JXXzBFY20tOW85RExYQw?oc=5",
             "published_at": "2026-12-16T11:05:18.000Z"
+          },
+          {
+            "title": "Israel, Greece, and Cyprus deepen maritime partnerships amid tensions with Turkey - FDD's Long War Journal",
+            "source": "FDD's Long War Journal",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSnJydFpBUDN4dGhPVmxJdjdYWmFHU0h2X2pfQXNXeG9YUXlfUG1UX2tWU2ZPWXdOYnpkejI3SGY1U01UOWlpNnE2VXZIbjZDakJadm9vSjNLZ2JUQnpUZkZ5UV9XUzhwWFBQUm1VUy1FN0tPb01yVEdlQXh4SnRhYVBIMDJIVzY2YTBiamFfUEJlcTIxV1YtcW5BTC1WM0dIUHJLTVZaYUVPWGZRdjVaNTNwcEdFRy1sY1pMZ0JyVmZyZm9TRGd0dTJhOA?oc=5",
+            "published_at": "2026-12-15T19:44:06.000Z"
+          },
+          {
+            "title": "Greece Military Drone - chronicleonline.com",
+            "source": "chronicleonline.com",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWVQ4WkxUY2wyS1VhVndUekpDMFJrX013M2pJS0xwZm1PR1c4Vkh0YjdvVm14a2NWb0hWX3dUbm5COXhkeWlUR0NJb01PZm1WaFU3N2tYVGRDODNoOTFRQzNiQmdlaE16WUoxRmVBTHlfRXJWNDlzRkV2YWs0N01tOGVKTGQ2WktnUThxOTY5SXFuQy15RFFKRHUyUlhIZ3ZmUlBwcXJ2am5aNGI3QUhObXpB?oc=5",
+            "published_at": "2026-12-16T11:42:27.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -19005,22 +19005,22 @@
         "review_case_id": "case-ita-mxrkitcn",
         "citations": [
           {
-            "title": "Military procurement requests rise in Italy under Meloni, watchdog says - Reuters",
+            "title": "Italy's Conte plots return to power with opposition to Ukraine military aid - Reuters",
             "source": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMW10M3R2RGZ1dFYxNU1YWEFMbHdNZnVOY3VkMlc3b1RLcXZHNEZqUGdHVE5CRnRqRXB6SXg4MEZHeTZrZWROZWpFSzE2MDFvbnZ4Y2tqbG5kbTZWdnFQRWozNW01R0xZbzlTTGw5RUdSMnhDYXg5VjNSbTFIa25rNFNxcFFnZHBoRWhOaVg5Nk1zY1ItN3dTM3ZRMUt1MlZKR0xrYVZjMEJaM19Td3JZQUhEeWt5SWpNUHNEV0pVTmF6RjI4eV9KOXRn?oc=5",
-            "published_at": "2026-12-15T12:46:53.000Z"
-          },
-          {
-            "title": "Italian police fire water cannon as clashes erupt at Rome protest - Al Jazeera",
-            "source": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUkJfeld3Si0weWVHNzM1SHhFRWVZS19HTllZLWlicUNWSHdyOEZwLVVpdktETXJPOGQzZ3lmM0NKV3ZOVjJlSjQ3UFA2Z1FzVENOVHAycUR5clpUZ2xMdFhHZXoyRmgwVnR1VE92dTJCY1NIQzlpQng3SjBESkhudGpmQlhUWExLQkh2ajVjcThmejRGcGpwN2NISTZYQmdvZVF5bVhNLTh5aUHSAbABQVVfeXFMT2YzR3NvVmptd0pQYy10TjMwZ3V3NVowY2tYTVltbVFVQ3BBcHA5SHFlYmpuaXFodUVkaGtJM2dmMnQyM2tUcFVGV3lyZkVfWWVuZHFJNmp0TGtmMmc3RzZrREI1eXV2M1RGUzZnVl90QzlEWWlCU0stNkc4UXdOX3ZaS0o0Rldvd0pUU3VKbjdEYzdGUWJ3Z0RfYU45cVY3YkY2SEpHRldkWlpFeXQwNGQ?oc=5",
-            "published_at": "2026-12-12T21:10:25.000Z"
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOW54SEp6S1dUVWhKNkdHZm0xem45cEJzUVltVW1pbVFCcmN4WjBHYzhsSFhCYTJONDRJaHJUdlpEWUFUcWo5NzJFWjBQNW1IUzY0QXNiQmRVekUwOTZoYXRxcFRiNjF6T1Zfd1BDbXlMTlpfOVhVb0lCV0ZLbzBqWnAzdnBYcDlTZHNsVTFDellneFRua29IcGJVcGVDOW1aT1lQYk1zZ0RkcmRkQjlsem1sXzhmM3lD?oc=5",
+            "published_at": "2026-12-22T16:13:44.000Z"
           },
           {
             "title": "Italy’s Defense Minister Reveals What Is Holding Up Military Aid to Ukraine - UNITED24 Media",
             "source": "UNITED24 Media",
             "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWxXTGRhaDc3WDZJWkxSU213SE5jZm9DNTVaYjZMNlp2NVlha1hjOC1HOTJhVWEyVjU3UWhRUUxpYU1ZYUVyVFRfTkFhMHZhVWZXUjdLdXlvTm11dExzenJWNXBKbVpWbklHT3ZxRHVMd1RFM3hJdFlIOGhqLUp5eXJhRjZlbUJGSndjYUlNR1FlUWdiX0JyUTZ4TGVPRGEzWF9QM29KVGY1cjdyWjJfdGhB?oc=5",
             "published_at": "2026-12-16T14:01:15.000Z"
+          },
+          {
+            "title": "In Italy, a new generation of peace activists pushes back as European countries rearm - NPR",
+            "source": "NPR",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR3d0N0RwMlh6Q3JzNkF1cTZhNy0wMVM1c0JZcy1zdGEyUDFNdzRkdTZscjZNeTJmY0JWXzdPMkxaSVUzUGJFWldUVDdpMEFVSjBBcGhTZ0Q3MkRGbEVmaU9sdXJ3Ykgtb0JhOGs4N3pOdThNUmxRUGcwQWlTTW1yTHZaeVJyMUZCUm9TbWFkdktucW9YNk9BMWprdFhZUHNaUVQtQlZSenFTdUR5eGtiTVl3RS11emhiTTI4LXcydUhEN1E5ZEFBMw?oc=5",
+            "published_at": "2026-12-18T23:51:57.000Z"
           }
         ],
         "marker-color": "#ff9f1c",
@@ -20377,22 +20377,22 @@
         "review_case_id": "case-geo-mxru5wci",
         "citations": [
           {
-            "title": "Schedule - Georgia Military College Bulldogs (Milledgeville, GA) Basketball 26-27 - MaxPreps",
-            "source": "MaxPreps",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYzFDVDFocHlSM2I5VW5mUkpLN3BhUXhTcWtsTVgyd3VvME1zdVNwVnIwZ1F5Q3lhUmVYSkI1WDZWb3J0U25FZTFYd1VldzlzbU5sbjdkbm13NHJZNGpERWJpemcxUF9sdHFWd2tIUDNwVHNHc2xjajVTWXZ2TThHSWhCSnFzV0JGdnZMT1pEazBwVHdKbU12RTJzT3A?oc=5",
-            "published_at": "2026-12-12T20:52:20.000Z"
+            "title": "Inside a month-long hunger strike at a Georgia ICE detention center - Waging Nonviolence",
+            "source": "Waging Nonviolence",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeUNjNzREUkZ1QTh3dEVjSmxsc2hpUnNfMjE0bUxvWDVSZ090SXJYZ3hZUVM2b0lua0tvMVlDUzQ4WWVYRzVFUEd4bGh4b2g0NllIbk5TT1ZKcTNQSWtWd1IzUnBwY0F5U2RNRkJpNHZfa3FVSzhfcERCZ0JoaXJ1RHFldFBVeEVUc1dMdGxlZjZzQUNF?oc=5",
+            "published_at": "2026-12-18T20:59:18.000Z"
           },
           {
-            "title": "Georgian animal activists protest new legislation to control stray dogs - ABC News - Breaking News, Latest News and Videos",
-            "source": "ABC News - Breaking News, Latest News and Videos",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckRFQ0ZkZVZsbWFZLWdRYzFQYUZJUm0wakZLLUU1ejJkWEJvYUlrZlBnY3N2VWEyclgxUWFRLThyMHBYdVlzMm9NVGdqQUVjMnoxekxMQVpObWJ4eWxXTWRWUnM0NC15Z2FheWNMRVQtbExRN2pWVFdVdEhOLTVITmVoZ3h4b3ZJWnc1Qmtmclo3SlUxRjZMWDF6MFR1SkdTYXRGM2xBaDdBMkgtYmpHdzZVd0JNRjJV0gG-AUFVX3lxTE5vaWtjMVBBM1dTY1ZieXp4R0JVUG1sMktISnIzaWtBcWtfazR3UzM4Ymw0N3VMY3pwcHlFc3dsdlUydjlmNkpxeUFSSmV4czM0WUFuSFFfRGItVnp0WnA4STFnNWo0X3dyRHRmeEl5U2k0LU0wU0ZVZ0g1S0UzME5ObHhyWnZIR05BdDJxQUtfSzE2cklDV0Rrd2NXZ0xGUUlSdnRYenhZWS1qdVZqb19fTU1RY1hxUml3QWtDbFE?oc=5",
-            "published_at": "2026-12-11T16:49:54.000Z"
+            "title": "DW News. . Thousands rallied in Tbilisi to protest new legislation adopted by Georgia’s parliament that they fear will make it easier to euthanize stray dogs and restrict community care for the animal",
+            "source": "Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSlVkbTBoMkNwd3AwMXNZa0dtQjhDckhlZUJHVzNQcERRSzgwdVBXR3N5VWZ4djFSd09iVnlrUG5jejR1N09FX1hiblJYdnBNenJXYUJqOXBPUTR0aUMyWXp3WW1GcXpRM3g2OU41bTRqTjNjUGlYR1U4aW1Ib1JjY3h6YzRuM3BGMzhCNFdOOERJNm5UZ1o5TjVxZ2RwNkwxOGxLcFdBaFZWeF9EZl9jNl90a21FNmNxNHlsOUl2eWVPQ2tqSENWaGNYaGdqVGhLdEF5RlNhRWZVMzdCeUI2d3hB?oc=5",
+            "published_at": "2026-12-21T07:03:04.000Z"
           },
           {
-            "title": "Protest against Israel's new government leads to arrests - Georgia Public Broadcasting",
-            "source": "Georgia Public Broadcasting",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWTgyLVR2Wnh5dExGb0RxMU15ZVVnX05OMEh2dVh2Sy11SnN4X0p2MzBZRVVwN3NEUnJHU2RIZUtIUVl4dHRxUUtEMWJsYUlpZElpeldXWTJtRGxIZ0l4WlpTUV9jVUJZa1VmdzJaYTNrT0FxaXFqbFVNcy0xQ1BaR3pkUGZYaXZPb0lXM0JaVGlsUQ?oc=5",
-            "published_at": "2026-12-13T11:52:58.000Z"
+            "title": "How a Georgia military widow pushed for the right to remarry - The Atlanta Journal-Constitution",
+            "source": "The Atlanta Journal-Constitution",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQjZUUmRiLUN0LVpvM0I2eGlvTDJ2el9qUHZick1UcU8wN1ZVNFlGMHh6b1RkbTBHdF9YUXFxWmllazV1ZDVlUC04bGtjOEs5V1UwSG55dkdxRTd1alRqSDY0QnRSd1BQRThSVGVpRFZ2NFlJOGlmekdDU1JnYnU2cnRnRVkxYm5WM1YwMkVRX0x2d1dOOWp0Q1VpLW9Pa2s5?oc=5",
+            "published_at": "2026-12-21T10:00:00.000Z"
           }
         ],
         "marker-color": "#00e5ff",

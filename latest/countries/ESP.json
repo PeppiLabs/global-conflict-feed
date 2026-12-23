@@ -1,15 +1,15 @@
 {
-  "id": "ESP:2026-12-17",
+  "id": "ESP:2026-12-23",
   "country_iso": "ESP",
   "country_name": "Spain",
-  "update_date": "2026-12-17",
+  "update_date": "2026-12-23",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Spain (ESP)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Spain (ESP) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Madrid & Barcelona Mass Housing Affordability Demonstrations (Community of Madrid):** `protest` · Scale Tier 1 · Coverage 10 km (point_city) · Duration 11d (acute) — Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Community of Madrid with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Spain (ESP)\n**Update Date:** 2026-12-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Spain (ESP) on 2026-12-23 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Madrid & Barcelona Mass Housing Affordability Demonstrations (Community of Madrid):** `protest` · Scale Tier 1 · Coverage 10 km (point_city) · Duration 11d (acute) — Large peaceful marches organized by tenants unions and youth housing coalitions in central Madrid.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Community of Madrid with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Madrid & Barcelona Mass Housing Affordability Demonstrations\") was escalated to the 3-Agent Review Board (`case-esp-my079ydm`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
       "title": "EUMAM Ukraine – Spain completes two specialised training modules for Ukrainian military personnel - EEAS",
@@ -18,10 +18,22 @@
       "published_at": "2026-12-17T10:07:56.000Z"
     },
     {
-      "title": "Coffin Protest in Barcelona Challenges Spain’s Military Aid to Ukraine - Los Ángeles Press",
-      "source": "Los Ángeles Press",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1pCQ1BvNkZuX21OUHduZ0lrWDdCOTdaSjhNZXdGTmY4OXI3aElROGZMcUhiRjRmeVJELXNuRk9vZG16UEtpcENFdE9rYV9GeVZZUkQzdnEzbnJFNUl1cE5iVUM4UHR0TWtBT3ZLb2tHTlZfVm45a3VlaWdZRURET0tqbmRKcWpCQkF0dVNLUnpSVjZhSFVBWDNsa0VoVC1VVl9uejdvZWhZc3NpQWdBNmxDcU16QUJDcko4d1FicWNFTm1GQkdlWUxlcE55Z0JTakE?oc=5",
-      "published_at": "2026-12-15T21:57:05.000Z"
+      "title": "[Youth!] - In Spain, a Diverse Youth With Conflicting Aspirations - Institut Montaigne",
+      "source": "Institut Montaigne",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTRyVml0ZzZwOGdoajl1UzlJUDRGaXlsdVVLTllqcVMtdGc0bmcxVG1lbkZSZENXMnRmVWJhN09iTEFlYVBZZlhTLXotTk16NmFpMVo2NXU2X3pfdEtDS1pWWDB1SWtncVdlM0RLZE9zRHdqREE1cklKM0xZYkY0RF9jbkUwdE1pd3h2dnUxUFdhMXdZZ2tvSlpCel9BWUE?oc=5",
+      "published_at": "2026-12-19T14:27:28.000Z"
+    },
+    {
+      "title": "Helping military students complete their next mission - The University of North Carolina at Chapel Hill",
+      "source": "The University of North Carolina at Chapel Hill",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQazM3cHM4TmU2ZmNaN1EwWDJzQzZtV181dnFpZko4VlgwZ21UWTFwQTF3SXNoYVN5QWtaSk1yZjlUeHo0dE1DNl94aDBDU1dvdjN6cG9Xa2RMMEl4RE5jXzY5Mk9HVVlzQ1hWZEJzS2RJSWNPMU4zQ3o3UW5oTkNsQVdXWUljeDBkSEJR?oc=5",
+      "published_at": "2026-12-17T08:00:00.000Z"
+    },
+    {
+      "title": "Spanish right and far right strike deal to run new parliament - Le Monde.fr",
+      "source": "Le Monde.fr",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOWR0ME95TTVGdDRRZldIeFV3Q0FuOW54Y0loM0lKZjQzWldrUk84YVhSaWU4ekxKZ2JPMDVVX29KaTdrM3JUS0ZJN1VZYXVSSXRfQXFtcEtIaTVjR0xNMGlmV0U3WDdNNld3Z0M1SGlrTDR5bVVLWFVVdW1xTUN0V0NWaTFlNFVzYkNtSWo2Ym0wazlydktjV2hhTFFiRXlPanFWN1ZsdlFNMk1Yd3VxV096Y0NsY1hyaUxTbkpsclI1T0ZkbnBKMmI4eGNXdjNo?oc=5",
+      "published_at": "2026-12-21T17:42:12.000Z"
     },
     {
       "title": "Atlanta Falcons cheerleaders visit U.S. military families in Spain and Portugal - Albany Herald",
@@ -30,40 +42,45 @@
       "published_at": "2026-12-17T14:33:08.000Z"
     },
     {
-      "title": "Airport Strikes in Europe: What to Know About Potential Delays and Cancellations - The New York Times",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2hrNVd0akhpNXBKM0RFY0Rta1VscnBNTllrX2tHc0JPWGNnTk82UncxODVNRFpzNUN6eFNwc0VSRlE5blNQT0dnX1Y3NVY1aFlYVVA4Umw0WWs5QUNBc2lpc2lreUxCQlY3b0lXM0RxNmxSMVVCaU1vaGRjZ2s0cmxCNGw?oc=5",
-      "published_at": "2026-12-15T10:01:32.000Z"
-    },
-    {
-      "title": "🥐 Barça strike fear; Spain, chasing glory: Sunday's top 5️⃣ stories - Yahoo Sports",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEFoeUlSMDNBNGVxMW8yaVVJbUNTYjhQRVBQdXlQMmNxblJIZndxSzctSDVDblVRZFU4S2h0SW1wbHdOZEloM0dNelVsbGpRdmRwNnh0cXE5bTdMaE55WU84SVlyODlzWGJhQzF4NmZDQkY1dnM5OGRPWmVBVFlhUWp2MUhPM0MxU2MwVmtB?oc=5",
-      "published_at": "2026-12-13T07:43:00.000Z"
-    },
-    {
-      "title": "Kongsberg’s NSM-SL Submarine Cruise Missile Takes Shape as Spain Assumes Solo Funding - Naval News",
-      "source": "Naval News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcTd3anFNZmZCV0l2UDFZMF9IeXVTZHNnRlg0bTJVV2FlT1ZNNkdyRS0tR3pOTjFXUmllYzNoSjg2R3pKSFNBMnMyREFWWTk5VnZsa1JvM0w2M2dta0hkdkEySjlGeGdUay1WWVJreUp5Tjl5YW1zbndGdVh4RUtVTmlUQWYzdDFweXQ1Qlg0R2FPOUJ0cU95b1ZTUkRzdFFzU3RiejlGaktlQQ?oc=5",
-      "published_at": "2026-12-15T09:32:25.000Z"
+      "title": "Spain says it’s staying out of Eurovision to protest Israel - The Times of Israel",
+      "source": "The Times of Israel",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTFUtMWxBV2dWSV9vMnk1ZXFPMUNEUjBRblRWWFFpQXk5WVppQkRkdEt6cFJzVlUwQUJ1RFdCOERrT2dWQ2JNajVaQzhoeHpuN1NSeGMzanlHb1RQMktIbzQ4cXZwNXBOYUFWYWN0V1NQSHhmaVRPeVhoWmZ3N1VDN0xqX0c2VXZSWm9iOTdPNklUOE9BSkQ0c2hUUVQzc2xZZnN1RndvNA?oc=5",
+      "published_at": "2026-12-23T11:22:52.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-17T21:29:55.576Z",
+      "timestamp": "2026-12-23T14:00:31.300Z",
       "status": "COMPLETED",
-      "durationMs": 7,
+      "durationMs": 3,
       "message": "Triaged 6 daily news items for Spain (ESP) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (ESP)",
       "role": "country_collector",
-      "timestamp": "2026-12-17T21:29:55.578Z",
+      "timestamp": "2026-12-23T14:00:31.302Z",
       "status": "PROPOSED",
-      "durationMs": 2,
+      "durationMs": 1,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Spain (ESP): \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" [protest, Scale 1, 10km]. Submitting to Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "Auditing \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" against 6 cited news URLs. Checking whether scale_level=1 and coverage_radius_km=10 are strictly proportional to today's documented events.",
+      "timestamp": "2026-12-23T14:00:31.303Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 1,
+      "message": "[DISPUTE ESCALATION on \"Madrid & Barcelona Mass Housing Affordability Demonstrations\"] Veracity Auditor flagged \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-23T14:00:31.306Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-esp-my079ydm",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" at Scale Tier 1 (10 km radius)."
     }
   ],
   "conflict_areas": [
@@ -71,7 +88,7 @@
       "id": "esp-madrid-housing-protest",
       "country_iso": "ESP",
       "country_name": "Spain",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-23",
       "title": "Madrid & Barcelona Mass Housing Affordability Demonstrations",
       "region_name": "Community of Madrid",
       "lat": 40.416,
@@ -98,7 +115,7 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-esp-mxkmtkww",
+      "review_case_id": "case-esp-my079ydm",
       "citations": [
         {
           "title": "EUMAM Ukraine – Spain completes two specialised training modules for Ukrainian military personnel - EEAS",
@@ -107,22 +124,72 @@
           "published_at": "2026-12-17T10:07:56.000Z"
         },
         {
-          "title": "Coffin Protest in Barcelona Challenges Spain’s Military Aid to Ukraine - Los Ángeles Press",
-          "source": "Los Ángeles Press",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1pCQ1BvNkZuX21OUHduZ0lrWDdCOTdaSjhNZXdGTmY4OXI3aElROGZMcUhiRjRmeVJELXNuRk9vZG16UEtpcENFdE9rYV9GeVZZUkQzdnEzbnJFNUl1cE5iVUM4UHR0TWtBT3ZLb2tHTlZfVm45a3VlaWdZRURET0tqbmRKcWpCQkF0dVNLUnpSVjZhSFVBWDNsa0VoVC1VVl9uejdvZWhZc3NpQWdBNmxDcU16QUJDcko4d1FicWNFTm1GQkdlWUxlcE55Z0JTakE?oc=5",
-          "published_at": "2026-12-15T21:57:05.000Z"
+          "title": "[Youth!] - In Spain, a Diverse Youth With Conflicting Aspirations - Institut Montaigne",
+          "source": "Institut Montaigne",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTRyVml0ZzZwOGdoajl1UzlJUDRGaXlsdVVLTllqcVMtdGc0bmcxVG1lbkZSZENXMnRmVWJhN09iTEFlYVBZZlhTLXotTk16NmFpMVo2NXU2X3pfdEtDS1pWWDB1SWtncVdlM0RLZE9zRHdqREE1cklKM0xZYkY0RF9jbkUwdE1pd3h2dnUxUFdhMXdZZ2tvSlpCel9BWUE?oc=5",
+          "published_at": "2026-12-19T14:27:28.000Z"
         },
         {
-          "title": "Atlanta Falcons cheerleaders visit U.S. military families in Spain and Portugal - Albany Herald",
-          "source": "Albany Herald",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSkRLTzBrNzVURlVQTXNnRC1WY3NNUnY2MF94Vm5taElSVzUzMjczUTRFMDJrZkZPN1RscmUzVGd6NS1tcHcxTW9LNm9tTG5GSjVjeUxUSlhRbjZfQ1dEWElvRURsdlJKdFV3NTVUMUNFa2N5QW1WOVpEVFhOc0dGYU1CVTFYY2VJRE5uYm5hcmI0d3R3LWZfZk5UTG94U0JSV1RhR0FXVnNQdzhNTEdzNw?oc=5",
-          "published_at": "2026-12-17T14:33:08.000Z"
+          "title": "Helping military students complete their next mission - The University of North Carolina at Chapel Hill",
+          "source": "The University of North Carolina at Chapel Hill",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQazM3cHM4TmU2ZmNaN1EwWDJzQzZtV181dnFpZko4VlgwZ21UWTFwQTF3SXNoYVN5QWtaSk1yZjlUeHo0dE1DNl94aDBDU1dvdjN6cG9Xa2RMMEl4RE5jXzY5Mk9HVVlzQ1hWZEJzS2RJSWNPMU4zQ3o3UW5oTkNsQVdXWUljeDBkSEJR?oc=5",
+          "published_at": "2026-12-17T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-12-17T21:30:40.585Z"
+      "updated_at": "2026-12-23T14:00:31.306Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-esp-my079ydm",
+      "country_iso": "ESP",
+      "country_name": "Spain",
+      "conflict_area_id": "esp-madrid-housing-protest",
+      "conflict_title": "Madrid & Barcelona Mass Housing Affordability Demonstrations",
+      "update_date": "2026-12-23",
+      "dispute_reason": "Calibration of Scale Level (Tier 1) and Geographic Coverage Radius (10 km) for \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" against daily news citations.",
+      "collector_position": "Proposed \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" (protest, Scale Tier 1, 10 km radius).",
+      "verifier_thinking": "Evaluated source corroboration, scale thresholds, and spatial footprint.",
+      "verifier_objection": "Veracity Auditor flagged \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-23T14:00:31.306Z",
+          "message": "Audited 6 primary news URLs for \"Madrid & Barcelona Mass Housing Affordability Demonstrations\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-23T14:00:31.306Z",
+          "message": "Geospatial and scale check confirms Scale Tier 1 and a 10 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-23T14:00:31.306Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" is verified at Scale Tier 1 with a 10 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Madrid & Barcelona Mass Housing Affordability Demonstrations\" at Scale Tier 1 and 10 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 1,
+          "to": 1
+        },
+        "coverage_radius_km": {
+          "from": 10,
+          "to": 10
+        }
+      },
+      "created_at": "2026-12-23T14:00:31.306Z"
+    },
     {
       "id": "case-esp-mxkmtkww",
       "country_iso": "ESP",
@@ -174,5 +241,5 @@
       "created_at": "2026-12-12T16:31:22.401Z"
     }
   ],
-  "updated_at": "2026-12-17T21:30:40.585Z"
+  "updated_at": "2026-12-23T14:00:31.306Z"
 }

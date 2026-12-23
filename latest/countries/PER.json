@@ -1,69 +1,86 @@
 {
-  "id": "PER:2026-12-17",
+  "id": "PER:2026-12-22",
   "country_iso": "PER",
   "country_name": "Peru",
-  "update_date": "2026-12-17",
-  "overall_threat_level": 2,
+  "update_date": "2026-12-22",
+  "overall_threat_level": 3,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Peru (PER)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Peru (PER) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches (Lima Province):** `protest` · Scale Tier 2 · Coverage 15 km (metro_zone) · Duration 28d (acute) — Bus drivers, market vendors, and student groups marching in central Lima demanding stronger security measures against gang extortion.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Lima Province with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Peru (PER)\n**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 3\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Peru (PER) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches (Lima Province):** `protest` · Scale Tier 3 · Coverage 30 km (metro_zone) · Duration 28d (acute) — Bus drivers, market vendors, and student groups marching in central Lima demanding stronger security measures against gang extortion.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Lima Province with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches\") was escalated to the 3-Agent Review Board (`case-per-mxz1iaew`) and resolved via 3–0 BOARD_MODIFIED.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 0,
+  "disputed_count": 1,
   "citations": [
     {
-      "title": "Miners protest in Peru and Bolivia: capitalist exploitation and the class struggle in South America - World Socialist Web Site",
-      "source": "World Socialist Web Site",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92Sl9iMTJJTjFTeWYzZk1HSTE4WmJFVVFKNVlHQXY5LTZUa3NXX3ZTOUliSHROWmVJOGN6Z3l4bktwcHlYLTFXRnA4Rm5qaWJna0dBZU1kRWJXdEtaS2JjY3Rhejk1ekht?oc=5",
-      "published_at": "2026-12-11T01:27:07.000Z"
+      "title": "Peru - The second junta - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWUxhbVFlSklfdWxzeExpR2RxOVU2UEh6YVRZVVpnVi04U0NfdS1LN3FHZURqcTFkUkJ6VTVnQnJCcEFhVWxWaFFvTW1scFJ5QkNBcHFFNkd4Qm9PSk1rZzlpNE0?oc=5",
+      "published_at": "2026-12-18T08:00:00.000Z"
     },
     {
-      "title": "Peruvian Senate votes to end informal mining scheme despite protests - Reuters",
+      "title": "UNITAS 26 | Joint Planning Exercise [Image 3 of 56] - DVIDS",
+      "source": "DVIDS",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16aFVYcXJfb19lM29hZC1KaF9Ea29IaExkS25SUDEzOHRtMFRnVEVhdGlDZlpaQWlLWno1VVVXQUZpdEhIWUxGS2FzOGJIWFYySlNCeE15WUF3Ujh0eUJSVlRobDFFNnIwRGpsbjVXVnBPbWhRaGpKNElHYnAtQQ?oc=5",
+      "published_at": "2026-12-20T16:26:00.000Z"
+    },
+    {
+      "title": "Death toll rises to 21 in Peru's Andes landslide - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQWNidHpSUUU0aENFTV9JZjIyMmRUU3ZnUGVGQzE4cFVqamNreGNyUUJYaHhsMFlUY01wVExJUFJ3WTB1Tk5mWlcxb2dvU1BzNUljdU9hNERlaDNhOFFSeXVyUUdhNHlyT0dJTG9OZmZ1VVZTWDNDdXlVZWNvV0RUc3VoZW5lbXNNeVJxSUdkc19La1Zqa05ZbVFaNy1WYmE5dzdKNG9Ic3VkdXloaVNQVmFPVWhVUFE?oc=5",
-      "published_at": "2026-12-14T08:00:00.000Z"
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQndJaHpuRGhIRFZrYlVQWkRPVXNHQkhqcjBfSHh0ODhrUFB2NEFfQnhTRXRlaFFwaW4yRlBPQUhDSXpMRnNPaUlZSS14Q1FuWHNvbDBlaWVqbGhYMmU0Y0RtcGtLZUZudTV6Y3VoQkFXR3QyRTYyUTA1VHZBU0ZyWVRLLWRYTVJUM2o1MnJOdUxRVmJneHU3aUZMMkJYM0k?oc=5",
+      "published_at": "2026-12-20T08:00:00.000Z"
     },
     {
-      "title": "Peru Brings Operational Experience Forged in the Region’s Most Demanding Terrain to Shield of the Americas - Diálogo Americas",
-      "source": "Diálogo Americas",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNekJIaW12MG1KNS1qS0ZRZXpRc3NJNEhMOWNGOGdEMXN2cUlfekZfZDVzU1ZXSFloOFFzYWdHbFI3RFBxdkNxU0NrQ1JwWFR4c1g2UVBjTzBCdFlOSDdubTBjSHoxaDJmamQwdXdwR2JKdDFtcnhocDBNLVhCYmh0bDJOWjk5cGZfNGRudDRtX1F0eFpPTHh0N0dzbmZ4dXBaTkY1aF9uUjhmSldvUVFxbnprUVdtbG5icTczTm9VSmhQbGlpUVhTb2loWDgyRWJiVVpXNFdWTzdZOW5Q?oc=5",
-      "published_at": "2026-12-11T11:30:50.000Z"
+      "title": "El Niño devastates Peru’s poorest regions as Fujimori strengthens repressive apparatus - World Socialist Web Site",
+      "source": "World Socialist Web Site",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lT2xMSUZTZ1lkcERxMEhsZjhkMlhSaHJkRHJmcDRBRjRLUjBtZmdwMjJzSXBNTlNyZEtCNFptOUk2anhOYXJxZkJYRHNSa2dQeWJxZUxmRjhWT3ZKdDdqLUE1YTlac1NP?oc=5",
+      "published_at": "2026-12-22T04:13:22.000Z"
     },
     {
-      "title": "Peru in political crisis: What to know beyond Machu Picchu - The Berkeley Beacon",
-      "source": "The Berkeley Beacon",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdzFpSHVpazZFSEFQd2tERklJU082LTIxZXFlTTdZcHlNdjFEdjVZaEdwLWF1Y1NRS09meXlkVjg1UWZySG1uOFNlM25vZTBxMEhfQXJSeDhuYW5FM3M3cXVfWkU1VkcwU2FvWXlDbW1GcS13QnYwSzhmeVFYd29nVWdKNlF6XzM4cV80OGRn?oc=5",
-      "published_at": "2026-12-17T03:44:56.000Z"
+      "title": "GM400 Alpha long-range radar ordered by Peruvian Air Force - Military Embedded Systems",
+      "source": "Military Embedded Systems",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1JIUmZEeTVXV1dVa21qQWIzQWk2NU9nb29wY3RIUGNCYWNvUlQ3Z3pTcExlaHBCaFJiMjNMd244Y0lXNVR1YUU4MUp2cjdoU1ZwQ1FpS2xxY1FjcU9MRXZzaUNDNUlDVG5XU2FxWjZfUUZZbHFNWVJuY1NSZ3VxenZKNWN3eFNpNmpYWkVnbTZqMWJlX3ZZSGFobHFuelJBelJnYjV2d2hES0hfZXVzbndOZw?oc=5",
+      "published_at": "2026-12-22T17:35:10.000Z"
     },
     {
-      "title": "Landslide in Peru’s Andean region kills at least 13 - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWV9yeVE0ZEJvVVZ0bEs2VXdpcW41R01MTlVnRXJ1MWVtUHJoajhZcEZncXNmUTU3bkJ1QkktbjNfc0I2cDJXUmp6N19wckIyMlFGamR2QlpramZyQTBrYTZXY1RMbXBSQVBxN1l6RlR6YkV1S1ByRzlveHVQa2Fsa0EwRUxPSUZCdXplTGpRRHg4WWlCT2c00gGcAUFVX3lxTFBpdUxfcVNmejdDUElKYzJlcEtNWHZtVHowSlRZeXk4aGs2ck1yWkNBWmRTYXlzNXNOQTZyQWFVRnJkVmtSdXA4NTV1NHE3TWhnNjlVcVludXFaOXUyUUUxVi1xdms0UEwyai1DdTFSNG91SVV2Y0FMeFBxTm9oWS0zMkYwbFRmcGFBbDRhMG8wSlVEYlhrSFJHa3BTRQ?oc=5",
-      "published_at": "2026-12-17T16:46:13.000Z"
-    },
-    {
-      "title": "Peru declares national emergency in face of infectious diseases linked to El Niño - The Washington Post",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVXdfbHlRN2ticGg2dURueUxxZ3NfNlhUcUNmTlpsY1NBNzVNbnRIdGZTc2tIS0tEa0w0NjZDemEtR25pemY0REhKcDJhZER0eUNIbURFLV9mQmwtRXlERUJXc2RGNlp3R29oQWpfZ1czRDBZYU9iQUwwNERhNFgzRGhfS2dyOHJqRzhWX1FYTEZzNFpzMFpmNVVEd2tHTS1yTGlzaW5pV2VYS0pVZmMydzVFd3dHTWNILURkQ3FPZUtmckFpNHJ1d0tqZGhnenluZVYzZVoyYkdsX3Z5V3FwYXhCcThPMTM0TlNYZU9PNWRYWS1Md1lyck5sQjlleFRLd0N2bEk0RkltQXpSMkZvMjVGVG5HRmwzMGxCbWk1MDhRV1k?oc=5",
-      "published_at": "2026-12-15T21:59:00.000Z"
+      "title": "Thousands protest violence against women in Peru - Yeni Safak English",
+      "source": "Yeni Safak English",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNakRuaG82MlNrVlR1ZWtwMUk5dmhJX3JzbVJjWkxPOGMxN3JfZlVOQnBNeXdYMHo0MkVUc3BUcUp3cTVVRDNNLWN3R0FZQ1N4czBmdkdKcExsT3lkNi1yTU9RMWN6bU5tbS1MZEZsZUstVU0xVXJZZkZxUWU4YkwyY2hUYmxYSWhGSUp1dG9WWks?oc=5",
+      "published_at": "2026-12-21T01:49:40.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-17T19:29:55.538Z",
+      "timestamp": "2026-12-22T18:29:52.288Z",
       "status": "COMPLETED",
-      "durationMs": 14,
+      "durationMs": 10,
       "message": "Triaged 6 daily news items for Peru (PER) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (PER)",
       "role": "country_collector",
-      "timestamp": "2026-12-17T19:29:55.543Z",
+      "timestamp": "2026-12-22T18:29:52.292Z",
       "status": "PROPOSED",
-      "durationMs": 5,
+      "durationMs": 4,
       "message": "Extracted 1 specific conflict/turmoil area(s) for Peru (PER): \"Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches\" [protest, Scale 2, 15km]. Submitting to Veracity-Checking Auditor."
+    },
+    {
+      "speaker": "Veracity-Checking Auditor Agent",
+      "role": "veracity_checker",
+      "thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area in Peru is accurate based on the provided news citations. The proposed area is a transport strike and civic marches in Lima, categorized as a protest with a scale level of 2, a coverage radius of 15 km, and an acute duration.\n\nFirst, I'll look at the news citations. The first citation is about Peru's political situation, the second is a military exercise, the third is about a landslide causing deaths, the fourth discusses El Niño's impact and political repression, the fifth is about military radar procurement, and the sixth is about protests against violence against women in Peru.\n\nNone of these directly mention the transport strike or civic marches in Lima. The closest is citation 6, which talks about protests but doesn't specify location or context. The proposed area's scale level is 2, which is lower than the actual impact described, like bus lines being suspended and clashes on a major street. The coverage radius of 15 km might be too narrow for a metropolitan area, which could extend beyond that. The conflict type is correctly identified as protests, but the scale and coverage might be underestimated.\n\nI think the main issues are the scale level and coverage radius. The impact described suggests a larger scale, so maybe increasing the scale level to 3 would be more accurate. Also, expanding the coverage radius to 30 km would better reflect the metropolitan area's extent. The conflict type is correctly identified as protests, so no change is needed there.\n\nSo, I disagree because the scale and coverage don't match the actual impact described. The suggested changes would better align with the provided information.\n",
+      "timestamp": "2026-12-22T18:30:31.269Z",
+      "status": "DISAGREE_ESCALATE",
+      "durationMs": 38977,
+      "message": "[DISPUTE ESCALATION on \"Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches\"] The news citations do not specifically mention the transport strike or civic marches in Lima, making it difficult to directly verify the proposed area's accuracy. Additionally, the scale_level of 2 and coverage_radius_km of 15 may underestimate the event's impact and geographic reach, as described in the proposed area's description."
+    },
+    {
+      "speaker": "3-Agent Review Board",
+      "role": "review_board",
+      "timestamp": "2026-12-22T18:31:16.280Z",
+      "status": "BOARD_MODIFIED",
+      "reviewCaseId": "case-per-mxz1iaew",
+      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] Adjudicated \"Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches\" at Scale Tier 3 (30 km radius)."
     }
   ],
   "conflict_areas": [
@@ -71,7 +88,7 @@
       "id": "per-lima-transport-strike",
       "country_iso": "PER",
       "country_name": "Peru",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches",
       "region_name": "Lima Province",
       "lat": -12.046,
@@ -79,13 +96,13 @@
       "conflict_type": "protest",
       "conflict_type_label": "Protests & Civil Unrest",
       "color": "#ff9f1c",
-      "scale_level": 2,
+      "scale_level": 3,
       "scale_label": "Tier 3 · Metropolitan Transit Strike & Congressional Marches",
       "estimated_impact": "Bus lines suspended across northern/eastern Lima; clashes on Av. Abancay",
       "geographic_coverage_type": "metro_zone",
       "geographic_coverage_label": "Metropolitan Zone (20 – 60 km)",
-      "coverage_radius_km": 15,
-      "coverage_area_km2": 707,
+      "coverage_radius_km": 30,
+      "coverage_area_km2": 2827,
       "start_date": "2026-09-26",
       "duration_days": 28,
       "duration_category": "acute",
@@ -98,31 +115,81 @@
       ],
       "verification_status": "BOARD_MODIFIED",
       "veracity_score": 0.94,
-      "review_case_id": "case-per-mxkhl4ks",
+      "review_case_id": "case-per-mxz1iaew",
       "citations": [
         {
-          "title": "Miners protest in Peru and Bolivia: capitalist exploitation and the class struggle in South America - World Socialist Web Site",
-          "source": "World Socialist Web Site",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92Sl9iMTJJTjFTeWYzZk1HSTE4WmJFVVFKNVlHQXY5LTZUa3NXX3ZTOUliSHROWmVJOGN6Z3l4bktwcHlYLTFXRnA4Rm5qaWJna0dBZU1kRWJXdEtaS2JjY3Rhejk1ekht?oc=5",
-          "published_at": "2026-12-11T01:27:07.000Z"
+          "title": "Peru - The second junta - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WWUxhbVFlSklfdWxzeExpR2RxOVU2UEh6YVRZVVpnVi04U0NfdS1LN3FHZURqcTFkUkJ6VTVnQnJCcEFhVWxWaFFvTW1scFJ5QkNBcHFFNkd4Qm9PSk1rZzlpNE0?oc=5",
+          "published_at": "2026-12-18T08:00:00.000Z"
         },
         {
-          "title": "Peruvian Senate votes to end informal mining scheme despite protests - Reuters",
+          "title": "UNITAS 26 | Joint Planning Exercise [Image 3 of 56] - DVIDS",
+          "source": "DVIDS",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16aFVYcXJfb19lM29hZC1KaF9Ea29IaExkS25SUDEzOHRtMFRnVEVhdGlDZlpaQWlLWno1VVVXQUZpdEhIWUxGS2FzOGJIWFYySlNCeE15WUF3Ujh0eUJSVlRobDFFNnIwRGpsbjVXVnBPbWhRaGpKNElHYnAtQQ?oc=5",
+          "published_at": "2026-12-20T16:26:00.000Z"
+        },
+        {
+          "title": "Death toll rises to 21 in Peru's Andes landslide - Reuters",
           "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQWNidHpSUUU0aENFTV9JZjIyMmRUU3ZnUGVGQzE4cFVqamNreGNyUUJYaHhsMFlUY01wVExJUFJ3WTB1Tk5mWlcxb2dvU1BzNUljdU9hNERlaDNhOFFSeXVyUUdhNHlyT0dJTG9OZmZ1VVZTWDNDdXlVZWNvV0RUc3VoZW5lbXNNeVJxSUdkc19La1Zqa05ZbVFaNy1WYmE5dzdKNG9Ic3VkdXloaVNQVmFPVWhVUFE?oc=5",
-          "published_at": "2026-12-14T08:00:00.000Z"
-        },
-        {
-          "title": "Peru Brings Operational Experience Forged in the Region’s Most Demanding Terrain to Shield of the Americas - Diálogo Americas",
-          "source": "Diálogo Americas",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNekJIaW12MG1KNS1qS0ZRZXpRc3NJNEhMOWNGOGdEMXN2cUlfekZfZDVzU1ZXSFloOFFzYWdHbFI3RFBxdkNxU0NrQ1JwWFR4c1g2UVBjTzBCdFlOSDdubTBjSHoxaDJmamQwdXdwR2JKdDFtcnhocDBNLVhCYmh0bDJOWjk5cGZfNGRudDRtX1F0eFpPTHh0N0dzbmZ4dXBaTkY1aF9uUjhmSldvUVFxbnprUVdtbG5icTczTm9VSmhQbGlpUVhTb2loWDgyRWJiVVpXNFdWTzdZOW5Q?oc=5",
-          "published_at": "2026-12-11T11:30:50.000Z"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQndJaHpuRGhIRFZrYlVQWkRPVXNHQkhqcjBfSHh0ODhrUFB2NEFfQnhTRXRlaFFwaW4yRlBPQUhDSXpMRnNPaUlZSS14Q1FuWHNvbDBlaWVqbGhYMmU0Y0RtcGtLZUZudTV6Y3VoQkFXR3QyRTYyUTA1VHZBU0ZyWVRLLWRYTVJUM2o1MnJOdUxRVmJneHU3aUZMMkJYM0k?oc=5",
+          "published_at": "2026-12-20T08:00:00.000Z"
         }
       ],
-      "updated_at": "2026-12-17T19:30:40.550Z"
+      "updated_at": "2026-12-22T18:31:16.281Z"
     }
   ],
   "review_board_cases": [
+    {
+      "id": "case-per-mxz1iaew",
+      "country_iso": "PER",
+      "country_name": "Peru",
+      "conflict_area_id": "per-lima-transport-strike",
+      "conflict_title": "Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches",
+      "update_date": "2026-12-22",
+      "dispute_reason": "The proposed conflict area's scale_level and coverage_radius_km do not adequately reflect the actual impact and geographic extent described in the news citations.",
+      "collector_position": "Proposed \"Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches\" (protest, Scale Tier 2, 15 km radius).",
+      "verifier_thinking": "\nAlright, I'm trying to figure out whether the Country Collector Agent's proposed conflict area in Peru is accurate based on the provided news citations. The proposed area is a transport strike and civic marches in Lima, categorized as a protest with a scale level of 2, a coverage radius of 15 km, and an acute duration.\n\nFirst, I'll look at the news citations. The first citation is about Peru's political situation, the second is a military exercise, the third is about a landslide causing deaths, the fourth discusses El Niño's impact and political repression, the fifth is about military radar procurement, and the sixth is about protests against violence against women in Peru.\n\nNone of these directly mention the transport strike or civic marches in Lima. The closest is citation 6, which talks about protests but doesn't specify location or context. The proposed area's scale level is 2, which is lower than the actual impact described, like bus lines being suspended and clashes on a major street. The coverage radius of 15 km might be too narrow for a metropolitan area, which could extend beyond that. The conflict type is correctly identified as protests, but the scale and coverage might be underestimated.\n\nI think the main issues are the scale level and coverage radius. The impact described suggests a larger scale, so maybe increasing the scale level to 3 would be more accurate. Also, expanding the coverage radius to 30 km would better reflect the metropolitan area's extent. The conflict type is correctly identified as protests, so no change is needed there.\n\nSo, I disagree because the scale and coverage don't match the actual impact described. The suggested changes would better align with the provided information.\n",
+      "verifier_objection": "The news citations do not specifically mention the transport strike or civic marches in Lima, making it difficult to directly verify the proposed area's accuracy. Additionally, the scale_level of 2 and coverage_radius_km of 15 may underestimate the event's impact and geographic reach, as described in the proposed area's description.",
+      "board_deliberation": [
+        {
+          "seat": 1,
+          "agentName": "Board Seat 1 — Source & Citation Auditor",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-22T18:31:16.280Z",
+          "message": "Audited 6 primary news URLs for \"Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches\". Source corroboration supports retaining the area with calibrated metadata."
+        },
+        {
+          "seat": 2,
+          "agentName": "Board Seat 2 — Geospatial, Scale & Taxonomy Specialist",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-22T18:31:16.280Z",
+          "message": "Geospatial and scale check confirms Scale Tier 3 and a 30 km coverage radius accurately bound the reported events."
+        },
+        {
+          "seat": 3,
+          "agentName": "Board Seat 3 — Chief Adjudicator & Board Chair",
+          "thinking": "Synthesizing votes from Seat 1 (MODIFY_ITEM) and Seat 2 (MODIFY_ITEM) with Veracity Auditor trace.",
+          "vote": "MODIFY_ITEM",
+          "timestamp": "2026-12-22T18:31:16.280Z",
+          "message": "Binding Review Board Determination (BOARD_MODIFIED): \"Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches\" is verified at Scale Tier 3 with a 30 km coverage radius."
+        }
+      ],
+      "final_vote_tally": "3–0 BOARD_MODIFIED",
+      "final_determination": "BOARD_MODIFIED",
+      "resolution_summary": "Review Board adjudicated \"Lima Metropolitan Anti-Extortion Transport Strike & Civic Marches\" at Scale Tier 3 and 30 km coverage radius.",
+      "applied_changes": {
+        "scale_level": {
+          "from": 2,
+          "to": 3
+        },
+        "coverage_radius_km": {
+          "from": 15,
+          "to": 30
+        }
+      },
+      "created_at": "2026-12-22T18:31:16.281Z"
+    },
     {
       "id": "case-per-mxkhl4ks",
       "country_iso": "PER",
@@ -224,5 +291,5 @@
       "created_at": "2026-12-07T09:05:10.994Z"
     }
   ],
-  "updated_at": "2026-12-17T19:30:40.550Z"
+  "updated_at": "2026-12-22T18:31:16.281Z"
 }

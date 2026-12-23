@@ -1,86 +1,69 @@
 {
-  "id": "SOM:2026-12-17",
+  "id": "SOM:2026-12-22",
   "country_iso": "SOM",
   "country_name": "Somalia",
-  "update_date": "2026-12-17",
+  "update_date": "2026-12-22",
   "overall_threat_level": 2,
   "dominant_type": "insurgency",
   "dominant_type_label": "Insurgency / Militia / Terror",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Somalia (SOM)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Somalia (SOM) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor (Hirshabelle & South West States):** `insurgency` · Scale Tier 2 · Coverage 40 km (provincial_corridor) · Duration 1525d (entrenched) — Sustained ground offensives and precision airstrikes targeting Al-Shabaab strongholds along the Shabelle river valley.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Hirshabelle & South West States with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. 1 item (\"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\") was escalated to the 3-Agent Review Board (`case-som-mxrmonsl`) and resolved via 3–0 BOARD_MODIFIED.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Somalia (SOM)\n**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2\n\n### 1. Executive Situational Overview\nDaily multi-agent news scan for Somalia (SOM) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor (Hirshabelle & South West States):** `insurgency` · Scale Tier 2 · Coverage 40 km (provincial_corridor) · Duration 1525d (entrenched) — Sustained ground offensives and precision airstrikes targeting Al-Shabaab strongholds along the Shabelle river valley.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nOngoing security monitoring across Hirshabelle & South West States with multi-agent veracity verification and citation tracking.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. All conflict areas achieved direct consensus between the Country Collector and Veracity Auditor.",
   "active_conflict_count": 1,
   "verified_count": 1,
-  "disputed_count": 1,
+  "disputed_count": 0,
   "citations": [
     {
-      "title": "Secretary-General Offers Condolences to the Federal Republic of Somalia Following Military Plane Crash - Organisation of Islamic Cooperation — OIC",
-      "source": "Organisation of Islamic Cooperation — OIC",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2aUZrYW5RcUprVDA1WWpEeF9qdVQ0VnRxNzdmVDQ5VzFyODR6Z3E4ejVNSmxrY19Wd2dpMjl1ZlAwaU91ZW5xdVYzSWY?oc=5",
-      "published_at": "2026-12-11T08:00:00.000Z"
+      "title": "Conflict to Climate Change for Africa’s Most Vulnerable - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1lsZkc2elVhZ0NXUHM2XzhzU2RkUDBnS3ItZk5qY2tPeTdUYnNjUkIzT3dQcmZyZFlPSlk5ZUZRc1JUZ1RNT0tvWWlzS1VCOTI5VmdtMjlRYTgyNkdFQ2RkNnkyUFYzd3BRU3FLTm9sZl9iZVgtZ21nWGNDTzhva09oRU42Q3NwRDNWcHdSVDhiME9ZcjFxOE9Ra2xNRnNoVFFEdWxfX1ZtYWxWYjUzM2ZiNjZ6WXNac01vb0YtUlAyYjVnUkE?oc=5",
+      "published_at": "2026-12-18T13:00:21.000Z"
     },
     {
-      "title": "Somali army helicopter crash kills all 13 on board - Al Jazeera",
+      "title": "Rubio clears way to deport Somali refugees without permanent residence - Al Jazeera",
       "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXRLMk9XcU83eUk4RG1uUHlvbDNWcjEwWHlHVWhNMHBGMm00MWJmZm0xLXY2M3luT3hlMGFhYzZWRWtiajUtY0ttMGFpekNPTUMwSmdvN0NFdW5BRzdPUG9LcmtQNk1UT3hOMjl1emZLM1JoWmRDM0FUcFEtRjhyT3dkUTE5RWk1OGEw0gGQAUFVX3lxTE5neV9nT2lfZzdkV193b0VsUVhZX2xBSnJkWGI5NjJDNko4YjhTSFJCNTlRbkQ4NDNqQ2xTQ2wwMU9WaDNwVVpUZGZwb3FYa0RRdE9qdlpTUWV6MXJLOHV5SG9uYkRTWlRvZjFyajB5LXF4Vzlaa2czNjU4eFBqLWI5ejE5d2hiTUE0N21sQ19iVg?oc=5",
-      "published_at": "2026-12-12T15:40:04.000Z"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0FHZmQ3UjQ5ZnUwcXZkSmM1MUY0eFR5LXR2UXRfdzNSTW5YbUlOMlVFbW5MUzVmMkhxTTBKRFd5aDJfZ0ZtVFRGQUpFM0g2LXFoNUl3eW81T1NyZ0pmanhfd181aVlMcXZEbVpGQ2FSZEoyX2Q2ejFaRHJ6YVpKVnJidk9ySXhDTzlYQzRsRWlfaXZNUXIyTmNHNVEwVnQzYTM5R3oxOWliNFNPRUtjX1RB0gG3AUFVX3lxTE14cmowU09HeVFoOTBfRkJRZXZGelVrUXFWNFUyX0F1UWoyV2VZU2ZHU0VtY3NNNjNEYmhNZEJ0Y2xvVE1mbmczclA1ZEVmUFpFV1NfZ3dtU3Vsc0RXYnEtMm1UUTlYZnh0VEs2dlBfWWtQc1czc1c0NVdsMm9oejc0ckxKa1ZMM0ZncExEa3ltYTY1RnJ0ZFJGVG9yZ2VMNWpwM0NDbzFrREtKSXBCbzhMVnJONjJmUQ?oc=5",
+      "published_at": "2026-12-19T05:05:13.000Z"
     },
     {
-      "title": "Fighters loyal to former state president take control of the Somali city of Baidoa - AP News",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd0RQQ0lnZGFuNmxMaWVNWUNWNS0zVWxtLXZQaTYxX05yaHNwSW55M2xoanVQajM5SmpjNGpaQWUyZTBhaDhtMTZDTS1PZ2tKdkdiU1AtYktMLWp0ZlM4X1JJdTRQVDBWQmc2MUNnWmRRRURtN1hjWU5BT254ME1kY21tMFlXR1IwOVE?oc=5",
-      "published_at": "2026-12-13T19:59:30.000Z"
+      "title": "Somalia warns of foreign-backed plot to undermine military, national security - Türkiye Today",
+      "source": "Türkiye Today",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0pXcEhpSTRPOVVISEVUT2NBc0ROOC16bmVtX24wMGpHVDdoX1ViWTJmRGEzbGY4dXhSeHcxZWxEbGhuWDVtdWdPMXprNzBaV0Y1TjlnZmpia3c3U2lURFVYaXN5NUs1aV83LWpKVGwtLUFyVEF0MFZ5TGhqUGdMWHhjTHpXZlVDRGMwN2M4UmR1Z2lvNVVjVTJEQ3ZDY2RTU3A4TVNLU3ZRdDFzUGV5cU1Wc1Jjc2Q1ZTVUdlJkcW0?oc=5",
+      "published_at": "2026-12-21T06:41:15.000Z"
     },
     {
-      "title": "Somalia Protection Analysis Update December 2026 - Climate and conflict shocks drive protection risks across the country - ReliefWeb",
-      "source": "ReliefWeb",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRzYtRlhBUkxBTDR3QXF0d3E5X3FlYXRlb0ZJOWw3bTVzeTNlUFJxdmlGYk00ZXlZdmtLSXpMaWs5RjZtN2lsVE5BRmhLZGxnTG9PRVJJYUNheXJULVNfUVgwQmItWVI3OHdETGZ1TUpZMTdNZ0k3WXh6dW44dkR4M0FZbmlkNFVNb2R5TDZqeUctclFfbFFUeEdHQ1VuRlJ4MFdwTTBZdmpMUzhTZlBDNWxvYVVndmVMSXRmNzkyZEhaU1dBMjUyMFlVRUk0SE5PRkp0U25Vc0JSNGNtYlpVenFmaDE1Zw?oc=5",
-      "published_at": "2026-12-11T11:33:07.000Z"
+      "title": "The Limits of Türkiye's Somalia Ambition - orfonline.org",
+      "source": "orfonline.org",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmhCWFRHWTU4bVBsbXh3SkpEZzdxb0ZqUll6T1Rad0dmR3Z6SzctR1Z0RUpLSm1EWmp5Vl9iQ0dlWXRYSFBHNE9ibzRHWGpQX3N4SE1FV1Y5bWhxQU5nb0VadjRPZUxIM3ltRDZBRkRMeWV2bUVaQTJ3TTNaYzhGLS1uZk5pZw?oc=5",
+      "published_at": "2026-12-22T10:21:21.000Z"
     },
     {
-      "title": "Türkiye extends condolences to Somalia over deadly military helicopter crash - TRT Afrika",
-      "source": "TRT Afrika",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tcl80Q1hBd29yS0NiSzNyWXJWOEhzNnV2di13VEVGbjF4eVJkUDIySlZlRUs0dFJIX1B5cTZaQll1ZVZRd3Blc3pSdHdjbWxYRUp4dHVQYWVIUQ?oc=5",
-      "published_at": "2026-12-15T13:15:05.000Z"
+      "title": "Türkiye dismisses claims of strike on Somali forces as 'baseless' - TRT World",
+      "source": "TRT World",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zSmhyMDlRaDNhMktOOUJaY29kajdjWXdYcU9pMS1aR1pEa1J3WVBtRnZhWEotV3JmODJkcm9GRmdMb1pndlAtcUlxTHdidnNkSHJoYXJXeXk?oc=5",
+      "published_at": "2026-12-20T18:54:08.000Z"
     },
     {
-      "title": "Somali military helicopter crash kills all 13 aboard near Baidoa - The Washington Post",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNmQ0VUFPMjVQRDFxWF9QQWJENVl6azRya3h4VU82QVNPNjk0aUtLbmQ2RDdfTmFMTEVmN0VURG5KYjlJSWJEeWdmOXpfZmZvMkw2NG84Q0hrb0IxeGNlRUdMSGRhZmhhODNWSFBkY0Z2S1BYTy1TTUNSd1NLcTBxd3hnNTVYQm1XV21DMlNaeURkZE1pLWtIcFEtd3Z4Z3NjSnpKZi1oMk9veGJrTDZUZjBkb1VQNUpydEgtcG9IU1NCbFlDVzltT29rdWE1Q1RGcjZQVlJrUVZPUjNvUFh0cFk4dw?oc=5",
-      "published_at": "2026-12-12T01:36:49.000Z"
+      "title": "Somalia Denounces Foreign Attempts to Destabilize Its Military - Medafrica Times",
+      "source": "Medafrica Times",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV1FRU1lUYTJaaVhVUmRpV25Wa3dZN0JFWDdpYWtGYXgxSW1qQmFuZWNRZVB3MGtxcUVjSm0wdkJPdlBGSktHX2tfaFdpNjVJckJjY29EQVFUZk5VSllvam1WZkxJOU81NzZpVTFLeHRpNEQwTDF3bjB5bklZRDdrbkdJQVAwSHNTaWhwVG9QdkY3UEFLaHF4MXpWbjB5VXZLVVE?oc=5",
+      "published_at": "2026-12-21T11:29:23.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-17T14:00:29.580Z",
+      "timestamp": "2026-12-22T19:29:52.361Z",
       "status": "COMPLETED",
-      "durationMs": 2,
+      "durationMs": 7,
       "message": "Triaged 6 daily news items for Somalia (SOM) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (SOM)",
       "role": "country_collector",
-      "timestamp": "2026-12-17T14:00:29.582Z",
+      "timestamp": "2026-12-22T19:29:52.366Z",
       "status": "PROPOSED",
-      "durationMs": 2,
-      "message": "Extracted 1 specific conflict/turmoil area(s) for Somalia (SOM): \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" [insurgency, Scale 3, 60km]. Submitting to Veracity-Checking Auditor."
-    },
-    {
-      "speaker": "Veracity-Checking Auditor Agent",
-      "role": "veracity_checker",
-      "thinking": "Auditing \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" against 6 cited news URLs. Checking whether scale_level=3 and coverage_radius_km=60 are strictly proportional to today's documented events.",
-      "timestamp": "2026-12-17T14:01:14.585Z",
-      "status": "DISAGREE_ESCALATE",
-      "durationMs": 45002,
-      "message": "[DISPUTE ESCALATION on \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\"] Veracity Auditor flagged \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" for independent 3-Agent Review Board verification of scale and spatial footprint against today's 6 cited sources."
-    },
-    {
-      "speaker": "3-Agent Review Board",
-      "role": "review_board",
-      "timestamp": "2026-12-17T14:01:56.085Z",
-      "status": "BOARD_MODIFIED",
-      "reviewCaseId": "case-som-mxrmonsl",
-      "message": "[BOARD DETERMINATION 3–0 BOARD_MODIFIED] The geographic coverage radius is adjusted to 40 km and the scale level is downgraded to Tier 2 to more accurately reflect the conflict area's current status, based on veracity concerns and board consensus."
+      "durationMs": 4,
+      "message": "Extracted 1 specific conflict/turmoil area(s) for Somalia (SOM): \"Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor\" [insurgency, Scale 2, 40km]. Submitting to Veracity-Checking Auditor."
     }
   ],
   "conflict_areas": [
@@ -88,7 +71,7 @@
       "id": "som-shabelle-hiraan",
       "country_iso": "SOM",
       "country_name": "Somalia",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-22",
       "title": "Lower/Middle Shabelle & Hiraan Counter-Al-Shabaab Corridor",
       "region_name": "Hirshabelle & South West States",
       "lat": 2.85,
@@ -119,25 +102,25 @@
       "review_case_id": "case-som-mxrmonsl",
       "citations": [
         {
-          "title": "Secretary-General Offers Condolences to the Federal Republic of Somalia Following Military Plane Crash - Organisation of Islamic Cooperation — OIC",
-          "source": "Organisation of Islamic Cooperation — OIC",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2aUZrYW5RcUprVDA1WWpEeF9qdVQ0VnRxNzdmVDQ5VzFyODR6Z3E4ejVNSmxrY19Wd2dpMjl1ZlAwaU91ZW5xdVYzSWY?oc=5",
-          "published_at": "2026-12-11T08:00:00.000Z"
+          "title": "Conflict to Climate Change for Africa’s Most Vulnerable - Bloomberg.com",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd1lsZkc2elVhZ0NXUHM2XzhzU2RkUDBnS3ItZk5qY2tPeTdUYnNjUkIzT3dQcmZyZFlPSlk5ZUZRc1JUZ1RNT0tvWWlzS1VCOTI5VmdtMjlRYTgyNkdFQ2RkNnkyUFYzd3BRU3FLTm9sZl9iZVgtZ21nWGNDTzhva09oRU42Q3NwRDNWcHdSVDhiME9ZcjFxOE9Ra2xNRnNoVFFEdWxfX1ZtYWxWYjUzM2ZiNjZ6WXNac01vb0YtUlAyYjVnUkE?oc=5",
+          "published_at": "2026-12-18T13:00:21.000Z"
         },
         {
-          "title": "Somali army helicopter crash kills all 13 on board - Al Jazeera",
+          "title": "Rubio clears way to deport Somali refugees without permanent residence - Al Jazeera",
           "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXRLMk9XcU83eUk4RG1uUHlvbDNWcjEwWHlHVWhNMHBGMm00MWJmZm0xLXY2M3luT3hlMGFhYzZWRWtiajUtY0ttMGFpekNPTUMwSmdvN0NFdW5BRzdPUG9LcmtQNk1UT3hOMjl1emZLM1JoWmRDM0FUcFEtRjhyT3dkUTE5RWk1OGEw0gGQAUFVX3lxTE5neV9nT2lfZzdkV193b0VsUVhZX2xBSnJkWGI5NjJDNko4YjhTSFJCNTlRbkQ4NDNqQ2xTQ2wwMU9WaDNwVVpUZGZwb3FYa0RRdE9qdlpTUWV6MXJLOHV5SG9uYkRTWlRvZjFyajB5LXF4Vzlaa2czNjU4eFBqLWI5ejE5d2hiTUE0N21sQ19iVg?oc=5",
-          "published_at": "2026-12-12T15:40:04.000Z"
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV0FHZmQ3UjQ5ZnUwcXZkSmM1MUY0eFR5LXR2UXRfdzNSTW5YbUlOMlVFbW5MUzVmMkhxTTBKRFd5aDJfZ0ZtVFRGQUpFM0g2LXFoNUl3eW81T1NyZ0pmanhfd181aVlMcXZEbVpGQ2FSZEoyX2Q2ejFaRHJ6YVpKVnJidk9ySXhDTzlYQzRsRWlfaXZNUXIyTmNHNVEwVnQzYTM5R3oxOWliNFNPRUtjX1RB0gG3AUFVX3lxTE14cmowU09HeVFoOTBfRkJRZXZGelVrUXFWNFUyX0F1UWoyV2VZU2ZHU0VtY3NNNjNEYmhNZEJ0Y2xvVE1mbmczclA1ZEVmUFpFV1NfZ3dtU3Vsc0RXYnEtMm1UUTlYZnh0VEs2dlBfWWtQc1czc1c0NVdsMm9oejc0ckxKa1ZMM0ZncExEa3ltYTY1RnJ0ZFJGVG9yZ2VMNWpwM0NDbzFrREtKSXBCbzhMVnJONjJmUQ?oc=5",
+          "published_at": "2026-12-19T05:05:13.000Z"
         },
         {
-          "title": "Fighters loyal to former state president take control of the Somali city of Baidoa - AP News",
-          "source": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd0RQQ0lnZGFuNmxMaWVNWUNWNS0zVWxtLXZQaTYxX05yaHNwSW55M2xoanVQajM5SmpjNGpaQWUyZTBhaDhtMTZDTS1PZ2tKdkdiU1AtYktMLWp0ZlM4X1JJdTRQVDBWQmc2MUNnWmRRRURtN1hjWU5BT254ME1kY21tMFlXR1IwOVE?oc=5",
-          "published_at": "2026-12-13T19:59:30.000Z"
+          "title": "Somalia warns of foreign-backed plot to undermine military, national security - Türkiye Today",
+          "source": "Türkiye Today",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ0pXcEhpSTRPOVVISEVUT2NBc0ROOC16bmVtX24wMGpHVDdoX1ViWTJmRGEzbGY4dXhSeHcxZWxEbGhuWDVtdWdPMXprNzBaV0Y1TjlnZmpia3c3U2lURFVYaXN5NUs1aV83LWpKVGwtLUFyVEF0MFZ5TGhqUGdMWHhjTHpXZlVDRGMwN2M4UmR1Z2lvNVVjVTJEQ3ZDY2RTU3A4TVNLU3ZRdDFzUGV5cU1Wc1Jjc2Q1ZTVUdlJkcW0?oc=5",
+          "published_at": "2026-12-21T06:41:15.000Z"
         }
       ],
-      "updated_at": "2026-12-17T14:01:56.085Z"
+      "updated_at": "2026-12-22T19:30:37.372Z"
     }
   ],
   "review_board_cases": [
@@ -242,5 +225,5 @@
       "created_at": "2026-12-07T00:35:18.861Z"
     }
   ],
-  "updated_at": "2026-12-17T14:01:56.085Z"
+  "updated_at": "2026-12-22T19:30:37.372Z"
 }

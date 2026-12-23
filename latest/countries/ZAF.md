@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: South Africa (ZAF)
-**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2
+**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for South Africa (ZAF) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
+Daily multi-agent news scan for South Africa (ZAF) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Johannesburg–Tshwane Municipal Service & Labor Demonstrations (Gauteng Province):** `protest` · Scale Tier 2 · Coverage 24 km (metro_zone) · Duration 14d (acute) — Civic water/utility service protests and COSATU/municipal union marches in Johannesburg and Pretoria.

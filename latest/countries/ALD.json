@@ -1,12 +1,12 @@
 {
-  "id": "ALD:2026-12-17",
+  "id": "ALD:2026-12-23",
   "country_iso": "ALD",
   "country_name": "Aland",
-  "update_date": "2026-12-17",
+  "update_date": "2026-12-23",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Aland (ALD)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Aland (ALD) on 2026-12-17 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Aland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Aland.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Aland (ALD)\n**Update Date:** 2026-12-23 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Aland (ALD) on 2026-12-23 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Aland.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Aland.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
@@ -15,36 +15,36 @@
       "title": "Aland Conflict & Security Situation Update",
       "source": "UN OCHA ReliefWeb",
       "url": "https://reliefweb.int/updates?search=Aland",
-      "published_at": "2026-12-17T22:30:02.367Z"
+      "published_at": "2026-12-23T14:00:46.068Z"
     },
     {
       "title": "Aland Regional Protest & Armed Event Monitor",
       "source": "ACLED Conflict Watchlist",
       "url": "https://acleddata.com/conflict-watchlist/",
-      "published_at": "2026-12-17T22:30:02.367Z"
+      "published_at": "2026-12-23T14:00:46.068Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-17T22:30:02.379Z",
+      "timestamp": "2026-12-23T14:00:46.072Z",
       "status": "COMPLETED",
-      "durationMs": 12,
+      "durationMs": 4,
       "message": "Triaged 2 daily news items for Aland (ALD) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (ALD)",
       "role": "country_collector",
-      "timestamp": "2026-12-17T22:30:02.384Z",
+      "timestamp": "2026-12-23T14:00:46.074Z",
       "status": "BASELINE_PEACEFUL",
-      "durationMs": 3,
+      "durationMs": 1,
       "message": "Daily OSINT sweep for Aland (ALD) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-17T22:30:02.384Z",
+      "timestamp": "2026-12-23T14:00:46.074Z",
       "status": "VERIFIED_PEACEFUL",
       "message": "Confirmed baseline peaceful status for Aland (ALD) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }

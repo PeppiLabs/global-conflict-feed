@@ -1,8 +1,8 @@
 # Daily Conflict & Turmoil Dossier: Iraq (IRQ)
-**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2
+**Update Date:** 2026-12-22 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 2
 
 ### 1. Executive Situational Overview
-Daily multi-agent news scan for Iraq (IRQ) on 2026-12-17 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
+Daily multi-agent news scan for Iraq (IRQ) on 2026-12-22 analyzed 6 live news sources and verified 1 active conflict and turmoil zone(s).
 
 ### 2. Active Conflict & Turmoil Areas Summary
 - **Kirkuk–Diyala Hamrin Ridge Counter-ISIS Security Operations (Kirkuk & Diyala Governorates):** `insurgency` · Scale Tier 2 · Coverage 30 km (provincial_corridor) · Duration 3217d (entrenched) — Iraqi Security Forces and Counter-Terrorism Service operations clearing ISIS cells in rugged terrain between Kirkuk and Diyala.
