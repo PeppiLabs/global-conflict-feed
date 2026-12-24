@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-12-23T14:00:52.572Z",
-  "batch_date": "2026-12-23",
+  "generated_at": "2026-12-24T14:00:38.367Z",
+  "batch_date": "2026-12-24",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
     "total_countries": 260,
@@ -825,10 +825,10 @@
       "updated_at": "2026-12-23T14:00:46.074Z"
     },
     {
-      "id": "ALB:2026-12-17",
+      "id": "ALB:2026-12-24",
       "country_iso": "ALB",
       "country_name": "Albania",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-24",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -836,13 +836,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-17T23:00:02.510Z"
+      "updated_at": "2026-12-24T14:00:32.571Z"
     },
     {
-      "id": "DZA:2026-12-17",
+      "id": "DZA:2026-12-24",
       "country_iso": "DZA",
       "country_name": "Algeria",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-24",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -850,13 +850,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-17T23:29:55.409Z"
+      "updated_at": "2026-12-24T14:00:33.065Z"
     },
     {
-      "id": "ASM:2026-12-17",
+      "id": "ASM:2026-12-24",
       "country_iso": "ASM",
       "country_name": "American Samoa",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-24",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -864,7 +864,7 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-17T23:59:55.351Z"
+      "updated_at": "2026-12-24T14:00:33.581Z"
     },
     {
       "id": "AND:2026-12-18",
@@ -130226,76 +130226,112 @@
       "conflict_areas": []
     },
     "ALB": {
-      "id": "ALB:2026-12-17",
+      "id": "ALB:2026-12-24",
       "country_iso": "ALB",
       "country_name": "Albania",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-24",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Albania (ALB)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Albania (ALB) on 2026-12-17 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Albania.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Albania.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Albania (ALB)\n**Update Date:** 2026-12-24 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Albania (ALB) on 2026-12-24 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Albania.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Albania.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Albania Conflict & Security Situation Update",
-          "source": "UN OCHA ReliefWeb",
-          "url": "https://reliefweb.int/updates?search=Albania",
-          "published_at": "2026-12-17T23:00:02.499Z"
+          "title": "Protesters attack ruling party headquarters in Tirana - Euronews.com",
+          "source": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMENnVEFqTHJaMkpZcm52TE1XaTltMWtOQmVtWEx3cFU4a1dZRnZ5YlBSd3V0NkJhc0dXTDU4ZnBXcTRWeUtkUHNDZ3RPMngtSURwMnpUR1RSdGswNVl6ajFZTGttN2NZZkFiZ3MxZmxxaGJyYm9rdTdKdGdnZEVfamFsZmFEOXVoNnV4Ynp5MmE2azhfLW5nYzNMd29tYjRmdzZjOWYxSUFHYWtEVlZTQ2EzbUY0NUJCdDJEY1RyMWFDZw?oc=5",
+          "published_at": "2026-12-19T20:53:44.000Z"
         },
         {
-          "title": "Albania Regional Protest & Armed Event Monitor",
-          "source": "ACLED Conflict Watchlist",
-          "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-17T23:00:02.499Z"
+          "title": "Albania: Ensure human rights-compliant policing of protests - www.coe.int",
+          "source": "www.coe.int",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMFZOTjRGb3FCSC1odlZaSXhnV3dvWlo1NHgxRFFBQ2dOTjZNcXBaRW5sRlRLQ3BmVFBLRXRLM2hPQ2xaTERZN3N2SHBtY1R5c1JzMWNoSVJlRjRDLU44cXJ2NURFeG8tNnBmUWNVOVhKU3JZZkZJekViSE9jLW9tdlY3WEZoMDNwYjBNaFVLU2ZmaWNuUGY2bzdpM0FkUU5ELWc?oc=5",
+          "published_at": "2026-12-17T21:25:01.000Z"
+        },
+        {
+          "title": "Mass unrest erupts in Albania’s capital – protesters set fire to the headquarters of the ruling party - Українські Національні Новини (УНН)",
+          "source": "Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR0N1amh3LXM0dW4zaWxxMEtKV3FwbjNZZllDd0E3Y01RWGtCYThxblVoRHE5MTZfZkhGZzJfbnBTemZYZVNNYlhHaHNWbkpxQWtOTGJpd0RVU194ZUZnRXZzdGx3YXN5bmI5M25yY3BWZWVYcVJncC1mMTM5M1lsbU9PcDByV3doR3ZwVUZ2cTdQdV8tQVA1WFdBdkdfNkM3TmRFTy1CS1NVLXJSbkpWVWlpNEQyd25keTJkT25B0gG8AUFVX3lxTE56QnRQZTB0VXRTNWQ5QmFZWmJjOE9CYWRWZW9wZ3RHNlNndWhucnpSYzM5bXEyRWNLUGRyUjNiTVY0WXhpazhVUjRaWkJzTWdoS0o2emJYYUZRc2FGcFppa0NnN2VZVVhNeGxqeHh2a0U2QVlkMXdmRVFTa0M1TWlRSVZaei1oTkRSdnJoV1VlMzRwT2l2N1RQRTNuc3ctcW1DczU0d1FNNGJ5RGllcmI1NHVLWVBDRTF2cHdZ?oc=5",
+          "published_at": "2026-12-19T23:38:03.000Z"
+        },
+        {
+          "title": "Graft Probes Shake Albania’s Rama as Brussels Flags Rule-of-Law Test - Organized Crime and Corruption Reporting Project | OCCRP",
+          "source": "Organized Crime and Corruption Reporting Project | OCCRP",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUGFKRzRFSDZRb0pRVU1JbkN6WjNwUWZiYkxYT081RzBFLVlsYXZ0QWRlOXR2WnNfV3kzYlpTblhqWEVyOUgwbDhpVEhCNWpfYnRBR2hnZzc1NENWLTNFZWNrTXYyUUx6Z2t6UE9ESmp6UEs4V2pmenNXTm9sOHI0S21Id21xUVJqTXctR1E3aldBTEVHMHlSdG1VM1REdw?oc=5",
+          "published_at": "2026-12-22T15:45:07.000Z"
+        },
+        {
+          "title": "What happened to Albania after Skanderbeg died in 1468? - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTjBBRXdJQXg5c3VrcjBBTGNzUFhpdVNHYkxocDZ2blo3TUhxaHBXcVlQR09CN182VUtIbEtnQm1NN3FEUFVzbjZDMzdxakRFTmN6eDNFRjVyOWxYdmVwZWJXVUs0dDBoR2RGYTNvVGhnWDd3dm5zTHUwVUdqRUgtcFJ0enpQbXhtTmVQY1JueTN4aXJsLXc?oc=5",
+          "published_at": "2026-12-18T17:41:23.000Z"
+        },
+        {
+          "title": "Defence Minister Nufi meets Albanian Troops at Ādaži Military Base in Latvia: “Recognising their contribution and commitment to NATO” - Ministria e Mbrojtjes",
+          "source": "Ministria e Mbrojtjes",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQlZkeHJya3RJNTVabEdaZExVVUVLR0hXbTlwOHNSOHpsMHhyOUlKb3ZmRVE4ajZ6X1k4bDl2dnY5dzdwdC02cDd2MnctLTFMWlNybHBTTDNWTGNIQU9LVDJsa1BBLXc0czJyQUNYVmtKdmRCTVo0T3lVcG1QVkhzWDh0ZUNpU3g3NjFtWFRZajU1UU1xS3VldEh4VThJWVI4MDBFdXRYRHkyUGZKbEFlQnA2UEFVTGhzQzk3aXY0dDljRDVFVk9GcGQ5VUhaU19VVGFLbGZMN1R0bE5zamh2MzdXSFlLQjBUd3kxSDRNdHZaUUp6RW0ySFRCVnU3WTl0?oc=5",
+          "published_at": "2026-12-22T10:46:47.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-17T23:00:02.504Z",
+          "timestamp": "2026-12-24T14:00:32.569Z",
           "status": "COMPLETED",
-          "durationMs": 5,
-          "message": "Triaged 2 daily news items for Albania (ALB) covering armed clashes, protests, and regional security developments."
+          "durationMs": 2,
+          "message": "Triaged 6 daily news items for Albania (ALB) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (ALB)",
           "role": "country_collector",
-          "timestamp": "2026-12-17T23:00:02.510Z",
+          "timestamp": "2026-12-24T14:00:32.571Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 3,
+          "durationMs": 1,
           "message": "Daily OSINT sweep for Albania (ALB) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-17T23:00:02.510Z",
+          "timestamp": "2026-12-24T14:00:32.571Z",
           "status": "VERIFIED_PEACEFUL",
-          "message": "Confirmed baseline peaceful status for Albania (ALB) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
+          "message": "Confirmed baseline peaceful status for Albania (ALB) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []
     },
     "DZA": {
-      "id": "DZA:2026-12-17",
+      "id": "DZA:2026-12-24",
       "country_iso": "DZA",
       "country_name": "Algeria",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-24",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Algeria (DZA)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Algeria (DZA) on 2026-12-17 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Algeria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Algeria.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Algeria (DZA)\n**Update Date:** 2026-12-24 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Algeria (DZA) on 2026-12-24 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Algeria.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Algeria.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Algeria, the reluctant middle power - Atlantic Council",
-          "source": "Atlantic Council",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT05sT0Z2Uk1XRjVNaFJtcGhKNHRSUWJ1M3YzU3RJZjZiX0NUSGc4a01nMWVwWGNETGdQRXllQXAxTlFrb241Mm13c2pUcFhwV2t5R3FpSWdBRkVOckw0dV9iQVBnOWdUYlBOMjJ5WjliTEZnRU9PTFpDcjljb1Jtd3Y0bVJkaXhpSmh2SA?oc=5",
-          "published_at": "2026-12-14T11:02:46.000Z"
+          "title": "Algeria Under Scrutiny Over Alleged Russian Arms Routes to Sudan - Inter Press Service",
+          "source": "Inter Press Service",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ05samNvN2swcThqSGdnWi1SVGJ1OHNlUXhRc2NUOGQzWlJHQzd1eDVJeXZ6el9vS185eWc0TzdTYzhzc0pDYUxZV0gzYS1DSW9xZGdZYVB3Zk5hNC1fTjhZS2lxOWVrQ2pKcVFVOVNEN0ZQeXlRWGFxcURxNFlHZVZ0SXdVVmhGNE9HRDlBSWlpdWV5RHJyZ3lFUHN3UQ?oc=5",
+          "published_at": "2026-12-21T10:10:08.000Z"
+        },
+        {
+          "title": "Ahmed Ben Bella - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kdC1HakFLaFNDbW9yR1NUdzFsbnNtTVlLeC12M09IdzdjLVV5d092WlBkX3p6RHVGNFRiVGNrQ3hQcWFKS29TQ0dneE5SNGtEYV9tR0owZnZ4bmxUeU00eUZn?oc=5",
+          "published_at": "2026-12-21T08:00:00.000Z"
+        },
+        {
+          "title": "Algeria Turns South To The Sahel - MEMRI | Middle East Media Research Institute",
+          "source": "MEMRI | Middle East Media Research Institute",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xUTc3ZXk2VVloTU1jc3RpNnpQak0xcmtDLW94YUVyNDlSSFhpYTEwbTVrQmhrYWhYXzFORGFvNFJ1eTg0b1h3U2ozQ00zM0pEcXEtbjhMSWhzQ3hWTmhlSm50WTJZUQ?oc=5",
+          "published_at": "2026-12-22T15:11:45.000Z"
         },
         {
           "title": "Algeria’s Russian Arms Links Put Sudan’s War Under New Scrutiny - Modern Diplomacy",
@@ -130304,51 +130340,39 @@
           "published_at": "2026-12-17T19:51:02.000Z"
         },
         {
-          "title": "Algeria - Civil War, Islamists, Army - Britannica",
-          "source": "Britannica",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQzIzbW5YU1Bya184dW5uYXpJVDRxckg4a2FER21hcFJEcWx3Wm90YjRlTVdhekZ0UklKdm1YOWkzTWh5NG1CSG5zN2xYbnpjQWNURHF6bllPMlJoTGlMVVl4TnJPc016NWFQQk5lWWRsSVBoaDg0bmhlajZESU8zUGlGZ3h4WFk?oc=5",
-          "published_at": "2026-12-12T08:00:00.000Z"
+          "title": "Algeria takes custody of Chinese nationals kidnapped by Daesh affiliate - Arab News",
+          "source": "Arab News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWEo2MkNZWXk3UGtya19paEtvWk9WYjJWUWx4SnlpeXB1SFpWUmtRRXZzczBuMlhyUU9tQ2s3dmZmX3IxRGROU2xQWVhNVm01S2NLTWhTY1l5VXdHNHJJeTZ3ZjdNWDUyMjBha1FPOXYya0EtUTk5TlM0YUxaNlFVOTg3MnZCdUltNGZfTktFT3oxRlVhVDlnakdoLUZQRi1jRk91ZG5rd0JwMXA1bmhZ?oc=5",
+          "published_at": "2026-12-21T16:15:56.000Z"
         },
         {
-          "title": "Ethiopia and Algeria Explore Opportunities for Military Cooperation Through Institutional Engagement - Fana Media Corporation S.C",
-          "source": "Fana Media Corporation S.C",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWVBEdVRjR3doU1UzWjZVR3czLXlwTzBzOTFDNnJ3cVV1SVh0NGFBdVNuaGk4OG1UNlNNeGU5U0NOcVdiSWhNejdNMXV6aU5VZ1k2cW1nNF9nWVAxWGd0VGpHRmpqQ1A2dzZLSHc0V3dnSko5UHFyYkVkWU1NbDFheEU2ZG53VVktdE1UcGRSVWl5MXlvdGFiOWNiRk56SWRkWjlkX01MTkRTU1Q4ZlFPMHZ0eFNEaGhuNGUtT0tSNkNVNHlEQk55bTZYb1U?oc=5",
-          "published_at": "2026-12-16T16:40:29.000Z"
-        },
-        {
-          "title": "The Trans-Saharan Gas Pipeline and Algeria’s newfound geopolitical confidence - Table.Briefings",
-          "source": "Table.Briefings",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0V0ZXh4X2toaG5hUThSM3gxb054elc4aGk1MlpBVk5icmFNTFBtQ05RRjRIUnFIZDR2RUQxTVJDdmpIZE9namVsS2dHQnNnTHZRaEhSMHBBVTRPN3kwMkhwaHNGZnJQaVhWQ2pXdE1YeFl1TXk1b1V2VjBVY0JmTm8zdjl4RGVkREVwZFRUTkpmdlhycnp4Q0ZzckV2ei1aYjEyMnlpUUNORUNqQTduTTczOXM?oc=5",
-          "published_at": "2026-12-11T04:08:36.000Z"
-        },
-        {
-          "title": "Brokering Ethiopia-Eritrea Peace Demands Thinking Beyond Algiers - horn review",
-          "source": "horn review",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzJzdFV6N00tWG9sbFZpQk5oUm1BYVdTRGx1RzhCeXdHdDJINkgzUlZNR1ZibHVZenVaa3I4QzFTUzgtU1hOSkN2aW05Y1hTOEJla0g0MUllamxHNVkxQmZJYTI2SHJ6NkJiU0UzclpSQjhzMXZIZUhIM0ZXWWVscTlFeU5qdkJPeUx2X1V4a2M2dDI3THFRNVNXOUQ5b0o1?oc=5",
-          "published_at": "2026-12-13T08:46:44.000Z"
+          "title": "US drills near Guantanamo as Democrat warns Cuba intervention could end in disaster - TRT World",
+          "source": "TRT World",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tWTl2OGNORDB1NXQtZzI1M2xRQjFnYklIUmpRNU1GZU56d1hLalZhbjdPajlmSktkQmlCYi12cmF1TVpqbGxXTHA1SXBSd1FKUGI3b2IyWkY?oc=5",
+          "published_at": "2026-12-22T13:46:37.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-17T23:29:55.407Z",
+          "timestamp": "2026-12-24T14:00:33.064Z",
           "status": "COMPLETED",
-          "durationMs": 6,
+          "durationMs": 2,
           "message": "Triaged 6 daily news items for Algeria (DZA) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (DZA)",
           "role": "country_collector",
-          "timestamp": "2026-12-17T23:29:55.409Z",
+          "timestamp": "2026-12-24T14:00:33.065Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 2,
+          "durationMs": 1,
           "message": "Daily OSINT sweep for Algeria (DZA) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-17T23:29:55.409Z",
+          "timestamp": "2026-12-24T14:00:33.065Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Algeria (DZA) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
@@ -130356,68 +130380,68 @@
       "conflict_areas": []
     },
     "ASM": {
-      "id": "ASM:2026-12-17",
+      "id": "ASM:2026-12-24",
       "country_iso": "ASM",
       "country_name": "American Samoa",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-24",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: American Samoa (ASM)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for American Samoa (ASM) on 2026-12-17 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for American Samoa.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for American Samoa.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: American Samoa (ASM)\n**Update Date:** 2026-12-24 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for American Samoa (ASM) on 2026-12-24 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for American Samoa.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for American Samoa.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Deep-sea mining auctions spark ecological concerns - The Arkansas Democrat-Gazette",
-          "source": "The Arkansas Democrat-Gazette",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUXlnU1B2d2syTENHSG5vVUk3aWlIOTVVOG94RHBxekdyQ1ZBSllmdHBwa1d3S0dUVW1wNDh6Tk52LWlIbnNHTUJrMHppR3J5MlVWUW1vU0Q3QzY4YmVZZHQ4Y1U5clV5elBCcTJFRFBMMnVuM2VxSnhld1h6M2lZQk1CQjN4RXd4dnJKOGRPbEpZeHhSNkFrTlpvdkx4blF4?oc=5",
-          "published_at": "2026-12-13T09:25:00.000Z"
+          "title": "4 million Americans have no vote in Congress. Who represents them? - NPR",
+          "source": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MdkFFSFdKTVFJOEk2QlNHR0gta0NKajdUSUxoOF9CQWU2YTZybjRoUElfMGItcnAxSnROSnlHUlljRTd6bnMyeUhpc1FJUFZvWi1mNEMzUjZBWE1ndzFfZnl3SHNZaTJpQU1rVXYtWU5ycmN1SldKbmJMVQ?oc=5",
+          "published_at": "2026-12-20T10:00:00.000Z"
         },
         {
-          "title": "Once a year, millions of marine worms rise from American Samoa's reefs. Locals eat them like caviar - WSLS",
-          "source": "WSLS",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMDFOUXlTUGVxVGlFMHp6WEVfcFVHdExHTm1FZHlIOThsZnY5UjIxX0h0SjM1RjVHTXREaGptWV80Mm1ibDU1cTdHQ3dmWkNmLTBxYlZpeXZMeWRmdVhrZ2JwbjNiVVdOUTNFQlBDNkRjTVM0WExZd0JZRVhjdjNmVDVFRm5palM3X3dUTFpWV0J4ZnF3alVrOV9OZV9JUmVlMVB5VDRNZmhNckoxTlY3T21WMTFkQ0JMN0trWG03S05pbGVhRlJFM0R6M0V3MXM?oc=5",
-          "published_at": "2026-12-15T13:15:09.000Z"
+          "title": "Knights give military families the gift of holiday reunions - BeaconNJ.org",
+          "source": "BeaconNJ.org",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWldRUHdvaTFGRlF1S3NxWDhJdEVEMkRYZVhmUE14Y3pmRVZQdFhxR3hYaHo3c3IyYmt3VVhRMnBNd0xNa1g4UldmYkZrV2VhbEVqWVl2Q0N6bHVCSnhZUnNUYXNiZ3UwOVI4SGhjWWYxVUswQ29paUx0emc1N3dVbUlHTHhPRTBf?oc=5",
+          "published_at": "2026-12-23T14:28:36.000Z"
         },
         {
-          "title": "Climate American Samoa Worm Harvest - Idaho Press",
-          "source": "Idaho Press",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTGotMG8yc0Q5T0EwclFUWXJXc0stdUVRejBneGdMVzhhUVdyX0lvSmxJM0hxd3FpR0pTZzVQaGRaU3VHWWJxdnR2UzFKRG9aNTdvRTBTWElLc3FlSnFPWUduTTVSYU1SNjcydEIwTTJKZlFHTlVKdlItTUNmUTZfRnhEUmR5OV96LUt6ZE5YUEdPMWl5T2VmRnFhVC1HdVRJRk1mejJDeWhzQzVwOHVRTURyS1BLMlBNU2dETHRB?oc=5",
-          "published_at": "2026-12-17T02:56:04.000Z"
+          "title": "Deep-sea mining auctions spark environmental concerns in Ame... - Daily American Republic",
+          "source": "Daily American Republic",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNlJhdnJwZW9KY0hLQnpNOGxLVWxQeWFKNnBESVJoaUpBUUZKZm56ejNhX0V2NDhTMWVTQ2lORmtZZ1FfdGk3YUZBT1pYWXpRaVY4VURnSVlKLWZEcG1RTVplLWZWMHBzVjZ0UWxReUhBYUpHa2UzX21IRjJVbldObC1xbFV3dnp6QWZzVG9pLW1uREM3Q1dIVTd1bTVacTBPdFBUYUtiMFFtNXhZTjIzSUtHMEhLRWw3c2pOc1RWcHBUUlJSR0tqSktTQV9oU2thd3BIS1JR?oc=5",
+          "published_at": "2026-12-17T21:08:32.000Z"
         },
         {
-          "title": "American Samoa Deep-Sea Mining Lease Sale Sparks Backlash - Hoodline",
-          "source": "Hoodline",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdWVXbmJBWjA2X3FEWE41Q0Mtc19VSnF3ck1vdXhzdTM4YUtZMVhmeTUxSFpUZW12OFpyb1JwZndTa0lTNFVyUURaMm1zWFpWUVp2TWozTUtiYXMzNG44cWI4cmJ6Q1dIb0drWHdORk0yLWNWTlpQeTFiMU81T1R2ekV6NHNJRzBoRWdVZldZU1BpMndoc01FRTBlRlJwbEJ1cG5jOA?oc=5",
-          "published_at": "2026-12-13T21:16:54.000Z"
+          "title": "Coast Guard Cutter Harriet Lane Conducts First Bilateral Maritime Operations With Solomon Islands - MilitarySpot -",
+          "source": "MilitarySpot -",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeVJjRWdzUjFJdkJibmdTS09GZnpIRjh3LTkzNmZoQm9TVTAzbXRRREdvTWFxUHJNZVJhcTJPcnhGUmpnUTdZUTZDRDh1SmNpNzhwa0FFaWsyaW9TRkhva3pFU2lOTHY4TFNIcUdibnpuSmMyOEhTdF93NkJfeGhtZ2N5aXA0WHRCUFZTNzB4enloeXhMWGRTSmZUMFUtV255MFRSSGYzQTVlalNsRWJzWF9QREkzUUNJck5YRk1YSzNLQmk0TVd3?oc=5",
+          "published_at": "2026-12-23T11:11:07.000Z"
         },
         {
-          "title": "How the Courts Could Still Sink Trump’s Deep-Sea Mining Plans - DCReport.org",
-          "source": "DCReport.org",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vVkdMd2VpLTdXRzRjYW1NN2NZdUxSQzlITWt6cHlMNjJ6cnlQNXNhU1l3aHdDVzladG9MbS1RbUNkRDYzRFJaMjN6SklVMWk4NzYydjktV3Q4ZmRDSjVNTlRlOGNhb1B0VWtHeWU1Q25YWnlITXc?oc=5",
-          "published_at": "2026-12-13T13:36:41.000Z"
+          "title": "Lease sales for CNMI seabed are on pause as auction date passes - guampdn.com",
+          "source": "guampdn.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcmJEaXRPamtIaXNtRUVRRmYydS1nT0NfZ0JMMDM4dVNxZUNtV2w2czc1TTg0d0Qxb04yWDZBZGxKZG11aWFnZ1ZOX3ZxLURMbjVHMUx1RkFvYWpOaUF6VTdxTjhGMUVUdjF6UFJSb0dpNy1JZklKNVJDVlh4eTM5ejRvRDZOdDQ2Z2tXUjJjaG5fT3hwU3NDWVZqeGQzZkRudkNkX2JrcmRtTjdSWndGcUJOM1JqX3BEZVpwU21pXzR5VVg5UEF1d2pzNGE5NnV4QlhfWmJfVUViZw?oc=5",
+          "published_at": "2026-12-17T22:00:00.000Z"
         },
         {
-          "title": "Climate American Samoa Worm Harvest - crossville-chronicle.com",
-          "source": "crossville-chronicle.com",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMzdnQzVUWFZ2MGtmY0VGbUd0TjdPWWpyLXBKR0xPQVo0RHhFbGtQdlo3YzhZT19ubmlpRVYtaWF3VnZNT0ZIYU5JS0kwM1RxUzhnNUY3U3hfc1BocS1yNl9RazlwMHR6cEI3d2NNdHlrQmNXQnd0ZGh1SjctOTBMYnVjVWpFcUNrTkItdy1KaGtWYWtkUzhMaU1KTTVXSEZjT1BFOXh2TDJpMWUyWVJ0dWVZdG9Dd2VDYU9Xd2tsbll6b2pKTnlmOF95OXg0UQ?oc=5",
-          "published_at": "2026-12-17T02:56:10.000Z"
+          "title": "Albania opens Sazan military island as tourist attraction - IntelliNews",
+          "source": "IntelliNews",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUo4OTNmRjRWSUlPUEpSdmlQZG5WVWVwVFJvX2hGUkJ2Vm1CbXQxRmYwZHVIRS1LckJQWldMNEdOcDRxWkQtYW9GejBWZ2VjMUc5ai1OLVdRU1VnbTZyYU9HU2s3d2cwYmVEYmU2d3RjYnNXSjFESXhabWhJM0ppek1WbTRFTmxwZmxyRjF1cnpONy1kZkxyMw?oc=5",
+          "published_at": "2026-12-20T18:06:25.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-17T23:59:55.348Z",
+          "timestamp": "2026-12-24T14:00:33.579Z",
           "status": "COMPLETED",
-          "durationMs": 8,
+          "durationMs": 5,
           "message": "Triaged 6 daily news items for American Samoa (ASM) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (ASM)",
           "role": "country_collector",
-          "timestamp": "2026-12-17T23:59:55.351Z",
+          "timestamp": "2026-12-24T14:00:33.581Z",
           "status": "BASELINE_PEACEFUL",
           "durationMs": 2,
           "message": "Daily OSINT sweep for American Samoa (ASM) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
@@ -130425,7 +130449,7 @@
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-17T23:59:55.351Z",
+          "timestamp": "2026-12-24T14:00:33.581Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for American Samoa (ASM) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
