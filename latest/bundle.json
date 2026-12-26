@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-12-25T14:02:06.310Z",
-  "batch_date": "2026-12-25",
+  "generated_at": "2026-12-26T14:00:46.240Z",
+  "batch_date": "2026-12-26",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
     "total_countries": 260,
@@ -3709,10 +3709,10 @@
       "updated_at": "2026-12-25T14:00:38.880Z"
     },
     {
-      "id": "ZMB:2026-12-17",
+      "id": "ZMB:2026-12-26",
       "country_iso": "ZMB",
       "country_name": "Zambia",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-26",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -3720,13 +3720,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-17T01:59:56.277Z"
+      "updated_at": "2026-12-26T14:00:30.557Z"
     },
     {
-      "id": "ZWE:2026-12-17",
+      "id": "ZWE:2026-12-26",
       "country_iso": "ZWE",
       "country_name": "Zimbabwe",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-26",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -3734,13 +3734,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-17T02:29:56.134Z"
+      "updated_at": "2026-12-26T14:00:31.064Z"
     },
     {
-      "id": "SWZ:2026-12-17",
+      "id": "SWZ:2026-12-26",
       "country_iso": "SWZ",
       "country_name": "eSwatini",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-26",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -3748,7 +3748,7 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-17T02:59:56.018Z"
+      "updated_at": "2026-12-26T14:00:38.388Z"
     }
   ],
   "conflict_areas": [
@@ -145356,76 +145356,76 @@
       "conflict_areas": []
     },
     "ZMB": {
-      "id": "ZMB:2026-12-17",
+      "id": "ZMB:2026-12-26",
       "country_iso": "ZMB",
       "country_name": "Zambia",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-26",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Zambia (ZMB)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Zambia (ZMB) on 2026-12-17 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Zambia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Zambia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Zambia (ZMB)\n**Update Date:** 2026-12-26 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Zambia (ZMB) on 2026-12-26 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Zambia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Zambia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Joint human–wildlife conflict operation strengthens community response in southern Zambia - Landscape Alliance",
-          "source": "Landscape Alliance",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSEVmMU1meXJoWlMtWWVSM3o4QzRLYzJOMXIxZEdFU0s1MDh5UW9VSVFaSjczZ2xkSTdjQnVoM3ItNVRwRmdybVRlbTlQM0NJYVRuTEFIMzczcThFNURVaUU5Y3V4c0lzTnVIWWlmdHZ5X0VDaHJPeEFPYU41SFZZeDRQV1RqMFpha3A4cjdlVWw1WjFUa0tnZTI2ZnBBR3Q0X2YyTFNwLUhUODVVajBmUnJ2eG85OXRKSUJWNklCQVZWYjZnT1BsakZFcEpmRnN0V3djN2ttT2xSZkVG?oc=5",
-          "published_at": "2026-12-11T08:00:23.000Z"
+          "title": "How drought relief in Zambia is healing hidden scars - United Nations Population Fund",
+          "source": "United Nations Population Fund",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pd1V6V0NjeWRObmdzaktKdjdWSXlQdzdidUpJd2VWdjJ3aHFyQU9NdjhzeVZSa3RBeVgtRjYxR3FEcW91QmVmQmdQNUllUENBdDM5QzNrWVlPdXc0QWt6WnRQU1lGTmhLalBtWUxjdFQtTi1WMHY3MEY5UUZQUQ?oc=5",
+          "published_at": "2026-12-21T19:33:56.000Z"
         },
         {
-          "title": "Zambia – Malawi: A Strengthened Military Partnership - Powers of Africa",
-          "source": "Powers of Africa",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFdXZk5sNTkxWjdEeERraDNXb0ZBREV5RjRFNkpiTVRpbWpzazdaZ3U2NEhkYkxVRThjVlV4QlRfdW1TVjJ2ajdMUmo4Z3pyOUdqV3JrcVJtTjZTbWFMVW5MWURTdzQ0NllCVkdLM0RJYzVBYnJ3QmtKVG1MdXNmVFBRZlJXMGFwNFZVY0RjczFnODDSAZgBQVVfeXFMUEtDTkczUi1XZWpTVGdGc3VKdGVGeXVqUTZHWUdfN3BEa2YtRVo2Um1CX3kxWk43WnVyenJtVktRNzhqRVdVSnFObm1ONnUzRUpuVW0tVVlrcWpzd0xZNmpfNUlRaUVLU19WVjE4cklmR1FHUEpVVGtXZllOTFN3dXFNb3h2U1QzYXdORjBQbzNmSnc2emxCbFk?oc=5",
-          "published_at": "2026-12-15T17:08:55.000Z"
+          "title": "Food & Nutrition Security Update (December 2026) - ReliefWeb",
+          "source": "ReliefWeb",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOW45bjByM213aFlsQ0M5dHIzNXlHV0JEQ3JwUUxYQUp5RklsZmlydExrWmwzaGZMcHh3WTU5N3pIM3Exdms3UDFsVjZyb0wxWWV2OGotcHRaTTdkV2FfSnFocVJ3eFZQQnZXTWNfazhrSWl0VG5WT0pTLV9ULXFjVU5KTzNFQQ?oc=5",
+          "published_at": "2026-12-23T04:53:14.000Z"
         },
         {
-          "title": "IMF agrees financial deals with Zambia and Rwanda - Semafor",
-          "source": "Semafor",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQW5sUk1KTlFSb1VmXzV2SXRjaThqNlRfNnRUdEQ5ZWRUeEstQUVmMUZ0Q1V0Y2dyYzU3YUkwUGY5RXlabjVGc2s3VERwNXZ5djl0eEhDWkZGNXlVb3VpdmNsSzVaX3JobXJWRzYzQzJLOUpPZUVCa1R4Q0dBcGMySldRYVcyc0JvRDZMcUc0ZGw5ODBWTm5RbE5vY1A?oc=5",
-          "published_at": "2026-12-16T13:22:00.000Z"
+          "title": "Southern Africa - Independence and decolonization in Southern Africa - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNTJsQzY0ak5Hd0FlSTZ0NUhxbXZRbnJMdjMyUnRHRjhnVUU3S3hNU3dOTG1keUwxdmZiVW9jYnoybTZCa2YyZFBfd2R0aHg0SjNkSFg4WGtsSTV0ZmdZbEh0cWs4MVFjdkNkM1B5RUR5OFpBelBCa0tDZm5mTXA3WUhJbzF5M1FZMnJvSktXNGdjcThBNjFoWmo3dTFoZFlF?oc=5",
+          "published_at": "2026-12-23T08:00:00.000Z"
         },
         {
-          "title": "#Video_News:-:Six #Ethiopian nationals among seven bodies recovered from #Zambia’s #Zambezi River watch - Facebook",
-          "source": "Facebook",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLVdwY0V1SjNPV09MM2NpTEhpVUVIdjVtMVJMRHN4bF9PM2s0VDRZR2JsdldBN2lleFNxZzFJV1hYNkJzM200Wk0zSnFSaXpuck52R1doNkxpc3l0R09UMTAxa3R6ZVplZTVwWXRxU0xaM3ZoeTA4all2ODJLLUxrakFoQ1FTeHVvaEdJeVVwWko5X3JveDU4NGhVTFh4TkluTHF5X2dCbmdBcnBHMVh1aFl1ejJtZW5fdTNSN2pNenE5Z0ZwRWNlby1EVDBiWEQ5ZElzWFp6d1JsN2EyNHlkeQ?oc=5",
-          "published_at": "2026-12-15T15:14:47.000Z"
+          "title": "Today’s top news: Occupied Palestinian Territory, Yemen, Democratic Republic of the Congo, South Sudan, Zambia, 2026 Humanitarian Response - OCHA",
+          "source": "OCHA",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeGxGY0FVLW9razZURFZQY3dEQ3JrN25GQl9RZkpRQl9kU0JuS1oxQnh0bzFNVFMtR0lESjRGSEl6R043Yy0wdFhUelA0V1RMU2pqaUFkUi1BX01HblNNZ1p6SHlFV1VVTkRmSExHemFxaWk3YkVYMjgyb0FET1JDcFkwbXYtOVR5MDdjaUlhQTg2blJua0lWNnladzFmWTU1QklVZ1BlSXBzdDJoaHB3TXlrS2VaQ1pnUEE?oc=5",
+          "published_at": "2026-12-22T18:05:22.000Z"
         },
         {
-          "title": "BII, ETG sign US$100mn sustainability-linked loan to boost agri supply chains - Global Trade Review (GTR)",
-          "source": "Global Trade Review (GTR)",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNam1DaUR4aVVUME9Ba3lvUlZZM3cyT3kzaGVUR1JKRjRXVkNrOElkRi1uMjZNaHJlX1ozMDE5RG10VHVDVzFyeHRXV0tXQng5UE1sWUx3eXBmQTAwTThtTlNnRDR4WmN3d3ZUalA4QUViTVh6MVpCOS1Jb2M1WkdGMm5ubHVsbW5haXNOb09aMENmbjZ6NUVBTW1Jak91U3Y4a1VGVWtBVFJVOTcxT1BKVGdGYw?oc=5",
-          "published_at": "2026-12-16T16:31:00.000Z"
+          "title": "Hackers deface Zambian government websites in term-limit protest - The Eastleigh Voice",
+          "source": "The Eastleigh Voice",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaS1qOXd3ZnA0NG9YMlJacFFkV0NuUHZ6X28zSHpxMEVRTkR3Nm5UdW9jVUFMYldONUhYaWlJXzVHaVYxWEc0RjhSc0lHMEEwNGdKWVhuaEVhc3hKclI1eDRpWUtqQ2lndGxlMnBaTnVoa01ZRWtFRXRXU2dfbFlrS2stSUhSVTZmTndsNGcxLW5qSDFPdGZWb0RyYTlrSVhsR3dROWlEN1U?oc=5",
+          "published_at": "2026-12-26T11:19:28.000Z"
         },
         {
-          "title": "ANGOLA AND ZAMBIA BOOK FINAL SPOTS IN MAPUTO - COSAFA",
-          "source": "COSAFA",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeG1nN3VPa0NlVDJqOXJidzFZQzNmY3BGYzBsNmFPS3lsVjFmcll3Z050Ym9PT0xXeGFuZXJSaFlKRDNfSHgxdjE0bkdpMENOaXUyVDN3MVp1QWpXYjU3cnVDNTFLTWZqV2FHRHo0Z0hSdw?oc=5",
-          "published_at": "2026-12-11T18:02:50.000Z"
+          "title": "‘This is not vandalism. This is a protest,’ Hackers target Zambian govt websites in protest over presidential term limits - Zambia Monitor",
+          "source": "Zambia Monitor",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb0FmeVEyeHpCRUxJWEEyLVJGcm5VTEtyS1NxVDBCMk5iWnRTZ3ZTTS1rUHlNc0phR09OeG4zNjFRRGxzeHdLaUhmLVAyTkF1R0lwSU9JMDh0MVROMDZiejEwVUZvMEViU2ljMWliTXJFMFpXN3IxV1REWDJPWnQwNVFrdmRjT3kyTjAwMHc4OHBKUE41amlvNWpab3psak1nbXdfSl92ZHRMV1FUTmphTmJZQlFqenhRLWh4cTBFMjFwTTdCaWphUFhxMEt4OXo0TlNQWGI4Nzh1eEZkMFlNYUJR?oc=5",
+          "published_at": "2026-12-26T07:36:35.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-17T01:59:56.275Z",
+          "timestamp": "2026-12-26T14:00:30.555Z",
           "status": "COMPLETED",
-          "durationMs": 9,
+          "durationMs": 2,
           "message": "Triaged 6 daily news items for Zambia (ZMB) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (ZMB)",
           "role": "country_collector",
-          "timestamp": "2026-12-17T01:59:56.277Z",
+          "timestamp": "2026-12-26T14:00:30.557Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 2,
+          "durationMs": 1,
           "message": "Daily OSINT sweep for Zambia (ZMB) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-17T01:59:56.277Z",
+          "timestamp": "2026-12-26T14:00:30.557Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Zambia (ZMB) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
@@ -145433,76 +145433,76 @@
       "conflict_areas": []
     },
     "ZWE": {
-      "id": "ZWE:2026-12-17",
+      "id": "ZWE:2026-12-26",
       "country_iso": "ZWE",
       "country_name": "Zimbabwe",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-26",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Zimbabwe (ZWE)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Zimbabwe (ZWE) on 2026-12-17 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Zimbabwe.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Zimbabwe.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Zimbabwe (ZWE)\n**Update Date:** 2026-12-26 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Zimbabwe (ZWE) on 2026-12-26 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Zimbabwe.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Zimbabwe.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Disrupting a deceptive recruitment operation - Anthropic",
-          "source": "Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
-          "published_at": "2026-12-15T17:12:04.000Z"
+          "title": "Author Dangarembga found guilty in Zimbabwe rights protest - Alabama's 42",
+          "source": "Alabama's 42",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHB4MEtCNEJJRTRlSzJESHlUTFF3SnhzRzF4U3FXWG05UlAzR25hd1FPYy1iTkVGeTh6MVVQTG4tTV94X0dHNXl4WlF3OGdsNERhc0dzRktEUlFrUnkxRERyUHl2VzJEbzJ4T0pNTkNZRS1za3hudm81RDZFT2JBZUh0b19FWGsxdXF0TzNHTEJBcEN0V3dicFgtQVpYNWJCQTAyVFVyRk1ZMnduT2hUeGVDX2x4REp0RjNYStIBwgFBVV95cUxOVmsyU0J3WmMxNWh6aGlKbk9yc24tem95ZVNOSFBaWWk2Mm1TVTZhWFRWclZOTkxEcF9VMllaRkw2VVVPSXJIcDJiaUFyOEMyb3J1aFpiX1hDVjVrVHk2U1BzU2FxX1gtem1qWENsUEtYeW9Ld3NJM3I4UXREZU80Sk9NZjFjeGJxc2dxbi05SUJaTlA3MjAxdE0ySGNrcFFDSHNUWUwzdTdDaGFDNC1SbG9LYVd2bjN4cFdoZ3dOVGtoUQ?oc=5",
+          "published_at": "2026-12-23T12:47:20.000Z"
         },
         {
-          "title": "What happens when we give young people room to lead? - International Fund for Animal Welfare | IFAW",
-          "source": "International Fund for Animal Welfare | IFAW",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcHZIV2FNWlJHQUlWbGVmSHRYVEJENkxWbFkwMlJ5R3VZLUxCT040RGhzSUdVdUkzeHF2d1R0Y256Z3R6YmVsVURaZWN0RkZjR04tS0JxT0ZnMkc1akVscnFQUGZuNFZISGNKc2cyME1wTDBvYU0wZWVDRlBEWDBxT2JlTlB4Tk8xVUdqZlRTdU5MQUJrM0R0QnRR?oc=5",
-          "published_at": "2026-12-11T02:16:59.000Z"
-        },
-        {
-          "title": "Can protests lead to political change in Zimbabwe? - DW.com",
-          "source": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNldqN011a2dLUmFPdTk0V25aaFpkWmxub1ZUSXhCYzJhU0dzRWtjZlhwbnBadEg1bEpHMU5QNmxtVE1rSDRacDF3ZWU4Xy05WlNtWUlSckFUSkF1YU51RVJLSTdwcE9ILTZVMXhTUkhmTnRUbTd1TXQ2d1JCLXJvN0pDZnRFclp3UGc?oc=5",
-          "published_at": "2026-12-14T03:28:35.000Z"
-        },
-        {
-          "title": "Emmerson Mnangagwa | Education, Age, & Biography - Britannica",
+          "title": "Zimbabwe - Culture, Traditions, Arts - Britannica",
           "source": "Britannica",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mSVVkbElKN1FMdHZIOUZZdFpvNloydGx1NTNzQV9YbDlWaHJaWUdGRm1sa3RuVmNBclFpOEVyQlN0SHpyWTBpVDFWcjJGNms2UGpPWFJySVh3WkROanFiZ05EZVRKUQ?oc=5",
-          "published_at": "2026-12-10T08:00:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13RjBJaWVTNWxibmFmcktmb19tN011QU1xQjJkOVp1TkQ5aTdESDhJWEw2dlNIaW1sLWVKWDI0MzV4LVlqbUVMQWZTZ3hWUWlVcUJ2a0YtMnVZcWVCVjdHMGNvdWNJUQ?oc=5",
+          "published_at": "2026-12-24T08:00:00.000Z"
         },
         {
-          "title": "Anthropic, OpenAI, Meta Expose Russian AI-Driven Military Recruiting Scam - Kyiv Post",
-          "source": "Kyiv Post",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84enlPVTkzSXhUU1dOaDZlTm5hTXR4cWhwUGxtcDlncVM0N1E5SWg4OTZPcjZ3bktTaDRIWnQwQXJ1RFdLSlZmVGtNQQ?oc=5",
-          "published_at": "2026-12-15T20:17:05.000Z"
+          "title": "Iyer to lead India in Zimbabwe ODIs as players rested - France 24",
+          "source": "France 24",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNG5VSEQ2ZkcxZmJ5bXgyMkQ4ZnhCRlAzUS15ZEZ6OWdRam5NWXRncjlxdi0zYTlROTk0WFl6by0zeWJKMlprVDBVbmhzU1pqRVU1QUhoN0dVSGxHdDliVnV3b3dtQ2JKRXM1c25GbEJVQnRGOGs3WlI2cEdZeFV5YXpPbEFDR1BXU1lYYWVnUFcwUDEtQURiNF83N3VYZVpFZ3c?oc=5",
+          "published_at": "2026-12-23T04:47:35.000Z"
         },
         {
-          "title": "POW Profile: Rosario Nunez Andrade - Stop Russian Recruiters",
-          "source": "Stop Russian Recruiters",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VdVZEeHREaGMxcFhxZS14M2poWmZNOVEyNzhkRXlkUkVfUms0Z2Y3aEhPUEhnWjVURHJNT0VZbHRhOEtzQmxscTdIVHhzcjlRUGl3cGJfNjR1aV80NFVoVGlIVTNkMW1FZ2g3SWZOYmlLSEE?oc=5",
-          "published_at": "2026-12-10T15:21:20.000Z"
+          "title": "Zimbabwe protest crowd heads to Mugabe's Harare compound - Yeni Safak English",
+          "source": "Yeni Safak English",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMmJTR1NEQzdXLUM2SWI4V2dQNWVjaEZVNDdFMm5YWDdGQ2hTbkhZUjBKc2FLa051WFN2V19EeWh2TkFOTkxMT25IcWdSejFHUm5feE9aUlNZNDl4ajVYOXlYVENKTUhCMThLdjNiVXVCMUZBY0JldzNsRzZzZVItTmUxa180MFZEeUhIeEdSdTNZLXpnRmlkQlVB?oc=5",
+          "published_at": "2026-12-24T06:18:15.000Z"
+        },
+        {
+          "title": "Algeria Under Scrutiny Over Alleged Russian Arms Routes to Sudan - Global Issues.org",
+          "source": "Global Issues.org",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1T2IzVkZpSXVER21LVTR0R3oyVkVkQ2pwRk1VamZYaVJUZXpvZk1PQm52SnNpVlNUYWdXalNlbmlfNTc3NEh3cFgyeHQ5WnhRdmM2V1pDZFRQSkV4NUM40gFkQVVfeXFMTlBQUV8xVUxMN1VZUGN0VDV0YXpscWFIZVJkTmRlbV9IYURoOGJ6V1ZheW9vVkZWZDgtZXg4dnBTenVQS3pwLWxvdUNmRVlSaU12NnlrNHVQZGV3M012aWcybkpkUg?oc=5",
+          "published_at": "2026-12-21T16:38:46.000Z"
+        },
+        {
+          "title": "14 people find themselves in legal trouble in South Africa for deciding to use the country as a proxy to join Russia in its war - Business Insider Africa",
+          "source": "Business Insider Africa",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQUMtbnFudDZtdlNRVWZfbjVKRkM1R2o1QWFONnFhdWU2RG1pbkc3a09HOUZfb1FjdlM3cGQ4eG5UTGktY3hqcTZycFRWT1BrSTNvamtKdi13bEtUbmdTQThSVXJCOE1VQXc1OUZFSnNtdzFqeEhNV0RYM01lc1dZcWlBYmZVYjRkTnBJQVRLT0thTWRWcUE5NTNhOTR6d1ZJT0FVREdHbmVMcFQzVFllOFNSNXVHWmRfOHppSkluQlEzMF9BSXJYdzdybjFJOW5VeW1LYWVB?oc=5",
+          "published_at": "2026-12-23T11:45:17.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-17T02:29:56.130Z",
+          "timestamp": "2026-12-26T14:00:31.062Z",
           "status": "COMPLETED",
-          "durationMs": 14,
+          "durationMs": 3,
           "message": "Triaged 6 daily news items for Zimbabwe (ZWE) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (ZWE)",
           "role": "country_collector",
-          "timestamp": "2026-12-17T02:29:56.134Z",
+          "timestamp": "2026-12-26T14:00:31.064Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 4,
+          "durationMs": 2,
           "message": "Daily OSINT sweep for Zimbabwe (ZWE) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-17T02:29:56.134Z",
+          "timestamp": "2026-12-26T14:00:31.064Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Zimbabwe (ZWE) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
@@ -145510,78 +145510,66 @@
       "conflict_areas": []
     },
     "SWZ": {
-      "id": "SWZ:2026-12-17",
+      "id": "SWZ:2026-12-26",
       "country_iso": "SWZ",
       "country_name": "eSwatini",
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-26",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: eSwatini (SWZ)\n**Update Date:** 2026-12-17 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for eSwatini (SWZ) on 2026-12-17 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for eSwatini.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for eSwatini.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: eSwatini (SWZ)\n**Update Date:** 2026-12-26 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for eSwatini (SWZ) on 2026-12-26 analyzed 4 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for eSwatini.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for eSwatini.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWWVUeXZLSlRVTnNEaWJUWDlVeEtodTVQTzRvZ2R3WmJmMUpYWEluaktycjNHR0ZzMC1DLUZnSnI4aGsyTXQxUU90WElxZUhqSG5DUEIxdkM2ZUlaVlBVZmMwaFRJNUhWTGRNX21JX2hnY2VnT3RBaGx6dGVjZ0ZndlpfSUh1bHUxeTdUdm5lSWtuX3JVRS1GanZTQ2p6TnBzRjI0eXFwWGNONDZRVXZ6WmZmcTc5M1lKbDlJ0gHAAUFVX3lxTFB4SGsxUTZ2MGU5NkdWSE9vREhhSXpJM3M3MjlxblpsYnNYVTlPazlQYU1PRUltVC1IVUVydXdIOUUtOUlXRWR3cmJ1U2JTUjBUNXl3TGVhWVppSUtvQ1hMeTVXWVNBaVE3Qi1hdTN4dmFtQjRlTndibVFnUWUwWVIyVmZrQktJXzdYeEpTWWpLUk1WNm91Rk1tZ3FVUkVaQjRtLU9jS3Z1T2J6dUVubWttdldycWd6RlhnMHo2aFE4OQ?oc=5",
-          "published_at": "2026-12-16T04:31:58.000Z"
+          "title": "CPS condemns US threats against Cuba - CAJ News Africa",
+          "source": "CAJ News Africa",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sTlZBXzhkVkZOLU8tdHkzMl96R2YweWVIdlBhNURfYmNlckl2ejVSdHVTVC1sN2ItdnozdkNXdXBMdjZwM1JEaGt6bzQzZGNWNUQzY25qODB2U01JTHF0OEpaQnV2TkZia0s2U29sUERxWER6MnNGcGtrMkZJZzg?oc=5",
+          "published_at": "2026-12-21T13:04:20.000Z"
         },
         {
-          "title": "\"A Safe Environment to Work\" — Saleh on Why Idle Hands Need Wires, Not Conflict - United Nations Development Programme",
-          "source": "United Nations Development Programme",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRlJZb3JOY2E1N1dDTFFrNHhYY0ZKSGdYRDVyUDFUN1R2MWJvcElnaGNSOFRQSnpNWEhlcjhiU0NaLUpNZjZUZHAzTjR4MDV5a1BsbzVoMTlBSHZhSWxpdkhzQmh0VGlvX2NPazlPZGg4S1dpNy1Sa0xGWjFHWTlsSkhNNkdGN2FhbVVPNjJhM182d09uWlVWMDNwRHlwMXpmTklta2ZjUQ?oc=5",
-          "published_at": "2026-12-15T10:58:35.000Z"
-        },
-        {
-          "title": "West African Bloc Seeks to Mend Ties With Sahel States Amid Rising Insurgent Violence - globalpost.com",
-          "source": "globalpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1lpR1RIRjNYdnZqYVpDOEdGYW5qQ3FpalZtdGUzdzdGQ1hBWHBySEtNdklsYWMwazFTMUdXeDlUamFISDdEdTRvbkpYNFhqRlFneGNxSjhSRDZTZGZmUkZSek5sQXRJUnNYTXgzbWpFc0RZdjlCWE9iaFlQN1RUdnZKMXdScWs3MEVhSnFmOFF4RmVGdVV2TmNjN1NnSGxOdTloU3JvelRoXzYxOGtzM1N6ZmFseGpr?oc=5",
-          "published_at": "2026-12-15T12:40:59.000Z"
-        },
-        {
-          "title": "G20 Summit: Fani-Kayode Condemns Anti-Tinubu Protest In Miami, Says Nigeria’s Image At Stake - TVC News",
-          "source": "TVC News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeEh1NHpNNWNOWG9pdE03b0liWmlrMzRrTkVzaTRVenJIemRBT2VLcFU2Ym4tOE9seV9fa1RrX014Ynphc3hTM2Mzb1RPVzBQTkE3bk9KNmtfWHVKR2FfSy1UOHlpV1pCcjBqMXU1cHJlQmVUVGxyWXFhYXRNZi1CbE5oYWVLMTZqU0Frdk5VVEFQdVhKVFI1VjR1STJVeVZYaVpHVkJ3ZUZLT0N1WVZQcThUcw?oc=5",
-          "published_at": "2026-12-14T09:58:00.000Z"
-        },
-        {
-          "title": "Eswatini wants to protest boxing final defeat at Region V Games - Times of Eswatini",
+          "title": "New FIFA rules to benefit Eswatini stars - Times of Eswatini",
           "source": "Times of Eswatini",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQazZHX184dWsyZERfN1hoTGZiUnpIazhYNmFHaHByZVhuQ2pMNmxvZjFZMTUtWFd6X0U0OW0tNDVaVHBRUE5saDc2OXRIWWtMZ1dNWU5uQnBQeDgtRlFNV2xtYkRKVFBpSWRQMlFjcE5nY0hpN0NsQ2dPbzhoaDVCZUN2S29nUXN6SGpzYXh5Q1F4cmUyZnNaVTlLdndiQQ?oc=5",
-          "published_at": "2026-12-11T13:03:29.000Z"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ub3I1dzRaTktuNG91YWV5S2xfSnFmTEhQUGJzeWh1RW5LVkpuSXl5SXlXVzRyMXRQMDBRclIxcUw1OTZ4M1VCRHRMS0FROTIyeWZSNVB4cFNMLUdMXzBpWHpJaWZUcmZLTDdXd0VvMTBCTUhQRG9Ebk1nRHl1ZjQ?oc=5",
+          "published_at": "2026-12-25T18:25:25.000Z"
         },
         {
-          "title": "SOCAR and Eswatini National Petroleum Company Sign Cooperation Agreement - innews.az",
-          "source": "innews.az",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZSEh1R2dOU0ZXZFZTRmhaQ25vSnhXTkVsTVl5WEZnd2J1eUIzU1BDRGgyZXkzQjRSSkNFSUs0NWZja3UzNWpLUlZ3?oc=5",
-          "published_at": "2026-12-10T12:52:25.000Z"
+          "title": "Clashes Erupt Near Jazeera Hotel Over Demolition of Ex-NISA Chief Gaafoow’s Home - FTL Somalia",
+          "source": "FTL Somalia",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWjAxM0s5WjBpNnRFUGl3dk4za0dmdDMtemhGSHVqcTc2MnFsY05BdUlQaEctbUVEN2JpUTRzNlVMTktVS1U1VEkyUjloWXdQTDQ5Z3lzSUFDX1F1MWpNWGdZQXl0LWswSTJNUEdPeFMzUHhnM0duTHVKamRSWXdfNFl0STZoV1NIRjM2RWZvcEJvQnlSMUE0TXpZTG5UU04zVDRmSjV3?oc=5",
+          "published_at": "2026-12-25T02:03:41.000Z"
+        },
+        {
+          "title": "OK FOODS BRINGS CHRISTMAS CHEER TO 800 ELDERLY - Eswatini Positive News",
+          "source": "Eswatini Positive News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTFE3Q2tfSkNWVU5mcndpTEVXOTgyajlSREQ4RzdfRndIeVpTS0RVTGE0Mi0yTDd5dWFuS3YyM3NHQjNqRndJNEloTmN4ZWNYdXlqN2k2bV9hOFkzbFZtbzRnZU50eWR5OTd6Um5qRHBZNWRreGE5cjJvRnlTYmRaZEVBMDNERlk0RHZB?oc=5",
+          "published_at": "2026-12-22T13:42:09.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-17T02:59:56.013Z",
+          "timestamp": "2026-12-26T14:00:38.385Z",
           "status": "COMPLETED",
-          "durationMs": 11,
-          "message": "Triaged 6 daily news items for eSwatini (SWZ) covering armed clashes, protests, and regional security developments."
+          "durationMs": 5,
+          "message": "Triaged 4 daily news items for eSwatini (SWZ) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (SWZ)",
           "role": "country_collector",
-          "timestamp": "2026-12-17T02:59:56.017Z",
+          "timestamp": "2026-12-26T14:00:38.388Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 4,
+          "durationMs": 3,
           "message": "Daily OSINT sweep for eSwatini (SWZ) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-17T02:59:56.017Z",
+          "timestamp": "2026-12-26T14:00:38.388Z",
           "status": "VERIFIED_PEACEFUL",
-          "message": "Confirmed baseline peaceful status for eSwatini (SWZ) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
+          "message": "Confirmed baseline peaceful status for eSwatini (SWZ) across 4 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []
