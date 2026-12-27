@@ -1,46 +1,52 @@
 {
-  "id": "AIA:2026-12-18",
+  "id": "AIA:2026-12-27",
   "country_iso": "AIA",
   "country_name": "Anguilla",
-  "update_date": "2026-12-18",
+  "update_date": "2026-12-27",
   "overall_threat_level": 1,
   "dominant_type": "protest",
   "dominant_type_label": "Protests & Civil Unrest",
-  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Anguilla (AIA)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Anguilla (AIA) on 2026-12-18 analyzed 1 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Anguilla.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Anguilla.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+  "one_page_summary": "# Daily Conflict & Turmoil Dossier: Anguilla (AIA)\n**Update Date:** 2026-12-27 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Anguilla (AIA) on 2026-12-27 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Anguilla.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Anguilla.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
   "active_conflict_count": 0,
   "verified_count": 0,
   "disputed_count": 0,
   "citations": [
     {
-      "title": "Albania's parliament moves to widen protest inquiry to media as press groups appeal to Brussels - IntelliNews",
+      "title": "Japan expands military use to 35 more airports and ports - IntelliNews",
       "source": "IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOE5KM096Z21FQWh1T3lHVkZrc1NsQlhIUlN6ZUtCS3ktZEw5NElORFJ0VXhUZmxCa1B4V0x0SllVWGs1OVFJbUdVdGZGSHRON1VBQ2RxWEdaTkcyWFNzaElyVm0tWTluRkJYWElUaFExeGk0WVVzOEJrV0oybzA5cEl3OURkWjIwaXlLMnFiMUwwQzdCOWZ1QXBfOE1MUTVEalRfMDZhekd0UHBHajM4RHhLcVRUbVR0NmtCbnl6Tm0?oc=5",
-      "published_at": "2026-12-14T17:04:19.000Z"
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUG83Z09vdUxCLXdiczcwNWQtQlZPVDA2QjMyWlc5WFZpMGR0bXoxS3BUbU5uRjE4ZFBGLWNFSUJuMFlGci1EcDdzeGgwX09sQU1hb0VzaGNCN2RZM3lvWVc5UllMZkJxczZnSmV6SmJiaGNxWVFYc21wMFBVZTN1TERWckhRR0c4Q1NURUVn?oc=5",
+      "published_at": "2026-12-27T03:56:09.000Z"
+    },
+    {
+      "title": "Missile War Monitor: Russian strike blacks out Kramatorsk on first day of Christmas truce - IntelliNews",
+      "source": "IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb01reGpWR0YyRnFwYktWWTZKLXpIaXJEemNUNXNGWnlkeTE2RDNzeFBnb0VrR0Q5SGhjZi1vN0lFcDlyTndya3E4QlhrVjBNVHZ2MTNsWVBNMlFXS0dEUGxqN1ZER05oSVVYYldLZEFqdENVQ1daOTRYRGxUUzBpMkREbHZka0JGQXBNYWxBRERFeFVuUGNQWGxFYk1ONzVNVzRMeGYzbUYyVk50SE94cU5FUWxUUkpD?oc=5",
+      "published_at": "2026-12-25T08:01:25.000Z"
     }
   ],
   "agent_conversation": [
     {
       "speaker": "News Triage Agent",
       "role": "triage",
-      "timestamp": "2026-12-18T01:30:02.250Z",
+      "timestamp": "2026-12-27T14:00:38.469Z",
       "status": "COMPLETED",
-      "durationMs": 6,
-      "message": "Triaged 1 daily news items for Anguilla (AIA) covering armed clashes, protests, and regional security developments."
+      "durationMs": 5,
+      "message": "Triaged 2 daily news items for Anguilla (AIA) covering armed clashes, protests, and regional security developments."
     },
     {
       "speaker": "Country Collector Agent (AIA)",
       "role": "country_collector",
-      "timestamp": "2026-12-18T01:30:02.253Z",
+      "timestamp": "2026-12-27T14:00:38.472Z",
       "status": "BASELINE_PEACEFUL",
-      "durationMs": 2,
+      "durationMs": 3,
       "message": "Daily OSINT sweep for Anguilla (AIA) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
     },
     {
       "speaker": "Veracity-Checking Auditor Agent",
       "role": "veracity_checker",
-      "timestamp": "2026-12-18T01:30:02.253Z",
+      "timestamp": "2026-12-27T14:00:38.472Z",
       "status": "VERIFIED_PEACEFUL",
-      "message": "Confirmed baseline peaceful status for Anguilla (AIA) across 1 daily source check(s) with 0 active Tier 2–5 conflict zones."
+      "message": "Confirmed baseline peaceful status for Anguilla (AIA) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
     }
   ],
   "conflict_areas": []

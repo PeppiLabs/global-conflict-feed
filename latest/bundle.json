@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-12-26T14:00:46.240Z",
-  "batch_date": "2026-12-26",
+  "generated_at": "2026-12-27T14:00:45.179Z",
+  "batch_date": "2026-12-27",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
     "total_countries": 260,
@@ -867,10 +867,10 @@
       "updated_at": "2026-12-24T14:00:33.581Z"
     },
     {
-      "id": "AND:2026-12-18",
+      "id": "AND:2026-12-27",
       "country_iso": "AND",
       "country_name": "Andorra",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-27",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -878,13 +878,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-18T00:30:02.314Z"
+      "updated_at": "2026-12-27T14:00:30.660Z"
     },
     {
-      "id": "AGO:2026-12-18",
+      "id": "AGO:2026-12-27",
       "country_iso": "AGO",
       "country_name": "Angola",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-27",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -892,13 +892,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-18T00:59:55.366Z"
+      "updated_at": "2026-12-27T14:00:31.062Z"
     },
     {
-      "id": "AIA:2026-12-18",
+      "id": "AIA:2026-12-27",
       "country_iso": "AIA",
       "country_name": "Anguilla",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-27",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -906,7 +906,7 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-18T01:30:02.253Z"
+      "updated_at": "2026-12-27T14:00:38.472Z"
     },
     {
       "id": "ATA:2026-12-18",
@@ -130457,121 +130457,145 @@
       "conflict_areas": []
     },
     "AND": {
-      "id": "AND:2026-12-18",
+      "id": "AND:2026-12-27",
       "country_iso": "AND",
       "country_name": "Andorra",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-27",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Andorra (AND)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Andorra (AND) on 2026-12-18 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Andorra.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Andorra.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Andorra (AND)\n**Update Date:** 2026-12-27 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Andorra (AND) on 2026-12-27 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Andorra.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Andorra.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Sanctions against businesses for posting videos in Spanish in Andorra reach the European Parliament - La Veu Lliure",
-          "source": "La Veu Lliure",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNamIwY1c5Qlk3M2txUzQwNEQ2WUo2cndrbWRXYi1semNYazhUTDNvTWczcFUyeFBhVnNyTEM5Y29DU3NJM2FKWjFTMzFSNjhDdC1yWnh6MWVwMnFGYmF1NmFUVTJXNFpUZ1dGVnhTYWVjV1RQY1RhenBtWlFWRlpwYzZZREtCUm9YcGpBMDlNNUtnaUp1UUFLMTV5TGNsQzljQmY0?oc=5",
-          "published_at": "2026-12-14T13:58:50.000Z"
+          "title": "Inside One of Europe’s Most Unlikely Car-Collecting Capitals - Robb Report",
+          "source": "Robb Report",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWWg0TjhHRWpidXhFTENjdmZOeGE3WHEyaFBQYm96RnhUTW5nTklkTnlNTnFNa3ZzWU1UQ1c3TUdmaDFpNG53dzFqS1JRcm5MZkNwUFlQUFktTEVad1hJd0hSQk9ELXc5NDJXdGdaT1hfbWUtNkZvRzdnYS1XSDM4R2R3?oc=5",
+          "published_at": "2026-12-26T14:04:05.000Z"
         },
         {
-          "title": "Resistance exercise to achieve a new triumph - FC Andorra",
+          "title": "US warship spotted just 12 kilometres off Cuba - La Veu Lliure",
+          "source": "La Veu Lliure",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZGVDUk45VDEtNEFBWV9QcnJ6dDNXdXQwRXRvTlBXVVZyaGdUSFN5S3dzX0dGV0I3bVdmTjRGWnRWSmxlSklWbDVnT3RKbFoxb0RmTjZ2dC1FMExlTU93anBOd1EwUUhTUFJUdjVHNFNGTUF5TzJrOUR6MTN2Qk5KZ19RMHZGaVYzOFhGR2xSR2lHMWZYTVhR?oc=5",
+          "published_at": "2026-12-27T11:57:15.000Z"
+        },
+        {
+          "title": "The fourth in a row to close the year - FC Andorra",
           "source": "FC Andorra",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXSmlZS09peExGUXA1X24zQ3l3N1RpM2Y0RmRWWmZkczJTUnFUN28tQU5NeTVaSHdPMTZZZDVyMWlCdURoYi1Za1FmS3pBU3ZJUzFDTE1LQ3ZiNU56YVF1aHlVcXpXVGVI?oc=5",
-          "published_at": "2026-12-14T23:28:34.000Z"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tZ1NBRkdWUFRXUEdtQ1FCenpyem1NeDd2Zlo3dGZ0dWRra3Y4NjIyaXVLQjJvdkpPZUZGRVU5LTczSlN5cWJnOG1IblF4TzRyV2ZPVDU5YXVNRldYNndsN0l5bWtiYzlNaVBXc2E3WVhrbUE?oc=5",
+          "published_at": "2026-12-20T22:51:07.000Z"
+        },
+        {
+          "title": "Andy Burnham appoints Alex Ellis as new Brexit negotiator amid UK's push for closer EU ties - The News International",
+          "source": "The News International",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVFZHUExpbXlfMHRYZnFoWVBNT2NFNHkzZ0dhRVlHdnV1Y2g5R3dsSm1EY0tEdXl4UTVBdDZRTXprTmFGdURGRGllWmZlNHNGT254QXRobnd1amdrcGNsWEhGb2NRU25yVFhobGJZRnB0NzhZLVVjakZ4ZmJ5cVFuWmtkZG15MnZhT1BpNGJZdTJwc3pWMHFVU0h6dTh2UVhHME5CMTRscWM2aXlxRW85QkNnZmlpTWxCd3hnMDhGUnNZWEwyWTFoM09Zcm3SAcgBQVVfeXFMUDcxOEVFa0M1SVZNSzJNUU9WZjFGWnNpVm9wSVRfNjdySF9rQXBXX3RxUllxS2ZaX013dzJJS1puNXNKZVl1QXJweUJ1NDBCWmNBb0VETUVLSlZ4LTdHMUNvV19Qa3NuWXVWOVBGdHpKLTlFdkF1M0h2RmpoVWM3a1hQdjk4TmN6NVZFamdpNTJtcmJkYzRNVmVXOVpXbFkweENRbWtHN2RFNl9jYkItbmVGcE9HNEtIeXo3MlRNOEdSeFNjYUJQZDE?oc=5",
+          "published_at": "2026-12-25T02:00:00.000Z"
+        },
+        {
+          "title": "Thousands of Israelis protest against Eisenkot government’s reliance on Arab parties - La Veu Lliure",
+          "source": "La Veu Lliure",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWUU3VTA2TlZCeUxKU2h5aWxNb3d4ZWhJX2dVazdLbmY0ejYtY2pHcnJYQnlacnpiRDFqQjlNVlBycUdQQWpDYU43bldtWURXMjZTWVVfRVlRcy1yTEZFTGlKX1VoTGU4STZKUWU5TGFPRVhNSllhMUNHODNsY01OWFFKR29EMWJUTUpvUmwxMFpieXM?oc=5",
+          "published_at": "2026-12-26T22:40:52.000Z"
+        },
+        {
+          "title": "European intelligence agencies begin withholding information from the US over fears Trump could warn Russia - La Veu Lliure",
+          "source": "La Veu Lliure",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTmlNQlB2ZE1pLVRVSUZnTzVZVjVUUmNjRWhoVnd2ajVLYzBuZC1peWwxakRzMmIwZkJMRC1rblREQWpHSmlZc0dPYjN3M0Y4SkRHMy1nRlJqZ0JCWUV4M3dlcHc3SGVPSDFzaFpCSzN1TWRXd1dFRjVmbkdPa3BzbU5ibTVwVmtKMzdkN3VMMzBhd0VEay15VHJTMHRka0hVRThpLUVrZmVEUQ?oc=5",
+          "published_at": "2026-12-27T12:28:27.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-18T00:30:02.309Z",
+          "timestamp": "2026-12-27T14:00:30.658Z",
           "status": "COMPLETED",
-          "durationMs": 9,
-          "message": "Triaged 2 daily news items for Andorra (AND) covering armed clashes, protests, and regional security developments."
+          "durationMs": 3,
+          "message": "Triaged 6 daily news items for Andorra (AND) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (AND)",
           "role": "country_collector",
-          "timestamp": "2026-12-18T00:30:02.314Z",
+          "timestamp": "2026-12-27T14:00:30.660Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 4,
+          "durationMs": 1,
           "message": "Daily OSINT sweep for Andorra (AND) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-18T00:30:02.314Z",
+          "timestamp": "2026-12-27T14:00:30.660Z",
           "status": "VERIFIED_PEACEFUL",
-          "message": "Confirmed baseline peaceful status for Andorra (AND) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
+          "message": "Confirmed baseline peaceful status for Andorra (AND) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []
     },
     "AGO": {
-      "id": "AGO:2026-12-18",
+      "id": "AGO:2026-12-27",
       "country_iso": "AGO",
       "country_name": "Angola",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-27",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Angola (AGO)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Angola (AGO) on 2026-12-18 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Angola.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Angola.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Angola (AGO)\n**Update Date:** 2026-12-27 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Angola (AGO) on 2026-12-27 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Angola.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Angola.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Popular Movement for the Liberation of Angola | MPLA, UNITA, Independence, Facts, & History - Britannica",
+          "title": "Angola’s 2027 election and the future of its oil economy - GIS Reports",
+          "source": "GIS Reports",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04b1NjVHZOeUNNUXI4bk9yTUotMDlXN1ZBN1pIb0RfZHVlU29YUVFpVmE5N3dMeWM5LXhGMnRMeEV5N0pQeFJaeHB1OVdYWFpBMHVvWjAxRFJPaWRTcl9Qb0YyT1NXTlU?oc=5",
+          "published_at": "2026-12-22T07:00:00.000Z"
+        },
+        {
+          "title": "At 17, Gary Tyler began writing his way off death row, with help from his circle of Angola guardians - The Lens",
+          "source": "The Lens",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdlZPMFY0SG9hQnhrYVRac2JBNVZMcUl1WGZjeUVLWEtmY3AwVk50NGVHUi1idHFMRUczd011c2pMTVl2b3RpdE9uek1Eai1QM2d2R05aLUlCOUs4WUViQ01ZSTJ1SVd0T3oxQjktbWZIVVBmbXVjR1RLZjNCcmRMcm9NWEhjNkY4Yl9pM0wxRDQ3UXpob1RTSHM5RjhKbkZNV2gzWVMwbkx6UUI0WXJyQkJMSklfa2VDWUN2d20zaF9OQUpBanVzSFpVbkt2UU0?oc=5",
+          "published_at": "2026-12-22T12:01:00.000Z"
+        },
+        {
+          "title": "Southern Africa - Independence and decolonization in Southern Africa - Britannica",
           "source": "Britannica",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaDBIMENJdzNpaFVUU2w1YjFiLXZZMW5wcXdwdFl3Q2hHNVI0VkhKZDFTS0ZvdHlsT3dlR0RWdE9jaVJEMWNReUtLVmRmdG0zYk1sSVYtczZUM0FvT0pYLXd6RUtJbkNKRXgxQ1hmN3hPZWlTcXhuMWJ2VkNWcHBTTmR4SGs?oc=5",
-          "published_at": "2026-12-11T08:00:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNTJsQzY0ak5Hd0FlSTZ0NUhxbXZRbnJMdjMyUnRHRjhnVUU3S3hNU3dOTG1keUwxdmZiVW9jYnoybTZCa2YyZFBfd2R0aHg0SjNkSFg4WGtsSTV0ZmdZbEh0cWs4MVFjdkNkM1B5RUR5OFpBelBCa0tDZm5mTXA3WUhJbzF5M1FZMnJvSktXNGdjcThBNjFoWmo3dTFoZFlF?oc=5",
+          "published_at": "2026-12-23T08:00:00.000Z"
         },
         {
-          "title": "For east and southern Africa, the next atrocity begins with the last one left unpunished - Amnesty International",
-          "source": "Amnesty International",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUGlRUmZqOEVtMU1nYXB2d1UxcFRRRThnNGdRdzBPc21iVzFHck5FU0hLaGI5ckctb2g1VFA1OVV4SEVpek1yaVdGOVhtRDNNcGhtVlBXd2cxTFBQQUN2cERCbjBxX2l1dkp0UkJwSnFoQ0dzVktVMU1GbExqaThrekhmTGNTTzJNbjBGS2k4YU1rQ21KdDVPcDFlX2FlSzc5OFhrQmZzZ0JTM2k2cTl2cGpva1FfWjEtLXY3TV9hRzJ3Rkt0dElhYmR5S1NjUVlB?oc=5",
-          "published_at": "2026-12-14T11:58:23.000Z"
+          "title": "As US weighs military action against China’s ally Cuba, it receives 12,000 tonnes of copper from Beijing’s African mining stronghold - Business Insider Africa",
+          "source": "Business Insider Africa",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODQydlFHY19neHJQdTE1R0dFSUIxQTNpZVFZMjBYa1N2Smh1LUVZWjNmRDd4TDZhVndzRWJkSVJQc2pfOFBYRG5iRFRXUmVqTTRzaThGYVFNRWpZSmVRSkhsVVFFYTFXQ2habmxfNkpZQnBJYW5EenY1MFQwVlo0RkRGQzYzTHUwV3FxWkl6amh3MDhId0JxSjhhc1Rqc016cFdtSEZkSWEzUF9OcVRMYmZyamhheXg5QVhGUUl6eHA3WjdNNTdYNVZyNlQtWGtEU0ZVZA?oc=5",
+          "published_at": "2026-12-21T09:19:52.000Z"
         },
         {
-          "title": "Humanitarian Action for Children 2027 - Eastern and Southern Africa Region - ReliefWeb",
-          "source": "ReliefWeb",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGZRSkduelBGaUo2MkZPaW9NUk4yczZWdmNSMkNFWTdqbWRLV1JJd2hQbjF5TC1sLVpoQWdsemo3RFhZTDNJd1N0VjQyM0JYdmI2S25uZzJQZWUyMzgzVDZvWUpEczZTeVdUdS1nVlAwZDBfa05CSTQzZDlzUHpqUGpLY0xGREdWR2NpR3hIRG52V0ZkdjROV2hDamdCS0FnZHQzYV96bw?oc=5",
-          "published_at": "2026-12-17T04:35:39.000Z"
+          "title": "Africell reaches 35% of Angola's mobile market with 10m subscribers - Developing Telecoms",
+          "source": "Developing Telecoms",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSE5yQ2VyRVpXQ0N4MHJWWVFaRTRiQWQ2dF9pc1RTaHBvZEpvV2JaQXlwLVU5MXpRU05NVktIaGhNU2I3cEh1VnFRNDBEY0pIQ3lTV1NJb1V1ZlY2LWVqdENZLXlFTURBb1FtTW1STy0wSGVLVEZjVHZ1ZFVnQWQ5bFdpSWc3X1B0cUotV3VPMUlabDJ4bzgyTTl3MU1aSk5BMzhiVnFuYk9LTDlOUUs0elJDT0pFaTN0azZhcGlaME5USE5QY2U4UHNUYnp2WUFlVkQweA?oc=5",
+          "published_at": "2026-12-24T13:19:39.000Z"
         },
         {
-          "title": "U.S., Morocco Partner for Casualty Evacuation Test - U.S. Department of War (.gov)",
-          "source": "U.S. Department of War (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbkpjdjQ1emNmeGt2dTZRVkoycjk3bGpTTl9pZ0s4QlhWWDd3UlROUjdkQjlQUWhDdENkRWNjNTR4Q21UVjM4dncxU21rd3FMZzJNUFdvYXFKdG1GZURBVlhpVGlaTm5UUWNMTGZLS2xPelllR2NuWFQ2WVQxU0pzZVZIODBEV2FJS1h4Mkh3UzBfajJ6SHQtb25GU2RMeGJGcnhuTnVRQXBVNm5Bdzhz?oc=5",
-          "published_at": "2026-12-15T18:45:44.000Z"
-        },
-        {
-          "title": "10 things to know about Manuel Homem, Angola’s likely next president - The Africa Report",
-          "source": "The Africa Report",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObllXcjNEVS1TeVFRdHVkNFRhNDRKVmVxQVRjbTZ0UFBSaUgyQ2JVX2FyLUFzZFFCSUI3ZzhfbzJteW5WZmUxMUtOLWtlcHhYaUtseWRwZEFWaVJNVUdnVVVuLVZqNzJGalc1X3I5ekJFT2VFcUY2aU04aFFTTFB2elljV1l1QUZpaFBzYWhqTW5QZjRMTWZwSmpqNmNwNjNwc0ZxMXE0NEdoUQ?oc=5",
-          "published_at": "2026-12-17T13:22:47.000Z"
-        },
-        {
-          "title": "Angola Celebrates 50 Years of UN Membership With a Call for Global Solidarity - Pan African Visions",
-          "source": "Pan African Visions",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjFhRU55UnJHeGlQcGp1dWhzaGlHaW1hbnBfMlhRSm5kV1g0aG02MmdoVHhTUkVJQmRFYkV5bW9lSHdDQUlJZ0FNZHEtTWg1T0ptZDBhZHlVRDl2ZGk2M2FPM214WkVMSGtSSDFIa1lLQm43MmJ6TFpGNEZTUnpZMXU3dmJpai1pbk9TVUtCcHBKYnBXU2tLN1ZtWkl4T1AyT1dJQlQxOTJ1NjU3SnRTSVZzd1llMFk?oc=5",
-          "published_at": "2026-12-14T07:17:23.000Z"
+          "title": "Edwin F. Burkmire Obituary Dec 25, 2026 - Yoder-Culp Funeral Home",
+          "source": "Yoder-Culp Funeral Home",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qUG96Um5yQ0pLVmw0RVN6aUJpQ1JNLUtaeEM3R1RmdGJJdW5LZmpuckJyRDVuLUFFQTB5TjBxRGlfaE04M1dpWTRfYjE2ZWxoTDR1OUd5VVBlQ2c1cVlIUkp0WFZTaTYySVdOY1Boaw?oc=5",
+          "published_at": "2026-12-25T08:00:00.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-18T00:59:55.364Z",
+          "timestamp": "2026-12-27T14:00:31.060Z",
           "status": "COMPLETED",
-          "durationMs": 4,
+          "durationMs": 3,
           "message": "Triaged 6 daily news items for Angola (AGO) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (AGO)",
           "role": "country_collector",
-          "timestamp": "2026-12-18T00:59:55.366Z",
+          "timestamp": "2026-12-27T14:00:31.062Z",
           "status": "BASELINE_PEACEFUL",
           "durationMs": 2,
           "message": "Daily OSINT sweep for Angola (AGO) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
@@ -130579,7 +130603,7 @@
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-18T00:59:55.366Z",
+          "timestamp": "2026-12-27T14:00:31.062Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Angola (AGO) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
@@ -130587,48 +130611,54 @@
       "conflict_areas": []
     },
     "AIA": {
-      "id": "AIA:2026-12-18",
+      "id": "AIA:2026-12-27",
       "country_iso": "AIA",
       "country_name": "Anguilla",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-27",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Anguilla (AIA)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Anguilla (AIA) on 2026-12-18 analyzed 1 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Anguilla.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Anguilla.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Anguilla (AIA)\n**Update Date:** 2026-12-27 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Anguilla (AIA) on 2026-12-27 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Anguilla.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Anguilla.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Albania's parliament moves to widen protest inquiry to media as press groups appeal to Brussels - IntelliNews",
+          "title": "Japan expands military use to 35 more airports and ports - IntelliNews",
           "source": "IntelliNews",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOE5KM096Z21FQWh1T3lHVkZrc1NsQlhIUlN6ZUtCS3ktZEw5NElORFJ0VXhUZmxCa1B4V0x0SllVWGs1OVFJbUdVdGZGSHRON1VBQ2RxWEdaTkcyWFNzaElyVm0tWTluRkJYWElUaFExeGk0WVVzOEJrV0oybzA5cEl3OURkWjIwaXlLMnFiMUwwQzdCOWZ1QXBfOE1MUTVEalRfMDZhekd0UHBHajM4RHhLcVRUbVR0NmtCbnl6Tm0?oc=5",
-          "published_at": "2026-12-14T17:04:19.000Z"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUG83Z09vdUxCLXdiczcwNWQtQlZPVDA2QjMyWlc5WFZpMGR0bXoxS3BUbU5uRjE4ZFBGLWNFSUJuMFlGci1EcDdzeGgwX09sQU1hb0VzaGNCN2RZM3lvWVc5UllMZkJxczZnSmV6SmJiaGNxWVFYc21wMFBVZTN1TERWckhRR0c4Q1NURUVn?oc=5",
+          "published_at": "2026-12-27T03:56:09.000Z"
+        },
+        {
+          "title": "Missile War Monitor: Russian strike blacks out Kramatorsk on first day of Christmas truce - IntelliNews",
+          "source": "IntelliNews",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb01reGpWR0YyRnFwYktWWTZKLXpIaXJEemNUNXNGWnlkeTE2RDNzeFBnb0VrR0Q5SGhjZi1vN0lFcDlyTndya3E4QlhrVjBNVHZ2MTNsWVBNMlFXS0dEUGxqN1ZER05oSVVYYldLZEFqdENVQ1daOTRYRGxUUzBpMkREbHZka0JGQXBNYWxBRERFeFVuUGNQWGxFYk1ONzVNVzRMeGYzbUYyVk50SE94cU5FUWxUUkpD?oc=5",
+          "published_at": "2026-12-25T08:01:25.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-18T01:30:02.250Z",
+          "timestamp": "2026-12-27T14:00:38.469Z",
           "status": "COMPLETED",
-          "durationMs": 6,
-          "message": "Triaged 1 daily news items for Anguilla (AIA) covering armed clashes, protests, and regional security developments."
+          "durationMs": 5,
+          "message": "Triaged 2 daily news items for Anguilla (AIA) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (AIA)",
           "role": "country_collector",
-          "timestamp": "2026-12-18T01:30:02.253Z",
+          "timestamp": "2026-12-27T14:00:38.472Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 2,
+          "durationMs": 3,
           "message": "Daily OSINT sweep for Anguilla (AIA) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-18T01:30:02.253Z",
+          "timestamp": "2026-12-27T14:00:38.472Z",
           "status": "VERIFIED_PEACEFUL",
-          "message": "Confirmed baseline peaceful status for Anguilla (AIA) across 1 daily source check(s) with 0 active Tier 2–5 conflict zones."
+          "message": "Confirmed baseline peaceful status for Anguilla (AIA) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
       ],
       "conflict_areas": []
