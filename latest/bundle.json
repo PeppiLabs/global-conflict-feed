@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-12-27T14:00:45.179Z",
-  "batch_date": "2026-12-27",
+  "generated_at": "2026-12-28T14:00:38.576Z",
+  "batch_date": "2026-12-28",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
     "total_countries": 260,
@@ -909,10 +909,10 @@
       "updated_at": "2026-12-27T14:00:38.472Z"
     },
     {
-      "id": "ATA:2026-12-18",
+      "id": "ATA:2026-12-28",
       "country_iso": "ATA",
       "country_name": "Antarctica",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-28",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -920,13 +920,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-18T01:59:55.254Z"
+      "updated_at": "2026-12-28T14:00:32.056Z"
     },
     {
-      "id": "ATG:2026-12-18",
+      "id": "ATG:2026-12-28",
       "country_iso": "ATG",
       "country_name": "Antigua and Barbuda",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-28",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -934,13 +934,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-18T02:29:55.377Z"
+      "updated_at": "2026-12-28T14:00:32.651Z"
     },
     {
-      "id": "ARM:2026-12-18",
+      "id": "ARM:2026-12-28",
       "country_iso": "ARM",
       "country_name": "Armenia",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-28",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -948,7 +948,7 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-18T02:59:55.271Z"
+      "updated_at": "2026-12-28T14:00:33.163Z"
     },
     {
       "id": "ABW:2026-12-18",
@@ -130664,76 +130664,76 @@
       "conflict_areas": []
     },
     "ATA": {
-      "id": "ATA:2026-12-18",
+      "id": "ATA:2026-12-28",
       "country_iso": "ATA",
       "country_name": "Antarctica",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-28",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Antarctica (ATA)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Antarctica (ATA) on 2026-12-18 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Antarctica.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Antarctica.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Antarctica (ATA)\n**Update Date:** 2026-12-28 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Antarctica (ATA) on 2026-12-28 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Antarctica.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Antarctica.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Chasing cosmic mysteries all the way to the South Pole - Marquette Today",
-          "source": "Marquette Today",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdE1tZ1ctZXVZY3FCSXhmZ2FuSS0yekVsRVl6dkNoZzVxV2xHcnMtLU5Scl9GVzBydVVtVUNoUzl2WTVnaE9xV253bTRHX0ZwRDEzWk9nZnpWcnRpOGZZd3E4ZnpRMzREV1FhSXBrYlZnd2Z3dldicHBSTUhZYWdHMk1hUjVGQXRLMFkzeTJNMGRsRTFHUWc?oc=5",
-          "published_at": "2026-12-11T15:38:37.000Z"
+          "title": "Great-Power Rivalry Has Arrived at the South Pole - WSJ",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ1pTaFc2SU5zS3hkbjB6Z19VV1ZXQnhWaFdLVTdIMk44Q0tCZ2hPa2dpUnFtRFdKaWwyY3dTMnJ5RTMzbWozRXRObEdwb3FQTEo1cDRncnZxSVpQWlgtcXlHY2g1RExVQ2FSN1RaVDhRZVVaRDMzZmZWakJaVjRkLXpvX0l0SFVndWgwbg?oc=5",
+          "published_at": "2026-12-21T14:24:00.000Z"
         },
         {
-          "title": "Coast Guard Cutter Polar Star Begins Record 30th Antarctic Deployment - Ocean News & Technology",
-          "source": "Ocean News & Technology",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdV9MNTBvRXNRMTlTdGZjdHZhQlRRZkVQdlphcklkLWZkZnV6bHFlM3o5S2JPUkxUdTFhdlZ2Q09QUzVyQlpOeWdjY2VFSWhtY1pVS0F6TUNzaEExLUN3US1VTmpWSlpMMEp5TEViTFFiMUUxSVg2YUxTcE81Uk5wMUlPbTdybG5rQUVaRGFJREZvV0xfVjNMYk42SXZVa1BQNEIyZXBjczI?oc=5",
-          "published_at": "2026-12-11T16:20:30.000Z"
+          "title": "WATCH: Trump takes calls from kids and service members on Christmas Eve - PBS",
+          "source": "PBS",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRWRGS2dPSEl3YVZCNHhINVlxZzlnUUFfSk1VV1ZUckhpQ2xQUXZNUGl2LXAzNnBYWDNERlhETWZ1bWtXTy1rdHhHejZENWMtUUhieV9FSm5lTzI1VDJlYWV5XzRwR0pEeTUzLUdELTlrb2MzajNybWtWTkZTM3FKVDlnbGZTYnRGOWNJNW5oR1BBdlkwSTAtSFZlbTNJT1JJVHZGa3FFQkV4WHY3?oc=5",
+          "published_at": "2026-12-25T16:28:32.000Z"
         },
         {
-          "title": "From Wauseon to the bottom of the world: Ohio Air National Guard airman returns from final deployment to Antarctica - wtol.com",
-          "source": "wtol.com",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNNGMzMElfOVdfaG9EMjVrNFo2WWYxbEtha1pzRzRTMFdwZ0RmVERLMW15V3VxMjJlUUVPR3RKakszSDFVT2VqY1VWWE84MFFvYnhsUDJOV0Y5YTM0X2JjazVFRWlmOVo4U0pfTU1TYXB0THVMYnd3RXJOUGFlY0JtbTNEajY2RVBMZUpBOUo5dmN1aE94em9FLTJqOUdQS3NId1h3azUyc09EWW1sSTNuMDNpdFJSYUhvMDFnbFFTN2lpQjlzLWFjWHlPcDZmMlphbktmb2tOV1lldzRSVE55VnNONXA1ZnZQbnN4eHdiN2tQcHpsek9XTFdpaUhKVWppVW52ZU5XYTNOLU0?oc=5",
-          "published_at": "2026-12-11T02:14:00.000Z"
+          "title": "Antarctica - Resources, Wildlife, Climate - Britannica",
+          "source": "Britannica",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54djRrWTJub2lyaG9kLTk0Ym9jNXpQYjNaZ0RYS0RqcWx4MVZVR0tWcUxRUXlSQkZROU8yZW03M3RPWVo2TUpma1NwUVV6eklTTkloTGFobmJGU1RHekEwdzA4STc3ZkVOb1BuazBXNA?oc=5",
+          "published_at": "2026-12-26T08:00:00.000Z"
         },
         {
-          "title": "Antarctic Ice Marathon marks its 21st run - Al Jazeera",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeE9yS0RGZHk3U0dNNW5DMTZkOWc2RHhrNno1X1RXeExRT3ZuWExiZXF6NkdUYUJOZXBEOGV0N2ZpQ204dkUxR2VUeFF2WVNfUkFIcExXcTZwVXJKeGNLUmQ0cE9INkhqXzJNalFNX0FpemdIemVkdVdRRlEyX0xEWHdqSUVVMWd5dzZTUWp0NXJkSmt3R3RHMtIBngFBVV95cUxOR28xWTlyVGk1M2dST1FTXzBuVjhhWXRHTTBvSUFaU3pZMHdLRGlYeVEyMEQ5WFpQamZ2VDhDcmN0VUJ2OHJ4RXRvQW9VVm1HMTNEZE84SGc2elpuVXV1QVAwdVhNRnp4aEtfZ2hBa1o3T1YtTDZ0Mmg3R0VvbFpmRjV2WmcwcWpDTzA1TGIxWURscXR0WEVTYWZKSVV1UQ?oc=5",
-          "published_at": "2026-12-14T19:12:39.000Z"
+          "title": "Tehran Must Behave - Reason Magazine",
+          "source": "Reason Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKWWVycGRrVGtaVTY3V2VGSXRKMG9aZkFKb2ozOWRRYm90NW52STNIQnMtMjY3WDhsd293VlZuODBFWjRxTldaQzV0dW5iOEE4aFFuYzdYeGdxNXVObEE?oc=5",
+          "published_at": "2026-12-23T14:30:46.000Z"
         },
         {
-          "title": "Wauseon Airman Concludes 41 Years Of Military Service With Antarctic Deployment - The Village Reporter",
-          "source": "The Village Reporter",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkc1VW9nWUoxNVBaVFhjMzNEN3R6SmlueUxIX1V0WG5GbTF6djFNWVgwOTh0TXB1SWY3REIwUGVhaHBrcHYyTkxHOXdQVDk1dDJYdDJjQXRvOWF1VUEwQWs0R3hxRnFWcF9CNHBLelVoV3lwME9lVmRRbkxYT0owcXNvdW1hYjJjWUZZUEdDRGxCYzB1aTVpaEctX3Bva3FucEtXTHk4VW5zdldGVDJsMA?oc=5",
-          "published_at": "2026-12-15T14:47:24.000Z"
+          "title": "Where's Santa? Trump answers kids' calls to Norad tracker - BBC",
+          "source": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LTXdrTlBJVXBCS2JBdzhHNEkxSUhjU2NkdFREMGpucWZNWW9VbE5YTk5qa2xzV3ZsdzRXQWNVQXlZdl9ETGU3alRaVlMtYmF3N1ZRTk1wRkQ?oc=5",
+          "published_at": "2026-12-24T22:55:49.000Z"
         },
         {
-          "title": "Degrees of autonomy: Australia’s self-reliance within the alliance - Lowy Institute",
-          "source": "Lowy Institute",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS2lwMzBqOUJObjB6dTVHeE1nOG1HTl9kSW5yVFF1MVRvYjZLTVNVT01UZGU0Q1dveDNRVVJYZGptbmJoREdGT0kwY1ktbEpQMHdyM2Fpcm4xX1ZzejR1MkN1VnRVLUROa2g3aGRldVdwaVdKeDk3cDl3bk55aFhyZWtleXVnR0MycVktX1R1SDBNR3VLZFNIdkhYcnBZNThZTmhvVUtqN1ZSaXgt?oc=5",
-          "published_at": "2026-12-15T11:32:34.000Z"
+          "title": "China expands Antarctic foothold as US struggles to keep pace - Brussels Signal",
+          "source": "Brussels Signal",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZXVmTUhHcFZaVUpud29iVFRCNENKcW80cHNJSDdKRmJvNXgwVEJQd1oxQnpBYlBWVTktWXJwUnBxUE5sS2liSF93ckE1V21xTGVUN2MwR1JLRjQxa1lZSTZ1NlJSQkVuTWlGeHpuOUxHeUlLcC0zQTFqME43Si1rZDEyOTEzTkEwaU16eHdSWjgxaEU4b0NjWFMxVUw?oc=5",
+          "published_at": "2026-12-24T07:00:26.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-18T01:59:55.249Z",
+          "timestamp": "2026-12-28T14:00:32.054Z",
           "status": "COMPLETED",
-          "durationMs": 13,
+          "durationMs": 3,
           "message": "Triaged 6 daily news items for Antarctica (ATA) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (ATA)",
           "role": "country_collector",
-          "timestamp": "2026-12-18T01:59:55.254Z",
+          "timestamp": "2026-12-28T14:00:32.056Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 5,
+          "durationMs": 1,
           "message": "Daily OSINT sweep for Antarctica (ATA) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-18T01:59:55.254Z",
+          "timestamp": "2026-12-28T14:00:32.056Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Antarctica (ATA) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
@@ -130741,76 +130741,76 @@
       "conflict_areas": []
     },
     "ATG": {
-      "id": "ATG:2026-12-18",
+      "id": "ATG:2026-12-28",
       "country_iso": "ATG",
       "country_name": "Antigua and Barbuda",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-28",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Antigua and Barbuda (ATG)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Antigua and Barbuda (ATG) on 2026-12-18 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Antigua and Barbuda.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Antigua and Barbuda.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Antigua and Barbuda (ATG)\n**Update Date:** 2026-12-28 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Antigua and Barbuda (ATG) on 2026-12-28 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Antigua and Barbuda.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Antigua and Barbuda.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Metlang Renews Protest After DEA Stands by Translation Award - Bloomberg Law News",
+          "title": "All but two CARICOM leaders warn against U.S. military action on Cuba - Miami Herald",
+          "source": "Miami Herald",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaWVEY0xvazdtYlFlZ2pmVmloUWlGWVgycHdnUWtXcFJTb0N4UVJRaUVCcXVhai1IUmFWVU9Ka3d3MElFNFFTT25YeGpQbzI0UHItZ20wZlhaV0x3b0ZOQmpBUlVlMWpyZ1QzaHJXNGtnN1NaaGNTcVZMODY4NVkwejdNeDVoV2FGY0hBVTZlTXDSAZABQVVfeXFMT05hVEM4VmJBLVppQ2Nqekd6THN5aEVoUGtWYl9iM1BJeDJOODNkWklYSTFSNWRSbERBSklya1M1eG9yQk42ODQxVjYxOW1VdWRSd25zVzNWVEFHc1BNVGtZMmhEZVhPYXNuR0tSTnB0NWZmTV9pdG5wUXE2bV9HTjd4MW9xNVoxZUJSZUMwal85?oc=5",
+          "published_at": "2026-12-27T18:34:00.000Z"
+        },
+        {
+          "title": "Marine Reservist Sues Starbucks for Military Leave Law Violation - Bloomberg Law News",
           "source": "Bloomberg Law News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZTdXNUxQUUo5OXBpWk9SSlJZMktsRmJmcGpVdDZwMFdzYnk1ZUJkSTlmLWlTelVDdTBOa0FPbmo0aU5UMDJUdXZuUXVPdWdtWnZfVElJVm1QRzlxNEtDbWdHWEc1UXEtM2dkdkRib0g5MmRZNTNHMkJabmY0N0lmMHowVFpvOTlla0VMand2T1YtOXdNZUxFRXAwekllN3J6cFZlMlBGZ0gtOFZiUy1N?oc=5",
-          "published_at": "2026-12-16T16:52:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVJKVEtLbGhHYXJDcVV3bFNtdjBCa2pfYUtGc3JlWFdVa3dTLXo0dkMxeHhRdE9KZ2N0bVJEekRnb251aHA1VUdSdm4yY1RqUC1CMmtPYzBOM2hWR3ZQY1J4OGN3SnZOYXpGNnJoYksxRWhVUjNheVhXQ1l1d3RoU2cydnk2VURYQnNVbFAwaEZHNVQ5RHJuZlQwcUxnek03M2F3NFdFdDdGeC1VUGxrTmlnaw?oc=5",
+          "published_at": "2026-12-24T19:07:00.000Z"
         },
         {
-          "title": "Burnham moots conscription, as UK military chief outlines “call to arms” against Russia - World Socialist Web Site",
-          "source": "World Socialist Web Site",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96cUhOeFNCUzlFVEJjYnVrMkhwTlFNaXB3LUJGcjlrTUZKaFR3NF90V2RYeGw5OWFiSHJxTE5ULVpkZWROZks1c040RXo5QkdLVFBzT1pFcHU4SHI4dGVsZDVZSnNObWJI?oc=5",
-          "published_at": "2026-12-15T19:48:48.000Z"
+          "title": "‘Reckless’: Caribbean leaders condemn U.S. military strike in Havana - Miami Herald",
+          "source": "Miami Herald",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFVFSWFVd016V3oxcXJMZGpPZER0Tzd0NnZwTjZiYlJnTVVqX3lDWE9RWGx2WThBMkhQbnZueER1VnNlVE5OOTYydU5RX2p0WHk1RXRtZXFtX0s2RnlSR3FzZXFSR0x4Q1NIaDJjRU1NRVZWTkhNTGxUekQ1Mk9nVzJRdmtVNERBQVFCMjdSOUfSAZABQVVfeXFMTXZKUDZhM1c4aHVPSnZQWEtuRE5QTWh1cGlyVzl3X3U0ZTM1S3JnRmxiR3hlYzdvZlhNelhyT1FucGViRFBYckhucHlNMVpzVmRRcTBxTTdHTHBTSkxTelZFUjVtOURMbXBEa1QxMzRhSG9iME5HcVlfNWxaSGtDZVE4c25wVFNnMXFCTFZfZ0Ns?oc=5",
+          "published_at": "2026-12-28T13:00:05.000Z"
         },
         {
-          "title": "Shipping’s net-zero impasse leaves industry navigating uncertain waters - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa0RmTUt2MDU3ajVQNVZZbzdLVmEzejRHY1ZJTDlJWEppc3RIRkdmeU0tckpIMUI5ZVpDVmF3d2RaRlJ6blp2MFBuYzBQcFdfYzlkSndYQk9tMnJQazhYSkhJSVZHM2RzVjRySHdDZmVra3lfWGtQRXF0eFkwazVGcWlWVjZ3NGF2N3FEcThhdFB4LVFiR1dPSGJEOVEyUUQ1SUZnZ2J2Z2pXaE5zY3ZmUkxFcXlwQURvR2NjdVkzUVppcVltYUEtSU9UUG9qdm5wUnZlR1RYVS1DaF9qWmYyeXFkZm40UTNqUkV4TEcyaw?oc=5",
-          "published_at": "2026-12-14T12:24:40.000Z"
+          "title": "Cuban Ambassador to Antigua and Barbuda Condemns US Military Attack on Cuba as ‘Unjustified Act of Aggression’ - Antigua News Room",
+          "source": "Antigua News Room",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQV2ktbmtHMXVrcDFvRXBuQ3M5WlZ4MXJGMDVoTmJERkN6am9kMWhRdXFXLTlQa2Yxbmxtemo5OHhmdF9DVG5heTNBNk9DN1cyR0V1dDhUam1ZZEI1Yi1MWGk1LWxPVzNwZlVwLWJ3OU0yXzdPazZROTFRZmo5TnE4WjZJYjZ1QktqVUlGRVI5THQ4OWJOOUtsaVpQbjVnZnRSTGt6R0xTOHlsbnJXWUhpeHBpaXc3b0FtNEp3WEI4bzhpUGZISWlMaFhQTjBvOElNeXJV?oc=5",
+          "published_at": "2026-12-28T11:22:55.000Z"
         },
         {
-          "title": "Two missing from cargo ship, tanker abandoned after fire amidst ongoing attacks in Strait of Hormuz - Riviera Maritime Media",
-          "source": "Riviera Maritime Media",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUzF3aWZ2bkduMjBBUXdkNnNrN2ZpQ3NKbWpBR1FoeFF0WUJFMTdfV2VUOERJb3hTekt5bEN6cUFPMXpuczVZaElwdTFlcTBpeWloRDNDdzBRSWVBalpWNGJBVm8xNWswSlJHcUl5S0p2eW5FX2d5emNzM1h4dWR4Sm91TTA5NXhqZDlkTU5oSTBCMlh2OUwzYmVvSjlaX0c1S0dqVlQ4VDVNOG5GcnMwZllNWnBILV9PQzF5dXZIUkxBUUtmNm1PVjFobVIxazBCLU1idjdkejhfUjlTSEE?oc=5",
-          "published_at": "2026-12-15T13:38:47.000Z"
+          "title": "Caribbean nations plan Cuba student evacuations as Jamaica tracks 118, Antigua 24 | World News - Hindustan Times",
+          "source": "Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmg1ZTRHclN4NFltQ2hjWnBXYVYzR203V3dNa3VyOEpjWjM0NllpNU9nWWhyU25JT3hLQXZ5Ml9FVklMMDNacU9YZEx4VGRrcWwweHBTUjNxWS1ZX241ZkZFdGFXX0VYZjNWVkt6cU5MSUR1cTdpdlpDaGdtcHAtbzlMNWlzcVMzenR4cmFNVzRUVnVNSUNGOU9WeUdDX05BSFJXUnZjZEJXQm5leng0anhnY0lEbDFJamc1R0Z4N2tHS1pWSS1nLWxCeUswSEhHczdCaVJLcWVOazjSAeABQVVfeXFMTXIyTXFTTnQxeWRwYlpRaVJnLVlLY09LWGlaRUliRWNSM3RpOXBFRE9IZ2ZKd0h2c1k4UVFfaTFjM3JSMk9vMEJmbFNTN09RV2lCc3FpaWF3bWFZb2wwZ18xN0FKTnRDejNHbTh2T2NkVkZlNlhNbDZCcVE5TFQtS3hUckpsZ0pQQmR5N3FkLVdmd2hjZlJqLWdiTWpicVFSeksxRkJ0bzFUZzVkWVJtdWpuMGZTZW1YY1htbmZzRUI0R0g5WG4zREVScXVtTzhVd3R6MHVkWTh2a283Unh4Ym8?oc=5",
+          "published_at": "2026-12-28T10:21:15.000Z"
         },
         {
-          "title": "Canada’s Unions react to the passage of strike-breaking bill - Canadian Labour Congress",
-          "source": "Canadian Labour Congress",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUhhaVROZHJrTElaVzJmVzVkVVdKLXBQYU5MU3NYMFJnUEJQd3RMVWVEYjJVSENudEExcXVRa0x6Yzg1SS1yWWNFWnZ2TnJuSkE2bk5OY0FqNklaa21JdmdjRkM2Z0RPN3M2WDR0d0RraFBneHRZcEo0OWNsMExrbkRWaWROUWxOa1V5VTJUaw?oc=5",
-          "published_at": "2026-12-16T19:45:50.000Z"
-        },
-        {
-          "title": "Panel Looks Likely to Uphold NY Abortion Sidewalk Protest Limits - Bloomberg Law News",
-          "source": "Bloomberg Law News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWjBWWXVuXzlxS29WbEZKbTk0a25lUF9qUzJXQjhldGhoejhhVEhnbW4zNFMzUGpybUtBVkhuc1BHWlJCMnlBb2M3aFo5aEkxdDJfaW1yOUphZGJ6eW9henkxV0hDT1g0UURoeHNnVDFLRE5NVlpNNm9qVUdNT2N6cG40M2VjX1BUMHpLUzJKTnQ5cmkzeHlhd19yV3FiZGtBaU1rd00wMTRJb2hvTm41RnZvdnJEbVNhbVE?oc=5",
-          "published_at": "2026-12-17T17:00:00.000Z"
+          "title": "BREAKING: Government Moving to Bring Antiguan and Barbudan Students Home from Cuba Amid US Military Build-Up - Antigua News",
+          "source": "Antigua News",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWjhGY1BYNExOM2RwdzZLQUc0MTJGOVZ4TnkwcW5rbmFWQVp5eFJ3eDJVT2ZlOF9RRzZ5TjdFdkt2dnJjR2hzellvNGtQZy1DYWYweUFaZGRYTU9OeEZSa1dXTVg3X0FiUkRrbTRhWXBYc1ZFUERKY2daRmFQdFFaQnNuUDBqZC1CUUgtbjZFRldqS1dGVktsa0xLbGZrOGNkT3FDbXlLeE9UMWg1NUs2SlJnbjhPb1VvMWl1Tk5PRmlMT3hGZVU0RVZBdGl0d1hiMlpJUHNB?oc=5",
+          "published_at": "2026-12-27T16:30:57.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-18T02:29:55.371Z",
+          "timestamp": "2026-12-28T14:00:32.648Z",
           "status": "COMPLETED",
-          "durationMs": 6,
+          "durationMs": 3,
           "message": "Triaged 6 daily news items for Antigua and Barbuda (ATG) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (ATG)",
           "role": "country_collector",
-          "timestamp": "2026-12-18T02:29:55.377Z",
+          "timestamp": "2026-12-28T14:00:32.651Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 6,
+          "durationMs": 2,
           "message": "Daily OSINT sweep for Antigua and Barbuda (ATG) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-18T02:29:55.377Z",
+          "timestamp": "2026-12-28T14:00:32.651Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Antigua and Barbuda (ATG) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
@@ -130818,76 +130818,76 @@
       "conflict_areas": []
     },
     "ARM": {
-      "id": "ARM:2026-12-18",
+      "id": "ARM:2026-12-28",
       "country_iso": "ARM",
       "country_name": "Armenia",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-28",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Armenia (ARM)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Armenia (ARM) on 2026-12-18 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Armenia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Armenia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Armenia (ARM)\n**Update Date:** 2026-12-28 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Armenia (ARM) on 2026-12-28 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Armenia.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Armenia.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "Explainer: Is the Russian Military Set to Leave Armenia? - Transitions Online",
-          "source": "Transitions Online",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTU9qRFVxRzVTNEFTc1oyaVNMb3c5Y0wwcnNURE5MZlhRWnFhOFJPU0lfLTZDcVdub2dueFVfc3RqUEhRSXdXaWJZbi1WMV9mcHdHcGtyOW9PajVheW5hRFFzbGVEcnZpa2phc0pXQ1ZUUFRPMXE4NGgyWFpDUXhDSkJMam0wSmJBcFRkSDZsQlUxb3ZWbE13?oc=5",
-          "published_at": "2026-12-16T14:46:25.000Z"
-        },
-        {
-          "title": "WATCH: Trump signs declaration with leaders from Armenia, Azerbaijan and others at G20 - PBS",
-          "source": "PBS",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEZCUW5xVE4wSlVReEhEZ0dRUFhTZHVwbHRmd0hZTjFydDVHS1d4VkZTOG4zLTNpTlpHNHA2dy04Y3hWZWpiUVVkcVhJbDNuZ2Z6T0ktMHhQekRFWkt2WHp0WHRNV1VFSVZTWEw4Mk9RZE83cmlTQm5uNnJnMk8wbnk5cmp1ckJYTV9wZ1BYTkJHb2JlYmlqX2JkWWV4dkNVd1ZXeUFnOC1XeDBZVi1xOTFtUUprN0pQeU5j?oc=5",
-          "published_at": "2026-12-15T16:39:33.000Z"
+          "title": "Russia Promised Armenia Security—Its Military Base Is Now Linked to the War in Ukraine - UNITED24 Media",
+          "source": "UNITED24 Media",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzhwSFZweFFvQm5CRURteXdSZ3dYbnNNTThQb0UtbEZZNVNOdVE4emxNTDN1MGFwWFBybTRqQlN4QlFVWmEzM1JFMW1pUU1pak13OWVPa0dramZkSWEyaFhEem9xU3RKUlc0Ql9SdVVqYUxiOXIzYXlBbDVDeDN2Y19IRG9PZ0M0TE4wT3BXTUgzbkYwck1UZkRZWExLWTVQMHB0Ri1mbEdnWi1CSnJtWmRPM19wVm15YkpzaXZCVzYxQQ?oc=5",
+          "published_at": "2026-12-23T13:48:32.000Z"
         },
         {
           "title": "Azerbaijan - Nagorno-Karabakh, Soviet Union, Heydar Aliyev - Britannica",
           "source": "Britannica",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMER4UkZ6RDNxMENad3kyRFBjeW5heWVPS2U4TTdabEJuak5qc21lY1pIUUZMeHA3QmFYeGl3czZGMlE2cGlETzhZRUdWSVNzRXdLc2FxOUJ5RU1tNFdaZjJGNUEyNzJHVloxcUx2Z09hOXNXOVd5ckRSdGJHemdsNEpndHkyZ0Y2aC0yWEd4MGcwRnM4SElwblBxdjcxUHFwTkxWaTRtNTN0SlVReGhwYVVRX1BvS3gtb1ZVR0VaZ3hXVTVoWWExU2FQXzU4OHB4bFl2cXNn?oc=5",
-          "published_at": "2026-12-15T08:00:00.000Z"
+          "published_at": "2026-12-25T08:00:00.000Z"
         },
         {
-          "title": "About Fear and Prudence: What Drives Armenian Foreign Policy? - The Armenian Mirror-Spectator",
-          "source": "The Armenian Mirror-Spectator",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONjF2aFFhaEJSUmE0WjBMZHYzMGJ2Ym41VmpvWGx0MTFKVHBmUFRHVWNtT2ZwVHBWTVdhRDRHakFiUEE1VDBQWjdnaE5VQUJlVGR2UzBTTjgwNDh6VXVIeDZRSDVKS0NLUUs0UmV6SFpRdHQzN2huWGI3SlhaRE5FbDN0WTZ1MFVzc2JJaUI4Wm9OT0IweG9pV1B0ZFhVbHhN?oc=5",
-          "published_at": "2026-12-11T08:31:51.000Z"
+          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe - The New York Times",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOazAtN0NJMVVKOEVFNDVPQW5pZHlIZE9tNnhIdGl2bkc5ZXNIVDhhZktZZFlyVm9BaWZqVGtLOUthU3g1NkJOUE9zQU1uTW9RUjlrV3Q3aEg0cUZUbUVSR0JMX0VNalVrNm1qVVRrSDhqRHE0aTBSWGR2RVhBbTA4VjNCTEFLUUhGTjZCS2QzTUU1QW8?oc=5",
+          "published_at": "2026-12-25T08:12:18.000Z"
         },
         {
-          "title": "Greece and Armenia Sign 2027 Military Cooperation Program - GreekReporter.com",
-          "source": "GreekReporter.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEJxZ243UWNzWTM5eE1maU5QV0YzWXFacHIzOWZFVlNEWkFqX0tMVTNkMXVvbWozdFQ4WGQ0VjlMYjNZbmhYcWRjQUVacDNoT2I3cHM5UzZ0WDJNX0hncmZ4NUZhSzZmYzh3WGwzU1Ixdk5IbDFjZzdnTmhybEM5bTZMVE1nM2Iz?oc=5",
-          "published_at": "2026-12-14T17:50:51.000Z"
+          "title": "Russian Military Base in Armenia Used to Train Troops for Russia’s War Against Ukraine - InformNapalm - Мілітарний",
+          "source": "Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVnNlZHYtVHJ5ZEU5U1hHSmlEOFAyNTEtTmRXUkh0NmFQSWpjSzNKbkpTUjBCM2xHUUNQcnpBam83ZlZGcEg0TG0wUWY3Z2h5cDZRYUZZQi1UZkh6U0s2QmoxQWRiX21zVUt3T0liWFV3eXozV0stOENuVGVtV0xKcDgtX3pkRWhCUXp2dXU4Y2pFcGx2QmU1YnFaNWR2WFBSS0VFTzhPRUc2QUZ0dU5Pcl8zdXRQak9LZDlVOXFRaWx4QTlLS3VXQ3BR?oc=5",
+          "published_at": "2026-12-23T13:02:57.000Z"
         },
         {
-          "title": "Armenia’s Church and Military Top Public Satisfaction Ratings as 74% Express Dissatisfaction With Parliament - The Armenian Report",
-          "source": "The Armenian Report",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWdiUHI1OG5UYXFiTUI0bDVGOUQ4WDEzNUt5NndSV3hrYm5weVBRUmVWUW5NeFIwOGdGb0IyajVTQms2OGczNjI1RHkxcm9mX1FBQnpSQXkySkRiTEhTU3BNVG1FRkY0aVNicWptUEJZQ05zWUxjTjN5Rk5RaGktVzNHRk1YZDNhV1k4dXFka0RDODBiSmpYalZpM0FlSDl4c2pWNHRJLTJlTXJLQ181OElWVV9UTkhSMk9CdDNZVnlvYzEzZXd4SnRLa1BEVUhvemdQSg?oc=5",
-          "published_at": "2026-12-14T22:53:08.000Z"
+          "title": "Armenia secured a global agreement for nature: Will it change policy at home? - The Armenian Weekly",
+          "source": "The Armenian Weekly",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVndtaUhweGZUM3ZVWW9hTFN2dExETVJISXFqLVVxU1FvSkh5M1lIcVluRTZaaGxkTmprMGpGdUp3Mk5PSzVxdkJvT2dDSDJlT0YzUnZOeVRaN2J4NlJKemd3c1VweGRiYXFvTUtubTRKU25GWnVVMWItTzRTLXIzVWRaWEJPYW9YcXdDNDdySV9sRnNrbVJIVFR5dEJnd1hBVDE2M3BEeW4wWW9Tbnhqc3N6Ukc?oc=5",
+          "published_at": "2026-12-23T17:14:42.000Z"
+        },
+        {
+          "title": "Armenia Says It Has Not Breached Obligations to Russia-Led Bloc by Pursuing Closer EU Ties - Military.com",
+          "source": "Military.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPek5DSzJRMmJuTlRERGZUYXpjTjlOOFFQUTVHZE5CeWVhbjhyUUx6VW9HbWtXRkgzR0daNzIyWnAxbmZWMW0zQktZZWQ5V2x3ZGJfaEdEYU4yV0RPWWg2ekZ1SHpzcWhncDdlN3NJOHk2dklmZGxIaUhzU2U2bW41YlgxNndPajdqZE04SUxBMzlhSDlwLXJVZzAzMVp6WVRmUE0tc2F1Y2xXa0xCTXR6WVdUZklKN2JKN1NwVXJB?oc=5",
+          "published_at": "2026-12-22T18:43:44.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-18T02:59:55.269Z",
+          "timestamp": "2026-12-28T14:00:33.161Z",
           "status": "COMPLETED",
-          "durationMs": 7,
+          "durationMs": 5,
           "message": "Triaged 6 daily news items for Armenia (ARM) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (ARM)",
           "role": "country_collector",
-          "timestamp": "2026-12-18T02:59:55.271Z",
+          "timestamp": "2026-12-28T14:00:33.163Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 1,
+          "durationMs": 2,
           "message": "Daily OSINT sweep for Armenia (ARM) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-18T02:59:55.271Z",
+          "timestamp": "2026-12-28T14:00:33.163Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Armenia (ARM) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
