@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "layer_name": "Global Unrest",
-  "generated_at": "2026-12-29T14:00:51.053Z",
-  "batch_date": "2026-12-29",
+  "generated_at": "2026-12-30T14:00:47.769Z",
+  "batch_date": "2026-12-30",
   "generator": "God's Eye View — Global Unrest Multi-Agent Pipeline",
   "stats": {
     "total_countries": 260,
@@ -993,10 +993,10 @@
       "updated_at": "2026-12-29T14:00:42.351Z"
     },
     {
-      "id": "AZE:2026-12-18",
+      "id": "AZE:2026-12-30",
       "country_iso": "AZE",
       "country_name": "Azerbaijan",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-30",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -1004,13 +1004,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-18T04:59:55.321Z"
+      "updated_at": "2026-12-30T14:00:32.485Z"
     },
     {
-      "id": "BHR:2026-12-18",
+      "id": "BHR:2026-12-30",
       "country_iso": "BHR",
       "country_name": "Bahrain",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-30",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -1018,13 +1018,13 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-18T05:29:55.262Z"
+      "updated_at": "2026-12-30T14:00:32.980Z"
     },
     {
-      "id": "BJN:2026-12-18",
+      "id": "BJN:2026-12-30",
       "country_iso": "BJN",
       "country_name": "Bajo Nuevo Bank (Petrel Is.)",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-30",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
@@ -1032,7 +1032,7 @@
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
-      "updated_at": "2026-12-18T06:00:02.006Z"
+      "updated_at": "2026-12-30T14:00:40.292Z"
     },
     {
       "id": "BRB:2026-12-18",
@@ -131102,14 +131102,14 @@
       "conflict_areas": []
     },
     "AZE": {
-      "id": "AZE:2026-12-18",
+      "id": "AZE:2026-12-30",
       "country_iso": "AZE",
       "country_name": "Azerbaijan",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-30",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Azerbaijan (AZE)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Azerbaijan (AZE) on 2026-12-18 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Azerbaijan.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Azerbaijan.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Azerbaijan (AZE)\n**Update Date:** 2026-12-30 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Azerbaijan (AZE) on 2026-12-30 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Azerbaijan.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Azerbaijan.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
@@ -131118,60 +131118,60 @@
           "title": "Azerbaijan - Nagorno-Karabakh, Soviet Union, Heydar Aliyev - Britannica",
           "source": "Britannica",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMER4UkZ6RDNxMENad3kyRFBjeW5heWVPS2U4TTdabEJuak5qc21lY1pIUUZMeHA3QmFYeGl3czZGMlE2cGlETzhZRUdWSVNzRXdLc2FxOUJ5RU1tNFdaZjJGNUEyNzJHVloxcUx2Z09hOXNXOVd5ckRSdGJHemdsNEpndHkyZ0Y2aC0yWEd4MGcwRnM4SElwblBxdjcxUHFwTkxWaTRtNTN0SlVReGhwYVVRX1BvS3gtb1ZVR0VaZ3hXVTVoWWExU2FQXzU4OHB4bFl2cXNn?oc=5",
-          "published_at": "2026-12-15T08:00:00.000Z"
+          "published_at": "2026-12-25T08:00:00.000Z"
         },
         {
-          "title": "WATCH: Trump signs declaration with leaders from Armenia, Azerbaijan and others at G20 - PBS",
-          "source": "PBS",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEZCUW5xVE4wSlVReEhEZ0dRUFhTZHVwbHRmd0hZTjFydDVHS1d4VkZTOG4zLTNpTlpHNHA2dy04Y3hWZWpiUVVkcVhJbDNuZ2Z6T0ktMHhQekRFWkt2WHp0WHRNV1VFSVZTWEw4Mk9RZE83cmlTQm5uNnJnMk8wbnk5cmp1ckJYTV9wZ1BYTkJHb2JlYmlqX2JkWWV4dkNVd1ZXeUFnOC1XeDBZVi1xOTFtUUprN0pQeU5j?oc=5",
-          "published_at": "2026-12-15T16:39:33.000Z"
+          "title": "Why Azerbaijan's rise could change Middle East's geopolitical map - The Jerusalem Post",
+          "source": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUdzhqXzVNWE1fWS1WZTlYTDFHUk12ckczUlI0VTJKSjk1bnZ2Yjc1RHRmRi1FTTNXeHFNOFkzd05ObGZXZGhuVlVMVklZR2hyck9KMFp5V0FGOTFNeVlV?oc=5",
+          "published_at": "2026-12-28T11:06:30.000Z"
         },
         {
-          "title": "About Fear and Prudence: What Drives Armenian Foreign Policy? - The Armenian Mirror-Spectator",
-          "source": "The Armenian Mirror-Spectator",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONjF2aFFhaEJSUmE0WjBMZHYzMGJ2Ym41VmpvWGx0MTFKVHBmUFRHVWNtT2ZwVHBWTVdhRDRHakFiUEE1VDBQWjdnaE5VQUJlVGR2UzBTTjgwNDh6VXVIeDZRSDVKS0NLUUs0UmV6SFpRdHQzN2huWGI3SlhaRE5FbDN0WTZ1MFVzc2JJaUI4Wm9OT0IweG9pV1B0ZFhVbHhN?oc=5",
-          "published_at": "2026-12-11T08:31:51.000Z"
+          "title": "Bitter Enemies Azerbaijan, Armenia in Nascent Talks for a Peace Deal - The Media Line",
+          "source": "The Media Line",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONF9mUGx0cjJSX0lJdWwxejdzdE1Db0lyYWs1V0ludTNud0duVFZEd1k1bHZmYzg4THNiY1JERjRFekxrSU5jQ2NVOGNyUVpIWndnWFpOSGlWRmJuR1ZBclFjZkNHVXFna2FoeGM3MExUYjlNX05LYVVQQm1FWFlBTjQzcEJMaGhMWG9raEJUY2RzX21pdy04S3YzcG5lS3RxLV9ZNlJR?oc=5",
+          "published_at": "2026-12-27T12:59:11.000Z"
         },
         {
-          "title": "Aliyev, Pashinyan credit Trump with ending decadeslong conflict | Daily Sabah - Daily Sabah",
-          "source": "Daily Sabah",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWXZENzdZQi14MHRPWk4yR29SaEJxMnhtTldCc3c4NnkwSHdHLTJTX2hWalVOUUdYSktPd1Q1MjN4WFZVYmlzYzlsV3JfWGE0RHdDMVZLejdiRHlhZWkwMlBBS3o2eGN2MHJnWk9PMnczZWEzUmVDLUh3NTNrTjVucHV4MThOTndoSlRUeE1ScjhDLTRpNXRKTVR5MmtsYzMtNUZpQ2ln0gGrAUFVX3lxTFBPMUl4a3BtTnRzOFdPcDV3eDJuTmxkVy0tX1M3SDVWMDRvUldwQVNmcVRVNXgzY0dGM0pvU044WnpXRjJDWVRNaVhaQnZBVG5VVC1FMHQ2cm1mWUFNVkd0d3FOanV1WDlua1hWdEFxOHZtcDJBZU04OEsyMEpnTjVfbG5iUFp4ZVBmYjBPOTh0c0pUa205QnlGaUstcHpJTDdLSkJlSFo4ai1NNA?oc=5",
-          "published_at": "2026-12-15T08:11:00.000Z"
+          "title": "UK deepens military ties with Azerbaijan a year after lifting arms embargo - Brussels Signal",
+          "source": "Brussels Signal",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkdhRHdUV2tGemJzUDBZcGdvejdtYlZ0ZGpuM2pFZnR4TEE3WWJ2N0VXdEk2NEV4Qm14cE1JZ1BwdmFYNHBCVTJBVHBpVk03a0tPWGFaMm9BanJZMk9mUlJwRFY5Z1FobHNsaHZRMVJObXFwM2ZId05ld2I0ZVdBbmJDM2pEd2VNUUt6Z2psUnpLaUJsNlBOYVBVcnpoMVNpaGQwQXJqSjc5TndPcmc?oc=5",
+          "published_at": "2026-12-24T09:28:04.000Z"
         },
         {
-          "title": "From Waivers to Partnership: A New Era in US–Azerbaijan Ties - orfonline.org",
-          "source": "orfonline.org",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzg5UElxZVh1QlZzalFIM3NXSHE0NUhZeUZBQXlURmN3V1NmYmpyemVUVU1GdF9IXzJxVUJyWkpCZl96M2JNRUVNY0hUR0NWTEUxME40WmtId0FyUkpiVmxWNXJlenhWYmx1N1I2T0hSa1JWU1RNVk9fXzRZZ0FCVGdMbkdOYW5iTDFadmxRTnZlaWhFQmpLSDZtZ0E2eEE?oc=5",
-          "published_at": "2026-12-16T06:46:48.000Z"
+          "title": "Opinion | After displacement, learning to feel at home again - OC Media",
+          "source": "OC Media",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeFRQTUFxeDRyXzUxTC1wQmpDakJWX0d5SW0wNnd3aEl5ZnM1OUNiY3lOR29kTTd0YkJya2MxMjNrOE9tek00T3pGSWo4RW5BZTF0RzZMak5EeWZ2N1FNZFlCX2l0Q1QySDNGajlxM1B0bFA5N1pDX0hqWjEtekQ3RElYc1E0Zw?oc=5",
+          "published_at": "2026-12-23T16:03:46.000Z"
         },
         {
-          "title": "President Aliyev Calls President Trump a “Peacemaker” at G20 Summit - caspiannews.com",
+          "title": "A Life Dedicated to a National Mission: President Aliyev Marks 65th Birthday - caspiannews.com",
           "source": "caspiannews.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUC1jRVFlWmYycUZOQXA4ckRtcG9EX19FdXpnMnFhV2ZBWWZueEdJeVlURU9UeDRyTi1MLXJIMDRYMU9MTDVLZGdlVmp2Q0Q3UGtkVVZzbjBTM0RGS0JtRkRJemUxQ19vQldaYkgzMkEtNVVrN0ZxYkFKRVBKWkViWU5UWk5LYzdCcC01T3ZpTllyUGY2QUhyeG1rYzR6d1A3NGh6V1Zock4zS1M3bVpEV3J3ODE4dw?oc=5",
-          "published_at": "2026-12-15T22:03:03.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaWhncVpQbVJmWE5uQnQwcFBtWlpUYUlIOV9GSndsb1REUTBWb1ljY1ZYQ0M3UlpzZHpyR1kyTlBxczJ0b1E0eVBiTjhQLTVDMG51dEd1TzFDaWFocGh0YWptaTBqSUhnWldCRzJ6UlI1VFV2eGVWVWFIZk5QQVAwQ0tSeGRXMXpHWTFUN0JiYVdOdUoyWS1lMFNXUl9zUnRRSkJTcFo1UHJEUHFfMldzb3BBaGVfM0pSX281dHJNUUVFRk0?oc=5",
+          "published_at": "2026-12-24T21:19:26.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-18T04:59:55.315Z",
+          "timestamp": "2026-12-30T14:00:32.483Z",
           "status": "COMPLETED",
-          "durationMs": 10,
+          "durationMs": 2,
           "message": "Triaged 6 daily news items for Azerbaijan (AZE) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (AZE)",
           "role": "country_collector",
-          "timestamp": "2026-12-18T04:59:55.321Z",
+          "timestamp": "2026-12-30T14:00:32.485Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 5,
+          "durationMs": 2,
           "message": "Daily OSINT sweep for Azerbaijan (AZE) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-18T04:59:55.321Z",
+          "timestamp": "2026-12-30T14:00:32.485Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Azerbaijan (AZE) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
@@ -131179,76 +131179,76 @@
       "conflict_areas": []
     },
     "BHR": {
-      "id": "BHR:2026-12-18",
+      "id": "BHR:2026-12-30",
       "country_iso": "BHR",
       "country_name": "Bahrain",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-30",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bahrain (BHR)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Bahrain (BHR) on 2026-12-18 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Bahrain.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Bahrain.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bahrain (BHR)\n**Update Date:** 2026-12-30 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Bahrain (BHR) on 2026-12-30 analyzed 6 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Bahrain.\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Bahrain.\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
       "citations": [
         {
-          "title": "UFC Brings Sports Diplomacy, Military Engagement And Youth Outreach To Bahrain - UFC.com",
-          "source": "UFC.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSE9JWGJDUU9TUkN0aUxVUzRDZ1ZTOUx6YjVrZTdkYmxaUUhBQkpyaEllV1RLVXJDVWRIRVMxU0c0c1hMd1ctTEhNU3JUTjhHVGYtZ1ljMlRJUzB2LXJ5Q3Y4WExXNDRBX184R1pwQkJWazlINVlXckNSVTlHRHpKSzNPVlk0Sjl3WXhFQWpSVmFZbUFVX2U0aHExMllDU05h?oc=5",
-          "published_at": "2026-12-16T21:18:26.000Z"
+          "title": "The New York Times. . The chaos, confusion and death during the early days of America’s conflict in Iran were the tragic results of rushed planning and misjudgments as the U.S. and Israel barreled int",
+          "source": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeUl2cWZ6RlJ6QjhCRm9IdjhoeHIzNXpMUXhGbWJkYWVSY3R2Si1KZlRHNEFTcVg4ODBPaGNCZVFGMHRZNTZDU1phSXY0b2QxNThhWHJkR1hrSW1xQVJjTXgwTVhaMHdwR3NVd19tMFYxWTNBMmlCVF9Ick8yQVhRZjdXcmpLZ3lOa3JNREtQamNhWDZybHVpci10Z0NkLXQ4d0VtbEstUVlXNHpaNEJpRm4xZjZ2U0YxTmZUZjdBZGhER0tSNXd4Tk1RTEZvcDFSUUFvSA?oc=5",
+          "published_at": "2026-12-29T15:50:02.000Z"
         },
         {
-          "title": "US: Military personnel moved to hotels during Operation Epic Fury ‘put civilian lives at risk’ – new briefing - Amnesty International",
-          "source": "Amnesty International",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZ1dlaVhMQnFRMk1PQnBHUWlCblRITjg3dm9weEotLTRrM3RGWjl1THRneXIzbDc0UHpiVXNTNWFodFM2SGluemdBUjIyRlF6cFVSMVNMTmNEdktlbXhqNW1Qb05FaVNZU000X0NmS0V0T3ZHejNpaWVVT3pMSF9GVkZBcWd5c0NUNDZzQ1VwSTNTSTVkQWtTWm9aV1Z4dWZfdVdzTDZueENvV1RoZnJMZU83NDJKTDB4a3lELWVIdTlFNmJ0SFR6WDJMX1lGRG5kcWhsd2toZ2hrNjRkLW41UERQLTNQb2s?oc=5",
-          "published_at": "2026-12-17T00:01:00.000Z"
+          "title": "Bahrain says threat has passed after issuing security alert - Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeG1vMEFsbm53TUFmdFpZalhFa0t5djNrTXZaRDk5a0JnUWNZZU1NMWVnZmM2cFNCQ0R1ZE54a1Fxa2RPZVFiZ2ViSkZwVWFnX3Itd0tDQVRDMFBEWE9BbnNwb2g2MUphOFFBb0x5YmJQN1dRS2dKLXliM2xuRlQxbm9xam1Vdmw2cDJvdWoxNGlERGtFVWVRekRRTU9aaW9jdl91Z3FFdEVJMXd2c2lmYWNmOA?oc=5",
+          "published_at": "2026-12-24T01:00:00.000Z"
         },
         {
-          "title": "Iran Targets U.S.Military Sites in Bahrain, Kuwait After American Strikes - thekabultribune.com",
-          "source": "thekabultribune.com",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNb05kVUVicFJHb0pNRTdLOFpmQWNYRXFqSW5EcWpldFRuYmV6STNQX3FBUmQ0dkxlU0FSdy1WWjVxMGtVS1JyeDdPQ0p6MFE?oc=5",
-          "published_at": "2026-12-11T14:27:11.000Z"
-        },
-        {
-          "title": "U.S. endangered civilians by boarding troops at hotels amid Iran war, report says - The Washington Post",
-          "source": "The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeWtBanE3ZVBYbVFQQXNwZFlkNm52YzhOR2hKTEFXTWRtX3B0MkxhdWJNc0FtSDdjeF9Rd3R4d2h1bTlMR2JtY09lSl9FZVAyMll5Z01zM01UZF9MVzhYU2g0MFJEVjgtbnZTbEdORUt1ZFh1cnQzbjMtZjAxQjgzOHJUQU9uTG42OFdMZF81Qy16dkUzN0I3ekhCeDFZZXAwenJOQXRpMTNRWEtMRzFOYWVKMzhkcVl3ejExUExVT2sycVZSWHBYZWhqYWxGZE9z?oc=5",
-          "published_at": "2026-12-17T03:01:00.000Z"
-        },
-        {
-          "title": "Bahrain - Foreign Relations, Independence, Gulf Cooperation Council - Britannica",
+          "title": "Bahrain - Trade, Oil, Pearling - Britannica",
           "source": "Britannica",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYlQ3OENtTXp2bHc4MXlxYnU0RjZ2eDhzVlFhd0lJQ1hxcFhXaTJPTGFzcERjbFVReXpCcDFFUmljaEhMM2Vlc2hFRkF3ZVpteGViR09LWlN0QVJwVzdkVFhHUWlKOVNYQkJ6eDZNUGIwbmEyRmRXbkE0V0JaaHN5MndEaHowOF9OeHhsa2NxUWt6anR4?oc=5",
-          "published_at": "2026-12-14T08:00:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBESkUtRzFUQ1ltTjFtYjNFbW8xMXhVMFIzQ3lqQnphU3ZuTkl6T2hHc2U0S1FqNi1wZ1dqOGdlYVhCOUxwdUJCR1puZWNMQWZZcERBVXdDbHYyZw?oc=5",
+          "published_at": "2026-12-29T10:38:53.000Z"
         },
         {
-          "title": "Iran targets U.S. military base in Bahrain - Modern Ghana",
-          "source": "Modern Ghana",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PYUpkSFh5MkZGVEl0WlBhTE5LeWRpNUpkOHB5MVRKdzV0S2hYd0FOS29KeW5sZnhLemJnZndEWm1LaFFiTWtDb3pFSDRTcU5STldIREhGQkw2WkZvTk44TtIBXEFVX3lxTFAxTWIzc1BQeGlWSk9OYk5VZHJ6YUdlMmlXU09YUUJvMlpvc3hwV2Nhc1pmWkFGM0pJYmJiYVZGVk5hb0NXSzdEYklFYjBhbi1RZUx0dGJfRDl0NWxL?oc=5",
-          "published_at": "2026-12-16T12:08:02.000Z"
+          "title": "Bahrain's King Appoints Son Nasser as First Deputy Prime Minister - US Muslims",
+          "source": "US Muslims",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPakludkVhMGs3cnlwZTZENEhuX2trVkYtVmJNaHBhWHJndlFpU05PbVhXOTdzQktIdGhURjgwUU9HeW9HdmQ2Q0dCMXRWanhFM09ZcE9jQzdYc1NKUG11VUJWQTNDNVZlbXNuNDdPTTlEY0RTN19uVllmaFlla2xvRVN2aUVnS3d0ZXN4WFl2Z3F6Vnh5ZFp3ckltTnZ2NDRsUi1Qd9IBtAFBVV95cUxNaGJLTFVZYktzOXF3R1FnWEhRVTYzQ3pHWWdqVlRBN01IRGVQb3Yzd2c5dklva0lCSHpwUWk2X3dwS1cxSjB5UU1wUXR4R3hwQnA2OGtuaXhTZmV0eVpETE5ZSzV5eWJod1QxanUycUg5MlMxTlRHYWR1NG5HaWpzT254cWVBWFNfN0h0ZDduZHFOalh0dVZUSzhldWs4WlNyTE9HVjdZcWZ5WG5aX2c5RVlXdXU?oc=5",
+          "published_at": "2026-12-26T20:09:00.000Z"
+        },
+        {
+          "title": "Saudi Arabia, Bahrain raise alerts as Houthis target refineries and power plant - Türkiye Today",
+          "source": "Türkiye Today",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXprYUJfaEs1eEdSaDZ1TzVERmgwcmFwdFJNVFpsTmZfZ3dEak1VU1pPc2NuSHhJYU5JWmRMTGo4YWViWkRKc3BUd3o5bElXekpXM0JGZHdSU3BhYzRMVGktTDkyR1JqbTVDVnNpRzlyRHAwUnBEUDVwbF81RkdLVFJtd3JmeGNFcFFYNzY5RlJxUUVDd21LcTlGM3ZTaGdUV2NyS3p0RUFsdWZ1b21mN3RJUXR0MG56RFE?oc=5",
+          "published_at": "2026-12-24T07:01:14.000Z"
+        },
+        {
+          "title": "Iran Data Center Threat Renewed: Spreading AWS Data Across Bahrain Zones Did Not Save It - Tech Times",
+          "source": "Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOEo1X2s3NU9GTmhhRmpPSHB4bUlaXy1EMjZ2bG1QRDZIaE1ISnNoX3R3SjM5azl1Z1JoWUltS1gzNFFJNm85dTd3TWp2T3BfNHBoUDRrV1ZaaXlkbnNaVnVpVms0d1FIQW82bnppN05mS044cVJJNmZINDUtdGZjOXBDbTRaczFTcnY0cmJvTmNIa3pxLWNoODU3XzRUTmtfNFkyNGRwRkFwUGtvanRlWTZNRHlQVVVVS0x4ZWxQeVZ0c2lhdGt1a3ROOEcwcFgwNjJpRGVGWld2Zw?oc=5",
+          "published_at": "2026-12-29T01:42:21.000Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-18T05:29:55.256Z",
+          "timestamp": "2026-12-30T14:00:32.978Z",
           "status": "COMPLETED",
-          "durationMs": 12,
+          "durationMs": 3,
           "message": "Triaged 6 daily news items for Bahrain (BHR) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (BHR)",
           "role": "country_collector",
-          "timestamp": "2026-12-18T05:29:55.262Z",
+          "timestamp": "2026-12-30T14:00:32.980Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 6,
+          "durationMs": 2,
           "message": "Daily OSINT sweep for Bahrain (BHR) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-18T05:29:55.262Z",
+          "timestamp": "2026-12-30T14:00:32.980Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Bahrain (BHR) across 6 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
@@ -131256,14 +131256,14 @@
       "conflict_areas": []
     },
     "BJN": {
-      "id": "BJN:2026-12-18",
+      "id": "BJN:2026-12-30",
       "country_iso": "BJN",
       "country_name": "Bajo Nuevo Bank (Petrel Is.)",
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-30",
       "overall_threat_level": 1,
       "dominant_type": "protest",
       "dominant_type_label": "Protests & Civil Unrest",
-      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bajo Nuevo Bank (Petrel Is.) (BJN)\n**Update Date:** 2026-12-18 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Bajo Nuevo Bank (Petrel Is.) (BJN) on 2026-12-18 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Bajo Nuevo Bank (Petrel Is.).\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Bajo Nuevo Bank (Petrel Is.).\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
+      "one_page_summary": "# Daily Conflict & Turmoil Dossier: Bajo Nuevo Bank (Petrel Is.) (BJN)\n**Update Date:** 2026-12-30 | **Verification:** Country Collector + Veracity Auditor | **Overall Threat Level:** Tier 1 (Baseline Peaceful / Routine Civic Monitoring)\n\n### 1. Executive Situational Overview\nDaily OSINT and wire scan for Bajo Nuevo Bank (Petrel Is.) (BJN) on 2026-12-30 analyzed 2 live news source(s) and detected 0 active armed conflicts, insurgencies, or emergency civil crises. Normal peacetime baseline monitoring continues.\n\n### 2. Active Conflict & Turmoil Areas Summary\n- **No Active Tier 2–5 Conflict Zones:** Routine country-wide OSINT monitoring active for Bajo Nuevo Bank (Petrel Is.).\n\n### 3. Civil Society, Humanitarian & Infrastructure Impact\nNo conflict-driven displacement or systemic civic disruption reported in today's international wire feeds for Bajo Nuevo Bank (Petrel Is.).\n\n### 4. Veracity & Multi-Agent Audit Notes\nAudited by the Veracity-Checking Auditor. Baseline peacetime status verified by the Country Collector and Veracity Auditor with 0 disputed claims.",
       "active_conflict_count": 0,
       "verified_count": 0,
       "disputed_count": 0,
@@ -131272,36 +131272,36 @@
           "title": "Bajo Nuevo Bank (Petrel Is.) Conflict & Security Situation Update",
           "source": "UN OCHA ReliefWeb",
           "url": "https://reliefweb.int/updates?search=Bajo%20Nuevo%20Bank%20(Petrel%20Is.)",
-          "published_at": "2026-12-18T06:00:01.985Z"
+          "published_at": "2026-12-30T14:00:40.285Z"
         },
         {
           "title": "Bajo Nuevo Bank (Petrel Is.) Regional Protest & Armed Event Monitor",
           "source": "ACLED Conflict Watchlist",
           "url": "https://acleddata.com/conflict-watchlist/",
-          "published_at": "2026-12-18T06:00:01.985Z"
+          "published_at": "2026-12-30T14:00:40.285Z"
         }
       ],
       "agent_conversation": [
         {
           "speaker": "News Triage Agent",
           "role": "triage",
-          "timestamp": "2026-12-18T06:00:01.999Z",
+          "timestamp": "2026-12-30T14:00:40.290Z",
           "status": "COMPLETED",
-          "durationMs": 14,
+          "durationMs": 5,
           "message": "Triaged 2 daily news items for Bajo Nuevo Bank (Petrel Is.) (BJN) covering armed clashes, protests, and regional security developments."
         },
         {
           "speaker": "Country Collector Agent (BJN)",
           "role": "country_collector",
-          "timestamp": "2026-12-18T06:00:02.006Z",
+          "timestamp": "2026-12-30T14:00:40.292Z",
           "status": "BASELINE_PEACEFUL",
-          "durationMs": 5,
+          "durationMs": 2,
           "message": "Daily OSINT sweep for Bajo Nuevo Bank (Petrel Is.) (BJN) detected 0 active conflict or civil unrest zones. Confirming Tier 1 Baseline Peaceful status with Veracity-Checking Auditor."
         },
         {
           "speaker": "Veracity-Checking Auditor Agent",
           "role": "veracity_checker",
-          "timestamp": "2026-12-18T06:00:02.006Z",
+          "timestamp": "2026-12-30T14:00:40.292Z",
           "status": "VERIFIED_PEACEFUL",
           "message": "Confirmed baseline peaceful status for Bajo Nuevo Bank (Petrel Is.) (BJN) across 2 daily source check(s) with 0 active Tier 2–5 conflict zones."
         }
