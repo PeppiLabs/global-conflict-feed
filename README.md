@@ -8,8 +8,8 @@ This repository contains the daily verified snapshot of global armed conflicts, 
 
 ## Latest Daily Batch Snapshot
 
-- **Batch Date**: `2026-12-31`
-- **Generated At**: `2026-12-31T14:00:45.048Z`
+- **Batch Date**: `2027-01-01`
+- **Generated At**: `2027-01-01T14:00:39.080Z`
 - **Total Countries & Territories Monitored**: **260**
 - **Countries with Active Unrest / Conflict**: **49**
 - **Baseline Peaceful / Stable Countries**: **211**
@@ -43,7 +43,7 @@ Each daily batch is produced by a three-tier verification workflow:
 
 ---
 
-## Active Country Dossiers (2026-12-31)
+## Active Country Dossiers (2027-01-01)
 
 | Country | Threat Level | Dominant Unrest Type | Active Zones | Verified / Board-Reviewed | Dossier Files |
 | :--- | :--- | :--- | :---: | :---: | :--- |
